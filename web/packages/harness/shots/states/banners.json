@@ -1,0 +1,18 @@
+[
+  {"name": "01-quest-started", "scenario": "typical", "sizes": ["1080", "1440", "wide"], "backdrop": "dungeon"},
+  {"name": "02-objectives", "scenario": "typical", "keys": "wait:4000", "sizes": ["1080", "1440"], "backdrop": "dungeon"},
+  {"name": "03-objectives-snow", "scenario": "typical", "keys": "wait:4000", "backdrop": "snow"},
+  {"name": "04-skill", "scenario": "skill", "sizes": ["1080", "1440"], "backdrop": "dungeon"},
+  {"name": "05-skill-snow", "scenario": "skill", "backdrop": "snow"},
+  {"name": "06-level", "scenario": "skill", "keys": "wait:3000", "backdrop": "dungeon"},
+  {"name": "07-word", "scenario": "word", "backdrop": "tundra"},
+  {"name": "08-discovered", "scenario": "queue", "backdrop": "dungeon"},
+  {"name": "09-completed", "scenario": "queue", "keys": "wait:3600", "backdrop": "snow"},
+  {"name": "10-failed", "scenario": "empty", "keys": "event:questFailed", "backdrop": "dungeon"},
+  {"name": "11-soul", "scenario": "empty", "keys": "event:soul", "backdrop": "tundra"},
+  {"name": "12-level-alone", "scenario": "empty", "keys": "event:level", "backdrop": "dungeon"},
+  {"name": "13-objective-completed", "scenario": "empty", "keys": "event:objectiveCompleted", "backdrop": "dungeon"},
+  {"name": "14-stress", "scenario": "stress", "sizes": ["1080", "wide"], "backdrop": "dungeon"},
+  {"name": "15-stress-objectives", "scenario": "stress", "keys": "wait:4000", "sizes": ["1080", "wide"], "backdrop": "dungeon"},
+  {"name": "16-stress-objectives-2", "scenario": "stress", "keys": "wait:4000,wait:3860", "backdrop": "snow"}
+]

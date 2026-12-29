@@ -1,0 +1,632 @@
+{
+  "menu": "dialogue",
+  "invented": true,
+  "note": "Invented data, not captured from the game. Replace with a capture in phase 2.",
+  "scenarios": {
+    "typical": {
+      "label": "An innkeeper: rumors, a room, things for sale",
+      "data": {
+        "speaker": "Hulda",
+        "greeting": "Come on in. Just stoked the fire. Take a seat and get the cold out.",
+        "lists": { "top": ["room", "rumors", "sale", "work", "mare"] },
+        "topics": {
+          "room": {
+            "text": "I'd like to rent a room. (10 gold)",
+            "index": 4,
+            "says": ["Sure thing. It's yours for a day.", "I'll show you to your room. Right this way."],
+            "ends": true
+          },
+          "rumors": {
+            "text": "Heard any rumors lately?",
+            "index": 3,
+            "says": [
+              "You know the big tree up in the Wind District? The Gildergreen. It's been dying for a while now.",
+              "Danica, the priestess of Kynareth, would be glad of any help. Pilgrims used to come from all over to see it."
+            ],
+            "adds": ["danica"]
+          },
+          "sale": { "text": "What have you got for sale?", "index": 2, "says": ["Take a look."], "opens": "Barter" },
+          "work": {
+            "text": "I'm looking for work. Have you heard of anything?",
+            "index": 1,
+            "says": ["The Jarl's men left this. Bandits, up at Halted Stream Camp. There's a bounty in it for you."]
+          },
+          "mare": {
+            "text": "How long have you owned the Bannered Mare?",
+            "index": 0,
+            "said": true,
+            "says": ["Longer than I care to say. Ysolda's had her eye on the place, and one day I'll let her have it."]
+          },
+          "danica": { "text": "Where can I find Danica?", "index": 5, "says": ["At the temple, most days, tending the sick. Up the steps past the market."] },
+          "courier": { "text": "A courier said you were holding a letter for me.", "index": 6, "says": ["So he did. Here you are."] }
+        },
+        "arriving": ["courier"]
+      }
+    },
+    "merchant": {
+      "label": "A merchant, with the game selecting his wares",
+      "data": {
+        "speaker": "Belethor",
+        "greeting": "Everything's for sale, my friend. Everything. If I had a sister, I'd sell her in a second.",
+        "lists": { "top": ["sale", "invest", "buy", "business"] },
+        "selects": { "top": "sale" },
+        "topics": {
+          "sale": { "text": "What have you got for sale?", "says": ["Take a look."], "opens": "Barter" },
+          "invest": {
+            "text": "I'd like to invest in your business. (500 gold)",
+            "says": ["Ooh. A partner. I do so enjoy company. Here, let me show you how the extra coin will be spent."]
+          },
+          "buy": {
+            "text": "So you'll buy anything?",
+            "says": ["Oh, absolutely. Anything you care to sell. Trinkets, odds and ends, that sort of thing. And if it's stolen, well, I never said that."]
+          },
+          "business": { "text": "How's business?", "said": true, "says": ["Some may call this junk. Me, I call them treasures."] }
+        }
+      }
+    },
+    "speechChecks": {
+      "label": "A guard who began it: the greeting first, persuade, intimidate, bribe, no way out",
+      "data": {
+        "speaker": "Riften Guard",
+        "greeting": ["Hold there.", "Before I let you into Riften, you need to pay the visitor's tax."],
+        "forced": true,
+        "exit": false,
+        "lists": { "top": ["what", "persuade", "intimidate", "pay"] },
+        "topics": {
+          "what": { "text": "What's the tax for?", "says": ["For the privilege of entering the city. What does it matter?"] },
+          "persuade": {
+            "text": "This is obviously a shakedown. (Persuade)",
+            "says": ["All right, keep your voice down! You want everyone to hear you?", "I'll let you in. Just let me unlock the gate."],
+            "ends": true
+          },
+          "intimidate": {
+            "text": "You're going to let me in, or you'll wish you had. (Intimidate)",
+            "says": ["No need for that. I was only following orders. I'll unlock the gate."],
+            "ends": true
+          },
+          "pay": { "text": "Fine. Here's your tax. (Bribe)", "says": ["A wise choice. Welcome to Riften."], "ends": true }
+        }
+      }
+    },
+    "follower": {
+      "label": "A follower who also trains: sixteen topics",
+      "data": {
+        "speaker": "Faendal",
+        "greeting": "I walk the Greenpath, and my arrows fly true.",
+        "lists": {
+          "top": ["follow", "command", "trade", "wait", "part", "train", "camilla", "sven", "letter", "mill", "riverwood", "bow", "valenwood", "dragon", "helgen", "barrow"]
+        },
+        "topics": {
+          "follow": { "text": "Follow me. I need your help.", "says": ["Lead on. My bow is yours."], "ends": true },
+          "command": { "text": "I need you to do something.", "says": ["What do you need?"], "ends": true },
+          "trade": { "text": "I need to trade some things with you.", "says": ["Of course. Here's what I'm carrying."], "opens": "Container" },
+          "wait": { "text": "Wait here.", "says": ["I'll be here if you need me."], "ends": true },
+          "part": { "text": "It's time for us to part ways.", "says": ["Then I'll head back to Riverwood. Walk with the green."], "ends": true },
+          "train": { "text": "I'd like training in Archery.", "says": ["Let's see how you hold that bow."], "opens": "Training" },
+          "camilla": {
+            "text": "How do you know Camilla Valerius?",
+            "said": true,
+            "says": ["She's the fairest thing in Riverwood. I'd give a season's hunting for one smile."]
+          },
+          "sven": { "text": "What's between you and Sven?", "said": true, "says": ["That bard thinks a few songs will win her. He is wrong."] },
+          "letter": {
+            "text": "I have a letter for Camilla. It's meant to be from Sven.",
+            "says": ["Ha! Let her read that, and see what she thinks of her songbird then."]
+          },
+          "mill": { "text": "Do you work at the mill?", "says": ["Most days. Hod pays fair, and the logs don't argue."] },
+          "riverwood": {
+            "text": "Tell me about Riverwood.",
+            "says": ["A quiet village. The mill, the Trader, the Sleeping Giant. Little happens here, and we like it so."]
+          },
+          "bow": { "text": "Where did you learn to shoot?", "says": ["In Valenwood, a child learns the bow before he learns to walk."] },
+          "valenwood": { "text": "What brought you to Skyrim from Valenwood?", "says": ["The hunting. And then, well. I stayed for other reasons."] },
+          "dragon": { "text": "A dragon has burned Helgen.", "says": ["A dragon? Y’ffre preserve us. Someone should tell the Jarl."] },
+          "helgen": { "text": "Is there another road to Whiterun?", "says": ["Follow the river north, past the falls. You cannot miss Dragonsreach."] },
+          "barrow": { "text": "What do you know about Bleak Falls Barrow?", "says": ["Old Nord dead, and draugr that will not stay that way. Bring fire."] },
+          "hunt": { "text": "I found the elk you were tracking.", "says": ["Then the hide is yours. Well hunted."] }
+        },
+        "arriving": ["hunt"]
+      }
+    },
+    "empty": { "label": "The menu has just been built: nobody has spoken, no topics", "data": {} },
+    "longLine": {
+      "label": "An NPC who began it with a very long line: the line is read with the topics down",
+      "data": {
+        "speaker": "Septimus Signus",
+        "greeting": [
+          "When the top level was built, no more could be placed. It was and is the maximal apex. Dig, Dwemer, in the beyond. I'll know your lost unknown and rise to your depths. The ice entombs the heart. The bane of Kagrenac and Dagoth Ur. To harness it is to know. The fundaments. The Dwemer lockbox hides it from me. The Elder Scroll gives insight deeper than the deep ones, though. To bring about the opening. <font color='#8B0000'>The blood of the Altmer, the Bosmer, the Dunmer, the Falmer and the Orsimer</font> must be mixed&nbsp;and&nbsp;brought to me in the essence extractor, $SeptimusExtractorName, which I shall give you presently, if you will only stand still long enough for an old man to finish the sentence that he began before you were born and may well finish after you have died. Ooooh, an ingenuity! The Dwemer were the only ones who could ever open it, and they are gone, all gone, vanished in an instant, and yet the lock remembers them. One block lifts the other. Septimus will show you, mind-ful ones.",
+          "Well? Will you fetch it?"
+        ],
+        "forced": true,
+        "lists": {
+          "top": [
+            "yes",
+            "what",
+            "no"
+          ]
+        },
+        "topics": {
+          "yes": {
+            "text": "I will bring you the blood.",
+            "says": [
+              "Go, then. The cube and the sphere are yours to carry."
+            ],
+            "ends": true
+          },
+          "what": {
+            "text": "What is in the box?",
+            "says": [
+              "The heart of a god. Or the thought of one."
+            ]
+          },
+          "no": {
+            "text": "Find someone else, old man.",
+            "says": [
+              "There is no one else. There is only the ice."
+            ],
+            "ends": true
+          }
+        }
+      }
+    },
+    "stress": {
+      "label": "64 topics, long and odd text, a very long line, a long name",
+      "data": {
+        "speaker": "Septimus Signus, Keeper of the Lexicon & Scholar of the Ælder Scrolls <Alias=Title>",
+        "greeting": "When the top level was built, no more could be placed. It was and is the maximal apex. Dig, Dwemer, in the beyond. I'll know your lost unknown and rise to your depths. The ice entombs the heart. The bane of Kagrenac and Dagoth Ur. To harness it is to know. The fundaments. The Dwemer lockbox hides it from me. The Elder Scroll gives insight deeper than the deep ones, though. To bring about the opening. <font color='#8B0000'>The blood of the Altmer, the Bosmer, the Dunmer, the Falmer and the Orsimer</font> must be mixed&nbsp;and&nbsp;brought to me in the essence extractor, $SeptimusExtractorName, which I shall give you presently, if you will only stand still long enough for an old man to finish the sentence that he began before you were born and may well finish after you have died. Ooooh, an ingenuity! The Dwemer were the only ones who could ever open it, and they are gone, all gone, vanished in an instant, and yet the lock remembers them. One block lifts the other. Septimus will show you, mind-ful ones.",
+        "lists": {
+          "top": [
+            "t0",
+            "t1",
+            "t2",
+            "t3",
+            "t4",
+            "t5",
+            "t6",
+            "t7",
+            "t8",
+            "t9",
+            "t10",
+            "t11",
+            "t12",
+            "t13",
+            "t14",
+            "t15",
+            "t16",
+            "t17",
+            "t18",
+            "t19",
+            "t20",
+            "t21",
+            "t22",
+            "t23",
+            "t24",
+            "t25",
+            "t26",
+            "t27",
+            "t28",
+            "t29",
+            "t30",
+            "t31",
+            "t32",
+            "t33",
+            "t34",
+            "t35",
+            "t36",
+            "t37",
+            "t38",
+            "t39",
+            "t40",
+            "t41",
+            "t42",
+            "t43",
+            "t44",
+            "t45",
+            "t46",
+            "t47",
+            "t48",
+            "t49",
+            "t50",
+            "t51",
+            "t52",
+            "t53",
+            "t54",
+            "t55",
+            "t56",
+            "t57",
+            "t58",
+            "t59",
+            "t60",
+            "t61",
+            "t62",
+            "t63"
+          ]
+        },
+        "selects": { "top": "t2" },
+        "topics": {
+          "t0": {
+            "text": "Tell me again, slowly and leaving nothing out, everything you know about the Dwemer lockbox, the lexicon, the blackreach elevator, the attunement sphere, the Tower of Mzark and whatever it is that waits for me at the bottom of it, part 1 of 64.",
+            "index": 1000,
+            "said": false,
+            "says": ["The answer to the question numbered 1. Dig, Dwemer, in the beyond."]
+          },
+          "t1": {
+            "text": "Tell me about the lexicon. (2)",
+            "index": 993,
+            "said": true,
+            "says": ["The answer to the question numbered 2. Dig, Dwemer, in the beyond."]
+          },
+          "t2": {
+            "text": "Tell me about the Elder Scroll. (3)",
+            "index": 986,
+            "said": false,
+            "says": ["The answer to the question numbered 3. Dig, Dwemer, in the beyond."]
+          },
+          "t3": {
+            "text": "<font color='#C0392B'>(Intimidate)</font> Tell me what is in the box, old man.",
+            "index": 979,
+            "said": false,
+            "says": ["The answer to the question numbered 4. Dig, Dwemer, in the beyond."]
+          },
+          "t4": { "text": "Tell me about the ice. (5)", "index": 972, "said": true, "says": ["The answer to the question numbered 5. Dig, Dwemer, in the beyond."] },
+          "t5": {
+            "text": "Tell me again, slowly and leaving nothing out, everything you know about the Dwemer lockbox, the lexicon, the blackreach elevator, the attunement sphere, the Tower of Mzark and whatever it is that waits for me at the bottom of it, part 6 of 64.",
+            "index": 965,
+            "said": false,
+            "says": ["The answer to the question numbered 6. Dig, Dwemer, in the beyond."]
+          },
+          "t6": {
+            "text": "Tell me about the cube. (7)",
+            "index": 958,
+            "said": false,
+            "says": ["The answer to the question numbered 7. Dig, Dwemer, in the beyond."]
+          },
+          "t7": {
+            "text": "Tell me about the lockbox. (8)",
+            "index": 951,
+            "said": true,
+            "says": ["The answer to the question numbered 8. Dig, Dwemer, in the beyond."]
+          },
+          "t8": {
+            "text": "Tell me about the lexicon. (9)",
+            "index": 944,
+            "said": false,
+            "says": ["The answer to the question numbered 9. Dig, Dwemer, in the beyond."]
+          },
+          "t9": {
+            "text": "Tell me about the Elder Scroll. (10)",
+            "index": 937,
+            "said": false,
+            "says": ["The answer to the question numbered 10. Dig, Dwemer, in the beyond."]
+          },
+          "t10": {
+            "text": "Tell me again, slowly and leaving nothing out, everything you know about the Dwemer lockbox, the lexicon, the blackreach elevator, the attunement sphere, the Tower of Mzark and whatever it is that waits for me at the bottom of it, part 11 of 64.",
+            "index": 930,
+            "said": true,
+            "says": ["The answer to the question numbered 11. Dig, Dwemer, in the beyond."]
+          },
+          "t11": {
+            "text": "Farewell,&nbsp;Septimus.&nbsp;I&nbsp;will&nbsp;return&nbsp;with&nbsp;the&nbsp;blood.",
+            "index": 923,
+            "said": false,
+            "says": ["The answer to the question numbered 12. Dig, Dwemer, in the beyond."]
+          },
+          "t12": {
+            "text": "Tell me about the blood. (13)",
+            "index": 916,
+            "said": false,
+            "says": ["The answer to the question numbered 13. Dig, Dwemer, in the beyond."]
+          },
+          "t13": {
+            "text": "Tell me about the cube. (14)",
+            "index": 909,
+            "said": true,
+            "says": ["The answer to the question numbered 14. Dig, Dwemer, in the beyond."]
+          },
+          "t14": {
+            "text": "Tell me about the lockbox. (15)",
+            "index": 902,
+            "said": false,
+            "says": ["The answer to the question numbered 15. Dig, Dwemer, in the beyond."]
+          },
+          "t15": {
+            "text": "Tell me again, slowly and leaving nothing out, everything you know about the Dwemer lockbox, the lexicon, the blackreach elevator, the attunement sphere, the Tower of Mzark and whatever it is that waits for me at the bottom of it, part 16 of 64.",
+            "index": 895,
+            "said": false,
+            "says": ["The answer to the question numbered 16. Dig, Dwemer, in the beyond."]
+          },
+          "t16": {
+            "text": "Tell me about the Elder Scroll. (17)",
+            "index": 888,
+            "said": true,
+            "says": ["The answer to the question numbered 17. Dig, Dwemer, in the beyond."]
+          },
+          "t17": {
+            "text": "Tell me about the Dwemer. (18)",
+            "index": 881,
+            "said": false,
+            "says": ["The answer to the question numbered 18. Dig, Dwemer, in the beyond."]
+          },
+          "t18": {
+            "text": "Tell me about the ice. (19)",
+            "index": 874,
+            "said": false,
+            "says": ["The answer to the question numbered 19. Dig, Dwemer, in the beyond."]
+          },
+          "t19": {
+            "text": "$DialogueTopicGoodbye_Generic",
+            "index": 867,
+            "said": true,
+            "says": ["The answer to the question numbered 20. Dig, Dwemer, in the beyond."]
+          },
+          "t20": {
+            "text": "Tell me again, slowly and leaving nothing out, everything you know about the Dwemer lockbox, the lexicon, the blackreach elevator, the attunement sphere, the Tower of Mzark and whatever it is that waits for me at the bottom of it, part 21 of 64.",
+            "index": 860,
+            "said": false,
+            "says": ["The answer to the question numbered 21. Dig, Dwemer, in the beyond."]
+          },
+          "t21": {
+            "text": "Tell me about the lockbox. (22)",
+            "index": 853,
+            "said": false,
+            "says": ["The answer to the question numbered 22. Dig, Dwemer, in the beyond."]
+          },
+          "t22": {
+            "text": "Tell me about the lexicon. (23)",
+            "index": 846,
+            "said": true,
+            "says": ["The answer to the question numbered 23. Dig, Dwemer, in the beyond."]
+          },
+          "t23": {
+            "text": "Tell me about the Elder Scroll. (24)",
+            "index": 839,
+            "said": false,
+            "says": ["The answer to the question numbered 24. Dig, Dwemer, in the beyond."]
+          },
+          "t24": {
+            "text": "Tell me about the Dwemer. (25)",
+            "index": 832,
+            "said": false,
+            "says": ["The answer to the question numbered 25. Dig, Dwemer, in the beyond."]
+          },
+          "t25": {
+            "text": "Tell me again, slowly and leaving nothing out, everything you know about the Dwemer lockbox, the lexicon, the blackreach elevator, the attunement sphere, the Tower of Mzark and whatever it is that waits for me at the bottom of it, part 26 of 64.",
+            "index": 825,
+            "said": true,
+            "says": ["The answer to the question numbered 26. Dig, Dwemer, in the beyond."]
+          },
+          "t26": {
+            "text": "Tell me about the blood. (27)",
+            "index": 818,
+            "said": false,
+            "says": ["The answer to the question numbered 27. Dig, Dwemer, in the beyond."]
+          },
+          "t27": {
+            "text": "Þú ert brjálaður — “dig, Dwemer, in the beyond” ✦ 古の巻物 ✦ Древний свиток?",
+            "index": 811,
+            "said": false,
+            "says": ["The answer to the question numbered 28. Dig, Dwemer, in the beyond."]
+          },
+          "t28": {
+            "text": "Tell me about the lockbox. (29)",
+            "index": 804,
+            "said": true,
+            "says": ["The answer to the question numbered 29. Dig, Dwemer, in the beyond."]
+          },
+          "t29": {
+            "text": "Tell me about the lexicon. (30)",
+            "index": 797,
+            "said": false,
+            "says": ["The answer to the question numbered 30. Dig, Dwemer, in the beyond."]
+          },
+          "t30": {
+            "text": "Tell me again, slowly and leaving nothing out, everything you know about the Dwemer lockbox, the lexicon, the blackreach elevator, the attunement sphere, the Tower of Mzark and whatever it is that waits for me at the bottom of it, part 31 of 64.",
+            "index": 790,
+            "said": false,
+            "says": ["The answer to the question numbered 31. Dig, Dwemer, in the beyond."]
+          },
+          "t31": {
+            "text": "Tell me about the Dwemer. (32)",
+            "index": 783,
+            "said": true,
+            "says": ["The answer to the question numbered 32. Dig, Dwemer, in the beyond."]
+          },
+          "t32": {
+            "text": "Tell me about the ice. (33)",
+            "index": 776,
+            "said": false,
+            "says": ["The answer to the question numbered 33. Dig, Dwemer, in the beyond."]
+          },
+          "t33": {
+            "text": "Tell me about the blood. (34)",
+            "index": 769,
+            "said": false,
+            "says": ["The answer to the question numbered 34. Dig, Dwemer, in the beyond."]
+          },
+          "t34": {
+            "text": "Tell me about the cube. (35)",
+            "index": 762,
+            "said": true,
+            "says": ["The answer to the question numbered 35. Dig, Dwemer, in the beyond."]
+          },
+          "t35": {
+            "text": "Hermaeus-Mora-Herma-Mora-the-Woodland-Man-the-Gardener-of-Men-the-Abyssal-Cephaliarch-whose-name-no-line-can-break",
+            "index": 755,
+            "said": false,
+            "says": ["The answer to the question numbered 36. Dig, Dwemer, in the beyond."]
+          },
+          "t36": {
+            "text": "Tell me about the lexicon. (37)",
+            "index": 748,
+            "said": false,
+            "says": ["The answer to the question numbered 37. Dig, Dwemer, in the beyond."]
+          },
+          "t37": {
+            "text": "Tell me about the Elder Scroll. (38)",
+            "index": 741,
+            "said": true,
+            "says": ["The answer to the question numbered 38. Dig, Dwemer, in the beyond."]
+          },
+          "t38": {
+            "text": "Tell me about the Dwemer. (39)",
+            "index": 734,
+            "said": false,
+            "says": ["The answer to the question numbered 39. Dig, Dwemer, in the beyond."]
+          },
+          "t39": {
+            "text": "Tell me about the ice. (40)",
+            "index": 727,
+            "said": false,
+            "says": ["The answer to the question numbered 40. Dig, Dwemer, in the beyond."]
+          },
+          "t40": {
+            "text": "Tell me again, slowly and leaving nothing out, everything you know about the Dwemer lockbox, the lexicon, the blackreach elevator, the attunement sphere, the Tower of Mzark and whatever it is that waits for me at the bottom of it, part 41 of 64.",
+            "index": 720,
+            "said": true,
+            "says": ["The answer to the question numbered 41. Dig, Dwemer, in the beyond."]
+          },
+          "t41": {
+            "text": "Tell me about the cube. (42)",
+            "index": 713,
+            "said": false,
+            "says": ["The answer to the question numbered 42. Dig, Dwemer, in the beyond."]
+          },
+          "t42": {
+            "text": "Tell me about the lockbox. (43)",
+            "index": 706,
+            "said": false,
+            "says": ["The answer to the question numbered 43. Dig, Dwemer, in the beyond."]
+          },
+          "t43": { "text": "", "index": 699, "said": true, "says": ["The answer to the question numbered 44. Dig, Dwemer, in the beyond."] },
+          "t44": {
+            "text": "Tell me about the Elder Scroll. (45)",
+            "index": 692,
+            "said": false,
+            "says": ["The answer to the question numbered 45. Dig, Dwemer, in the beyond."]
+          },
+          "t45": {
+            "text": "Tell me again, slowly and leaving nothing out, everything you know about the Dwemer lockbox, the lexicon, the blackreach elevator, the attunement sphere, the Tower of Mzark and whatever it is that waits for me at the bottom of it, part 46 of 64.",
+            "index": 685,
+            "said": false,
+            "says": ["The answer to the question numbered 46. Dig, Dwemer, in the beyond."]
+          },
+          "t46": {
+            "text": "Tell me about the ice. (47)",
+            "index": 678,
+            "said": true,
+            "says": ["The answer to the question numbered 47. Dig, Dwemer, in the beyond."]
+          },
+          "t47": {
+            "text": "Tell me about the blood. (48)",
+            "index": 671,
+            "said": false,
+            "says": ["The answer to the question numbered 48. Dig, Dwemer, in the beyond."]
+          },
+          "t48": {
+            "text": "Tell me about the cube. (49)",
+            "index": 664,
+            "said": false,
+            "says": ["The answer to the question numbered 49. Dig, Dwemer, in the beyond."]
+          },
+          "t49": {
+            "text": "Tell me about the lockbox. (50)",
+            "index": 657,
+            "said": true,
+            "says": ["The answer to the question numbered 50. Dig, Dwemer, in the beyond."]
+          },
+          "t50": {
+            "text": "Tell me again, slowly and leaving nothing out, everything you know about the Dwemer lockbox, the lexicon, the blackreach elevator, the attunement sphere, the Tower of Mzark and whatever it is that waits for me at the bottom of it, part 51 of 64.",
+            "index": 650,
+            "said": false,
+            "says": ["The answer to the question numbered 51. Dig, Dwemer, in the beyond."]
+          },
+          "t51": {
+            "text": "(Persuade) Surely the Daedric Prince of Fate and Knowledge would not mind if I had a look first. <Alias=Player>",
+            "index": 643,
+            "said": false,
+            "says": ["The answer to the question numbered 52. Dig, Dwemer, in the beyond."]
+          },
+          "t52": {
+            "text": "Tell me about the Dwemer. (53)",
+            "index": 636,
+            "said": true,
+            "says": ["The answer to the question numbered 53. Dig, Dwemer, in the beyond."]
+          },
+          "t53": {
+            "text": "Tell me about the ice. (54)",
+            "index": 629,
+            "said": false,
+            "says": ["The answer to the question numbered 54. Dig, Dwemer, in the beyond."]
+          },
+          "t54": {
+            "text": "Tell me about the blood. (55)",
+            "index": 622,
+            "said": false,
+            "says": ["The answer to the question numbered 55. Dig, Dwemer, in the beyond."]
+          },
+          "t55": {
+            "text": "Tell me again, slowly and leaving nothing out, everything you know about the Dwemer lockbox, the lexicon, the blackreach elevator, the attunement sphere, the Tower of Mzark and whatever it is that waits for me at the bottom of it, part 56 of 64.",
+            "index": 615,
+            "said": true,
+            "says": ["The answer to the question numbered 56. Dig, Dwemer, in the beyond."]
+          },
+          "t56": {
+            "text": "Tell me about the lockbox. (57)",
+            "index": 608,
+            "said": false,
+            "says": ["The answer to the question numbered 57. Dig, Dwemer, in the beyond."]
+          },
+          "t57": {
+            "text": "Tell me about the lexicon. (58)",
+            "index": 601,
+            "said": false,
+            "says": ["The answer to the question numbered 58. Dig, Dwemer, in the beyond."]
+          },
+          "t58": {
+            "text": "Tell me about the Elder Scroll. (59)",
+            "index": 594,
+            "said": true,
+            "says": ["The answer to the question numbered 59. Dig, Dwemer, in the beyond."]
+          },
+          "t59": {
+            "text": "What is the \"Oghma Infinium\"? (25,000 gold) <img src='img://gold.png'>",
+            "index": 587,
+            "said": false,
+            "says": ["The answer to the question numbered 60. Dig, Dwemer, in the beyond."]
+          },
+          "t60": {
+            "text": "Tell me again, slowly and leaving nothing out, everything you know about the Dwemer lockbox, the lexicon, the blackreach elevator, the attunement sphere, the Tower of Mzark and whatever it is that waits for me at the bottom of it, part 61 of 64.",
+            "index": 580,
+            "said": false,
+            "says": ["The answer to the question numbered 61. Dig, Dwemer, in the beyond."]
+          },
+          "t61": {
+            "text": "Tell me about the blood. (62)",
+            "index": 573,
+            "said": true,
+            "says": ["The answer to the question numbered 62. Dig, Dwemer, in the beyond."]
+          },
+          "t62": {
+            "text": "Tell me about the cube. (63)",
+            "index": 566,
+            "said": false,
+            "says": ["The answer to the question numbered 63. Dig, Dwemer, in the beyond."]
+          },
+          "t63": {
+            "text": "Enough. I am leaving.",
+            "index": 559,
+            "said": false,
+            "says": ["The answer to the question numbered 64. Dig, Dwemer, in the beyond."],
+            "ends": true
+          },
+          "late": {
+            "text": "A topic that came up while the list was open, and is as long as the others: what does the inscription on the lockbox say?",
+            "index": 5000,
+            "says": ["It says what it has always said."]
+          }
+        },
+        "arriving": ["late"]
+      }
+    }
+  }
+}

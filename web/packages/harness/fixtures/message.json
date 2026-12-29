@@ -1,0 +1,129 @@
+{
+  "menu": "message",
+  "invented": true,
+  "note": "Invented data, not captured from the game. Replace with a capture in phase 2.",
+  "scenarios": {
+    "typical": {
+      "label": "A standing stone: a question, yes or no",
+      "data": {
+        "messages": [
+          {
+            "bodyText": "The Warrior Stone\n\nThose under the sign of The Warrior will learn all combat skills 20% faster.\n\nAccept the blessing of the Warrior Stone?",
+            "buttonText": ["Yes", "No"],
+            "isCancellable": true
+          }
+        ],
+        "arriving": [
+          { "bodyText": "You are carrying too much to be able to run.", "buttonText": ["OK"] },
+          { "bodyText": "You have contracted Rockjoint.", "buttonText": ["OK"] }
+        ]
+      }
+    },
+    "one": {
+      "label": "One button",
+      "data": {
+        "messages": [{ "bodyText": "You cannot fast travel when enemies are nearby.", "buttonText": ["OK"], "isCancellable": true }],
+        "arriving": [{ "bodyText": "You are carrying too much to be able to run.", "buttonText": ["OK"] }]
+      }
+    },
+    "two": {
+      "label": "Two buttons, the game naming the one that backs out, and an \"are you sure?\" behind the other",
+      "data": {
+        "messages": [
+          {
+            "bodyText": "Read the Elder Scroll?",
+            "buttonText": ["Not yet", "Read it"],
+            "cancelButtonIndex": 0,
+            "isCancellable": true,
+            "answers": { "1": { "bodyText": "The Scroll will blind you for a time. Are you sure?", "buttonText": ["Yes", "No"], "isCancellable": true } }
+          }
+        ],
+        "arriving": [{ "bodyText": "You are carrying too much to be able to run.", "buttonText": ["OK"] }]
+      }
+    },
+    "many": {
+      "label": "Seven buttons, under one another",
+      "data": {
+        "messages": [
+          {
+            "bodyText": "Where should your family live?",
+            "buttonText": [
+              "Breezehome, in Whiterun",
+              "Honeyside, in Riften",
+              "Vlindrel Hall, in Markarth",
+              "Hjerim, in Windhelm",
+              "Proudspire Manor, in Solitude",
+              "Lakeview Manor, in Falkreath Hold",
+              "Never mind"
+            ],
+            "cancelButtonIndex": 6,
+            "isCancellable": true,
+            "verticalButtons": true
+          }
+        ],
+        "arriving": [{ "bodyText": "You are carrying too much to be able to run.", "buttonText": ["OK"] }]
+      }
+    },
+    "long": {
+      "label": "A very long text, two buttons",
+      "data": {
+        "messages": [
+          {
+            "bodyText": "Survival Mode makes Skyrim a harsher land. You will need to eat to keep up your strength, sleep to stay rested and keep warm in the cold reaches of the north.\n\nHunger, fatigue and cold lower your health, magicka and stamina the longer they are ignored. Warm food, a fire and a bed put them right again.\n\nFast travel is disabled. Your carry weight is much lower, and arrows and lockpicks have weight. Levelling up and health do not restore themselves: you must sleep in a bed to gain a level.\n\nShrines no longer cure diseases for free, and diseases grow worse if they are left untreated. Vampires and werewolves must feed.\n\nYou can turn Survival Mode off again at any time in the Gameplay settings.",
+            "buttonText": ["Enable Survival Mode", "Not now"],
+            "cancelButtonIndex": 1,
+            "isCancellable": true
+          }
+        ],
+        "arriving": [{ "bodyText": "You are carrying too much to be able to run.", "buttonText": ["OK"] }]
+      }
+    },
+    "queued": {
+      "label": "Two messages waiting: the second shows when the first is answered",
+      "data": {
+        "messages": [
+          { "bodyText": "Your horse has been stabled at the Whiterun Stables.", "buttonText": ["OK"] },
+          { "bodyText": "You have been released from Dragonsreach Dungeon. Your stolen goods have been confiscated.", "buttonText": ["OK"] }
+        ],
+        "arriving": [{ "bodyText": "You are carrying too much to be able to run.", "buttonText": ["OK"] }]
+      }
+    },
+    "empty": { "label": "No text, one button, nothing else said", "data": { "messages": [{ "buttonText": ["OK"] }] } },
+    "stress": {
+      "label": "Many paragraphs, 12 buttons with long labels, markup, tokens, no way to back out",
+      "data": {
+        "messages": [
+          {
+            "bodyText": "<font color='#C0392B' size='24'>$LodestarStressTitle</font>\n\nSurvival Mode makes Skyrim a harsher land. You will need to eat to keep up your strength, sleep to stay rested and keep warm in the cold reaches of the north.\n\nHunger, fatigue and cold lower your health, magicka and stamina the longer they are ignored. Warm food, a fire and a bed put them right again.\n\nFast travel is disabled. Your carry weight is much lower, and arrows and lockpicks have weight. Levelling up and health do not restore themselves: you must sleep in a bed to gain a level.\n\nShrines no longer cure diseases for free, and diseases grow worse if they are left untreated. Vampires and werewolves must feed.\n\nYou can turn Survival Mode off again at any time in the Gameplay settings.\n\nSurvival Mode makes Skyrim a harsher land. You will need to eat to keep up your strength, sleep to stay rested and keep warm in the cold reaches of the north. Hunger, fatigue and cold lower your health, magicka and stamina the longer they are ignored. Warm food, a fire and a bed put them right again. Fast travel is disabled. Your carry weight is much lower, and arrows and lockpicks have weight. Levelling up and health do not restore themselves: you must sleep in a bed to gain a level.\n\nÞú&nbsp;hefur&nbsp;verið&nbsp;varaður&nbsp;við — “龍の骨” ✦ Довакин ✦ A_Word_That_A_Mod_Wrote_Without_Any_Space_In_It_So_That_It_Cannot_Break_Anywhere_On_The_Line_0x05FE01A2\n\nSurvival Mode makes Skyrim a harsher land. You will need to eat to keep up your strength, sleep to stay rested and keep warm in the cold reaches of the north. Hunger, fatigue and cold lower your health, magicka and stamina the longer they are ignored. Warm food, a fire and a bed put them right again. Fast travel is disabled. Your carry weight is much lower, and arrows and lockpicks have weight. Levelling up and health do not restore themselves: you must sleep in a bed to gain a level. Shrines no longer cure diseases for free, and diseases grow worse if they are left untreated. Vampires and werewolves must feed. You can turn Survival Mode off again at any time in the Gameplay settings.\n\n$Continue?",
+            "buttonText": [
+              "Breezehome, in the Plains District of Whiterun, beside Warmaiden’s and the gate",
+              "Honeyside, in Riften, with its own dock on Lake Honrich and a door outside the walls",
+              "Vlindrel Hall, in Markarth, at the top of more stone steps than anyone has counted",
+              "Hjerim, in Windhelm, once the matter of the Butcher has been settled for good",
+              "Proudspire Manor, in Solitude, the most expensive house in all of Skyrim (25,000 gold)",
+              "Lakeview Manor, in Falkreath Hold",
+              "Windstad Manor, in Hjaalmarch",
+              "Heljarchen Hall, in the Pale",
+              "<font color='#888888'>Severin Manor, in Raven Rock</font>",
+              "$HouseTundraHomestead",
+              "",
+              "Never&nbsp;mind — I will decide later, when I have had a chance to see them all for myself"
+            ],
+            "cancelButtonIndex": -1,
+            "isCancellable": false,
+            "verticalButtons": true,
+            "warningType": 3
+          }
+        ],
+        "arriving": [
+          {
+            "bodyText": "Another message came. Survival Mode makes Skyrim a harsher land. You will need to eat to keep up your strength, sleep to stay rested and keep warm in the cold reaches of the north.",
+            "buttonText": ["Yes", "Yes to all", "No", "No to all", "Cancel"],
+            "verticalButtons": false,
+            "warningType": 2147483647
+          }
+        ]
+      }
+    }
+  }
+}

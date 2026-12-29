@@ -1,0 +1,1022 @@
+/* Frost, one of Lodestar's themes: html[data-theme="frost"].
+   Airy black glass with a faint cool tint, held by an open frame: a hairline along a plate's top that is lit at
+   the left and fades out to the right (the Panel's crown, the Dialog's lit top), and one down its left side that
+   fades as it falls (the plate's ::before). No corners, no diamonds: where Lodestar sets its diamond, Frost
+   stands a slim upright bar: a part's own diamond turned straight and squeezed by a transform, or the icon's
+   second form stretched upright. White ink, ice the one accent.
+   Every rule starts html[data-theme="frost"] and the part's own classes, which outweighs the component's scoped
+   rule for the same state (Svelte adds its class once: .slider.svelte-x:hover .thumb:where(.svelte-x)).
+   Ultralight: no backdrop-filter, no color-mix, no inset shadows, no masks; keyframes move and fade only. */
+
+/* ---------------------------------------------------------------------------------------------------------
+   Tokens
+   --------------------------------------------------------------------------------------------------------- */
+
+html[data-theme="frost"] {
+    --ls-heading-weight: 500;
+    --ls-track-caps: .2em;
+
+    /* Glass: lighter than Lodestar's, with a breath of cold in the black. */
+    --ls-plate: rgba(7, 10, 14, .66);
+    --ls-plate-deep: rgba(6, 8, 11, .8);
+    --ls-scrim: rgba(3, 5, 8, .5);
+    --ls-plate-fall: linear-gradient(180deg, rgba(16, 21, 28, .74), rgba(8, 11, 15, .64) 38%, rgba(6, 8, 11, .68));
+
+    --ls-hairline: rgba(255, 255, 255, .11);
+    --ls-bracket: rgba(255, 255, 255, .42);
+    --ls-metal: rgba(255, 255, 255, .42);
+    --ls-metal-soft: rgba(255, 255, 255, .22);
+
+    /* Steel becomes frost: the rims of keys and steps are pale and thin. */
+    --ls-gold-rgb: 226, 234, 242;
+    --ls-gold-lit: #eef4fa;
+    --ls-gold-ink: #f4f8fc;
+    --ls-gold-foot: rgba(0, 0, 0, 0);
+    --ls-gold: linear-gradient(180deg, rgba(255, 255, 255, .62), rgba(255, 255, 255, .26));
+
+    /* Lines. A rule fades at both ends; a lead rule is lit at its left and fades out. */
+    --ls-rule: linear-gradient(90deg, rgba(255, 255, 255, 0), rgba(255, 255, 255, .34) 18%, rgba(255, 255, 255, .34) 82%, rgba(255, 255, 255, 0));
+    --ls-rule-soft: linear-gradient(90deg, rgba(255, 255, 255, 0), rgba(255, 255, 255, .13) 18%, rgba(255, 255, 255, .13) 82%, rgba(255, 255, 255, 0));
+    --ls-rule-lead: linear-gradient(90deg, rgba(255, 255, 255, .42), rgba(255, 255, 255, .14) 50%, rgba(255, 255, 255, 0));
+
+    /* The open frame: a top edge lit at the left, fading to the right; a left edge fading as it falls.
+       No right side, no foot. Panels and dialogs draw these as their own moving lines; anything else that
+       uses the tokens gets them still. */
+    --ls-frame:
+        linear-gradient(90deg, rgba(255, 255, 255, .62), rgba(169, 212, 245, .24) 42%, rgba(169, 212, 245, 0) 88%) left top / 100% 1px no-repeat;
+    --ls-sides:
+        linear-gradient(180deg, rgba(255, 255, 255, .5), rgba(255, 255, 255, .1) 46%, rgba(255, 255, 255, 0) 92%) left top / 1px 100% no-repeat;
+    --ls-outline:
+        linear-gradient(rgba(255, 255, 255, .34), rgba(255, 255, 255, .34)) left top / 100% 1px no-repeat,
+        linear-gradient(rgba(255, 255, 255, .34), rgba(255, 255, 255, .34)) left bottom / 100% 1px no-repeat,
+        linear-gradient(rgba(255, 255, 255, .34), rgba(255, 255, 255, .34)) left top / 1px 100% no-repeat,
+        linear-gradient(rgba(255, 255, 255, .34), rgba(255, 255, 255, .34)) right top / 1px 100% no-repeat;
+
+    --ls-gradient: linear-gradient(118deg, #ffffff, #a9d4f5);
+    --ls-gradient-flat: linear-gradient(90deg, #dcefff, #a9d4f5);
+    --ls-toplight: linear-gradient(180deg, rgba(255, 255, 255, .035), rgba(255, 255, 255, 0) 40%);
+    /* A cold breath in the plate's upper left, where its frame is lit. */
+    --ls-mist: radial-gradient(ellipse 60% 70% at 0% 0%, rgba(169, 212, 245, .05), rgba(169, 212, 245, 0) 70%);
+    --ls-wash: linear-gradient(90deg, rgba(169, 212, 245, .2), rgba(169, 212, 245, .07) 48%, rgba(169, 212, 245, 0) 92%);
+    --ls-wash-soft: linear-gradient(90deg, rgba(169, 212, 245, .08), rgba(169, 212, 245, .025) 50%, rgba(169, 212, 245, 0));
+    /* No aurora: a pale cold light high on the left, and the corners sinking into dark. */
+    --ls-aura:
+        radial-gradient(60% 55% at 18% -10%, rgba(169, 212, 245, .07), rgba(169, 212, 245, 0) 70%),
+        radial-gradient(50% 40% at 50% 112%, rgba(255, 255, 255, .04), rgba(255, 255, 255, 0) 75%),
+        radial-gradient(120% 90% at 50% 50%, rgba(0, 0, 0, 0) 55%, rgba(0, 0, 0, .35));
+
+    --ls-glow-near: rgba(255, 255, 255, .4);
+    --ls-glow-far: rgba(169, 212, 245, .3);
+    --ls-halo:
+        0 0 0 1px rgba(169, 212, 245, .55),
+        0 0 calc(var(--u) * 18) calc(var(--u) * -4) rgba(169, 212, 245, .45);
+    --ls-halo-soft: 0 0 calc(var(--u) * 30) calc(var(--u) * -10) rgba(169, 212, 245, .4);
+    --ls-ring:
+        0 0 0 1px rgba(169, 212, 245, .85),
+        0 0 calc(var(--u) * 18) calc(var(--u) * -4) rgba(169, 212, 245, .55);
+    --ls-elevation: 0 calc(var(--u) * 18) calc(var(--u) * 40) calc(var(--u) * -20) rgba(0, 0, 0, .55);
+    --ls-elevation-high: 0 calc(var(--u) * 30) calc(var(--u) * 70) calc(var(--u) * -26) rgba(0, 0, 0, .7);
+
+    /* The frost's own: the upright mark, white running into ice, and its light. */
+    --lsfr-mark: linear-gradient(180deg, #ffffff, rgba(169, 212, 245, .85));
+    --lsfr-mark-glow: 0 0 calc(var(--u) * 8) rgba(169, 212, 245, .7);
+    /* The two hairlines of the open frame. */
+    --lsfr-edge-top: linear-gradient(90deg, rgba(255, 255, 255, .7), rgba(169, 212, 245, .3) 40%, rgba(169, 212, 245, 0) 86%);
+    --lsfr-edge-side: linear-gradient(180deg, rgba(255, 255, 255, .6), rgba(255, 255, 255, .14) 40%, rgba(255, 255, 255, 0) 90%);
+    /* The slow light that travels along the top edge of the plate that holds the keys. */
+    --lsfr-glint:
+        linear-gradient(90deg, rgba(169, 212, 245, 0), rgba(255, 255, 255, .95) 55%, rgba(169, 212, 245, 0)) center / 100% 1px no-repeat,
+        radial-gradient(ellipse 50% 100% at 55% 50%, rgba(169, 212, 245, .45), rgba(169, 212, 245, 0));
+
+    /* Terminal: matches Frost's airy cool-tinted open black glass with white ink and ice accent */
+    --ls-term-plate:
+        var(--ls-toplight),
+        var(--ls-mist),
+        linear-gradient(180deg, rgba(16, 21, 28, .84), rgba(8, 11, 15, .78) 40%, rgba(6, 8, 11, .82));
+    --ls-term-bg: rgba(7, 10, 14, .8);
+    --ls-term-bg-deep: rgba(5, 7, 10, .62);
+    --ls-term-bg-raised: rgba(14, 19, 26, .74);
+    --ls-term-bg-head:
+        radial-gradient(ellipse 60% 140% at 0% 0%, rgba(169, 212, 245, .07), rgba(169, 212, 245, 0)),
+        linear-gradient(180deg, rgba(255, 255, 255, .035), rgba(255, 255, 255, 0));
+    --ls-term-fg: var(--ls-ink-2);
+    --ls-term-dim: var(--ls-mute);
+    --ls-term-accent: var(--ls-ice);
+    --ls-term-accent-rgb: var(--ls-ice-rgb);
+    --ls-term-accent-2: #ffffff;
+    --ls-term-accent-2-rgb: 255, 255, 255;
+    --ls-term-prompt: var(--ls-ice);
+    --ls-term-formid: #dcefff;
+    --ls-term-warn: var(--ls-warm);
+    --ls-term-error: var(--ls-loss);
+    --ls-term-border: rgba(255, 255, 255, .26);
+    --ls-term-border-soft: var(--ls-hairline);
+    --ls-term-glow: rgba(169, 212, 245, .28);
+    --ls-term-btn-ink: #06080b;
+}
+
+/* ---------------------------------------------------------------------------------------------------------
+   Motion of its own
+   --------------------------------------------------------------------------------------------------------- */
+
+/* A line drawing itself out from the left, and one falling from the top. */
+@keyframes lsfr-sweep-x {
+    from { opacity: 0; transform: scaleX(0); }
+    35% { opacity: 1; }
+    to { opacity: 1; transform: none; }
+}
+@keyframes lsfr-sweep-y {
+    from { opacity: 0; transform: scaleY(0); }
+    35% { opacity: 1; }
+    to { opacity: 1; transform: none; }
+}
+/* An arrival light along a plate's top edge: it sets out at the left, fades as the edge does, and rests. */
+@keyframes lsfr-glint {
+    0% { opacity: 0; transform: translateX(-40%); }
+    15% { opacity: 1; }
+    78% { opacity: .35; }
+    100% { opacity: 0; transform: translateX(360%); }
+}
+/* An upright mark standing up. */
+@keyframes lsfr-stand {
+    from { opacity: 0; transform: scaleY(0); }
+    to { opacity: 1; transform: none; }
+}
+/* What arrives from the left. */
+@keyframes lsfr-in {
+    from { opacity: 0; transform: translateX(calc(100vh / 1080 * -14)); }
+    to { opacity: 1; transform: none; }
+}
+
+/* ---------------------------------------------------------------------------------------------------------
+   The screen
+   --------------------------------------------------------------------------------------------------------- */
+
+/* Settling snow, white only: Lodestar's has a fleck of aurora in it. */
+html[data-theme="frost"] .screen .fall {
+    background:
+        radial-gradient(circle at 16% 12%, #fff 0, #fff 1px, rgba(255, 255, 255, 0) 2.4px),
+        radial-gradient(circle at 72% 31%, #fff 0, #fff .7px, rgba(255, 255, 255, 0) 1.8px),
+        radial-gradient(circle at 41% 58%, #fff 0, #fff 1.1px, rgba(169, 212, 245, .2) 2.4px, rgba(169, 212, 245, 0) 5px),
+        radial-gradient(circle at 86% 83%, #fff 0, #fff .8px, rgba(255, 255, 255, 0) 2px);
+    background-size: 210px 420px;
+}
+
+html[data-theme="frost"] .screen .snow {
+    opacity: .38;
+}
+
+/* ---------------------------------------------------------------------------------------------------------
+   Panel: open glass
+   Its two knots are not drawn. The top hairline is the Panel's crown, drawn out from the left as the plate
+   arrives; the left one is the plate's ::before, falling from the top. The foot stays hidden: the frame is open.
+   --------------------------------------------------------------------------------------------------------- */
+
+html[data-theme="frost"] .panel > .corner,
+html[data-theme="frost"] .dialog > .corner {
+    display: none;
+}
+
+/* The glass without the frame tokens: the crown and the side draw the frame, and move. */
+html[data-theme="frost"] .panel.plate {
+    background: var(--ls-toplight), var(--ls-mist), var(--ls-plate-fall);
+}
+
+html[data-theme="frost"] .panel.deep {
+    background: var(--ls-toplight), var(--ls-mist), linear-gradient(180deg, rgba(12, 16, 21, .8), rgba(6, 8, 11, .76) 40%, rgba(5, 7, 9, .8));
+}
+
+html[data-theme="frost"] .panel > .trim-crown {
+    display: block;
+    height: 1px;
+    background: var(--lsfr-edge-top);
+    transform-origin: 0 50%;
+    animation: lsfr-sweep-x .9s var(--ls-ease-out) .06s both;
+}
+
+html[data-theme="frost"] .panel.plate::before,
+html[data-theme="frost"] .panel.deep::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 1px;
+    background: var(--lsfr-edge-side);
+    transform-origin: 50% 0;
+    animation: lsfr-sweep-y 1.1s var(--ls-ease-out) .12s both;
+    pointer-events: none;
+}
+
+/* The arrival light along the top edge of a plate that holds a list, the keys' plate. (.body is not placed, so its
+   ::before is placed by the panel: it lies on the panel's top edge.) */
+html[data-theme="frost"] .panel > .body.flush::before {
+    content: '';
+    position: absolute;
+    top: -1px;
+    left: 0;
+    z-index: 1;
+    width: 22%;
+    height: 3px;
+    background: var(--lsfr-glint);
+    opacity: 0;
+    animation: lsfr-glint 2.6s ease-out 0.25s 1 both;
+    pointer-events: none;
+}
+
+html[data-theme="frost"] .panel.bare > .body.flush::before {
+    display: none;
+}
+
+/* The heading: capitals, medium weight, tracked. No band of colour. */
+html[data-theme="frost"] .panel > header,
+html[data-theme="frost"] .panel > header.lit {
+    background: none;
+}
+
+html[data-theme="frost"] .panel > header h2 {
+    font-size: calc(var(--u) * 23);
+    font-weight: 500;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    line-height: 1.3;
+}
+
+html[data-theme="frost"] .panel > header .kicker {
+    margin-bottom: calc(var(--u) * 4);
+    font-size: calc(var(--u) * 13);
+    font-weight: 500;
+    letter-spacing: .24em;
+    color: var(--ls-mute);
+}
+
+/* The rule under the heading: lit at the left, fading out. */
+html[data-theme="frost"] .panel > .under {
+    margin: 0 var(--ls-s5);
+    background: linear-gradient(90deg, rgba(255, 255, 255, .34), rgba(255, 255, 255, .1) 50%, rgba(255, 255, 255, 0));
+    transform-origin: 0 50%;
+    animation: lsfr-sweep-x .8s var(--ls-ease-out) .18s both;
+}
+
+html[data-theme="frost"] .panel.bare > .under {
+    margin: 0;
+}
+
+/* The mark under the icon: an upright bar of ice, standing up once its rule is drawn. */
+html[data-theme="frost"] .panel > .under > .pip {
+    top: calc(var(--u) * -5);
+    left: calc(var(--u) * 33);
+    width: calc(var(--u) * 2);
+    height: calc(var(--u) * 11);
+    background: var(--lsfr-mark);
+    box-shadow: var(--lsfr-mark-glow);
+    transform: none;
+    animation: lsfr-stand .5s var(--ls-ease-out) .6s both;
+}
+
+/* ---------------------------------------------------------------------------------------------------------
+   A menu's title
+   --------------------------------------------------------------------------------------------------------- */
+
+html[data-theme="frost"] .title > .words > h1 {
+    font-size: calc(var(--u) * 42);
+    font-weight: 500;
+    letter-spacing: .26em;
+    text-transform: uppercase;
+    text-shadow: var(--ls-text-shadow);
+    animation: lsfr-in .7s var(--ls-ease-out) both;
+}
+
+html[data-theme="frost"] .title > .words > .under {
+    margin-top: calc(var(--u) * 10);
+    background: linear-gradient(90deg, rgba(255, 255, 255, .55), rgba(169, 212, 245, .2) 45%, rgba(169, 212, 245, 0));
+    transform-origin: 0 50%;
+    animation: lsfr-sweep-x 1s var(--ls-ease-out) .15s both;
+}
+
+html[data-theme="frost"] .title > .words > .under > .pip {
+    top: calc(var(--u) * -6);
+    left: 0;
+    width: calc(var(--u) * 2);
+    height: calc(var(--u) * 13);
+    background: var(--lsfr-mark);
+    box-shadow: var(--lsfr-mark-glow);
+    transform: none;
+}
+
+/* ---------------------------------------------------------------------------------------------------------
+   Rule
+   --------------------------------------------------------------------------------------------------------- */
+
+html[data-theme="frost"] .rule > .diamond {
+    width: calc(var(--u) * 2);
+    height: calc(var(--u) * 12);
+    margin: 0 calc(var(--u) * 10);
+    background: var(--lsfr-mark);
+    box-shadow: var(--lsfr-mark-glow);
+    transform: none;
+}
+
+html[data-theme="frost"] .rule > .stud {
+    width: 1px;
+    height: calc(var(--u) * 6);
+    margin: 0 calc(var(--u) * 4);
+    background: rgba(255, 255, 255, .4);
+    transform: none;
+}
+
+/* ---------------------------------------------------------------------------------------------------------
+   Button: a pane of glass in a hairline. The sheen is the component's own and still crosses it.
+   --------------------------------------------------------------------------------------------------------- */
+
+html[data-theme="frost"] .button {
+    border: 1px solid rgba(255, 255, 255, .26);
+    border-radius: 1px;
+    font-size: calc(var(--u) * 15);
+    font-weight: 500;
+    letter-spacing: .2em;
+    text-transform: uppercase;
+    color: var(--ls-ink-2);
+    background: linear-gradient(180deg, rgba(255, 255, 255, .07), rgba(255, 255, 255, .015) 60%), rgba(8, 11, 15, .55);
+    box-shadow: none;
+    text-shadow: none;
+    transition: color var(--ls-t2) ease, border-color var(--ls-t2) ease, box-shadow var(--ls-t2) ease, transform var(--ls-t1) ease;
+}
+
+html[data-theme="frost"] .button.ghost {
+    border-color: rgba(255, 255, 255, .14);
+    background: rgba(8, 11, 15, .25);
+}
+
+html[data-theme="frost"] .button.danger {
+    border-color: rgba(210, 109, 98, .55);
+    color: #f1c6c0;
+}
+
+html[data-theme="frost"] .button > .lit {
+    border-radius: 0;
+    background:
+        linear-gradient(90deg, rgba(169, 212, 245, .2), rgba(169, 212, 245, .06) 60%, rgba(169, 212, 245, .02)),
+        linear-gradient(180deg, rgba(255, 255, 255, .06), rgba(255, 255, 255, 0));
+}
+
+html[data-theme="frost"] .button.danger > .lit {
+    background: linear-gradient(90deg, rgba(210, 109, 98, .26), rgba(210, 109, 98, .06) 60%, rgba(210, 109, 98, .02));
+}
+
+html[data-theme="frost"] .button > .edge {
+    background: linear-gradient(90deg, rgba(255, 255, 255, .9), rgba(169, 212, 245, .4) 50%, rgba(169, 212, 245, 0));
+    transform-origin: 0 50%;
+}
+
+html[data-theme="frost"] .button:hover:enabled > .edge,
+html[data-theme="frost"] .button.hover > .edge,
+html[data-theme="frost"] .button.selected > .edge {
+    animation: lsfr-sweep-x var(--ls-t3) var(--ls-ease-out);
+}
+
+html[data-theme="frost"] .button:hover:enabled,
+html[data-theme="frost"] .button.hover {
+    border-color: rgba(255, 255, 255, .42);
+    color: var(--ls-ink);
+}
+
+html[data-theme="frost"] .button.selected {
+    border-color: rgba(169, 212, 245, .8);
+    color: var(--ls-ink);
+    box-shadow: 0 0 calc(var(--u) * 20) calc(var(--u) * -6) rgba(169, 212, 245, .6);
+}
+
+html[data-theme="frost"] .button:active:enabled,
+html[data-theme="frost"] .button.press {
+    transform: translateY(1px) scale(.985);
+    box-shadow: none;
+}
+
+/* The chosen button's mark at each side: an upright bar of ice, standing up as it is reached. */
+html[data-theme="frost"] .button > .pin {
+    top: 50%;
+    left: calc(var(--u) * -8);
+    width: calc(var(--u) * 2);
+    height: calc(var(--u) * 16);
+    margin-top: calc(var(--u) * -8);
+    background: var(--lsfr-mark);
+    box-shadow: var(--lsfr-mark-glow);
+    transform: scaleY(0);
+    transition: transform var(--ls-t3) var(--ls-ease-out), opacity var(--ls-t2) ease;
+}
+
+html[data-theme="frost"] .button > .pin.far {
+    left: auto;
+    right: calc(var(--u) * -8);
+}
+
+html[data-theme="frost"] .button.selected > .pin {
+    opacity: 1;
+    transform: none;
+}
+
+/* ---------------------------------------------------------------------------------------------------------
+   Key caps: thin frost rims on dark glass
+   --------------------------------------------------------------------------------------------------------- */
+
+html[data-theme="frost"] .cap.key,
+html[data-theme="frost"] .cap.bumper {
+    margin-bottom: 0;
+    border: 1px solid rgba(255, 255, 255, .42);
+    border-radius: 2px;
+    font-weight: 500;
+    color: var(--ls-ink);
+    background: linear-gradient(180deg, rgba(255, 255, 255, .08), rgba(255, 255, 255, 0) 70%), rgba(8, 11, 15, .6);
+    box-shadow: none;
+    text-shadow: none;
+}
+
+html[data-theme="frost"] .cap.bumper {
+    border-radius: calc(var(--u) * 8) calc(var(--u) * 8) 2px 2px;
+}
+
+html[data-theme="frost"] .cap.glyph {
+    color: var(--ls-ink);
+}
+
+/* ---------------------------------------------------------------------------------------------------------
+   The bar at the foot
+   --------------------------------------------------------------------------------------------------------- */
+
+html[data-theme="frost"] footer.bar::before {
+    background:
+        var(--ls-rule-soft) left top / 100% 1px no-repeat,
+        linear-gradient(180deg, rgba(0, 0, 0, .18), rgba(0, 0, 0, .34));
+}
+
+html[data-theme="frost"] footer.bar > .line > .pip {
+    top: calc(var(--u) * -6);
+    width: calc(var(--u) * 2);
+    height: calc(var(--u) * 13);
+    margin-left: calc(var(--u) * -1);
+    background: var(--lsfr-mark);
+    box-shadow: var(--lsfr-mark-glow);
+    transform: none;
+    animation: lsfr-stand .6s var(--ls-ease-out) .3s both;
+}
+
+html[data-theme="frost"] footer.bar > .row {
+    background: radial-gradient(ellipse 26% 80% at 50% 0%, rgba(169, 212, 245, .06), rgba(169, 212, 245, 0));
+}
+
+html[data-theme="frost"] footer.bar .dot {
+    width: 1px;
+    height: calc(var(--u) * 12);
+    margin: 0 calc(var(--u) * 12);
+    background: rgba(255, 255, 255, .2);
+    transform: none;
+}
+
+html[data-theme="frost"] .hint > .label {
+    font-size: calc(var(--u) * 14);
+    letter-spacing: .16em;
+    text-transform: uppercase;
+}
+
+html[data-theme="frost"] .hint.live::after {
+    background: radial-gradient(ellipse closest-side, rgba(169, 212, 245, .16), rgba(169, 212, 245, 0));
+}
+
+/* ---------------------------------------------------------------------------------------------------------
+   Tabs
+   --------------------------------------------------------------------------------------------------------- */
+
+html[data-theme="frost"] .tabs .tab {
+    font-weight: 500;
+}
+
+/* The chosen tab's niche: only a faint cold light rising from the line. */
+html[data-theme="frost"] .tabs .tab::before {
+    background: radial-gradient(ellipse 58% 90% at 50% 100%, rgba(169, 212, 245, .13), rgba(169, 212, 245, 0));
+}
+
+html[data-theme="frost"] .tabs .tab[aria-selected='true'] {
+    text-shadow: 0 0 calc(var(--u) * 14) rgba(169, 212, 245, .35);
+}
+
+/* Between one section and the next, a short upright line. */
+html[data-theme="frost"] .tabs.large .tab + .tab::after {
+    width: 1px;
+    height: calc(var(--u) * 14);
+    margin: calc(var(--u) * -7) 0 0;
+    background: rgba(255, 255, 255, .2);
+    transform: none;
+}
+
+/* The underline, in ice. It still slides: the component moves it. */
+html[data-theme="frost"] .tabs .strip > .mark {
+    height: 2px;
+    background: var(--ls-ice);
+    box-shadow: 0 0 calc(var(--u) * 10) rgba(169, 212, 245, .7);
+}
+
+html[data-theme="frost"] .tabs .strip > .pip {
+    display: none;
+}
+
+html[data-theme="frost"] .tabs.start .strip::after {
+    opacity: .6;
+}
+
+/* ---------------------------------------------------------------------------------------------------------
+   Lists and rows
+   --------------------------------------------------------------------------------------------------------- */
+
+/* The chosen row: a pale ice wash fading to the right, and a thin ice bar at its left. It slides: the list moves
+   it. */
+html[data-theme="frost"] .list .light {
+    background: var(--ls-wash);
+    transition: transform .18s var(--ls-ease-out);
+}
+
+html[data-theme="frost"] .list .light.snap {
+    transition: none;
+}
+
+html[data-theme="frost"] .list .light.quiet {
+    opacity: .35;
+}
+
+html[data-theme="frost"] .list .light > .bar {
+    width: calc(var(--u) * 2);
+    background: var(--ls-ice);
+    box-shadow: 0 0 calc(var(--u) * 10) rgba(169, 212, 245, .75), 0 0 calc(var(--u) * 24) rgba(169, 212, 245, .25);
+}
+
+html[data-theme="frost"] .row.selected .label {
+    text-shadow: 0 0 calc(var(--u) * 14) rgba(169, 212, 245, .28);
+}
+
+/* Worn or in hand: a silver wash and a short white bar, apart from the chosen row's ice. */
+html[data-theme="frost"] .row.equipped {
+    background:
+        linear-gradient(90deg, rgba(255, 255, 255, 0), rgba(255, 255, 255, .07) 12%, rgba(255, 255, 255, .07) 80%, rgba(255, 255, 255, 0)) left bottom / 100% 1px no-repeat,
+        linear-gradient(90deg, rgba(255, 255, 255, .1), rgba(255, 255, 255, .03) 45%, rgba(255, 255, 255, 0));
+}
+
+html[data-theme="frost"] .row.equipped::before {
+    top: 26%;
+    bottom: 26%;
+    left: calc(var(--u) * 5);
+    width: calc(var(--u) * 2);
+    background: #ffffff;
+    box-shadow: 0 0 calc(var(--u) * 8) rgba(255, 255, 255, .5);
+}
+
+/* An icon's second form in place of its first (Icon.svelte). The diamond icons ('marker', a quest tracked or a
+   stat with no picture; 'markerDone', a remembered mod's seal) have a round stud as their second form: here it
+   is filled and stretched into a slim upright about the icon's middle (12, 12 of its 24 units; the origin of an
+   SVG path's transform is the drawing's 0, 0, so the move is written out). */
+html[data-theme="frost"] svg.icon .main {
+    display: none;
+}
+
+html[data-theme="frost"] svg.icon .alt {
+    display: inline;
+    fill: currentColor;
+    stroke: none;
+    transform-origin: 0 0;
+    transform: translate(3px, -21px) scale(.75, 2.75);
+}
+
+/* ---------------------------------------------------------------------------------------------------------
+   Scroll bar
+   --------------------------------------------------------------------------------------------------------- */
+
+html[data-theme="frost"] .bar > .thumb::after {
+    width: calc(var(--u) * 2);
+    margin-left: calc(var(--u) * -1);
+    border-radius: 0;
+    background: linear-gradient(180deg, rgba(255, 255, 255, .85), rgba(169, 212, 245, .7));
+    box-shadow: 0 0 calc(var(--u) * 8) rgba(169, 212, 245, .4);
+}
+
+html[data-theme="frost"] .bar > .thumb::before {
+    display: none;
+}
+
+/* ---------------------------------------------------------------------------------------------------------
+   Slider, choice, pips, meter
+   --------------------------------------------------------------------------------------------------------- */
+
+html[data-theme="frost"] .slider .track {
+    height: calc(var(--u) * 2);
+    border-radius: 0;
+    background: rgba(255, 255, 255, .14);
+    box-shadow: none;
+}
+
+html[data-theme="frost"] .slider .fill {
+    border-radius: 0;
+    background: linear-gradient(90deg, rgba(169, 212, 245, .25), rgba(169, 212, 245, .9));
+    box-shadow: 0 0 calc(var(--u) * 8) rgba(169, 212, 245, .45);
+}
+
+html[data-theme="frost"] .slider .tick {
+    top: calc(var(--u) * 6);
+    height: calc(var(--u) * 4);
+    background: rgba(255, 255, 255, .2);
+}
+
+/* The thumb: a slim upright of white, lit with ice. */
+html[data-theme="frost"] .slider .thumb {
+    width: calc(var(--u) * 4);
+    height: calc(var(--u) * 20);
+    margin: calc(var(--u) * -10) 0 0 calc(var(--u) * -2);
+    border: 0;
+    border-radius: 1px;
+    background: var(--lsfr-mark);
+    box-shadow: 0 0 calc(var(--u) * 8) rgba(169, 212, 245, .55), 0 1px 3px rgba(0, 0, 0, .7);
+    transform: none;
+    transition: transform var(--ls-t2) var(--ls-ease-out), box-shadow var(--ls-t2) ease;
+}
+
+html[data-theme="frost"] .slider:hover .thumb {
+    transform: scaleY(1.15);
+}
+
+html[data-theme="frost"] .slider.selected .thumb,
+html[data-theme="frost"] .slider.dragging .thumb {
+    transform: scaleY(1.25);
+    box-shadow: 0 0 0 1px rgba(169, 212, 245, .6), 0 0 calc(var(--u) * 14) rgba(169, 212, 245, .8);
+}
+
+html[data-theme="frost"] ls-slider [role="slider"]:focus-visible .thumb {
+    transform: scaleY(1.25);
+}
+
+html[data-theme="frost"] .slider.dragging .thumb {
+    transform: scaleY(1.05);
+}
+
+html[data-theme="frost"] .slider.disabled .thumb {
+    transform: none;
+}
+
+html[data-theme="frost"] .choice .step {
+    border: 1px solid rgba(255, 255, 255, .26);
+    border-radius: 1px;
+    color: var(--ls-ink-2);
+    background: rgba(8, 11, 15, .5);
+}
+
+html[data-theme="frost"] .choice .pips span {
+    width: 1px;
+    height: calc(var(--u) * 7);
+    margin: 0 calc(var(--u) * 4);
+    background: rgba(255, 255, 255, .3);
+    transform: none;
+    transition: transform var(--ls-t2) var(--ls-ease-out), background-color var(--ls-t2) ease;
+}
+
+html[data-theme="frost"] .choice .pips .lit {
+    width: calc(var(--u) * 2);
+    background: var(--ls-ice);
+    box-shadow: 0 0 calc(var(--u) * 6) rgba(169, 212, 245, .8);
+    transform: scaleY(1.4);
+}
+
+html[data-theme="frost"] .pips[role="meter"] > .pip {
+    width: calc(var(--u) * 2);
+    height: calc(var(--u) * 10);
+    margin: 0 calc(var(--u) * 3);
+    background: rgba(255, 255, 255, .22);
+    transform: none;
+}
+
+html[data-theme="frost"] .pips[role="meter"] > .pip.lit {
+    background: linear-gradient(180deg, #ffffff, rgb(var(--tone)));
+    box-shadow: 0 0 calc(var(--u) * 7) rgba(var(--tone), .85);
+    transform: scaleY(1.2);
+}
+
+/* A meter: a hairline groove with no rim; the measure keeps its colour. */
+html[data-theme="frost"] .meter .track {
+    height: calc(var(--u) * 6);
+    border: 0;
+    border-radius: 0;
+    background: rgba(255, 255, 255, .08);
+    box-shadow: none;
+}
+
+html[data-theme="frost"] .meter.slim .track {
+    height: calc(var(--u) * 3);
+}
+
+html[data-theme="frost"] .meter .fill {
+    background:
+        linear-gradient(90deg, rgba(255, 255, 255, 0) calc(100% - 3px), rgba(255, 255, 255, .85)),
+        linear-gradient(90deg, rgba(var(--tone), .55), rgb(var(--tone)));
+}
+
+html[data-theme="frost"] .meter.ice .fill {
+    background:
+        linear-gradient(90deg, rgba(255, 255, 255, 0) calc(100% - 3px), rgba(255, 255, 255, .85)),
+        linear-gradient(90deg, rgba(169, 212, 245, .4), #a9d4f5);
+}
+
+html[data-theme="frost"] .meter .notches {
+    background: linear-gradient(90deg, rgba(0, 0, 0, 0) calc(100% - 1px), rgba(0, 0, 0, .6) calc(100% - 1px)) left top / 25% 100%;
+}
+
+html[data-theme="frost"] .meter .stud {
+    top: 50%;
+    left: calc(var(--u) * -5);
+    width: 1px;
+    height: calc(var(--u) * 12);
+    margin-top: calc(var(--u) * -6);
+    background: rgba(255, 255, 255, .45);
+    box-shadow: none;
+    transform: none;
+}
+
+html[data-theme="frost"] .meter .stud.far {
+    left: auto;
+    right: calc(var(--u) * -5);
+}
+
+/* ---------------------------------------------------------------------------------------------------------
+   Tags, tooltips
+   --------------------------------------------------------------------------------------------------------- */
+
+html[data-theme="frost"] span.tag {
+    border: 1px solid rgba(var(--tone, 226, 234, 242), .5);
+    border-radius: 1px;
+    font-weight: 500;
+    letter-spacing: .16em;
+    background: rgba(var(--tone, 226, 234, 242), .08);
+    box-shadow: none;
+    text-shadow: none;
+}
+
+html[data-theme="frost"] span.tag.plain {
+    border-color: rgba(255, 255, 255, .3);
+    color: var(--ls-ink-2);
+    background: rgba(255, 255, 255, .04);
+}
+
+html[data-theme="frost"] .tip {
+    border: 1px solid rgba(255, 255, 255, .2);
+    border-radius: 1px;
+    background: linear-gradient(180deg, rgba(16, 21, 28, .94), rgba(8, 10, 14, .94));
+    box-shadow: var(--ls-elevation);
+}
+
+html[data-theme="frost"] .tip > .point {
+    display: none;
+}
+
+html[data-theme="frost"] .ls-tip {
+    border: 1px solid rgba(255, 255, 255, .2);
+    border-radius: 1px;
+    background: linear-gradient(180deg, rgba(16, 21, 28, .95), rgba(8, 10, 14, .95));
+    box-shadow: var(--ls-elevation);
+}
+
+/* ---------------------------------------------------------------------------------------------------------
+   Dialog: the same open glass, lifted
+   Its four knots are hidden (with the Panel's, above). The top hairline is the Dialog's own lit top, drawn out
+   from the left; the left one is its ::before; the travelling light is its ::after. Crown and foot stay hidden.
+   --------------------------------------------------------------------------------------------------------- */
+
+html[data-theme="frost"] .veil > .dialog {
+    background:
+        radial-gradient(ellipse 60% 70% at 0% 0%, rgba(169, 212, 245, .07), rgba(169, 212, 245, 0) 70%),
+        linear-gradient(180deg, rgba(16, 21, 28, .86), rgba(8, 11, 15, .82) 40%, rgba(6, 8, 11, .86));
+    box-shadow: var(--ls-elevation-high);
+}
+
+html[data-theme="frost"] .dialog > .top {
+    background: linear-gradient(90deg, rgba(255, 255, 255, .8), rgba(169, 212, 245, .35) 42%, rgba(169, 212, 245, 0) 90%);
+    box-shadow: none;
+    transform-origin: 0 50%;
+    animation: lsfr-sweep-x .9s var(--ls-ease-out) .1s both;
+}
+
+html[data-theme="frost"] .veil > .dialog::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 1px;
+    background: linear-gradient(180deg, rgba(255, 255, 255, .7), rgba(255, 255, 255, .16) 45%, rgba(255, 255, 255, 0) 92%);
+    transform-origin: 50% 0;
+    animation: lsfr-sweep-y 1.1s var(--ls-ease-out) .16s both;
+    pointer-events: none;
+}
+
+/* A dialog holds the keys: the arrival light runs along its top. */
+html[data-theme="frost"] .veil > .dialog::after {
+    content: '';
+    position: absolute;
+    top: -1px;
+    left: 0;
+    width: 22%;
+    height: 3px;
+    background: var(--lsfr-glint);
+    opacity: 0;
+    animation: lsfr-glint 2.6s ease-out 0.25s 1 both;
+    pointer-events: none;
+}
+
+html[data-theme="frost"] .dialog > header h2 {
+    font-size: calc(var(--u) * 25);
+    font-weight: 500;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+}
+
+html[data-theme="frost"] .dialog > header .kicker {
+    letter-spacing: .24em;
+    color: var(--ls-mute);
+}
+
+/* ---------------------------------------------------------------------------------------------------------
+   Pages: what a page draws of its own
+   --------------------------------------------------------------------------------------------------------- */
+
+/* The Character Sheet: only the column the keys are in has the travelling light. */
+html[data-theme="frost"] .column:not(.focused) .panel > .body.flush::before {
+    display: none;
+}
+
+/* Crafting's bench and needs plates are summaries, not the keys' list. */
+html[data-theme="frost"] .side .bench .panel > .body.flush::before {
+    display: none;
+}
+
+/* The Tab menu's rose: no diamonds on the ring (its studs stay hidden too); the star's light is paler, more
+   frost than sea. */
+html[data-theme="frost"] .hub .rose .stone {
+    display: none;
+}
+
+html[data-theme="frost"] .hub .rose .tick.long {
+    stroke: rgba(255, 255, 255, .7);
+}
+
+html[data-theme="frost"] .hub .star .halo {
+    background: radial-gradient(circle closest-side, rgba(214, 234, 250, .32), rgba(169, 212, 245, .08) 45%, rgba(169, 212, 245, 0));
+}
+
+/* Skills: the chosen skill's name over the stars, in the frost's capitals, its rule lit at the left. */
+html[data-theme="frost"] .sky > .of {
+    background: linear-gradient(90deg, rgba(255, 255, 255, .5), rgba(169, 212, 245, .16) 45%, rgba(169, 212, 245, 0)) left bottom / 100% 1px no-repeat;
+}
+
+html[data-theme="frost"] .sky > .of .kicker {
+    letter-spacing: .24em;
+    color: var(--ls-mute);
+}
+
+html[data-theme="frost"] .sky > .of h1 {
+    font-size: calc(var(--u) * 34);
+    font-weight: 500;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+}
+
+html[data-theme="frost"] .sky > .of .number {
+    font-weight: 300;
+    text-shadow: 0 0 calc(var(--u) * 24) rgba(169, 212, 245, .35);
+}
+
+/* A perk's ranks under its star: upright bars, the taken ones lit. */
+html[data-theme="frost"] .tree .pips > .pip {
+    width: calc(var(--u) * 2);
+    height: calc(var(--u) * 9);
+    margin: 0 calc(var(--u) * 2.5);
+    transform: none;
+}
+
+html[data-theme="frost"] .tree .pips > .pip.lit {
+    background: var(--lsfr-mark);
+    box-shadow: var(--lsfr-mark-glow);
+}
+
+/* The training menu's lessons: an upright for each, filled once taken. */
+html[data-theme="frost"] .lessons .pips > .pip {
+    width: calc(var(--u) * 5);
+    height: calc(var(--u) * 18);
+    margin: calc(var(--u) * 5) calc(var(--u) * 6) calc(var(--u) * 5) calc(var(--u) * 2);
+    transform: none;
+}
+
+/* A Daedric prince's seal on the factions sheet: a ring, not a cut stone on its point. */
+html[data-theme="frost"] .prince .stone > .cut,
+html[data-theme="frost"] .prince .stone > .cut::after {
+    border-radius: 50%;
+    transform: none;
+}
+
+/* Racemenu: what changed is marked by an upright of ice that stands up, not a diamond: the bead's own box,
+   turned straight and squeezed to a third of its width. */
+html[data-theme="frost"] .control > .bead,
+html[data-theme="frost"] .rows .layer .bead {
+    transform: scale(.28, 0);
+    transition: transform var(--ls-t2) var(--ls-ease-out);
+}
+
+html[data-theme="frost"] .control.changed > .bead,
+html[data-theme="frost"] .rows .layer.changed .bead {
+    transform: scale(.28, 1.9);
+}
+
+/* The sculpt view's knots go. */
+html[data-theme="frost"] .cell img.knot {
+    display: none;
+}
+
+/* The level-up cards: the chosen card's marks at its top and foot stand up. */
+html[data-theme="frost"] .choices .choice > .pin {
+    transform: scale(.28, 0);
+    transition: transform var(--ls-t3) var(--ls-ease-out), opacity var(--ls-t2) ease;
+}
+
+html[data-theme="frost"] .choices .choice.selected > .pin {
+    transform: scale(.28, 2);
+}
+
+/* Every other diamond a page or a part draws for itself: the same box in its own colour, turned straight and
+   squeezed to an upright (a third of its width, taller than it was). */
+html[data-theme="frost"] .search .notes .dot,
+html[data-theme="frost"] .choose .glyph > .pip,
+html[data-theme="frost"] .log .rail > .bead,
+html[data-theme="frost"] .stats .legend > i,
+html[data-theme="frost"] .about .meta > .dot,
+html[data-theme="frost"] .controls .awaited > i,
+html[data-theme="frost"] .lodestar .rule > .gem,
+html[data-theme="frost"] .stats .track > .fill::after,
+html[data-theme="frost"] .detail li > .bead,
+html[data-theme="frost"] .history .step .dot,
+html[data-theme="frost"] .cell .mirror > .stud,
+html[data-theme="frost"] .cell .hand > .lamp,
+html[data-theme="frost"] .horizon i.gem,
+html[data-theme="frost"] .speech .crest .stud,
+html[data-theme="frost"] .speech .crest .star,
+html[data-theme="frost"] .tracker .lozenge,
+html[data-theme="frost"] .compass .at > .foe,
+html[data-theme="frost"] .compass .needle,
+html[data-theme="frost"] .compass .wings .dot,
+html[data-theme="frost"] .crosshair .mark,
+html[data-theme="frost"] .traits .trait > .pip,
+html[data-theme="frost"] .nameplate .stone,
+html[data-theme="frost"] .target .stone,
+html[data-theme="frost"] .prompt .stats > .dot,
+html[data-theme="frost"] .prompt .fact > .pip,
+html[data-theme="frost"] .toast > .mark,
+html[data-theme="frost"] .socket > .pip,
+html[data-theme="frost"] .wheel .mark,
+html[data-theme="frost"] .arrange .name > .pip {
+    transform: scale(.28, 1.7);
+}
+
+/* The wheel's pointer: a slim upright, not a turned square. */
+html[data-theme="frost"] .pointer > span {
+    transform: scale(.28, 1.5);
+}
+
+/* ---------------------------------------------------------------------------------------------------------
+   Switches, found letters, the spinner
+   --------------------------------------------------------------------------------------------------------- */
+
+/* A switch: a hairline capsule of glass; on, it fills with ice and its white bead runs to the right. */
+html[data-theme="frost"] .toggle .track {
+    border: 1px solid rgba(255, 255, 255, .3);
+    background: rgba(8, 11, 15, .55);
+}
+
+html[data-theme="frost"] .toggle .track > .lit {
+    background: linear-gradient(90deg, rgba(169, 212, 245, .06), rgba(169, 212, 245, .42));
+    box-shadow: 0 0 calc(var(--u) * 14) calc(var(--u) * -3) rgba(169, 212, 245, .7);
+}
+
+html[data-theme="frost"] .toggle .knob {
+    border: 0;
+    background: radial-gradient(circle at 50% 35%, #c9ced6, #6d737c 85%);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, .7);
+    transition: transform var(--ls-t3) var(--ls-ease-out);
+}
+
+html[data-theme="frost"] .toggle .gem {
+    background: radial-gradient(circle at 50% 35%, #ffffff, #a9d4f5 85%);
+    box-shadow: 0 0 calc(var(--u) * 10) rgba(169, 212, 245, .8);
+}
+
+/* What the filter found in a name: ice, with a thread of it under the letters, not gold. */
+html[data-theme="frost"] .label > span.lit {
+    color: #d6ecfc;
+    text-shadow: 0 0 calc(var(--u) * 10) rgba(169, 212, 245, .55);
+    background: linear-gradient(rgba(169, 212, 245, .85), rgba(169, 212, 245, .85)) left bottom / 100% 1px no-repeat;
+}
+
+html[data-theme="frost"] .waiting .ring .arc {
+    stroke: #a9d4f5;
+}

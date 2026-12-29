@@ -1,0 +1,105 @@
+{
+  "invented": true,
+  "scenarios": {
+    "typical": {
+      "label": "Chronicle of the Northern Star (Bound Book)",
+      "data": {
+        "state": {
+          "title": "Chronicle of the Northern Star",
+          "kind": "book",
+          "isNote": false,
+          "canTake": true,
+          "unread": true,
+          "stolen": false,
+          "skill": "One-Handed",
+          "spell": "",
+          "value": 65,
+          "weight": 1.0,
+          "textSize": "md",
+          "paperTone": "warm",
+          "text": "<img src='img://Textures/Interface/Books/Illuminated_Letters/T_letter.png'>he watchers of the pale ridge kept no written calendar, measuring the turning of the years instead by the climb of the winter star above the pine line. When its silver light struck the cairn stone at Frostspire, the hearth-wardens knew the long thaw had begun.\n\nTravelers who crossed the pass before the cairn woke carried iron lanterns wrapped in oiled wool, for the mountain wind could snuff an unguarded wick in a single breath.\n\n[pagebreak]<p align='center'><font size='26'>Of the Watchfires</font></p>\n\nAcross the high valleys stood seven signal towers built from dark river basalt. Each tower kept a dry stack of birchbark and pitch beneath a slate awning so a rider might spark a warning even through sleet.\n\n<p align='center'><i>When silver crowns the northern stone,<br>And frost gives way to cedar smoke,<br>The highland road is ours alone,<br>Beneath the lantern's steady cloak.</i></p>\n\n--- \n\nSo the wardens recorded their vigils, page after page, binding each winter's ledger in weathered hide and brass clasp so no scout would ever walk the ridge blind.\n\n[pagebreak]<p align='center'><font size='26'>The Ledger of the Seventh Tower</font></p>\n\nIn the forty-second winter of the keep, master cartographer Halvar sketched every switchback from the timber mill to the summit archway. His ink never faded, mixed as it was from crushed oak gall, soot, and melted snow.\n\nHe left a short margin note in his own hurried hand:\n\n<font face='$HandwrittenFont'>Check the eastern shutter hinge before first frost — the pine bolts swell after autumn rain.</font>\n\nWhoever opens this volume at the ridge desk is asked to sign the final leaf before descending to the valley."
+        }
+      }
+    },
+    "journal": {
+      "label": "Valerica's Journal (Leather Field Journal)",
+      "data": {
+        "state": {
+          "title": "Valerica's Journal",
+          "kind": "journal",
+          "isNote": false,
+          "canTake": true,
+          "unread": true,
+          "stolen": false,
+          "skill": "",
+          "spell": "",
+          "value": 10,
+          "weight": 1.0,
+          "textSize": "md",
+          "paperTone": "warm",
+          "text": "<p align=\"left\">\n<font face=\"$HandwrittenFont\">\n27th Last Seed\n\nHarkon's shortsightedness is becoming a serious problem. I've warned him time and time again that his foolish prophecy would cast far too much light on our people and yet he refuses to so much as listen to a word I say. I've become less a wife and more of an annoyance in his eyes. Devoting attention to my work is the only solace I can find while enduring his ridiculous crusade.\n\n28th Last Seed\n\nI've had a breakthrough today. I was able to attune the portal vessel to the Soul Cairn properly by using a small sample of ingredients. Although the portal opened only for a few seconds, I'm confident that with the proper formula, it can be sustained indefinitely. I feel like I'm missing a key ingredient, something of sufficient potency that can resist the forces trying to prevent my intrusion. Communing with the Ideal Masters has proved worthless. They speak in riddles and offer no assistance whether I ensure them a steady supply of souls or not.\n\n3rd Hearthfire\n\nI've done it! After wasting thousands of gold coins on components, I've discovered how to sustain the portal. I'm listing the components below without the proper amounts for my own protection.\n\nThe formula consists of:\n\nFinely ground bone meal\nPurified void salt\nSoul gem shards\n\nUsing the proper measurements, place the above in the silver-lined portal vessel and add blood as a reactive agent.\n</font>"
+        }
+      }
+    },
+    "letter": {
+      "label": "A Sealed Letter (Courier Letter)",
+      "data": {
+        "state": {
+          "title": "A Sealed Letter",
+          "kind": "note",
+          "isNote": true,
+          "canTake": false,
+          "unread": false,
+          "stolen": false,
+          "skill": "",
+          "spell": "",
+          "value": 0,
+          "weight": 0.0,
+          "textSize": "md",
+          "paperTone": "warm",
+          "text": "<font face='$HandwrittenFont'><font size='20'><p align='left'>\nI've heard enough about you to know you don't stay in one place for long.<br><br>\nI have need of that, and you may have need of someone who knows how to work quietly. If you're interested, find me in Mistveil Keep in Riften. Ask for Vayne.<br><br>\nCome alone. Discretion would be appreciated.<br><br>\nV"
+        }
+      }
+    },
+    "note": {
+      "label": "Steward's Bounty Warrant (Wax-Sealed Note)",
+      "data": {
+        "state": {
+          "title": "Bounty Warrant: Frostfang Ridge",
+          "kind": "note",
+          "isNote": true,
+          "canTake": true,
+          "unread": true,
+          "stolen": false,
+          "skill": "",
+          "spell": "",
+          "value": 5,
+          "weight": 0.1,
+          "textSize": "md",
+          "paperTone": "warm",
+          "text": "By Order of the Jarl's Court,\n\nA reward of five hundred coin is offered to any capable blade who clears the watchtower at Frostfang Ridge of the raiders troubling the northern timber road.\n\nMerchant wagons have been turned back three nights running, and two couriers lost their packs along the river bend. Clear the ridge camp and return the raiders' iron banner seal to the hall steward for immediate payment.\n\n---\n\nLet this warrant stand under seal until the road is safe once more.\n\n<p align='right'><i>— Steward Torvald, High Hall</i></p>"
+        }
+      }
+    },
+    "spell": {
+      "label": "Arcane Treatise (Smoked Night Vellum)",
+      "data": {
+        "state": {
+          "title": "Treatise on Glacial Wards",
+          "kind": "book",
+          "isNote": false,
+          "canTake": true,
+          "unread": true,
+          "stolen": true,
+          "skill": "",
+          "spell": "Frost Barrier",
+          "value": 340,
+          "weight": 1.0,
+          "textSize": "md",
+          "paperTone": "night",
+          "text": "Hold the focus ring steady between thumb and forefinger until the frost mist gathers along the rim. A hurried ward shatters on the first impact; a patient lattice bends the strike aside and turns cold air into armor.\n\nApprentices are cautioned never to weave a glacial shell over damp wool, lest the weave lock the sleeves rigid until sunrise.\n\n[pagebreak]<p align='center'><font size='26'>Second Exercise</font></p>\n\nBreathe out slowly as the crystal lattice closes. When the blue sheen settles into a still, translucent pane, the spell is anchored and will hold against steel or flame alike."
+        }
+      }
+    }
+  }
+}

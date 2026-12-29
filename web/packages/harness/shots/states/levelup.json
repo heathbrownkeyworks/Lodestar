@@ -1,0 +1,14 @@
+[
+  {"name": "01-health", "scenario": "typical", "sizes": ["1080", "1440", "wide"], "backdrop": "dungeon"},
+  {"name": "02-magicka", "scenario": "typical", "keys": "KeyA", "backdrop": "dungeon"},
+  {"name": "03-stamina", "scenario": "typical", "keys": "KeyD", "sizes": ["1080", "1440"], "backdrop": "dungeon"},
+  {"name": "04-stamina-pad", "scenario": "typical", "keys": "pad:dpadRight", "backdrop": "dungeon"},
+  {"name": "05-health-snow", "scenario": "typical", "backdrop": "snow"},
+  {"name": "06-magicka-tundra", "scenario": "typical", "keys": "KeyA", "backdrop": "tundra"},
+  {"name": "10-bare", "scenario": "bare", "sizes": ["1080", "1440", "wide"], "backdrop": "dungeon"},
+  {"name": "11-bare-stamina-snow", "scenario": "bare", "keys": "KeyD", "backdrop": "snow"},
+  {"name": "20-partial", "scenario": "partial", "sizes": ["1080", "1440"], "backdrop": "dungeon"},
+  {"name": "21-partial-magicka", "scenario": "partial", "keys": "KeyA", "backdrop": "dungeon"},
+  {"name": "30-stress", "scenario": "stress", "sizes": ["1080", "1440", "wide"], "backdrop": "dungeon"},
+  {"name": "31-stress-stamina", "scenario": "stress", "keys": "BracketRight", "backdrop": "snow"}
+]

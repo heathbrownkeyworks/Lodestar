@@ -1,0 +1,2 @@
+Magelight UI v1.10.0 (main at 7f18fb6; 1.10.0 is on Nexus since 2026-11-28), https://github.com/Severause/MagelightUI
+MagelightUI_API.h and MagelightUI_Mod.h copied unchanged from api/. MIT, see LICENSE.

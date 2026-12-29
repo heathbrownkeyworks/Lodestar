@@ -1,0 +1,1275 @@
+{
+  "menu": "effects",
+  "invented": true,
+  "note": "Invented data, not captured from the game. Each effect is one of the player's active effects as the plugin reads it. Replace with a capture in phase 2.",
+  "scenarios": {
+    "typical": {
+      "label": "A fight just over: a poison, two spells, three potions",
+      "data": {
+        "effects": [
+          {
+            "id": 4101,
+            "name": "Lingering Damage Health",
+            "spell": "Frostbite Venom",
+            "duration": 10,
+            "elapsed": 3.4,
+            "harm": true,
+            "from": 5,
+            "arch": 0,
+            "resist": 40,
+            "av": 24
+          },
+          {
+            "id": 4102,
+            "name": "Oakflesh",
+            "spell": "Oakflesh",
+            "duration": 60,
+            "elapsed": 41.2,
+            "from": 0,
+            "arch": 34,
+            "av": 39,
+            "school": 18
+          },
+          {
+            "id": 4103,
+            "name": "Fortify Health",
+            "spell": "Potion of Vigorous Healing",
+            "duration": 60,
+            "elapsed": 14.6,
+            "from": 7,
+            "arch": 34,
+            "av": 24
+          },
+          {
+            "id": 4104,
+            "name": "Resist Frost",
+            "spell": "Draught of Resist Cold",
+            "duration": 60,
+            "elapsed": 2,
+            "from": 7,
+            "arch": 0,
+            "av": 43
+          },
+          {
+            "id": 4105,
+            "name": "",
+            "spell": "Candlelight",
+            "duration": 60,
+            "elapsed": 0.5,
+            "from": 0,
+            "arch": 12,
+            "school": 18
+          },
+          {
+            "id": 4106,
+            "name": "Fortify Carry Weight",
+            "spell": "Potion of Strength",
+            "duration": 300,
+            "elapsed": 148.9,
+            "from": 7,
+            "arch": 0,
+            "av": 32
+          },
+          {
+            "id": 4107,
+            "name": "Blessing of Talos",
+            "spell": "Blessing of Talos",
+            "duration": 28800,
+            "elapsed": 5400,
+            "from": 0,
+            "arch": 0,
+            "av": 86
+          },
+          {
+            "id": 4108,
+            "name": "Well Rested",
+            "spell": "Well Rested",
+            "duration": 28800,
+            "elapsed": 1200,
+            "from": 0,
+            "arch": 1
+          },
+          {
+            "id": 4109,
+            "name": "The Warrior Stone",
+            "spell": "The Warrior Stone",
+            "duration": 0,
+            "elapsed": 86400
+          },
+          {
+            "id": 4110,
+            "name": "Vampire Sunlight Damage",
+            "spell": "Sun Damage",
+            "duration": 30,
+            "elapsed": 4,
+            "harm": true,
+            "hidden": true
+          },
+          {
+            "id": 4111,
+            "name": "Fortify Sneak",
+            "spell": "Potion of Light Feet",
+            "duration": 60,
+            "elapsed": 20,
+            "inactive": true
+          }
+        ],
+        "arrivals": [
+          {
+            "name": "Invisibility",
+            "spell": "Invisibility",
+            "duration": 30,
+            "from": 0,
+            "arch": 11,
+            "av": 54,
+            "school": 21
+          },
+          {
+            "name": "Courage",
+            "spell": "Courage",
+            "duration": 60,
+            "from": 0,
+            "arch": 38,
+            "av": 1,
+            "school": 21
+          },
+          {
+            "name": "Waterbreathing",
+            "spell": "Potion of Waterbreathing",
+            "duration": 15,
+            "from": 7,
+            "arch": 0,
+            "av": 57
+          },
+          {
+            "name": "Fortify Smithing",
+            "spell": "Blacksmith's Elixir",
+            "duration": 30,
+            "from": 7,
+            "arch": 0,
+            "av": 10
+          }
+        ],
+        "poison": {
+          "name": "Damage Stamina Regen",
+          "spell": "Frostbite Venom",
+          "duration": 12,
+          "harm": true,
+          "from": 5,
+          "arch": 0,
+          "av": 29
+        },
+        "changed": {
+          "showBelow": 0
+        }
+      }
+    },
+    "empty": {
+      "label": "Nothing with a time running: blessings, a standing stone",
+      "data": {
+        "effects": [
+          {
+            "id": 4107,
+            "name": "Blessing of Talos",
+            "spell": "Blessing of Talos",
+            "duration": 28800,
+            "elapsed": 5400,
+            "from": 0,
+            "arch": 0,
+            "av": 86
+          },
+          {
+            "id": 4108,
+            "name": "Well Rested",
+            "spell": "Well Rested",
+            "duration": 28800,
+            "elapsed": 1200,
+            "from": 0,
+            "arch": 1
+          },
+          {
+            "id": 4109,
+            "name": "The Warrior Stone",
+            "spell": "The Warrior Stone",
+            "duration": 0,
+            "elapsed": 86400
+          },
+          {
+            "id": 4110,
+            "name": "Vampire Sunlight Damage",
+            "spell": "Sun Damage",
+            "duration": 30,
+            "elapsed": 4,
+            "harm": true,
+            "hidden": true
+          },
+          {
+            "id": 4111,
+            "name": "Fortify Sneak",
+            "spell": "Potion of Light Feet",
+            "duration": 60,
+            "elapsed": 20,
+            "inactive": true
+          }
+        ],
+        "arrivals": [
+          {
+            "name": "?",
+            "duration": 1
+          },
+          {
+            "duration": 5
+          },
+          {
+            "spell": "Candlelight",
+            "duration": 60
+          }
+        ],
+        "changed": {
+          "showBelow": 0
+        }
+      }
+    },
+    "stress": {
+      "label": "40 effects, every one shown whatever its time: long names, a part of a second to a month, none",
+      "data": {
+        "settings": {
+          "showBelow": 0
+        },
+        "effects": [
+          {
+            "id": 9001,
+            "name": "Fortify One-Handed, Two-Handed, Archery, Block, Heavy Armor and Smithing of the Companions of Jorrvaskr",
+            "spell": "",
+            "duration": 0.4,
+            "elapsed": 0,
+            "harm": false,
+            "from": 0,
+            "arch": 34,
+            "av": 6,
+            "school": 22
+          },
+          {
+            "id": 9002,
+            "name": "Damage Magicka Regeneration",
+            "spell": "",
+            "duration": 3,
+            "elapsed": 2.2,
+            "harm": true,
+            "from": 0,
+            "arch": 0,
+            "av": 28,
+            "school": 20
+          },
+          {
+            "id": 9003,
+            "name": "<font color='#ff0000'>Burning</font> &amp; Frostbitten&nbsp;(Survival)",
+            "spell": "",
+            "duration": 5,
+            "elapsed": 0,
+            "harm": true,
+            "from": 0,
+            "arch": 0,
+            "resist": 41,
+            "av": 24,
+            "school": 20
+          },
+          {
+            "id": 9004,
+            "name": "Dovahzulaanvahlokdovahkiinmulaagfenlosonikaanzulkoraav",
+            "spell": "",
+            "duration": 9.01,
+            "elapsed": 0,
+            "harm": false,
+            "from": 0,
+            "arch": 36
+          },
+          {
+            "id": 9005,
+            "name": "Ослабление магии · 魔法耐性低下 · Faiblesse à la magie",
+            "spell": "",
+            "duration": 30,
+            "elapsed": 12.5,
+            "harm": true,
+            "from": 1,
+            "arch": 0,
+            "av": 44
+          },
+          {
+            "id": 9006,
+            "name": "Resist Fire | Resist Frost | Resist Shock <Rank III> 100%",
+            "spell": "",
+            "duration": 61,
+            "elapsed": 1,
+            "harm": false,
+            "from": 7,
+            "arch": 0,
+            "av": 41
+          },
+          {
+            "id": 9007,
+            "name": "Slow Time",
+            "spell": "",
+            "duration": 16,
+            "elapsed": 0,
+            "harm": false,
+            "from": 0,
+            "arch": 37
+          },
+          {
+            "id": 9008,
+            "name": "Fortify Marksman",
+            "spell": "",
+            "duration": 60,
+            "elapsed": 0.999,
+            "harm": false,
+            "from": 7,
+            "arch": 0,
+            "av": 98
+          },
+          {
+            "id": 9009,
+            "name": "Ethereal",
+            "spell": "",
+            "duration": 18,
+            "elapsed": 0,
+            "harm": false,
+            "from": 0,
+            "arch": 41,
+            "school": 19
+          },
+          {
+            "id": 9010,
+            "name": "Ahzidal's Genius: Restoration, Conjuration, Destruction, Alteration and Illusion spells cost less to cast while four relics are worn",
+            "spell": "",
+            "duration": 3599.2,
+            "elapsed": 3530,
+            "harm": false,
+            "from": 4,
+            "arch": 1,
+            "av": 9999
+          },
+          {
+            "id": 9011,
+            "name": "Paralysis",
+            "spell": "",
+            "duration": 10,
+            "elapsed": 0,
+            "harm": true,
+            "from": 0,
+            "arch": 21,
+            "av": 53,
+            "school": 18
+          },
+          {
+            "id": 9012,
+            "name": "?",
+            "spell": "",
+            "duration": 1,
+            "elapsed": 0,
+            "harm": false
+          },
+          {
+            "id": 9101,
+            "name": "Fortify Health",
+            "spell": "Potion 1",
+            "duration": 125,
+            "elapsed": 0,
+            "harm": false
+          },
+          {
+            "id": 9102,
+            "name": "Resist Magicka",
+            "spell": "Potion 2",
+            "duration": 180,
+            "elapsed": 0,
+            "harm": false
+          },
+          {
+            "id": 9103,
+            "name": "Regenerate Stamina",
+            "spell": "Potion 3",
+            "duration": 181,
+            "elapsed": 0,
+            "harm": false
+          },
+          {
+            "id": 9104,
+            "name": "Damage Fire",
+            "spell": "Potion 4",
+            "duration": 600,
+            "elapsed": 0,
+            "harm": true
+          },
+          {
+            "id": 9105,
+            "name": "Weakness to Frost",
+            "spell": "Potion 5",
+            "duration": 3599,
+            "elapsed": 0,
+            "harm": true
+          },
+          {
+            "id": 9106,
+            "name": "Fortify Shock",
+            "spell": "Potion 6",
+            "duration": 3600,
+            "elapsed": 0,
+            "harm": false
+          },
+          {
+            "id": 9107,
+            "name": "Resist Poison",
+            "spell": "Potion 7",
+            "duration": 3601,
+            "elapsed": 0,
+            "harm": false
+          },
+          {
+            "id": 9108,
+            "name": "Regenerate Disease",
+            "spell": "Potion 8",
+            "duration": 7200,
+            "elapsed": 0,
+            "harm": false
+          },
+          {
+            "id": 9109,
+            "name": "Damage Barter",
+            "spell": "Potion 9",
+            "duration": 28800,
+            "elapsed": 0,
+            "harm": true
+          },
+          {
+            "id": 9110,
+            "name": "Weakness to Lockpicking",
+            "spell": "Potion 10",
+            "duration": 86399,
+            "elapsed": 0,
+            "harm": true
+          },
+          {
+            "id": 9111,
+            "name": "Fortify Pickpocket",
+            "spell": "Potion 11",
+            "duration": 86400,
+            "elapsed": 0,
+            "harm": false
+          },
+          {
+            "id": 9112,
+            "name": "Resist Enchanting",
+            "spell": "Potion 12",
+            "duration": 259200,
+            "elapsed": 0,
+            "harm": false
+          },
+          {
+            "id": 9113,
+            "name": "Regenerate Alchemy",
+            "spell": "Potion 13",
+            "duration": 604800,
+            "elapsed": 0,
+            "harm": false
+          },
+          {
+            "id": 9114,
+            "name": "Damage Illusion",
+            "spell": "Potion 14",
+            "duration": 2592000,
+            "elapsed": 0,
+            "harm": true
+          },
+          {
+            "id": 9201,
+            "name": "The Lord Stone",
+            "spell": "The Lord Stone",
+            "duration": 0,
+            "elapsed": 500000
+          },
+          {
+            "id": 9202,
+            "name": "Agent of Mara",
+            "spell": "Agent of Mara",
+            "duration": 0,
+            "elapsed": 0
+          },
+          {
+            "id": 9203,
+            "name": "Ancient Knowledge",
+            "spell": "Ancient Knowledge",
+            "duration": -1,
+            "elapsed": 12
+          },
+          {
+            "id": 9204,
+            "name": "Seeker of Shadows",
+            "spell": "Black Book: The Sallow Regent",
+            "duration": 0,
+            "elapsed": 0
+          },
+          {
+            "id": 9205,
+            "name": "Fortify Health",
+            "spell": "Elixir of Health",
+            "duration": 60,
+            "elapsed": 60
+          },
+          {
+            "id": 9206,
+            "name": "Resist Poison",
+            "spell": "Potion of Resist Poison",
+            "duration": 60,
+            "elapsed": 75.5
+          },
+          {
+            "id": 9207,
+            "name": "Muffle",
+            "spell": "Muffle",
+            "duration": 180,
+            "elapsed": 10,
+            "inactive": true
+          },
+          {
+            "id": 9208,
+            "name": "Ebonyflesh",
+            "spell": "Ebonyflesh",
+            "duration": 60,
+            "elapsed": 10,
+            "dispelled": true
+          },
+          {
+            "id": 9209,
+            "name": "Werewolf Feeding",
+            "spell": "Beast Form",
+            "duration": 150,
+            "elapsed": 30,
+            "hidden": true
+          },
+          {
+            "id": 9210,
+            "name": "Nightingale Strife",
+            "spell": "Nightingale Strife",
+            "duration": 8,
+            "elapsed": 1,
+            "harm": true,
+            "hidden": true
+          },
+          {
+            "id": 9211,
+            "name": "",
+            "spell": "",
+            "duration": 20,
+            "elapsed": 0
+          },
+          {
+            "id": 9212,
+            "name": "",
+            "spell": "Dragonhide",
+            "duration": 30,
+            "elapsed": 0.2
+          },
+          {
+            "id": 9213,
+            "name": "Battle Fury",
+            "spell": "Battle Fury",
+            "duration": 0.05,
+            "elapsed": 0
+          },
+          {
+            "id": 9214,
+            "name": "Become Ethereal",
+            "spell": "Become Ethereal",
+            "duration": 13,
+            "elapsed": 0
+          }
+        ],
+        "arrivals": [
+          {
+            "name": "Fortify Destruction of the Arch-Mage of the College of Winterhold, Master of Every School",
+            "spell": "",
+            "duration": 2
+          }
+        ],
+        "poison": {
+          "name": "Ravage Health, Magicka &amp; Stamina <lingering>",
+          "spell": "",
+          "duration": 7.5,
+          "harm": true
+        },
+        "changed": {
+          "showBelow": 99999
+        }
+      }
+    },
+    "paused": {
+      "label": "The game is paused: every time holds still",
+      "data": {
+        "paused": true,
+        "effects": [
+          {
+            "id": 4101,
+            "name": "Lingering Damage Health",
+            "spell": "Frostbite Venom",
+            "duration": 10,
+            "elapsed": 3.4,
+            "harm": true,
+            "from": 5,
+            "arch": 0,
+            "resist": 40,
+            "av": 24
+          },
+          {
+            "id": 4102,
+            "name": "Oakflesh",
+            "spell": "Oakflesh",
+            "duration": 60,
+            "elapsed": 41.2,
+            "from": 0,
+            "arch": 34,
+            "av": 39,
+            "school": 18
+          },
+          {
+            "id": 4103,
+            "name": "Fortify Health",
+            "spell": "Potion of Vigorous Healing",
+            "duration": 60,
+            "elapsed": 14.6,
+            "from": 7,
+            "arch": 34,
+            "av": 24
+          },
+          {
+            "id": 4104,
+            "name": "Resist Frost",
+            "spell": "Draught of Resist Cold",
+            "duration": 60,
+            "elapsed": 2,
+            "from": 7,
+            "arch": 0,
+            "av": 43
+          },
+          {
+            "id": 4105,
+            "name": "",
+            "spell": "Candlelight",
+            "duration": 60,
+            "elapsed": 0.5,
+            "from": 0,
+            "arch": 12,
+            "school": 18
+          },
+          {
+            "id": 4106,
+            "name": "Fortify Carry Weight",
+            "spell": "Potion of Strength",
+            "duration": 300,
+            "elapsed": 148.9,
+            "from": 7,
+            "arch": 0,
+            "av": 32
+          },
+          {
+            "id": 4107,
+            "name": "Blessing of Talos",
+            "spell": "Blessing of Talos",
+            "duration": 28800,
+            "elapsed": 5400,
+            "from": 0,
+            "arch": 0,
+            "av": 86
+          },
+          {
+            "id": 4108,
+            "name": "Well Rested",
+            "spell": "Well Rested",
+            "duration": 28800,
+            "elapsed": 1200,
+            "from": 0,
+            "arch": 1
+          },
+          {
+            "id": 4109,
+            "name": "The Warrior Stone",
+            "spell": "The Warrior Stone",
+            "duration": 0,
+            "elapsed": 86400
+          },
+          {
+            "id": 4110,
+            "name": "Vampire Sunlight Damage",
+            "spell": "Sun Damage",
+            "duration": 30,
+            "elapsed": 4,
+            "harm": true,
+            "hidden": true
+          },
+          {
+            "id": 4111,
+            "name": "Fortify Sneak",
+            "spell": "Potion of Light Feet",
+            "duration": 60,
+            "elapsed": 20,
+            "inactive": true
+          }
+        ],
+        "arrivals": [
+          {
+            "name": "Invisibility",
+            "spell": "Invisibility",
+            "duration": 30,
+            "from": 0,
+            "arch": 11,
+            "av": 54,
+            "school": 21
+          },
+          {
+            "name": "Courage",
+            "spell": "Courage",
+            "duration": 60,
+            "from": 0,
+            "arch": 38,
+            "av": 1,
+            "school": 21
+          },
+          {
+            "name": "Waterbreathing",
+            "spell": "Potion of Waterbreathing",
+            "duration": 15,
+            "from": 7,
+            "arch": 0,
+            "av": 57
+          },
+          {
+            "name": "Fortify Smithing",
+            "spell": "Blacksmith's Elixir",
+            "duration": 30,
+            "from": 7,
+            "arch": 0,
+            "av": 10
+          }
+        ],
+        "poison": {
+          "name": "Damage Stamina Regen",
+          "spell": "Frostbite Venom",
+          "duration": 12,
+          "harm": true,
+          "from": 5,
+          "arch": 0,
+          "av": 29
+        },
+        "changed": {
+          "showBelow": 0
+        }
+      }
+    },
+    "always": {
+      "label": "Every timed effect shown, whatever is left: hours and days",
+      "data": {
+        "settings": {
+          "showBelow": 0
+        },
+        "effects": [
+          {
+            "id": 4101,
+            "name": "Lingering Damage Health",
+            "spell": "Frostbite Venom",
+            "duration": 10,
+            "elapsed": 3.4,
+            "harm": true,
+            "from": 5,
+            "arch": 0,
+            "resist": 40,
+            "av": 24
+          },
+          {
+            "id": 4102,
+            "name": "Oakflesh",
+            "spell": "Oakflesh",
+            "duration": 60,
+            "elapsed": 41.2,
+            "from": 0,
+            "arch": 34,
+            "av": 39,
+            "school": 18
+          },
+          {
+            "id": 4103,
+            "name": "Fortify Health",
+            "spell": "Potion of Vigorous Healing",
+            "duration": 60,
+            "elapsed": 14.6,
+            "from": 7,
+            "arch": 34,
+            "av": 24
+          },
+          {
+            "id": 4104,
+            "name": "Resist Frost",
+            "spell": "Draught of Resist Cold",
+            "duration": 60,
+            "elapsed": 2,
+            "from": 7,
+            "arch": 0,
+            "av": 43
+          },
+          {
+            "id": 4105,
+            "name": "",
+            "spell": "Candlelight",
+            "duration": 60,
+            "elapsed": 0.5,
+            "from": 0,
+            "arch": 12,
+            "school": 18
+          },
+          {
+            "id": 4106,
+            "name": "Fortify Carry Weight",
+            "spell": "Potion of Strength",
+            "duration": 300,
+            "elapsed": 148.9,
+            "from": 7,
+            "arch": 0,
+            "av": 32
+          },
+          {
+            "id": 4107,
+            "name": "Blessing of Talos",
+            "spell": "Blessing of Talos",
+            "duration": 28800,
+            "elapsed": 5400,
+            "from": 0,
+            "arch": 0,
+            "av": 86
+          },
+          {
+            "id": 4108,
+            "name": "Well Rested",
+            "spell": "Well Rested",
+            "duration": 28800,
+            "elapsed": 1200,
+            "from": 0,
+            "arch": 1
+          },
+          {
+            "id": 4109,
+            "name": "The Warrior Stone",
+            "spell": "The Warrior Stone",
+            "duration": 0,
+            "elapsed": 86400
+          },
+          {
+            "id": 4110,
+            "name": "Vampire Sunlight Damage",
+            "spell": "Sun Damage",
+            "duration": 30,
+            "elapsed": 4,
+            "harm": true,
+            "hidden": true
+          },
+          {
+            "id": 4111,
+            "name": "Fortify Sneak",
+            "spell": "Potion of Light Feet",
+            "duration": 60,
+            "elapsed": 20,
+            "inactive": true
+          },
+          {
+            "id": 4112,
+            "name": "Lover's Comfort",
+            "spell": "Lover's Comfort",
+            "duration": 28800,
+            "elapsed": 61
+          },
+          {
+            "id": 4113,
+            "name": "Sanguinare Vampiris",
+            "spell": "Sanguinare Vampiris",
+            "duration": 259200,
+            "elapsed": 3600,
+            "harm": true,
+            "from": 1,
+            "arch": 0,
+            "av": 24
+          }
+        ],
+        "arrivals": [
+          {
+            "name": "Invisibility",
+            "spell": "Invisibility",
+            "duration": 30,
+            "from": 0,
+            "arch": 11,
+            "av": 54,
+            "school": 21
+          },
+          {
+            "name": "Courage",
+            "spell": "Courage",
+            "duration": 60,
+            "from": 0,
+            "arch": 38,
+            "av": 1,
+            "school": 21
+          },
+          {
+            "name": "Waterbreathing",
+            "spell": "Potion of Waterbreathing",
+            "duration": 15,
+            "from": 7,
+            "arch": 0,
+            "av": 57
+          },
+          {
+            "name": "Fortify Smithing",
+            "spell": "Blacksmith's Elixir",
+            "duration": 30,
+            "from": 7,
+            "arch": 0,
+            "av": 10
+          }
+        ],
+        "poison": {
+          "name": "Damage Stamina Regen",
+          "spell": "Frostbite Venom",
+          "duration": 12,
+          "harm": true,
+          "from": 5,
+          "arch": 0,
+          "av": 29
+        },
+        "changed": {
+          "showBelow": 180
+        }
+      }
+    },
+    "dialogue": {
+      "label": "In dialogue: the HUD is in a mode the list is down for",
+      "data": {
+        "hud": {
+          "mode": "DialogueMode"
+        },
+        "effects": [
+          {
+            "id": 4101,
+            "name": "Lingering Damage Health",
+            "spell": "Frostbite Venom",
+            "duration": 10,
+            "elapsed": 3.4,
+            "harm": true,
+            "from": 5,
+            "arch": 0,
+            "resist": 40,
+            "av": 24
+          },
+          {
+            "id": 4102,
+            "name": "Oakflesh",
+            "spell": "Oakflesh",
+            "duration": 60,
+            "elapsed": 41.2,
+            "from": 0,
+            "arch": 34,
+            "av": 39,
+            "school": 18
+          },
+          {
+            "id": 4103,
+            "name": "Fortify Health",
+            "spell": "Potion of Vigorous Healing",
+            "duration": 60,
+            "elapsed": 14.6,
+            "from": 7,
+            "arch": 34,
+            "av": 24
+          },
+          {
+            "id": 4104,
+            "name": "Resist Frost",
+            "spell": "Draught of Resist Cold",
+            "duration": 60,
+            "elapsed": 2,
+            "from": 7,
+            "arch": 0,
+            "av": 43
+          },
+          {
+            "id": 4105,
+            "name": "",
+            "spell": "Candlelight",
+            "duration": 60,
+            "elapsed": 0.5,
+            "from": 0,
+            "arch": 12,
+            "school": 18
+          },
+          {
+            "id": 4106,
+            "name": "Fortify Carry Weight",
+            "spell": "Potion of Strength",
+            "duration": 300,
+            "elapsed": 148.9,
+            "from": 7,
+            "arch": 0,
+            "av": 32
+          },
+          {
+            "id": 4107,
+            "name": "Blessing of Talos",
+            "spell": "Blessing of Talos",
+            "duration": 28800,
+            "elapsed": 5400,
+            "from": 0,
+            "arch": 0,
+            "av": 86
+          },
+          {
+            "id": 4108,
+            "name": "Well Rested",
+            "spell": "Well Rested",
+            "duration": 28800,
+            "elapsed": 1200,
+            "from": 0,
+            "arch": 1
+          },
+          {
+            "id": 4109,
+            "name": "The Warrior Stone",
+            "spell": "The Warrior Stone",
+            "duration": 0,
+            "elapsed": 86400
+          },
+          {
+            "id": 4110,
+            "name": "Vampire Sunlight Damage",
+            "spell": "Sun Damage",
+            "duration": 30,
+            "elapsed": 4,
+            "harm": true,
+            "hidden": true
+          },
+          {
+            "id": 4111,
+            "name": "Fortify Sneak",
+            "spell": "Potion of Light Feet",
+            "duration": 60,
+            "elapsed": 20,
+            "inactive": true
+          }
+        ],
+        "arrivals": [
+          {
+            "name": "Invisibility",
+            "spell": "Invisibility",
+            "duration": 30,
+            "from": 0,
+            "arch": 11,
+            "av": 54,
+            "school": 21
+          },
+          {
+            "name": "Courage",
+            "spell": "Courage",
+            "duration": 60,
+            "from": 0,
+            "arch": 38,
+            "av": 1,
+            "school": 21
+          },
+          {
+            "name": "Waterbreathing",
+            "spell": "Potion of Waterbreathing",
+            "duration": 15,
+            "from": 7,
+            "arch": 0,
+            "av": 57
+          },
+          {
+            "name": "Fortify Smithing",
+            "spell": "Blacksmith's Elixir",
+            "duration": 30,
+            "from": 7,
+            "arch": 0,
+            "av": 10
+          }
+        ],
+        "poison": {
+          "name": "Damage Stamina Regen",
+          "spell": "Frostbite Venom",
+          "duration": 12,
+          "harm": true,
+          "from": 5,
+          "arch": 0,
+          "av": 29
+        }
+      }
+    },
+    "survival": {
+      "label": "Survival Mode: hungry, very cold and parched with Rockjoint, after a fight",
+      "data": {
+        "paused": true,
+        "survival": {
+          "mode": 1,
+          "ladders": {
+            "hunger": {
+              "value": 180,
+              "starts": [
+                40,
+                80,
+                140,
+                240,
+                360
+              ],
+              "most": 468
+            },
+            "cold": {
+              "value": 300,
+              "starts": [
+                25,
+                150,
+                250,
+                450,
+                700
+              ],
+              "most": 900
+            }
+          },
+          "hungrier": [
+            {
+              "value": 250,
+              "effect": {
+                "spellId": 83888262,
+                "spell": "Famished",
+                "name": " Hunger - Famished",
+                "harm": true,
+                "need": "hunger",
+                "stage": 4,
+                "ladder": true
+              }
+            }
+          ],
+          "affliction": {
+            "spellId": 83888400,
+            "spell": "Weakened",
+            "name": "Weakened",
+            "duration": 0,
+            "harm": true,
+            "need": "affliction",
+            "stage": 0
+          }
+        },
+        "effects": [
+          {
+            "id": 4101,
+            "name": "Lingering Damage Health",
+            "spell": "Frostbite Venom",
+            "duration": 10,
+            "elapsed": 3.4,
+            "harm": true,
+            "from": 5,
+            "arch": 0,
+            "resist": 40,
+            "av": 24
+          },
+          {
+            "id": 4102,
+            "name": "Oakflesh",
+            "spell": "Oakflesh",
+            "duration": 60,
+            "elapsed": 41.2,
+            "from": 0,
+            "arch": 34,
+            "av": 39,
+            "school": 18
+          },
+          {
+            "id": 5001,
+            "spellId": 83888257,
+            "spell": "Hungry",
+            "name": " Hunger - Hungry",
+            "duration": 0,
+            "harm": true,
+            "need": "hunger",
+            "stage": 3,
+            "ladder": true
+          },
+          {
+            "id": 5002,
+            "spellId": 83888237,
+            "spell": "Very Cold",
+            "name": " Cold - Very Cold",
+            "duration": 0,
+            "harm": true,
+            "need": "cold",
+            "stage": 3,
+            "ladder": true
+          },
+          {
+            "id": 5003,
+            "spellId": 83888237,
+            "spell": "Very Cold",
+            "name": "Reduced Movement Speed",
+            "duration": 0,
+            "harm": true,
+            "need": "cold",
+            "stage": 3,
+            "ladder": true
+          },
+          {
+            "id": 5004,
+            "spellId": 4261419009,
+            "spell": "Thirst: Parched",
+            "name": "Thirst - Parched",
+            "duration": 0,
+            "harm": true,
+            "need": "thirst",
+            "stage": 4
+          },
+          {
+            "id": 5005,
+            "spellId": 755578,
+            "spell": "Rockjoint",
+            "name": "Rockjoint",
+            "duration": 0,
+            "harm": true,
+            "from": 1,
+            "av": 6
+          },
+          {
+            "id": 5006,
+            "spellId": 83888246,
+            "spell": "Well Fed",
+            "name": " Hunger - Well Fed",
+            "duration": 0,
+            "need": "hunger",
+            "stage": 0,
+            "ladder": true
+          },
+          {
+            "id": 5007,
+            "spellId": 83888248,
+            "spell": "Neutral State",
+            "name": "Neutral State",
+            "duration": 0,
+            "harm": true,
+            "hidden": true,
+            "need": "fatigue",
+            "stage": 1,
+            "ladder": true
+          },
+          {
+            "id": 5008,
+            "name": "The Warrior Stone",
+            "spell": "The Warrior Stone",
+            "duration": 0,
+            "from": 0
+          }
+        ]
+      }
+    }
+  }
+}

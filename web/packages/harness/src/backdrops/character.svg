@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 1000" width="400" height="1000">
+  <!-- The harness's stand-in for the player's 3D character in RaceMenu: a neutral figure, lit from the right in
+       cool light. Not the game's: it only says "a person stands here". -->
+  <defs>
+    <!-- One light field across the whole figure: faint on the left edge, a cool rim on the right. -->
+    <linearGradient id="side" gradientUnits="userSpaceOnUse" x1="80" y1="0" x2="320" y2="0">
+      <stop offset="0" stop-color="#3c4958"/>
+      <stop offset="0.08" stop-color="#232b35"/>
+      <stop offset="0.5" stop-color="#161b22"/>
+      <stop offset="0.86" stop-color="#26303c"/>
+      <stop offset="0.97" stop-color="#7d97b4"/>
+      <stop offset="1" stop-color="#a9c2dc"/>
+    </linearGradient>
+    <!-- Light from above, falling off down the body. -->
+    <linearGradient id="top" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="1000">
+      <stop offset="0" stop-color="#c8d8ea" stop-opacity="0.16"/>
+      <stop offset="0.45" stop-color="#c8d8ea" stop-opacity="0.04"/>
+      <stop offset="1" stop-color="#c8d8ea" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rim" gradientUnits="userSpaceOnUse" x1="120" y1="0" x2="320" y2="0">
+      <stop offset="0" stop-color="#9fb8d4" stop-opacity="0.12"/>
+      <stop offset="0.6" stop-color="#9fb8d4" stop-opacity="0"/>
+      <stop offset="0.85" stop-color="#b8cfe6" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#d4e4f4" stop-opacity="0.9"/>
+    </linearGradient>
+    <radialGradient id="floor" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#9db6d1" stop-opacity="0.3"/>
+      <stop offset="0.6" stop-color="#9db6d1" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#9db6d1" stop-opacity="0"/>
+    </radialGradient>
+    <g id="figure">
+      <ellipse cx="200" cy="82" rx="44" ry="60"/>
+      <path d="M182,128 C182,150 180,162 172,170 C150,178 120,182 108,195 C98,206 96,225 100,250 L110,330 C112,380 136,410 142,430 C138,460 128,490 128,520 C126,600 132,680 140,740 C142,790 146,860 152,930 C150,955 140,975 150,985 L190,985 C192,970 186,950 184,930 C182,860 184,800 186,740 C190,680 196,600 200,548 C204,600 210,680 214,740 C216,800 218,860 216,930 C214,950 208,970 210,985 L250,985 C260,975 250,955 248,930 C254,860 258,790 260,740 C268,680 274,600 272,520 C272,490 262,460 258,430 C264,410 288,380 290,330 L300,250 C304,225 302,206 292,195 C280,182 250,178 228,170 C220,162 218,150 218,128 Z"/>
+      <path d="M112,192 C92,200 84,232 86,268 C88,322 84,382 86,432 C86,482 92,532 98,572 C100,600 96,626 104,642 C114,648 124,632 121,602 C118,572 117,532 117,482 C117,442 122,402 123,352 C124,302 128,252 132,214 Z"/>
+      <path d="M288,192 C308,200 316,232 314,268 C312,322 316,382 314,432 C314,482 308,532 302,572 C300,600 304,626 296,642 C286,648 276,632 279,602 C282,572 283,532 283,482 C283,442 278,402 277,352 C276,302 272,252 268,214 Z"/>
+    </g>
+  </defs>
+  <ellipse cx="200" cy="986" rx="150" ry="16" fill="url(#floor)"/>
+  <use href="#figure" fill="url(#side)"/>
+  <use href="#figure" fill="url(#top)"/>
+  <use href="#figure" fill="none" stroke="url(#rim)" stroke-width="2.5" stroke-linejoin="round"/>
+</svg>

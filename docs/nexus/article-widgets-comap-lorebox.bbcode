@@ -1,0 +1,90 @@
+[center][color=#f59e0b][size=6][b]L O D E S T A R[/b][/size][/color]
+[color=#b8a285][size=3]Mod Author Guide: Widget Skins, CoMAP Markers & LoreBox[/size][/color]
+[color=#b8a285]Data-Driven Customization With Zero DLL Changes[/color]
+
+[color=#382c1f]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[/color][/center]
+
+[size=5][b][color=#f59e0b]Overview[/color][/b][/size]
+
+[b][color=#fbbf24]Skin SkyUI-style HUD widgets, ship custom map markers, and display item lore natively in Lodestar.[/color][/b]
+
+All three extension points below are completely data-driven using JSON files, keywords, and translation strings. No C++ plugin, SKSE build, or Flash patching is required.
+
+
+[center][color=#382c1f]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[/color][/center]
+
+[size=5][b][color=#f59e0b]JSON Widget Skins for SkyUI Meters[/color][/b][/size]
+
+Mods built on [font=Courier New]SKI_WidgetBase[/font] draw their own compiled Flash movie ([font=Courier New].swf[/font]). Lodestar can intercept those calls and render any meter-style widget natively in Lodestar's own visual style when a matching skin file is placed in:
+
+[font=Courier New]Data/SKSE/Plugins/Lodestar/Widgets/*.json[/font]
+
+Widgets without a skin keep drawing their own Flash movie, and players can still reposition both skinned and Flash widgets inside [color=#fbbf24]Lodestar Settings > General > Arrange HUD and widgets[/color].
+
+[size=4][b][color=#d99563]Example: FertilityMode.json (Shipped With Lodestar)[/color][/b][/size]
+
+[font=Courier New]{
+  "movie": "Fertility Mode/BeeingFemaleWid1.swf",
+  "name": "Fertility",
+  "kind": "meter",
+  "calls": {
+    "setPercent": "fill",
+    "setColor": "color",
+    "setDarkColor": "color2",
+    "setFillDirection": "direction",
+    "startFlash": "flash",
+    "setPhase": "text",
+    "setIcon": "icon"
+  },
+  "icons": { "0-3": "cycle", "4-6": "pregnant", "7": "cycle", "8": "other", "20": "pregnant" }
+}[/font]
+
+[size=4][b][color=#d99563]Skin Field Reference[/color][/b][/size]
+[list]
+[*][color=#fbbf24]movie[/color] - relative SWF path under [font=Courier New]Data/Interface/[/font] matching the widget loaded by [font=Courier New]SKI_WidgetBase[/font][/*]
+[*][color=#fbbf24]name[/color] - human-readable label displayed in the Arrange HUD & Widgets editor[/*]
+[*][color=#fbbf24]kind[/color] - renderer type; currently [font=Courier New]"meter"[/font] (a slim bar with optional icon and label)[/*]
+[*][color=#fbbf24]calls[/color] - maps the Flash movie's ActionScript function names to Lodestar meter parts: [font=Courier New]fill[/font], [font=Courier New]color[/font], [font=Courier New]color2[/font], [font=Courier New]direction[/font], [font=Courier New]flash[/font], [font=Courier New]text[/font], and [font=Courier New]icon[/font]; unmapped calls still pass through to the movie[/*]
+[*][color=#fbbf24]icons[/color] - maps numeric icon frame indices (single numbers or ranges such as [font=Courier New]"0-3"[/font]) to Lodestar painted icon names[/*]
+[/list]
+
+[color=#b8a285][b]Safe fallback:[/b] Lodestar verifies every mapped function exists on the loaded clip before hiding the original SWF. If a function is missing or the player disables the Widgets surface in Lodestar Settings, the mod's original Flash movie renders normally. Player placements save by [font=Courier New]"script|movie"[/font] relative to the nearest screen corner so layouts survive resolution and UI scale changes.[/color]
+
+
+[center][color=#382c1f]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[/color][/center]
+
+[size=5][b][color=#f59e0b]Standalone CoMAP Custom Map Markers[/color][/b][/size]
+
+Lodestar reads CoMAP-format JSON marker configs directly from:
+
+[font=Courier New]Data/MapMarkers/*.json[/font]
+
+Neither CoMAP nor SkyUI is required for custom marker definitions to work inside Lodestar's World Map and Location Finder. Simply ship your existing CoMAP JSON definition file alongside your mod.
+
+[color=#b8a285][b]Borrowed castle guard:[/b] On Skyrim SE/AE, several mod and Creation Club homes (such as Hendraheim) reuse minor-hold castle marker types ([font=Courier New]TNAM[/font]). Lodestar checks whether non-[font=Courier New]Skyrim.esm[/font] markers are true Jarl palaces; longhouses automatically resolve to Nordic dwelling icons and other borrowed markers resolve to Home icons so player homes do not masquerade as hold capitals.[/color]
+
+
+[center][color=#382c1f]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[/color][/center]
+
+[size=5][b][color=#f59e0b]Native Item & Spell Lore (LoreBox)[/color][/b][/size]
+
+Lodestar includes a built-in C++ LoreBox renderer that displays lore text directly on item and spell cards across Inventory, Magic, Containers, Barter, Gift, Crafting, and optionally 3D world activation prompts.
+
+[list]
+[*][color=#fbbf24]Keywords & translations[/color] - keep shipping your standard [font=Courier New]LoreBox_*[/font] keywords (via ESP or KID) and [font=Courier New]$LoreBox_*[/font] translation files; Lodestar reads them natively with no Flash injector required[/*]
+[*][color=#fbbf24]No UI reskin patches needed[/color] - users should skip Untarnished UI / Dear Diary LoreBox reskin patches when running Lodestar[/*]
+[*][color=#fbbf24]User controls[/color] - players can toggle item/spell lore globally or toggle [color=#fbbf24]Show on world prompts[/color] separately under [color=#fbbf24]Lodestar Settings > Items[/color][/*]
+[/list]
+
+
+[center][color=#382c1f]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[/color][/center]
+
+[size=5][b][color=#f59e0b]External ImGui / Photo Mode Styling[/color][/b][/size]
+
+If your mod draws a native Dear ImGui overlay (like [font=Courier New]po3_PhotoMode.dll[/font]) rather than a Magelight UI web view, you can ship optional theme presets matching Lodestar's five themes ([color=#fbbf24]Lodestar, Regal, Obsidian, Frost, OStim[/color]). Lodestar's optional Photo Mode Patch demonstrates this layout using a simple FOMOD installer swapping [font=Courier New]Interface/PhotoMode/styles.ini[/font] and [font=Courier New]fonts.ini[/font] with zero ESP required.
+
+
+[center][color=#382c1f]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[/color]
+
+[color=#b8a285]Created by[/color] [color=#f59e0b]ColdSun[/color]
+[color=#b8a285]Website & Issue Tracker: [url=https://www.coldsunscreations.com]coldsunscreations.com[/url][/color][/center]

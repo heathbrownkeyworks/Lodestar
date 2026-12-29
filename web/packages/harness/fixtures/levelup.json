@@ -1,0 +1,28 @@
+{
+  "menu": "levelup",
+  "invented": true,
+  "note": "Invented data, not captured from the game. Replace with a capture in phase 2.",
+  "scenarios": {
+    "typical": {
+      "label": "Level 13, with everything the page wants to be told",
+      "data": { "level": 13, "health": 180, "magicka": 130, "stamina": 140, "gain": 10, "carry": 5, "perks": 1 }
+    },
+    "bare": { "label": "Today's plugin: nothing known of the player", "data": {} },
+    "partial": {
+      "label": "Only some of it known: no level, no magicka, no carry weight, no perk",
+      "data": { "health": 310, "stamina": 260, "gain": 10 }
+    },
+    "stress": {
+      "label": "Huge numbers, and the menu keys rebound to keys with long names",
+      "keys": {
+        "up": ["NumpadMultiply"],
+        "down": ["ControlLeft"],
+        "left": ["BracketLeft"],
+        "right": ["BracketRight"],
+        "accept": ["ShiftRight", "Backslash"],
+        "cancel": ["Backquote"]
+      },
+      "data": { "level": 65535, "health": 2147483640, "magicka": 2147483640, "stamina": 2147483640, "gain": 2147483647, "carry": 2147483647, "perks": 255 }
+    }
+  }
+}

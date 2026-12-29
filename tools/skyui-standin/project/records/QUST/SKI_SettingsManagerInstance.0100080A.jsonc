@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/record-manifest.schema.json",
+  "compressed": false,
+  "editor_id": "SKI_SettingsManagerInstance",
+  "form_id": "0100080A",
+  "form_key": "00080A:SkyUI_SE.esp",
+  "group_path": [
+    {
+      "group_type": "Top",
+      "label_hex": "51555354",
+      "label_type": "QUST",
+      "stamp": 9009,
+      "unknown": 0,
+      "unknown2": 0,
+      "version": 0
+    }
+  ],
+  "header": {
+    "data_size": 166,
+    "flags": 0,
+    "revision": 0,
+    "unknown": 1,
+    "version": 44
+  },
+  "raw_record": "raw/records/QUST/SKI_SettingsManagerInstance.0100080A.bin",
+  "record_type": "QUST",
+  "semantic_status": "raw_only"
+}

@@ -1,0 +1,75 @@
+/* A custom element is inline until told otherwise: a row is a block, a control sits in a line. Each tag draws
+   in Lodestar's typeface, whatever the page's own is. */
+ls-row, ls-panel, ls-field, ls-dialog, ls-text-entry, ls-title, ls-tab-bar, ls-rule, ls-empty, ls-meter, ls-hint-bar,
+ls-toast { display: block; }
+ls-toggle, ls-slider, ls-tooltip, ls-button, ls-choice, ls-tag, ls-hint, ls-key-cap, ls-icon,
+ls-segmented, ls-chip, ls-pips, ls-ring-gauge, ls-theme-select { display: inline-block; }
+ls-toggle, ls-slider, ls-row, ls-panel, ls-field, ls-tooltip, ls-dialog, ls-button, ls-choice, ls-text-entry, ls-title,
+ls-tab-bar, ls-list, ls-scroll-area, ls-rule, ls-empty, ls-meter, ls-tag, ls-hint-bar, ls-hint, ls-key-cap, ls-icon,
+ls-segmented, ls-toast, ls-chip, ls-pips, ls-ring-gauge, ls-theme-select {
+  font-family: var(--ls-font);
+}
+
+/* A list and a scroll area fill the height they are given, the page's or a column's they stand in (a panel's
+   body), with the list's filter over its rows. A list has no height of its own: its rows are drawn only in its
+   window. */
+ls-list, ls-scroll-area {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+/* The rules above outrank the browser's own [hidden] { display: none }, so hidden is restated for every tag. */
+ls-toggle[hidden], ls-slider[hidden], ls-row[hidden], ls-panel[hidden], ls-field[hidden], ls-tooltip[hidden],
+ls-dialog[hidden], ls-button[hidden], ls-choice[hidden], ls-text-entry[hidden], ls-title[hidden], ls-tab-bar[hidden],
+ls-list[hidden], ls-scroll-area[hidden], ls-rule[hidden], ls-empty[hidden], ls-meter[hidden], ls-tag[hidden],
+ls-hint-bar[hidden], ls-hint[hidden], ls-key-cap[hidden], ls-icon[hidden], ls-segmented[hidden], ls-toast[hidden],
+ls-chip[hidden], ls-pips[hidden], ls-ring-gauge[hidden], ls-theme-select[hidden] {
+  display: none;
+}
+
+/* A panel's content box lays out as the panel's body does, so a list in it can fill the panel as on Lodestar's own
+   pages. Only the panel's own box: elements inside it keep theirs. */
+.ls-panel-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+}
+
+/* Focus shows the ring that "selected" does. The controls draw no outline of their own. */
+ls-toggle [role=switch] { outline: none; }
+ls-toggle [role=switch]:focus-visible .track { box-shadow: var(--ls-ring); }
+ls-slider [role=slider]:focus-visible .thumb {
+  transform: rotate(45deg) scale(1.15);
+  box-shadow: var(--ls-ring);
+}
+
+/* A dialog's own buttons, step by step from the element so the page's buttons in its body are left alone (they sit
+   in the content box, one step deeper). The length also outweighs the button's own shadow. */
+ls-dialog > div > [role=dialog] > div > button { outline: none; }
+ls-dialog > div > [role=dialog] > div > button:focus-visible { box-shadow: var(--ls-ring); }
+
+/* The ring on the rest of the set, each from the element down through its own parts. A button lights as a
+   selected one does; a choice brightens its value and steps; a segmented choice, a tab and a live hint take the
+   ring; a list rings its chosen row. The lengths outweigh the components' own rules. */
+ls-button > button.button { outline: none; }
+ls-button > button.button:focus-visible { color: var(--ls-ink); box-shadow: var(--ls-ring); }
+ls-button > button.button:focus-visible > .lit,
+ls-button > button.button:focus-visible > .edge { opacity: 1; }
+ls-choice > [role=group] { outline: none; }
+ls-choice > [role=group]:focus-visible > .middle > .value,
+ls-choice > [role=group]:focus-visible > .step:enabled { color: var(--ls-ink); }
+ls-segmented > [role=radiogroup],
+ls-segmented > [role=radiogroup] > [role=radio] { outline: none; }
+ls-segmented > [role=radiogroup]:focus-visible { box-shadow: var(--ls-ring); }
+ls-tab-bar > nav > [role=tablist] > [role=tab] { outline: none; }
+ls-tab-bar > nav > [role=tablist] > [role=tab]:focus-visible { box-shadow: var(--ls-ring); }
+ls-hint > button.hint,
+ls-hint-bar > footer > .row > .hints > .item > button.hint { outline: none; }
+ls-hint > button.hint:focus-visible,
+ls-hint-bar > footer > .row > .hints > .item > button.hint:focus-visible { box-shadow: var(--ls-ring); }
+ls-theme-select > [role=group] { outline: none; }
+ls-theme-select > [role=group]:focus-visible > .middle > .value,
+ls-theme-select > [role=group]:focus-visible > .step:enabled { color: var(--ls-ink); }
+ls-list > .list > [role=listbox]:focus-visible > .light { box-shadow: var(--ls-ring); }

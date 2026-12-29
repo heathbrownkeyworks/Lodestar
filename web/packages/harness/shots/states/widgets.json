@@ -1,0 +1,20 @@
+[
+  {"name": "01-typical", "scenario": "typical", "sizes": ["1080", "1440", "wide"]},
+  {"name": "02-typical-snow", "scenario": "typical", "backdrop": "snow"},
+  {"name": "03-typical-tundra", "scenario": "typical", "backdrop": "tundra"},
+  {"name": "10-cycle", "scenario": "cycle"},
+  {"name": "11-cycle-next", "scenario": "cycle", "keys": "event:phase"},
+  {"name": "12-pregnant", "scenario": "pregnant", "backdrop": "snow"},
+  {"name": "13-other", "scenario": "other"},
+  {"name": "14-full", "scenario": "full"},
+  {"name": "15-direction-left", "scenario": "typical", "keys": "event:direction"},
+  {"name": "16-direction-both", "scenario": "typical", "keys": "event:direction,event:direction"},
+  {"name": "20-faded", "scenario": "faded"},
+  {"name": "21-dialogue", "scenario": "dialogue"},
+  {"name": "22-hud-off", "scenario": "typical", "keys": "event:hudOff"},
+  {"name": "30-placed", "scenario": "placed"},
+  {"name": "31-colours", "scenario": "colours", "sizes": ["1080", "1440"]},
+  {"name": "40-ultrawide", "scenario": "ultrawide", "sizes": ["wide"]},
+  {"name": "50-empty", "scenario": "empty"},
+  {"name": "60-stress", "scenario": "stress", "sizes": ["1080", "1440"]}
+]

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg-tool/main/docs/vcpkg.schema.json",
+  "name": "lodestar",
+  "version-string": "0.96.0",
+  "description": "Lodestar - a SkyUI replacement for Skyrim SE/AE built on Magelight UI",
+  "dependencies": [
+    "catch2",
+    "commonlibsse-ng",
+    "directxmath",
+    "directxtex",
+    "directxtk",
+    "fmt",
+    "nlohmann-json",
+    "rapidcsv",
+    "spdlog"
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "menu": "nameplates",
+  "invented": true,
+  "note": "Invented data, not captured from the game. Each actor is someone near the player as the plugin reads them; \"screen\" is where the game's camera would put the point over their head, x from the left edge and y from the BOTTOM edge. Replace with a capture in phase 2.",
+  "scenarios": {
+    "typical": {
+      "label": "A fight: six plates at different distances, the chief aimed at",
+      "data": {
+        "aimed": 4102,
+        "settings": {"walls": true},
+        "changed": {"walls": false},
+        "actors": [
+          {"id": 4101, "name": "Bandit Outlaw", "level": 9, "health": 85, "healthMax": 110, "distance": 900, "screen": [0.31, 0.58], "hostile": true, "combat": true},
+          {"id": 4102, "name": "Bandit Chief", "level": 24, "health": 96, "healthMax": 200, "distance": 420, "screen": [0.5, 0.66], "hostile": true, "combat": true},
+          {"id": 4103, "name": "Bandit Marauder", "level": 14, "health": 140, "healthMax": 140, "distance": 1500, "screen": [0.68, 0.56], "hostile": true, "combat": true},
+          {"id": 4104, "name": "Bandit Archer", "level": 9, "health": 60, "healthMax": 95, "distance": 2600, "screen": [0.76, 0.6], "hostile": true, "combat": true},
+          {"id": 4105, "name": "Bandit", "level": 5, "health": 70, "healthMax": 70, "distance": 3300, "screen": [0.83, 0.585], "hostile": true, "combat": true},
+          {"id": 4113, "name": "Bandit Scout", "level": 8, "health": 100, "healthMax": 100, "distance": 950, "screen": [0.22, 0.58], "hostile": true},
+          {"id": 4106, "name": "Lydia", "level": 18, "health": 150, "healthMax": 200, "distance": 300, "screen": [0.86, 0.74], "teammate": true, "combat": true},
+          {"id": 4107, "name": "Bandit Thug", "level": 12, "health": 120, "healthMax": 120, "distance": 1100, "screen": [0.2, 0.55], "hidden": true, "hostile": true, "combat": true},
+          {"id": 4108, "name": "Bandit Plunderer", "level": 19, "health": 180, "healthMax": 180, "distance": 700, "screen": [0.4, 0.5], "behind": true, "hostile": true, "combat": true},
+          {"id": 4109, "name": "Bandit", "level": 5, "health": 0, "healthMax": 70, "distance": 350, "screen": [0.45, 0.4], "dead": true, "hostile": true},
+          {"id": 4110, "name": "Hunter", "level": 6, "health": 80, "healthMax": 80, "distance": 1300, "screen": [0.12, 0.57]},
+          {"id": 4111, "name": "Bandit Highwayman", "level": 16, "health": 150, "healthMax": 150, "distance": 5200, "screen": [0.6, 0.53], "hostile": true, "combat": true},
+          {"id": 4112, "name": "Wolf", "level": 2, "health": 22, "healthMax": 22, "distance": 800, "screen": [0.55, 0.5], "unloaded": true, "hostile": true, "combat": true}
+        ]
+      }
+    },
+    "empty": {
+      "label": "Nobody with a plate: bystanders, the dead, an enemy out of reach",
+      "data": {
+        "actors": [
+          {"id": 5001, "name": "Whiterun Guard", "level": 20, "health": 196, "healthMax": 196, "distance": 600, "screen": [0.3, 0.62]},
+          {"id": 5002, "name": "Belethor", "level": 4, "health": 60, "healthMax": 60, "distance": 900, "screen": [0.7, 0.6]},
+          {"id": 5003, "name": "Bandit", "level": 5, "health": 0, "healthMax": 70, "distance": 350, "screen": [0.45, 0.4], "dead": true, "hostile": true},
+          {"id": 5004, "name": "Bandit Highwayman", "level": 16, "health": 150, "healthMax": 150, "distance": 5200, "screen": [0.6, 0.53], "hostile": true, "combat": true}
+        ]
+      }
+    },
+    "stress": {
+      "label": "Twenty enemies in view: twelve plates, the aimed one kept though it is the farthest, unkind names",
+      "data": {
+        "aimed": 4620,
+        "actors": [
+          {"id": 4601, "name": "Draugr", "level": 3, "health": 400, "healthMax": 400, "distance": 350, "screen": [0.12, 0.52], "hostile": true, "combat": true},
+          {"id": 4602, "name": "Restless Draugr", "level": 6, "health": 379, "healthMax": 400, "distance": 520, "screen": [0.31, 0.52], "hostile": true, "combat": true},
+          {"id": 4603, "name": "<b>Bold</b> & \"Quoted\" 'Bandit'", "level": 9, "health": 358, "healthMax": 400, "distance": 690, "screen": [0.5, 0.52], "hostile": true, "combat": true},
+          {"id": 4604, "name": "Draugr Scourge", "level": 12, "health": 337, "healthMax": 400, "distance": 860, "screen": [0.69, 0.52], "hostile": true, "combat": true},
+          {"id": 4605, "name": "", "level": 15, "health": 316, "healthMax": 400, "distance": 1030, "screen": [0.88, 0.52], "hostile": true, "combat": true},
+          {"id": 4606, "name": "Skeleton", "level": 18, "health": 295, "healthMax": 400, "distance": 1200, "screen": [0.14, 0.63], "hostile": true, "combat": true},
+          {"id": 4607, "name": "Großer Bär — Ælfríc", "level": 21, "health": 274, "healthMax": 400, "distance": 1370, "screen": [0.33, 0.63], "hostile": true, "combat": true},
+          {"id": 4608, "name": "Giant Frostbite Spider", "level": 24, "health": 253, "healthMax": 400, "distance": 1540, "screen": [0.52, 0.63], "hostile": true, "combat": true},
+          {"id": 4609, "name": "Ancient Dragon Priest of the Forgotten Vale", "level": 27, "health": 232, "healthMax": 400, "distance": 1710, "screen": [0.71, 0.63], "hostile": true, "combat": true},
+          {"id": 4610, "name": "Bandit Outlaw", "level": 30, "health": 211, "healthMax": 400, "distance": 1880, "screen": [0.9, 0.63], "hostile": true, "combat": true},
+          {"id": 4611, "name": "Bandit Thug", "level": 33, "health": 190, "healthMax": 400, "distance": 2050, "screen": [0.16, 0.74], "hostile": true, "combat": true},
+          {"id": 4612, "name": "Draugr Wight", "level": 36, "health": 169, "healthMax": 400, "distance": 2220, "screen": [0.35, 0.74], "hostile": true, "combat": true},
+          {"id": 4613, "name": "Draugr Deathlord", "level": 39, "health": 148, "healthMax": 400, "distance": 2390, "screen": [0.54, 0.74], "hostile": true, "combat": true},
+          {"id": 4614, "name": "Frostbite Spider", "level": 42, "health": 127, "healthMax": 400, "distance": 2560, "screen": [0.73, 0.74], "hostile": true, "combat": true},
+          {"id": 4615, "name": "Bandit Marauder", "level": 45, "health": 106, "healthMax": 400, "distance": 2730, "screen": [0.92, 0.74], "hostile": true, "combat": true},
+          {"id": 4616, "name": "Bandit", "level": 48, "health": 85, "healthMax": 400, "distance": 2900, "screen": [0.18, 0.85], "hostile": true, "combat": true},
+          {"id": 4617, "name": "Vampire Mistwalker", "level": 51, "health": 64, "healthMax": 400, "distance": 3070, "screen": [0.37, 0.85], "hostile": true, "combat": true},
+          {"id": 4618, "name": "Vampire's Thrall", "level": 54, "health": 43, "healthMax": 400, "distance": 3240, "screen": [0.56, 0.85], "hostile": true, "combat": true},
+          {"id": 4619, "name": "Death Hound", "level": 57, "health": 22, "healthMax": 400, "distance": 3410, "screen": [0.75, 0.85], "hostile": true, "combat": true},
+          {"id": 4620, "name": "Gargoyle Brute", "level": 60, "health": 1, "healthMax": 400, "distance": 3580, "screen": [0.94, 0.85], "hostile": true, "combat": true}
+        ]
+      }
+    },
+    "oneFoe": {
+      "label": "One enemy, not aimed at",
+      "data": {
+        "actors": [
+          {"id": 4201, "name": "Restless Draugr", "level": 6, "health": 150, "healthMax": 150, "distance": 800, "screen": [0.5, 0.6], "hostile": true, "combat": true}
+        ]
+      }
+    },
+    "friend": {
+      "label": "A friend under the crosshair, and two bystanders with no plate",
+      "data": {
+        "aimed": 4301,
+        "actors": [
+          {"id": 4301, "name": "Lydia", "level": 18, "health": 150, "healthMax": 200, "distance": 250, "screen": [0.5, 0.72], "teammate": true},
+          {"id": 4302, "name": "Whiterun Guard", "level": 20, "health": 196, "healthMax": 196, "distance": 600, "screen": [0.3, 0.62]},
+          {"id": 4303, "name": "Deer", "level": 1, "health": 35, "healthMax": 35, "distance": 750, "screen": [0.68, 0.58], "passiveAnimal": true}
+        ],
+        "changed": {"walls": false}
+      }
+    },
+    "longName": {
+      "label": "Very long names: aimed at, not aimed at, one word with no break, and one too far off to be drawn",
+      "data": {
+        "aimed": 4401,
+        "actors": [
+          {"id": 4401, "name": "Ancient Dragon Priest of the Forgotten Vale", "level": 60, "health": 1230, "healthMax": 1500, "distance": 600, "screen": [0.5, 0.64], "hostile": true, "combat": true},
+          {"id": 4402, "name": "Thalmor Justiciar Ondolemar's Second Bodyguard", "level": 28, "health": 310, "healthMax": 310, "distance": 950, "screen": [0.24, 0.58], "hostile": true, "combat": true},
+          {"id": 4403, "name": "Corrupted Shade of the Fallen Companion Harbinger", "level": 34, "health": 200, "healthMax": 420, "distance": 2500, "screen": [0.78, 0.57], "hostile": true, "combat": true},
+          {"id": 4404, "name": "Supercalifragilisticexpialidociousdraugrdeathoverlord", "level": 45, "health": 600, "healthMax": 800, "distance": 450, "screen": [0.74, 0.74], "hostile": true, "combat": true}
+        ]
+      }
+    },
+    "health": {
+      "label": "Health at every mark: full, half, nearly none, none, more than the most, and no most at all",
+      "data": {
+        "aimed": 4503,
+        "actors": [
+          {"id": 4501, "name": "Draugr Wight", "level": 18, "health": 320, "healthMax": 320, "distance": 700, "screen": [0.2, 0.6], "hostile": true, "combat": true},
+          {"id": 4502, "name": "Draugr Scourge", "level": 24, "health": 215, "healthMax": 430, "distance": 700, "screen": [0.35, 0.6], "hostile": true, "combat": true},
+          {"id": 4503, "name": "Draugr Deathlord", "level": 40, "health": 9, "healthMax": 900, "distance": 700, "screen": [0.5, 0.6], "hostile": true, "combat": true},
+          {"id": 4504, "name": "Uthgerd the Unbroken", "level": 30, "health": 0, "healthMax": 280, "distance": 700, "screen": [0.65, 0.6], "teammate": true, "combat": true},
+          {"id": 4505, "name": "Bandit Chief", "level": 24, "health": 260, "healthMax": 200, "distance": 700, "screen": [0.8, 0.6], "hostile": true, "combat": true},
+          {"id": 4506, "name": "Hagraven", "level": 20, "health": 50, "healthMax": 0, "distance": 700, "screen": [0.5, 0.8], "hostile": true, "combat": true},
+          {"id": 4507, "name": "Skeever", "level": 1, "health": 5, "healthMax": 20, "distance": 2400, "screen": [0.9, 0.75], "hostile": true, "combat": true}
+        ]
+      }
+    },
+    "overlap": {
+      "label": "Plates on top of each other: two on one spot, the aimed one half over them, two far bars together",
+      "data": {
+        "aimed": 4803,
+        "actors": [
+          {"id": 4801, "name": "Bandit Outlaw", "level": 9, "health": 110, "healthMax": 110, "distance": 500, "screen": [0.5, 0.6], "hostile": true, "combat": true},
+          {"id": 4802, "name": "Bandit Marauder", "level": 14, "health": 70, "healthMax": 140, "distance": 650, "screen": [0.505, 0.61], "hostile": true, "combat": true},
+          {"id": 4803, "name": "Bandit Chief", "level": 24, "health": 96, "healthMax": 200, "distance": 800, "screen": [0.54, 0.625], "hostile": true, "combat": true},
+          {"id": 4804, "name": "Bandit Archer", "level": 9, "health": 60, "healthMax": 95, "distance": 2600, "screen": [0.3, 0.6], "hostile": true, "combat": true},
+          {"id": 4805, "name": "Bandit", "level": 5, "health": 70, "healthMax": 70, "distance": 2700, "screen": [0.31, 0.602], "hostile": true, "combat": true},
+          {"id": 4806, "name": "Lydia", "level": 18, "health": 150, "healthMax": 200, "distance": 300, "screen": [0.52, 0.66], "teammate": true, "combat": true}
+        ]
+      }
+    },
+    "edges": {
+      "label": "Plates at the edges of the screen: cut by a side, by the top, standing on a point below the foot, and three just off",
+      "data": {
+        "actors": [
+          {"id": 4901, "name": "Left Edge Draugr", "level": 6, "health": 100, "healthMax": 150, "distance": 600, "screen": [-0.03, 0.6], "hostile": true, "combat": true},
+          {"id": 4902, "name": "Right Edge Draugr", "level": 6, "health": 100, "healthMax": 150, "distance": 600, "screen": [1.04, 0.6], "hostile": true, "combat": true},
+          {"id": 4903, "name": "Top Edge Draugr", "level": 6, "health": 100, "healthMax": 150, "distance": 600, "screen": [0.5, 0.985], "hostile": true, "combat": true},
+          {"id": 4904, "name": "Foot Edge Draugr", "level": 6, "health": 100, "healthMax": 150, "distance": 400, "screen": [0.5, -0.04], "hostile": true, "combat": true},
+          {"id": 4905, "name": "Corner Draugr", "level": 6, "health": 100, "healthMax": 150, "distance": 600, "screen": [0.02, 0.97], "hostile": true, "combat": true},
+          {"id": 4906, "name": "Off To The Left", "level": 6, "health": 100, "healthMax": 150, "distance": 600, "screen": [-0.1, 0.5], "hostile": true, "combat": true},
+          {"id": 4907, "name": "Above The Top", "level": 6, "health": 100, "healthMax": 150, "distance": 600, "screen": [0.3, 1.02], "hostile": true, "combat": true},
+          {"id": 4908, "name": "Below The Foot", "level": 6, "health": 100, "healthMax": 150, "distance": 600, "screen": [0.7, -0.1], "hostile": true, "combat": true}
+        ]
+      }
+    },
+    "moving": {
+      "label": "Everything moves for twenty seconds: side to side, nearer and farther, off the screen and back, behind a pillar",
+      "data": {
+        "aimed": 4705,
+        "moveFor": 20,
+        "actors": [
+          {"id": 4701, "name": "Bandit Outlaw", "level": 9, "health": 85, "healthMax": 110, "distance": 600, "screen": [0.4, 0.6], "sway": {"x": 0.25, "y": 0.02, "distance": 0, "period": 6, "phase": 0}, "hostile": true, "combat": true},
+          {"id": 4702, "name": "Bandit Marauder", "level": 14, "health": 140, "healthMax": 140, "distance": 1800, "screen": [0.66, 0.58], "sway": {"x": 0.03, "y": 0.05, "distance": 1500, "period": 8, "phase": 0.25}, "hostile": true, "combat": true},
+          {"id": 4703, "name": "Bandit Thug", "level": 12, "health": 100, "healthMax": 120, "distance": 900, "screen": [0.98, 0.6], "sway": {"x": 0.2, "y": 0, "distance": 100, "period": 5, "phase": 0.5}, "hostile": true, "combat": true},
+          {"id": 4704, "name": "Bandit Plunderer", "level": 19, "health": 180, "healthMax": 180, "distance": 1000, "screen": [0.22, 0.63], "sway": {"x": 0.1, "y": 0, "distance": 0, "period": 7, "phase": 0}, "wall": {"from": 2, "to": 4, "period": 6}, "hostile": true, "combat": true},
+          {"id": 4705, "name": "Lydia", "level": 18, "health": 150, "healthMax": 200, "distance": 280, "screen": [0.5, 0.72], "sway": {"x": 0.004, "y": 0.012, "distance": 0, "period": 1.2, "phase": 0}, "teammate": true, "combat": true},
+          {"id": 4706, "name": "Bandit Archer", "level": 9, "health": 60, "healthMax": 95, "distance": 2600, "screen": [0.5, 0.5], "sway": {"x": 0.45, "y": 0.01, "distance": 200, "period": 3, "phase": 0.1}, "hostile": true, "combat": true}
+        ]
+      }
+    }
+  }
+}

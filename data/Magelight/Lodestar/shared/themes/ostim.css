@@ -1,0 +1,958 @@
+/* OStim (Nocturnal Art-Deco Salon), one of Lodestar's themes: html[data-theme="ostim"].
+   Deep midnight velvet-plum glass framed by stepped Art-Deco nested corner clasps — outer brackets in twilight
+   blue (#779ecb), inner stepped miters and 45-degree corner jewels in rose blush (#ffb6c1). Hollow rose-framed
+   diamonds replace Lodestar's solid white diamonds; Cormorant Garamond carries titles, headings, and tabs over
+   clean Urbanist body copy.
+   Cormorant Garamond & Urbanist: OFL 1.1 (../fonts/OFL-1.1.txt), Latin subset, WOFF.
+   Ultralight-safe: no backdrop-filter, no color-mix(), no inset shorthand, no inset box-shadow, no masks,
+   no clip-path polygon; keyframes animate transform and opacity only. */
+
+@font-face { font-family: 'Cormorant Garamond'; font-style: normal; font-weight: 500; src: url('../fonts/cormorant-garamond-latin-500-normal.woff') format('woff'); }
+@font-face { font-family: 'Cormorant Garamond'; font-style: italic; font-weight: 500; src: url('../fonts/cormorant-garamond-latin-500-italic.woff') format('woff'); }
+@font-face { font-family: 'Cormorant Garamond'; font-style: normal; font-weight: 600; src: url('../fonts/cormorant-garamond-latin-600-normal.woff') format('woff'); }
+@font-face { font-family: 'Urbanist'; font-style: normal; font-weight: 400; src: url('../fonts/urbanist-latin-400-normal.woff') format('woff'); }
+@font-face { font-family: 'Urbanist'; font-style: normal; font-weight: 500; src: url('../fonts/urbanist-latin-500-normal.woff') format('woff'); }
+@font-face { font-family: 'Urbanist'; font-style: normal; font-weight: 600; src: url('../fonts/urbanist-latin-600-normal.woff') format('woff'); }
+
+/* ================================================================== tokens */
+
+html[data-theme="ostim"] {
+    --lsos-display: 'Cormorant Garamond', Georgia, serif;
+    --lsos-body: 'Urbanist', 'Jost', 'Segoe UI', sans-serif;
+    --lsos-pink: #ffb6c1;
+    --lsos-pink-rgb: 255, 182, 193;
+    --lsos-blue: #779ecb;
+    --lsos-blue-rgb: 119, 158, 203;
+    --lsos-petal: #ffd8df;
+
+    --ls-font: var(--lsos-body);
+    --ls-font-display: var(--lsos-display);
+    --ls-heading-weight: 600;
+    --ls-track: .02em;
+    --ls-track-caps: .2em;
+    --ls-radius: 1px;
+
+    --ls-ink-rgb: 250, 245, 247;
+    --ls-canvas-rgb: 9, 8, 13;
+    --ls-ice-rgb: 119, 158, 203;
+    --ls-aurora-a-rgb: 255, 182, 193;
+    --ls-aurora-b-rgb: 119, 158, 203;
+    --ls-warm-rgb: 255, 182, 193;
+    --ls-gain-rgb: 152, 224, 198;
+
+    /* Velvet midnight glass: deep plum-indigo neutral so rose and blue read like cut jewels. */
+    --ls-canvas: #09080d;
+    --ls-surface: #111018;
+    --ls-raised: #191724;
+    --ls-plate: rgba(11, 10, 17, .85);
+    --ls-plate-deep: rgba(7, 6, 12, .94);
+    --ls-scrim: rgba(5, 4, 9, .64);
+    --ls-plate-fall: linear-gradient(180deg, rgba(25, 21, 36, .91), rgba(12, 11, 19, .86) 38%, rgba(8, 7, 13, .9));
+
+    --ls-ink: #faf5f7;
+    --ls-ink-2: #ded6dc;
+    --ls-mute: #aba3b2;
+    --ls-faint: #787182;
+
+    --ls-hairline: rgba(119, 158, 203, .16);
+    --ls-bracket: rgba(255, 182, 193, .58);
+    --ls-metal: rgba(119, 158, 203, .54);
+    --ls-metal-soft: rgba(255, 182, 193, .28);
+    --ls-metal-0: rgba(119, 158, 203, 0);
+
+    /* Metallic rim: blush petal fading through dusky lilac into blued steel. */
+    --ls-gold-rgb: 255, 182, 193;
+    --ls-gold-lit: #ffd8df;
+    --ls-gold-ink: #fff6f8;
+    --ls-gold-foot: #241e2e;
+    --ls-gold: linear-gradient(180deg, #ffd4dc, #b39bc4 50%, #4a6280);
+
+    --ls-ice: #779ecb;
+    --ls-ice-deep: #5378a6;
+    --ls-ice-glow: rgba(119, 158, 203, .36);
+    --ls-ice-veil: rgba(119, 158, 203, .12);
+    --ls-ice-0: rgba(119, 158, 203, 0);
+    --ls-aurora-a: #ffb6c1;
+    --ls-aurora-b: #779ecb;
+    --ls-warm: #e8be8c;
+    --ls-loss: #df7478;
+    --ls-gain: #98e0c6;
+
+    /* Rules: dusk-blue arms warming into a rose-blush crest at the center. */
+    --ls-rule: linear-gradient(90deg, rgba(119, 158, 203, 0), rgba(119, 158, 203, .48) 22%, rgba(255, 182, 193, .72) 50%, rgba(119, 158, 203, .48) 78%, rgba(119, 158, 203, 0));
+    --ls-rule-soft: linear-gradient(90deg, rgba(119, 158, 203, 0), rgba(119, 158, 203, .18) 22%, rgba(255, 182, 193, .24) 50%, rgba(119, 158, 203, .18) 78%, rgba(119, 158, 203, 0));
+    --ls-rule-lead: linear-gradient(90deg, rgba(255, 182, 193, .72), rgba(119, 158, 203, .34) 48%, rgba(119, 158, 203, 0));
+
+    /* Outer architectural frame: blue-to-rose top/bottom hairlines, twilight-blue side rails. */
+    --ls-frame:
+        linear-gradient(90deg, rgba(119, 158, 203, .28), rgba(255, 182, 193, .7) 50%, rgba(119, 158, 203, .28)) left top / 100% 1px no-repeat,
+        linear-gradient(90deg, rgba(119, 158, 203, .22), rgba(255, 182, 193, .32) 50%, rgba(119, 158, 203, .22)) left bottom / 100% 1px no-repeat;
+    --ls-sides:
+        linear-gradient(180deg, rgba(119, 158, 203, .4), rgba(119, 158, 203, .1) 34%, rgba(119, 158, 203, .1) 66%, rgba(119, 158, 203, .4)) left top / 1px 100% no-repeat,
+        linear-gradient(180deg, rgba(119, 158, 203, .4), rgba(119, 158, 203, .1) 34%, rgba(119, 158, 203, .1) 66%, rgba(119, 158, 203, .4)) right top / 1px 100% no-repeat;
+    --ls-outline:
+        linear-gradient(var(--ls-metal), var(--ls-metal)) left top / 100% 1px no-repeat,
+        linear-gradient(var(--ls-metal), var(--ls-metal)) left bottom / 100% 1px no-repeat,
+        linear-gradient(var(--ls-metal), var(--ls-metal)) left top / 1px 100% no-repeat,
+        linear-gradient(var(--ls-metal), var(--ls-metal)) right top / 1px 100% no-repeat;
+    --ls-outline-soft:
+        linear-gradient(var(--ls-hairline), var(--ls-hairline)) left top / 100% 1px no-repeat,
+        linear-gradient(var(--ls-hairline), var(--ls-hairline)) left bottom / 100% 1px no-repeat,
+        linear-gradient(var(--ls-hairline), var(--ls-hairline)) left top / 1px 100% no-repeat,
+        linear-gradient(var(--ls-hairline), var(--ls-hairline)) right top / 1px 100% no-repeat;
+
+    --ls-gradient: linear-gradient(118deg, #779ecb, #ffb6c1);
+    --ls-gradient-flat: linear-gradient(90deg, #779ecb, #ffb6c1);
+    --ls-toplight: linear-gradient(180deg, rgba(255, 182, 193, .06), rgba(119, 158, 203, 0) 44%);
+    --ls-mist:
+        radial-gradient(ellipse 58% 52% at 88% -24%, rgba(255, 182, 193, .09), rgba(255, 182, 193, 0) 66%),
+        radial-gradient(ellipse 56% 52% at 6% 116%, rgba(119, 158, 203, .1), rgba(119, 158, 203, 0) 68%);
+    --ls-wash: linear-gradient(90deg, rgba(255, 182, 193, .19), rgba(119, 158, 203, .11) 52%, rgba(119, 158, 203, 0) 94%);
+    --ls-wash-soft: linear-gradient(90deg, rgba(255, 182, 193, .09), rgba(119, 158, 203, .04) 55%, rgba(119, 158, 203, 0));
+    --ls-aura:
+        radial-gradient(56% 56% at 88% -8%, rgba(255, 182, 193, .2), rgba(255, 182, 193, 0) 72%),
+        radial-gradient(54% 58% at -4% 108%, rgba(119, 158, 203, .24), rgba(119, 158, 203, 0) 70%),
+        radial-gradient(38% 30% at 50% 106%, rgba(255, 182, 193, .06), rgba(255, 182, 193, 0) 74%),
+        radial-gradient(120% 90% at 50% 48%, rgba(0, 0, 0, 0) 56%, rgba(4, 3, 8, .44));
+
+    --ls-glow-near: rgba(255, 182, 193, .55);
+    --ls-glow-far: rgba(119, 158, 203, .42);
+    --ls-halo:
+        0 0 0 1px rgba(255, 182, 193, .46),
+        0 0 calc(var(--u) * 16) calc(var(--u) * -2) rgba(255, 182, 193, .45),
+        0 0 calc(var(--u) * 42) calc(var(--u) * -8) rgba(119, 158, 203, .36);
+    --ls-halo-soft:
+        0 0 calc(var(--u) * 22) calc(var(--u) * -6) rgba(255, 182, 193, .42),
+        0 0 calc(var(--u) * 54) calc(var(--u) * -16) rgba(119, 158, 203, .34);
+    --ls-ring:
+        0 0 0 1px rgba(255, 182, 193, .78),
+        0 0 0 calc(var(--u) * 4) rgba(119, 158, 203, .18),
+        0 0 calc(var(--u) * 20) calc(var(--u) * -3) rgba(255, 182, 193, .52);
+    --ls-elevation:
+        0 1px 2px -1px rgba(0, 0, 0, .72),
+        0 calc(var(--u) * 12) calc(var(--u) * 28) calc(var(--u) * -12) rgba(0, 0, 0, .72),
+        0 calc(var(--u) * 28) calc(var(--u) * 58) calc(var(--u) * -28) rgba(4, 3, 10, .68);
+
+    /* Stepped Art-Deco corner clasp geometry (reused by Panel, Dialog, and Console). */
+    --lsos-clasp-top:
+        /* Top seam: blue at corners, blooming rose at the center */
+        linear-gradient(90deg, rgba(119, 158, 203, .28), rgba(119, 158, 203, .45) 20%, rgba(255, 182, 193, .95) 50%, rgba(119, 158, 203, .45) 80%, rgba(119, 158, 203, .28)) left top / 100% 1px no-repeat,
+        /* Center stepped twin filigree dashes under the crest */
+        linear-gradient(90deg, rgba(255, 182, 193, 0) 36%, rgba(255, 182, 193, .52) 36%, rgba(255, 182, 193, .52) 46%, rgba(255, 182, 193, 0) 46%, rgba(255, 182, 193, 0) 54%, rgba(255, 182, 193, .52) 54%, rgba(255, 182, 193, .52) 64%, rgba(255, 182, 193, 0) 64%) left 0 top calc(var(--uf) * 4) / 100% 1px no-repeat,
+        /* Outer twilight-blue corner brackets */
+        linear-gradient(rgba(119, 158, 203, .88), rgba(119, 158, 203, .88)) left top / calc(var(--uf) * 26) 1px no-repeat,
+        linear-gradient(rgba(119, 158, 203, .88), rgba(119, 158, 203, .2)) left top / 1px calc(var(--uf) * 24) no-repeat,
+        linear-gradient(rgba(119, 158, 203, .88), rgba(119, 158, 203, .88)) right top / calc(var(--uf) * 26) 1px no-repeat,
+        linear-gradient(rgba(119, 158, 203, .88), rgba(119, 158, 203, .2)) right top / 1px calc(var(--uf) * 24) no-repeat,
+        /* Stepped inner rose-blush nested corner miters (4px inset) */
+        linear-gradient(rgba(255, 182, 193, .82), rgba(255, 182, 193, .25)) left calc(var(--uf) * 4) top calc(var(--uf) * 4) / calc(var(--uf) * 14) 1px no-repeat,
+        linear-gradient(rgba(255, 182, 193, .82), rgba(255, 182, 193, .25)) left calc(var(--uf) * 4) top calc(var(--uf) * 4) / 1px calc(var(--uf) * 13) no-repeat,
+        linear-gradient(rgba(255, 182, 193, .25), rgba(255, 182, 193, .82)) right calc(var(--uf) * 4) top calc(var(--uf) * 4) / calc(var(--uf) * 14) 1px no-repeat,
+        linear-gradient(rgba(255, 182, 193, .82), rgba(255, 182, 193, .25)) right calc(var(--uf) * 4) top calc(var(--uf) * 4) / 1px calc(var(--uf) * 13) no-repeat;
+
+    --lsos-clasp-bot:
+        /* Bottom seam: dusk-blue warming softly at center */
+        linear-gradient(90deg, rgba(119, 158, 203, .26), rgba(119, 158, 203, .36) 25%, rgba(255, 182, 193, .55) 50%, rgba(119, 158, 203, .36) 75%, rgba(119, 158, 203, .26)) left bottom / 100% 1px no-repeat,
+        /* Outer twilight-blue bottom corner brackets */
+        linear-gradient(rgba(119, 158, 203, .82), rgba(119, 158, 203, .82)) left bottom / calc(var(--uf) * 26) 1px no-repeat,
+        linear-gradient(rgba(119, 158, 203, .2), rgba(119, 158, 203, .82)) left bottom / 1px calc(var(--uf) * 24) no-repeat,
+        linear-gradient(rgba(119, 158, 203, .82), rgba(119, 158, 203, .82)) right bottom / calc(var(--uf) * 26) 1px no-repeat,
+        linear-gradient(rgba(119, 158, 203, .2), rgba(119, 158, 203, .82)) right bottom / 1px calc(var(--uf) * 24) no-repeat,
+        /* Stepped inner rose-blush nested bottom miters */
+        linear-gradient(rgba(255, 182, 193, .72), rgba(255, 182, 193, .22)) left calc(var(--uf) * 4) bottom calc(var(--uf) * 4) / calc(var(--uf) * 14) 1px no-repeat,
+        linear-gradient(rgba(255, 182, 193, .22), rgba(255, 182, 193, .72)) left calc(var(--uf) * 4) bottom calc(var(--uf) * 4) / 1px calc(var(--uf) * 13) no-repeat,
+        linear-gradient(rgba(255, 182, 193, .22), rgba(255, 182, 193, .72)) right calc(var(--uf) * 4) bottom calc(var(--uf) * 4) / calc(var(--uf) * 14) 1px no-repeat,
+        linear-gradient(rgba(255, 182, 193, .22), rgba(255, 182, 193, .72)) right calc(var(--uf) * 4) bottom calc(var(--uf) * 4) / 1px calc(var(--uf) * 13) no-repeat;
+
+    /* Terminal (Console surface): matches OStim velvet glass, rose focal accents, twilight-blue structure */
+    --ls-term-plate:
+        var(--ls-sides),
+        var(--ls-toplight),
+        var(--ls-mist),
+        linear-gradient(180deg, rgba(25, 21, 36, .93), rgba(12, 11, 19, .9) 38%, rgba(8, 7, 13, .94));
+    --ls-term-bg: rgba(11, 10, 17, .9);
+    --ls-term-bg-deep: rgba(7, 6, 12, .7);
+    --ls-term-bg-raised: rgba(23, 20, 34, .82);
+    --ls-term-bg-head:
+        radial-gradient(ellipse 52% 160% at 0% 0%, rgba(255, 182, 193, .11), rgba(255, 182, 193, 0)),
+        radial-gradient(ellipse 46% 150% at 100% 0%, rgba(119, 158, 203, .1), rgba(119, 158, 203, 0)),
+        linear-gradient(180deg, rgba(255, 182, 193, .045), rgba(119, 158, 203, 0));
+    --ls-term-fg: var(--ls-ink-2);
+    --ls-term-dim: var(--ls-mute);
+    --ls-term-accent: var(--lsos-pink);
+    --ls-term-accent-rgb: var(--lsos-pink-rgb);
+    --ls-term-accent-2: var(--lsos-blue);
+    --ls-term-accent-2-rgb: var(--lsos-blue-rgb);
+    --ls-term-prompt: var(--lsos-pink);
+    --ls-term-formid: #9ec0e6;
+    --ls-term-warn: var(--ls-warm);
+    --ls-term-error: var(--ls-loss);
+    --ls-term-border: rgba(255, 182, 193, .34);
+    --ls-term-border-soft: rgba(119, 158, 203, .18);
+    --ls-term-glow: rgba(255, 182, 193, .32);
+    --ls-term-btn-ink: #09080d;
+}
+
+/* ================================================================== motion (transform & opacity only) */
+
+@keyframes lsos-clasp {
+    from { opacity: 0; transform: scale(.985); }
+    to { opacity: 1; transform: none; }
+}
+
+@keyframes lsos-bloom {
+    from { opacity: 0; transform: rotate(45deg) scale(.35); }
+    65% { opacity: 1; transform: rotate(45deg) scale(1.16); }
+    to { opacity: 1; transform: rotate(45deg) scale(1); }
+}
+
+@keyframes lsos-rise {
+    from { opacity: 0; transform: translateY(calc(100vh / 1080 * 7)); }
+    to { opacity: 1; transform: none; }
+}
+
+/* ================================================================== screen */
+
+html[data-theme="ostim"] .screen .fall {
+    background:
+        radial-gradient(circle at 16% 12%, #fff 0, #fff 1px, rgba(255, 182, 193, 0) 2.6px),
+        radial-gradient(circle at 72% 31%, #ffb6c1 0, #ffb6c1 .85px, rgba(255, 182, 193, 0) 2.4px),
+        radial-gradient(circle at 41% 58%, #fff 0, #fff 1.15px, rgba(119, 158, 203, .3) 2.6px, rgba(119, 158, 203, 0) 5.5px),
+        radial-gradient(circle at 86% 83%, #779ecb 0, #779ecb .9px, rgba(119, 158, 203, 0) 2.2px);
+    background-size: 210px 420px;
+}
+
+html[data-theme="ostim"] .screen .snow {
+    opacity: .42;
+}
+
+/* ================================================================== panel: velvet glass + stepped corner clasps */
+
+html[data-theme="ostim"] .panel.plate {
+    background: var(--ls-sides), var(--ls-toplight), var(--ls-mist), var(--ls-plate-fall);
+}
+
+html[data-theme="ostim"] .panel.deep {
+    background: var(--ls-sides), var(--ls-toplight), var(--ls-mist), var(--ls-plate-deep);
+}
+
+html[data-theme="ostim"] .panel > .corner,
+html[data-theme="ostim"] .dialog > .corner {
+    display: none;
+}
+
+html[data-theme="ostim"] .panel > .trim-crown,
+html[data-theme="ostim"] .panel > .trim-foot {
+    display: block;
+    z-index: 3;
+    height: calc(var(--uf) * 28);
+    animation: lsos-clasp .55s var(--ls-ease-out) .06s both;
+}
+
+html[data-theme="ostim"] .panel > .trim-crown {
+    background: var(--lsos-clasp-top);
+}
+
+html[data-theme="ostim"] .panel > .trim-foot {
+    background: var(--lsos-clasp-bot);
+}
+
+/* Four faceted rose-quartz diamond jewels nestled inside the stepped corner crooks. */
+html[data-theme="ostim"] .panel > .trim-crown::before,
+html[data-theme="ostim"] .panel > .trim-crown::after,
+html[data-theme="ostim"] .panel > .trim-foot::before,
+html[data-theme="ostim"] .panel > .trim-foot::after {
+    content: '';
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    background: var(--lsos-pink);
+    transform: rotate(45deg);
+    box-shadow: 0 0 calc(var(--u) * 8) rgba(var(--lsos-pink-rgb), .9), 0 0 calc(var(--u) * 14) rgba(var(--lsos-blue-rgb), .55);
+    pointer-events: none;
+    animation: lsos-bloom .55s var(--ls-ease-out) .28s both;
+}
+
+html[data-theme="ostim"] .panel > .trim-crown::before { top: calc(var(--uf) * 7); left: calc(var(--uf) * 7); }
+html[data-theme="ostim"] .panel > .trim-crown::after { top: calc(var(--uf) * 7); right: calc(var(--uf) * 7); }
+html[data-theme="ostim"] .panel > .trim-foot::before { bottom: calc(var(--uf) * 7); left: calc(var(--uf) * 7); }
+html[data-theme="ostim"] .panel > .trim-foot::after { bottom: calc(var(--uf) * 7); right: calc(var(--uf) * 7); }
+
+/* Panel header: delicate blush/twilight dual wash + Cormorant Garamond serif heading. */
+html[data-theme="ostim"] .panel > header {
+    background:
+        radial-gradient(ellipse 52% 160% at 0% 0%, rgba(var(--lsos-pink-rgb), .09), rgba(var(--lsos-pink-rgb), 0)),
+        radial-gradient(ellipse 46% 150% at 100% 0%, rgba(var(--lsos-blue-rgb), .08), rgba(var(--lsos-blue-rgb), 0)),
+        linear-gradient(180deg, rgba(255, 182, 193, .04), rgba(119, 158, 203, 0));
+}
+
+html[data-theme="ostim"] .panel > header.lit {
+    background:
+        radial-gradient(ellipse 56% 180% at 0% 0%, rgba(var(--stone), .14), rgba(var(--stone), 0) 64%),
+        radial-gradient(ellipse 48% 160% at 0% 0%, rgba(var(--lsos-pink-rgb), .09), rgba(var(--lsos-pink-rgb), 0)),
+        radial-gradient(ellipse 42% 150% at 100% 0%, rgba(var(--lsos-blue-rgb), .08), rgba(var(--lsos-blue-rgb), 0));
+}
+
+html[data-theme="ostim"] .panel.bare > header {
+    background: none;
+}
+
+html[data-theme="ostim"] .panel > header .kicker,
+html[data-theme="ostim"] .panel > header.lit .kicker {
+    margin-bottom: calc(var(--u) * 3);
+    font-family: var(--lsos-display);
+    font-size: calc(var(--u) * 16);
+    font-style: italic;
+    font-weight: 500;
+    letter-spacing: .16em;
+    color: var(--lsos-petal);
+}
+
+html[data-theme="ostim"] .panel > header h2 {
+    font-family: var(--lsos-display);
+    font-size: calc(var(--u) * 30);
+    font-weight: 600;
+    letter-spacing: .12em;
+    line-height: 1.18;
+    text-transform: uppercase;
+    color: var(--ls-ink);
+    text-shadow: 0 1px 2px rgba(0, 0, 0, .9), 0 0 calc(var(--u) * 16) rgba(var(--lsos-pink-rgb), .34), 0 0 calc(var(--u) * 30) rgba(var(--lsos-blue-rgb), .24);
+    animation: lsos-rise .7s var(--ls-ease-out) .06s both;
+}
+
+html[data-theme="ostim"] .panel > .under {
+    margin: 0 var(--ls-s5);
+    background: linear-gradient(90deg, rgba(var(--lsos-pink-rgb), .78), rgba(var(--lsos-blue-rgb), .42) 44%, rgba(var(--lsos-blue-rgb), 0));
+}
+
+html[data-theme="ostim"] .panel.bare > .under {
+    margin: 0;
+}
+
+/* Signature mark: hollow rose-framed diamond jewel. */
+html[data-theme="ostim"] .panel > .under > .pip {
+    top: calc(var(--u) * -4);
+    left: calc(var(--u) * 30);
+    width: calc(var(--u) * 8);
+    height: calc(var(--u) * 8);
+    box-sizing: border-box;
+    border: 1px solid var(--lsos-pink);
+    background: var(--ls-canvas);
+    transform: rotate(45deg);
+    box-shadow: 0 0 calc(var(--u) * 10) rgba(var(--lsos-pink-rgb), .85), 0 0 calc(var(--u) * 18) rgba(var(--lsos-blue-rgb), .5);
+    animation: lsos-bloom .55s var(--ls-ease-out) .24s both;
+}
+
+/* ================================================================== title */
+
+html[data-theme="ostim"] .title h1 {
+    font-family: var(--lsos-display);
+    font-size: calc(var(--u) * 56);
+    font-weight: 600;
+    letter-spacing: .14em;
+    line-height: 1.1;
+    text-transform: uppercase;
+    color: var(--ls-ink);
+    text-shadow:
+        0 1px 2px rgba(0, 0, 0, .92),
+        0 0 calc(var(--u) * 16) rgba(var(--lsos-pink-rgb), .38),
+        0 0 calc(var(--u) * 42) rgba(var(--lsos-blue-rgb), .34);
+    animation: lsos-rise .85s var(--ls-ease-out) both;
+}
+
+html[data-theme="ostim"] .title .words > .under {
+    margin-top: calc(var(--u) * 8);
+    background: linear-gradient(90deg, rgba(var(--lsos-pink-rgb), .82), rgba(var(--lsos-blue-rgb), .44) 46%, rgba(var(--lsos-blue-rgb), 0));
+}
+
+html[data-theme="ostim"] .title .words > .under > .pip {
+    top: calc(var(--u) * -4);
+    width: calc(var(--u) * 9);
+    height: calc(var(--u) * 9);
+    box-sizing: border-box;
+    border: 1px solid var(--lsos-pink);
+    background: var(--ls-canvas);
+    transform: rotate(45deg);
+    box-shadow: 0 0 calc(var(--u) * 10) rgba(var(--lsos-pink-rgb), .85), 0 0 calc(var(--u) * 20) rgba(var(--lsos-blue-rgb), .55);
+    animation: lsos-bloom .6s var(--ls-ease-out) .28s both;
+}
+
+/* ================================================================== dialog */
+
+html[data-theme="ostim"] .veil > .dialog {
+    background:
+        var(--ls-sides),
+        radial-gradient(ellipse 58% 42% at 50% 0%, rgba(var(--lsos-pink-rgb), .11), rgba(var(--lsos-pink-rgb), 0)),
+        radial-gradient(ellipse 66% 48% at 50% 100%, rgba(var(--lsos-blue-rgb), .1), rgba(var(--lsos-blue-rgb), 0)),
+        var(--ls-toplight),
+        linear-gradient(180deg, rgba(24, 20, 36, .97), rgba(11, 10, 18, .96) 42%, rgba(7, 6, 12, .97));
+    box-shadow: var(--ls-elevation-high), 0 0 calc(var(--u) * 92) calc(var(--u) * -32) rgba(var(--lsos-pink-rgb), .34), 0 0 calc(var(--u) * 110) calc(var(--u) * -36) rgba(var(--lsos-blue-rgb), .38);
+}
+
+html[data-theme="ostim"] .dialog > .top {
+    background: linear-gradient(90deg, rgba(119, 158, 203, 0), rgba(119, 158, 203, .55) 22%, var(--lsos-pink) 50%, rgba(119, 158, 203, .55) 78%, rgba(119, 158, 203, 0));
+    box-shadow: 0 0 calc(var(--u) * 14) rgba(var(--lsos-pink-rgb), .65);
+}
+
+html[data-theme="ostim"] .dialog > .trim-crown,
+html[data-theme="ostim"] .dialog > .trim-foot {
+    display: block;
+    z-index: 3;
+    height: calc(var(--uf) * 28);
+    animation: lsos-clasp .55s var(--ls-ease-out) .06s both;
+}
+
+html[data-theme="ostim"] .dialog > .trim-crown {
+    background: var(--lsos-clasp-top);
+}
+
+html[data-theme="ostim"] .dialog > .trim-foot {
+    background: var(--lsos-clasp-bot);
+}
+
+html[data-theme="ostim"] .dialog > .trim-crown::before,
+html[data-theme="ostim"] .dialog > .trim-crown::after,
+html[data-theme="ostim"] .dialog > .trim-foot::before,
+html[data-theme="ostim"] .dialog > .trim-foot::after {
+    content: '';
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    background: var(--lsos-pink);
+    transform: rotate(45deg);
+    box-shadow: 0 0 calc(var(--u) * 8) rgba(var(--lsos-pink-rgb), .9), 0 0 calc(var(--u) * 14) rgba(var(--lsos-blue-rgb), .55);
+    pointer-events: none;
+    animation: lsos-bloom .55s var(--ls-ease-out) .28s both;
+}
+
+html[data-theme="ostim"] .dialog > .trim-crown::before { top: calc(var(--uf) * 7); left: calc(var(--uf) * 7); }
+html[data-theme="ostim"] .dialog > .trim-crown::after { top: calc(var(--uf) * 7); right: calc(var(--uf) * 7); }
+html[data-theme="ostim"] .dialog > .trim-foot::before { bottom: calc(var(--uf) * 7); left: calc(var(--uf) * 7); }
+html[data-theme="ostim"] .dialog > .trim-foot::after { bottom: calc(var(--uf) * 7); right: calc(var(--uf) * 7); }
+
+html[data-theme="ostim"] .dialog > header .kicker {
+    font-family: var(--lsos-display);
+    font-size: calc(var(--u) * 17);
+    font-style: italic;
+    font-weight: 500;
+    letter-spacing: .16em;
+    color: var(--lsos-petal);
+}
+
+html[data-theme="ostim"] .dialog > header h2 {
+    font-family: var(--lsos-display);
+    font-size: calc(var(--u) * 32);
+    font-weight: 600;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--ls-ink);
+    text-shadow: 0 1px 2px rgba(0, 0, 0, .9), 0 0 calc(var(--u) * 18) rgba(var(--lsos-pink-rgb), .42);
+    animation: lsos-rise .7s var(--ls-ease-out) .08s both;
+}
+
+/* ================================================================== rule */
+
+html[data-theme="ostim"] .rule .toward {
+    background: linear-gradient(90deg, rgba(var(--lsos-blue-rgb), 0), rgba(var(--lsos-blue-rgb), .55) 60%, rgba(var(--lsos-pink-rgb), .78));
+}
+
+html[data-theme="ostim"] .rule .away {
+    background: linear-gradient(90deg, rgba(var(--lsos-pink-rgb), .78), rgba(var(--lsos-blue-rgb), .55) 40%, rgba(var(--lsos-blue-rgb), 0));
+}
+
+html[data-theme="ostim"] .rule .diamond {
+    width: calc(var(--u) * 8);
+    height: calc(var(--u) * 8);
+    margin: 0 calc(var(--u) * 8);
+    box-sizing: border-box;
+    border: 1px solid var(--lsos-pink);
+    background: var(--ls-canvas);
+    transform: rotate(45deg);
+    box-shadow: 0 0 calc(var(--u) * 10) rgba(var(--lsos-pink-rgb), .8), 0 0 calc(var(--u) * 18) rgba(var(--lsos-blue-rgb), .5);
+}
+
+html[data-theme="ostim"] .rule .stud {
+    width: 4px;
+    height: 4px;
+    margin: 0 calc(var(--u) * 4);
+    background: var(--lsos-blue);
+    transform: rotate(45deg);
+    box-shadow: 0 0 calc(var(--u) * 6) rgba(var(--lsos-blue-rgb), .75);
+}
+
+/* ================================================================== lists & rows */
+
+html[data-theme="ostim"] .list .light,
+html[data-theme="ostim"] .field .light {
+    background:
+        linear-gradient(90deg, rgba(var(--lsos-pink-rgb), .38), rgba(var(--lsos-blue-rgb), .14) 55%, rgba(var(--lsos-blue-rgb), 0)) left top / 100% 1px no-repeat,
+        linear-gradient(90deg, rgba(var(--lsos-pink-rgb), .26), rgba(var(--lsos-blue-rgb), .1) 55%, rgba(var(--lsos-blue-rgb), 0)) left bottom / 100% 1px no-repeat,
+        var(--ls-wash);
+    transition: transform .2s var(--ls-ease-out);
+}
+
+html[data-theme="ostim"] .list .light > .bar,
+html[data-theme="ostim"] .field .light > .bar {
+    width: calc(var(--u) * 3);
+    background: linear-gradient(180deg, var(--lsos-pink), var(--lsos-blue));
+    box-shadow: 0 0 calc(var(--u) * 12) rgba(var(--lsos-pink-rgb), .75), 0 0 calc(var(--u) * 20) rgba(var(--lsos-blue-rgb), .45);
+}
+
+html[data-theme="ostim"] .row.selected .label,
+html[data-theme="ostim"] .field.selected .label {
+    color: var(--ls-ink);
+    text-shadow: 0 0 calc(var(--u) * 14) rgba(var(--lsos-pink-rgb), .42);
+}
+
+/* Equipped: cool twilight-blue accent bar so it contrasts effortlessly with the rose selected bar. */
+html[data-theme="ostim"] .row.equipped {
+    background:
+        linear-gradient(90deg, rgba(var(--lsos-blue-rgb), 0), rgba(var(--lsos-blue-rgb), .14) 14%, rgba(var(--lsos-blue-rgb), .12) 78%, rgba(var(--lsos-blue-rgb), 0)) left bottom / 100% 1px no-repeat,
+        linear-gradient(90deg, rgba(var(--lsos-blue-rgb), .14), rgba(var(--lsos-blue-rgb), .04) 48%, rgba(var(--lsos-blue-rgb), 0));
+}
+
+html[data-theme="ostim"] .row.equipped::before {
+    width: calc(var(--u) * 3);
+    background: linear-gradient(180deg, rgba(var(--lsos-blue-rgb), .35), var(--lsos-blue) 50%, rgba(var(--lsos-blue-rgb), .35));
+    box-shadow: 0 0 calc(var(--u) * 10) rgba(var(--lsos-blue-rgb), .75);
+}
+
+/* ================================================================== tabs */
+
+html[data-theme="ostim"] .tabs .tab {
+    font-family: var(--lsos-display);
+    font-size: calc(var(--u) * 23);
+    font-weight: 600;
+    letter-spacing: .16em;
+    color: var(--ls-mute);
+}
+
+html[data-theme="ostim"] .tabs.small .tab {
+    font-size: calc(var(--u) * 18);
+}
+
+html[data-theme="ostim"] .tabs.stacked .tab {
+    font-family: var(--lsos-body);
+    font-size: calc(var(--u) * 13);
+    font-weight: 500;
+    letter-spacing: .16em;
+}
+
+html[data-theme="ostim"] .tabs.stacked.large .tab {
+    font-size: calc(var(--u) * 15);
+}
+
+html[data-theme="ostim"] .tabs .tab[aria-selected='true'] {
+    color: var(--ls-ink);
+    text-shadow: 0 0 calc(var(--u) * 16) rgba(var(--lsos-pink-rgb), .6);
+}
+
+html[data-theme="ostim"] .tabs .tab::before {
+    background:
+        radial-gradient(ellipse 62% 85% at 50% 100%, rgba(var(--lsos-pink-rgb), .14), rgba(var(--lsos-blue-rgb), .05) 55%, rgba(var(--lsos-blue-rgb), 0));
+}
+
+html[data-theme="ostim"] .tabs.large .tab + .tab::after {
+    width: 4px;
+    height: 4px;
+    margin: -2px 0 0 -2px;
+    background: rgba(var(--lsos-blue-rgb), .52);
+    transform: rotate(45deg);
+}
+
+html[data-theme="ostim"] .tabs .strip > .mark {
+    height: 2px;
+    background: linear-gradient(90deg, var(--lsos-blue), var(--lsos-pink) 50%, var(--lsos-blue));
+    box-shadow: 0 0 calc(var(--u) * 12) rgba(var(--lsos-pink-rgb), .68), 0 0 calc(var(--u) * 22) rgba(var(--lsos-blue-rgb), .48);
+}
+
+html[data-theme="ostim"] .tabs .strip > .pip {
+    width: calc(var(--u) * 8);
+    height: calc(var(--u) * 8);
+    margin: 0 0 calc(var(--u) * -3.5) calc(var(--u) * -4);
+    box-sizing: border-box;
+    border: 1px solid var(--lsos-pink);
+    background: var(--ls-canvas);
+    transform: rotate(45deg);
+    box-shadow: 0 0 calc(var(--u) * 10) rgba(var(--lsos-pink-rgb), .85);
+}
+
+html[data-theme="ostim"] .tabs .count {
+    color: var(--ls-canvas);
+    background: linear-gradient(135deg, var(--lsos-pink), var(--lsos-blue));
+    font-weight: 600;
+}
+
+/* ================================================================== buttons */
+
+html[data-theme="ostim"] .button {
+    --rim: linear-gradient(135deg, rgba(255, 182, 193, .72), rgba(119, 158, 203, .48));
+    --warm: var(--lsos-pink-rgb);
+    border-radius: 1px;
+    font-family: var(--lsos-body);
+    font-size: calc(var(--u) * 16);
+    font-weight: 500;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+    color: var(--ls-ink-2);
+    background:
+        linear-gradient(180deg, rgba(255, 182, 193, .08), rgba(119, 158, 203, 0) 52%) padding-box,
+        linear-gradient(180deg, rgba(27, 22, 38, .94), rgba(11, 10, 18, .96)) padding-box,
+        var(--rim) border-box;
+}
+
+html[data-theme="ostim"] .button.ghost {
+    border-color: rgba(var(--lsos-blue-rgb), .32);
+    color: var(--ls-ink-2);
+    background: rgba(9, 8, 15, .52);
+}
+
+html[data-theme="ostim"] .button.danger {
+    --rim: linear-gradient(180deg, #f2a8ac, #b84a54 50%, #5e1d26);
+    --warm: var(--ls-stone-ruby-rgb);
+    color: #f6d3d6;
+    background:
+        linear-gradient(180deg, rgba(255, 182, 193, .08), rgba(255, 182, 193, 0) 52%) padding-box,
+        linear-gradient(180deg, rgba(38, 17, 22, .95), rgba(14, 6, 9, .96)) padding-box,
+        var(--rim) border-box;
+}
+
+html[data-theme="ostim"] .button > .lit {
+    border-radius: 0;
+    background:
+        radial-gradient(ellipse 66% 120% at 50% 50%, rgba(var(--warm), .22), rgba(var(--lsos-blue-rgb), .08) 65%, rgba(var(--lsos-blue-rgb), 0)),
+        linear-gradient(90deg, rgba(var(--lsos-blue-rgb), .08), rgba(var(--lsos-pink-rgb), .12) 50%, rgba(var(--lsos-blue-rgb), .08));
+}
+
+html[data-theme="ostim"] .button > .edge {
+    background: linear-gradient(90deg, rgba(var(--lsos-blue-rgb), 0), var(--lsos-pink) 50%, rgba(var(--lsos-blue-rgb), 0));
+}
+
+html[data-theme="ostim"] .button.selected,
+html[data-theme="ostim"] .button:hover:enabled,
+html[data-theme="ostim"] .button.hover {
+    color: var(--ls-ink);
+    text-shadow: 0 0 calc(var(--u) * 12) rgba(var(--lsos-pink-rgb), .55);
+}
+
+html[data-theme="ostim"] .button.selected {
+    box-shadow: 0 0 calc(var(--u) * 20) calc(var(--u) * -5) rgba(var(--lsos-pink-rgb), .5), 0 0 calc(var(--u) * 32) calc(var(--u) * -10) rgba(var(--lsos-blue-rgb), .4);
+}
+
+html[data-theme="ostim"] .button > .pin {
+    left: calc(var(--u) * -5);
+    width: calc(var(--u) * 8);
+    height: calc(var(--u) * 8);
+    margin-top: calc(var(--u) * -4);
+    box-sizing: border-box;
+    border: 1px solid var(--lsos-pink);
+    background: var(--ls-canvas);
+    box-shadow: 0 0 calc(var(--u) * 10) rgba(var(--lsos-pink-rgb), .85);
+}
+
+html[data-theme="ostim"] .button > .pin.far {
+    left: auto;
+    right: calc(var(--u) * -5);
+}
+
+/* ================================================================== hint bar & key caps */
+
+html[data-theme="ostim"] footer.bar::before {
+    background:
+        var(--ls-rule) left top / 100% 1px no-repeat,
+        radial-gradient(ellipse 42% 100% at 50% 0%, rgba(var(--lsos-pink-rgb), .07), rgba(var(--lsos-blue-rgb), 0));
+}
+
+html[data-theme="ostim"] footer.bar > .line > .pip {
+    top: calc(var(--u) * -4);
+    width: calc(var(--u) * 8);
+    height: calc(var(--u) * 8);
+    margin-left: calc(var(--u) * -4);
+    box-sizing: border-box;
+    border: 1px solid var(--lsos-pink);
+    background: var(--ls-canvas);
+    transform: rotate(45deg);
+    box-shadow: 0 0 calc(var(--u) * 10) rgba(var(--lsos-pink-rgb), .85), 0 0 calc(var(--u) * 18) rgba(var(--lsos-blue-rgb), .5);
+    animation: lsos-bloom .55s var(--ls-ease-out) .25s both;
+}
+
+html[data-theme="ostim"] footer.bar > .row {
+    background: none;
+}
+
+html[data-theme="ostim"] footer.bar .dot {
+    width: 4px;
+    height: 4px;
+    background: rgba(var(--lsos-blue-rgb), .5);
+    transform: rotate(45deg);
+}
+
+html[data-theme="ostim"] .hint.live::after {
+    background: radial-gradient(ellipse closest-side, rgba(var(--lsos-pink-rgb), .18), rgba(var(--lsos-blue-rgb), 0));
+}
+
+html[data-theme="ostim"] .cap.key,
+html[data-theme="ostim"] .cap.bumper {
+    background:
+        linear-gradient(180deg, rgba(255, 182, 193, .12), rgba(119, 158, 203, 0) 52%) padding-box,
+        linear-gradient(180deg, #211b2c, #0e0c16) padding-box,
+        linear-gradient(180deg, rgba(255, 182, 193, .72), rgba(119, 158, 203, .42)) border-box;
+    box-shadow:
+        0 calc(var(--u) * 2) 0 0 #1e1828,
+        0 calc(var(--u) * 4) calc(var(--u) * 8) rgba(0, 0, 0, .72);
+    color: var(--ls-ink);
+}
+
+html[data-theme="ostim"] .cap.key {
+    border-radius: calc(var(--u) * 2);
+}
+
+/* ================================================================== scrollbar */
+
+html[data-theme="ostim"] .bar .thumb::after {
+    width: 2px;
+    margin-left: -1px;
+    background: linear-gradient(180deg, rgba(var(--lsos-blue-rgb), .45), var(--lsos-pink) 50%, rgba(var(--lsos-blue-rgb), .45));
+    box-shadow: 0 0 calc(var(--u) * 8) rgba(var(--lsos-pink-rgb), .45);
+}
+
+html[data-theme="ostim"] .bar .thumb::before {
+    width: calc(var(--u) * 8);
+    height: calc(var(--u) * 8);
+    margin: calc(var(--u) * -4) 0 0 calc(var(--u) * -4);
+    box-sizing: border-box;
+    border: 1px solid var(--lsos-pink);
+    background: var(--ls-canvas);
+    transform: rotate(45deg);
+    box-shadow: 0 0 calc(var(--u) * 8) rgba(var(--lsos-pink-rgb), .8);
+}
+
+/* ================================================================== controls (Meter, Pips, Slider, Choice, Toggle) */
+
+html[data-theme="ostim"] .meter .track {
+    border-radius: 1px;
+    background:
+        linear-gradient(180deg, rgba(6, 5, 10, .86), rgba(18, 15, 26, .92)) padding-box,
+        linear-gradient(90deg, rgba(119, 158, 203, .42), rgba(255, 182, 193, .48)) border-box;
+}
+
+html[data-theme="ostim"] .meter.ice .fill {
+    background:
+        linear-gradient(90deg, rgba(255, 255, 255, 0) calc(100% - 5px), rgba(255, 255, 255, .9)),
+        linear-gradient(180deg, rgba(255, 255, 255, .36), rgba(255, 255, 255, .05) 45%, rgba(0, 0, 0, .25)),
+        linear-gradient(90deg, #779ecb, #c9a7cc 52%, #ffb6c1);
+}
+
+html[data-theme="ostim"] .meter .bar > .stud {
+    background: var(--lsos-pink);
+    box-shadow: 0 0 calc(var(--u) * 6) rgba(var(--lsos-pink-rgb), .8);
+}
+
+html[data-theme="ostim"] .pips[role="meter"] > .pip {
+    box-sizing: border-box;
+    border: 1px solid rgba(var(--lsos-blue-rgb), .52);
+    background: var(--ls-canvas);
+}
+
+html[data-theme="ostim"] .pips[role="meter"] > .pip.lit {
+    border-color: var(--lsos-pink);
+    background: linear-gradient(135deg, #fff, var(--lsos-pink));
+    box-shadow: 0 0 calc(var(--u) * 8) rgba(var(--lsos-pink-rgb), .85);
+}
+
+html[data-theme="ostim"] .slider .track {
+    height: calc(var(--u) * 4);
+    border-radius: 1px;
+    background: rgba(119, 158, 203, .16);
+    box-shadow: 0 1px 0 rgba(255, 182, 193, .16), 0 -1px 0 rgba(0, 0, 0, .7);
+}
+
+html[data-theme="ostim"] .slider .fill {
+    border-radius: 1px;
+    background: linear-gradient(90deg, var(--lsos-blue), var(--lsos-pink));
+    box-shadow: 0 0 calc(var(--u) * 10) calc(var(--u) * -1) rgba(var(--lsos-pink-rgb), .65);
+}
+
+html[data-theme="ostim"] .slider .tick {
+    top: calc(var(--u) * 9);
+    background: rgba(var(--lsos-blue-rgb), .38);
+}
+
+/* Slider thumb: faceted rose-quartz diamond set in a blued-steel frame. */
+html[data-theme="ostim"] .slider .thumb {
+    width: calc(var(--u) * 14);
+    height: calc(var(--u) * 14);
+    margin: calc(var(--u) * -7) 0 0 calc(var(--u) * -7);
+    border-radius: 1px;
+    background:
+        radial-gradient(circle at 32% 28%, #ffffff, rgba(255, 255, 255, 0) 42%) padding-box,
+        linear-gradient(135deg, #ffd8df, #ffb6c1 52%, #779ecb) padding-box,
+        linear-gradient(135deg, #fff6f8, #779ecb) border-box;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, .82), 0 0 calc(var(--u) * 12) rgba(var(--lsos-pink-rgb), .75);
+    transform: rotate(45deg);
+}
+
+html[data-theme="ostim"] .slider:hover .thumb,
+html[data-theme="ostim"] .slider.selected .thumb {
+    transform: rotate(45deg) scale(1.16);
+}
+
+html[data-theme="ostim"] .slider.dragging .thumb {
+    transform: rotate(45deg) scale(.96);
+}
+
+html[data-theme="ostim"] .choice .step {
+    border-radius: 1px;
+    background:
+        linear-gradient(180deg, rgba(255, 182, 193, .08), rgba(119, 158, 203, 0) 52%) padding-box,
+        linear-gradient(180deg, #211b2c, #0e0c16) padding-box,
+        linear-gradient(180deg, rgba(255, 182, 193, .65), rgba(119, 158, 203, .36)) border-box;
+}
+
+html[data-theme="ostim"] .choice .pips span {
+    width: calc(var(--u) * 6);
+    height: calc(var(--u) * 6);
+    margin: 0 calc(var(--u) * 4);
+    box-sizing: border-box;
+    border: 1px solid rgba(var(--lsos-blue-rgb), .52);
+    background: var(--ls-canvas);
+    transform: rotate(45deg);
+}
+
+html[data-theme="ostim"] .choice .pips .lit {
+    border-color: var(--lsos-pink);
+    background: var(--lsos-pink);
+    box-shadow: 0 0 calc(var(--u) * 9) rgba(var(--lsos-pink-rgb), .9);
+    transform: rotate(45deg) scale(1.25);
+}
+
+html[data-theme="ostim"] .toggle .track {
+    background:
+        linear-gradient(180deg, rgba(7, 6, 12, .88), rgba(22, 18, 32, .92)) padding-box,
+        linear-gradient(90deg, rgba(119, 158, 203, .55), rgba(255, 182, 193, .68)) border-box;
+}
+
+html[data-theme="ostim"] .toggle .track > .lit {
+    background: linear-gradient(90deg, rgba(119, 158, 203, .38), rgba(255, 182, 193, .66));
+    box-shadow: 0 0 calc(var(--u) * 16) calc(var(--u) * -2) rgba(var(--lsos-pink-rgb), .82);
+}
+
+html[data-theme="ostim"] .toggle .gem {
+    background:
+        radial-gradient(circle at 32% 26%, #ffffff, rgba(255, 255, 255, 0) 40%),
+        radial-gradient(circle at 50% 42%, #ffb6c1, #779ecb 92%);
+    box-shadow: 0 0 calc(var(--u) * 12) rgba(var(--lsos-pink-rgb), .92);
+}
+
+/* ================================================================== tooltips, tags, smaller parts */
+
+html[data-theme="ostim"] .tip {
+    border: 1px solid rgba(var(--lsos-pink-rgb), .32);
+    border-radius: 1px;
+    background: linear-gradient(180deg, rgba(25, 21, 36, .96), rgba(10, 9, 16, .96));
+    box-shadow: var(--ls-elevation), 0 0 calc(var(--u) * 24) calc(var(--u) * -8) rgba(var(--lsos-blue-rgb), .45);
+}
+
+html[data-theme="ostim"] .ls-tip {
+    border-radius: 1px;
+    background:
+        linear-gradient(180deg, rgba(255, 182, 193, .07), rgba(119, 158, 203, 0) 46%) padding-box,
+        linear-gradient(180deg, #1d1829, #0b0912) padding-box,
+        linear-gradient(135deg, rgba(255, 182, 193, .65), rgba(119, 158, 203, .45)) border-box;
+    box-shadow: var(--ls-elevation), 0 0 calc(var(--u) * 24) calc(var(--u) * -8) rgba(var(--lsos-pink-rgb), .42);
+}
+
+html[data-theme="ostim"] span.tag {
+    border: 1px solid rgba(var(--tone, 255, 182, 193), .52);
+    border-radius: 1px;
+    background: rgba(var(--tone, 255, 182, 193), .09);
+    letter-spacing: .16em;
+}
+
+html[data-theme="ostim"] .segmented {
+    border-radius: 1px;
+}
+
+html[data-theme="ostim"] .label > span.lit {
+    color: var(--lsos-petal);
+    text-shadow: 0 0 calc(var(--u) * 10) rgba(var(--lsos-pink-rgb), .6);
+}
+
+/* ================================================================== pages */
+
+html[data-theme="ostim"] .hub .entry .label {
+    font-family: var(--lsos-display);
+    font-size: calc(var(--u) * 30);
+    font-weight: 600;
+    letter-spacing: .2em;
+    color: var(--ls-ink-2);
+    text-shadow: var(--ls-text-shadow), 0 0 calc(var(--u) * 16) rgba(var(--lsos-blue-rgb), .38);
+}
+
+html[data-theme="ostim"] .hub .entry:hover .label,
+html[data-theme="ostim"] .hub .entry.chosen .label,
+html[data-theme="ostim"] .hub .entry.levelup .label {
+    color: var(--ls-ink);
+    text-shadow: var(--ls-text-shadow), 0 0 calc(var(--u) * 18) rgba(var(--lsos-pink-rgb), .75);
+}
+
+html[data-theme="ostim"] .hub .star .halo {
+    background: radial-gradient(circle closest-side, rgba(var(--lsos-pink-rgb), .36), rgba(var(--lsos-blue-rgb), .16) 48%, rgba(var(--lsos-blue-rgb), 0));
+}
+
+html[data-theme="ostim"] .hub .rose .stone {
+    fill: var(--ls-canvas);
+    stroke: var(--lsos-pink);
+}
+
+html[data-theme="ostim"] .stats h2.name,
+html[data-theme="ostim"] .race h2,
+html[data-theme="ostim"] .detail h2 {
+    font-family: var(--lsos-display);
+    font-weight: 600;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+}
+
+html[data-theme="ostim"] .menu > .sheet > .entries .rows .row .label {
+    font-family: var(--lsos-display);
+    font-size: calc(var(--u) * 24);
+    font-weight: 600;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+}
+
+html[data-theme="ostim"] .sky header.of h1,
+html[data-theme="ostim"] .sky > .of h1 {
+    font-family: var(--lsos-display);
+    font-size: calc(var(--u) * 40);
+    font-weight: 600;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    text-shadow: var(--ls-text-shadow), 0 0 calc(var(--u) * 22) rgba(var(--lsos-pink-rgb), .45);
+    animation: lsos-rise .8s var(--ls-ease-out) both;
+}
+
+html[data-theme="ostim"] .sky header.of .kicker,
+html[data-theme="ostim"] .sky > .of .kicker {
+    font-family: var(--lsos-display);
+    font-style: italic;
+    letter-spacing: .16em;
+    color: var(--lsos-petal);
+}
+
+html[data-theme="ostim"] .rail .tab .niche {
+    background:
+        linear-gradient(90deg, rgba(var(--lsos-pink-rgb), .52), rgba(var(--lsos-blue-rgb), 0)) left top / 100% 1px no-repeat,
+        linear-gradient(90deg, rgba(var(--lsos-pink-rgb), .52), rgba(var(--lsos-blue-rgb), 0)) left bottom / 100% 1px no-repeat,
+        linear-gradient(90deg, rgba(var(--lsos-pink-rgb), .14), rgba(var(--lsos-blue-rgb), .06) 55%, rgba(var(--lsos-blue-rgb), 0));
+}
+
+html[data-theme="ostim"] img.knot {
+    display: none;
+}
+
+html[data-theme="ostim"] .tree .pips > .pip.lit {
+    background: var(--lsos-pink);
+    box-shadow: 0 0 calc(var(--u) * 10) rgba(var(--lsos-pink-rgb), .85);
+}

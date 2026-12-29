@@ -1,0 +1,74 @@
+{
+  "menu": "sleep",
+  "invented": true,
+  "note": "Invented data, not captured from the game. Replace with a capture in phase 2. 'hour' is wanted from the plugin and not sent today: only 'typical' has it.",
+  "scenarios": {
+    "typical": {
+      "label": "Waiting, mid-morning (with the wanted hour of the day)",
+      "data": {
+        "state": { "sleeping": false, "time": "Morndas, 9:42 AM, 17th of Last Seed, 4E 201", "hours": 1, "max": 24, "waiting": false, "hour": 9.7 },
+        "times": ["Morndas, 10:42 AM, 17th of Last Seed, 4E 201", "Morndas, 11:42 AM, 17th of Last Seed, 4E 201", "Morndas, 12:42 PM, 17th of Last Seed, 4E 201"]
+      }
+    },
+    "sleeping": {
+      "label": "Sleeping in a bed, as the plugin sends it today",
+      "data": {
+        "state": { "sleeping": true, "time": "Fredas, 11:08 PM, 3rd of Frostfall, 4E 201", "hours": 8, "max": 24, "waiting": false }
+      }
+    },
+    "empty": {
+      "label": "Missing fields: no time, no hours",
+      "data": {
+        "state": { "sleeping": false, "time": "", "max": 24 }
+      }
+    },
+    "stress": {
+      "label": "Long date text, a mod's 31-day limit, hours above it and in fractions, keys with long names",
+      "keys": {
+        "left": ["BracketLeft"],
+        "right": ["BracketRight"],
+        "accept": ["ShiftRight"],
+        "cancel": ["Backslash"]
+      },
+      "data": {
+        "state": {
+          "sleeping": true,
+          "time": "Middas, 12:59 AM, 28th of Evening Star (The Old Life Festival, by the reckoning of the Imperial Geographic Society), 4E 1201",
+          "hours": 900.5,
+          "max": 744.6,
+          "waiting": false
+        }
+      }
+    },
+    "passing": {
+      "label": "Hours already passing when shown",
+      "data": {
+        "state": { "sleeping": false, "time": "Sundas, 4:15 PM, 1st of Sun's Dusk, 4E 202", "hours": 6, "max": 24, "waiting": true }
+      }
+    },
+    "odd": {
+      "label": "Odd values: hours passing in fractions, more left than the most, a 24-hour clock, markup in the time",
+      "data": {
+        "state": {
+          "sleeping": false,
+          "time": "<b>Loredas</b>, 23:30<img src=x onerror=\"window.__ran=1\">, <font color='#ff0000'>30th of Sun's Height</font>",
+          "hours": 30.5,
+          "max": 24,
+          "waiting": true
+        }
+      }
+    },
+    "least": {
+      "label": "Odd values: no hours at all, and a most of less than one",
+      "data": {
+        "state": { "sleeping": false, "time": "Tirdas, the dead of night", "hours": 0, "max": 0.4, "waiting": false }
+      }
+    },
+    "closed": {
+      "label": "The plugin's {}: the menu is not open, and the page draws nothing",
+      "data": {
+        "state": null
+      }
+    }
+  }
+}

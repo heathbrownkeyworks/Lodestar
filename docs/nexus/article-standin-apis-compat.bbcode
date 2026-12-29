@@ -1,0 +1,92 @@
+[center][color=#f59e0b][size=6][b]L O D E S T A R[/b][/size][/color]
+[color=#b8a285][size=3]Mod Author Guide: Stand-In APIs & Compatibility[/size][/color]
+[color=#b8a285]TrueHUD, SkyUI_SE.esp, MCM Helper, SkyMessage, UIExtensions & Automatic Hooks[/color]
+
+[color=#382c1f]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[/color][/center]
+
+[size=5][b][color=#f59e0b]Overview[/color][/b][/size]
+
+[b][color=#fbbf24]How Lodestar satisfies third-party plugin, Papyrus, and SKSE C++ API checks without SkyUI, MCM Helper, or TrueHUD installed.[/color][/b]
+
+Many Skyrim mods expect specific plugins, DLL exports, or Scaleform events to exist. This guide documents Lodestar's exact stand-in surface and automatic mod integrations so mod authors know what works out of the box.
+
+
+[center][color=#382c1f]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[/color][/center]
+
+[size=5][b][color=#f59e0b]Native TrueHUD API Stand-In (TrueHUD.dll)[/color][/b][/size]
+
+Third-party combat mods (Valhalla Combat Reborn, Poise/Stun/Guard-break frameworks, Precision, True Directional Movement) resolve TrueHUD via [font=Courier New]GetModuleHandle("TrueHUD.dll")[/font] and [font=Courier New]GetProcAddress("RequestPluginAPI")[/font] at [font=Courier New]kPostLoad[/font] or later.
+
+Lodestar loads its own ABI-compatible stand-in ([font=Courier New]SKSE/Plugins/Lodestar/TrueHUD.dll[/font]) early during [font=Courier New]SKSEPluginLoad[/font] implementing all 37 vtable slots of [font=Courier New]IVTrueHUD1[/font] through [font=Courier New]IVTrueHUD4[/font] (no virtual destructor, matching upstream [font=Courier New]ersh1/TrueHUD[/font]). If a real [font=Courier New]SKSE/Plugins/TrueHUD.dll[/font] is already installed, Lodestar yields the API to it and warns the user on the Main Menu.
+
+[size=4][b][color=#d99563]Implemented Surface[/color][/b][/size]
+[list]
+[*][color=#fbbf24]Special resource bars[/color] - [font=Courier New]RegisterSpecialResourceFunctions[/font] and [font=Courier New]Request/Get/ReleaseSpecialResourceBarsControl[/font], evaluated safely on the game thread; supports both 0-at-rest (e.g. Stun) and max-at-rest (e.g. Poise) bars rendered on Frost Aperture, Chalkline, Target, and Nameplate views with zero DOM overhead when unused[/*]
+[*][color=#fbbf24]Color overrides & flashes[/color] - [font=Courier New]OverrideBarColor[/font], [font=Courier New]OverrideSpecialBarColor[/font], [font=Courier New]Revert*[/font], [font=Courier New]FlashActorValue[/font], and [font=Courier New]FlashActorSpecialBar[/font][/*]
+[*][color=#fbbf24]Info bars & targeting[/color] - [font=Courier New]Add/RemoveActorInfoBar[/font] (pins actors regardless of nameplate mode), [font=Courier New]HasInfoBar[/font], [font=Courier New]Request/ReleaseTargetControl[/font], [font=Courier New]SetTarget[/font], and [font=Courier New]SetSoftTarget[/font] (behind TDM target lock)[/*]
+[*][color=#fbbf24]Boss bars[/color] - [font=Courier New]AddBoss[/font] and [font=Courier New]RemoveBoss[/font] prioritize boss actors inside Lodestar's Target bar[/*]
+[*][color=#fbbf24]Safe no-ops[/color] - V3/V4 debug draw calls are safe no-ops; [font=Courier New]LoadCustomWidgets[/font] invokes the caller's callback with [font=Courier New]APIResult::WidgetFailedToLoad[/font][/*]
+[/list]
+
+
+[center][color=#382c1f]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[/color][/center]
+
+[size=5][b][color=#f59e0b]Stand-In Plugins: SkyUI_SE.esp & MCMHelper.esp[/color][/b][/size]
+
+Both plugins are ESL-flagged (zero plugin slots) and use [font=Courier New]CNAM = "Lodestar"[/font] so the startup compatibility checker can distinguish Lodestar's stand-in from full SkyUI.
+
+[size=4][b][color=#d99563]SkyUI_SE.esp Stand-In Quest FormIDs[/color][/b][/size]
+[list]
+[*][font=Courier New]0x000802[/font] - [color=#fbbf24]SKI_ConfigManagerInstance[/color] (routes MCM registration straight to Lodestar's native C++ MCM)[/*]
+[*][font=Courier New]0x00080A[/font] - [color=#fbbf24]SKI_SettingsManagerInstance[/color] (inert stand-in)[/*]
+[*][font=Courier New]0x000814[/font] - [color=#fbbf24]SKI_MainInstance[/color] (inert stand-in)[/*]
+[*][font=Courier New]0x000820[/font] - [color=#fbbf24]SKI_ConfigMenuInstance[/color] (inert stand-in)[/*]
+[*][font=Courier New]0x000822[/font] - [color=#fbbf24]SKI_ActiveEffectsWidgetInstance[/color] (inert stand-in)[/*]
+[*][font=Courier New]0x000824[/font] - [color=#fbbf24]SKI_WidgetManagerInstance[/color] (inert stand-in)[/*]
+[*][font=Courier New]0x00082A[/font] - [color=#fbbf24]SKI_FavoritesManagerInstance[/color] (inert stand-in)[/*]
+[/list]
+
+Mods checking [font=Courier New]Game.GetFormFromFile[/font] for any of these FormIDs succeed without running SkyUI scripts. [font=Courier New]MCMHelper.esp[/font] is an empty ESL placeholder for mods that list it as a master.
+
+
+[center][color=#382c1f]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[/color][/center]
+
+[size=5][b][color=#f59e0b]Native MCM & MCM Helper Compatibility[/color][/b][/size]
+
+[list]
+[*][color=#fbbf24]Config discovery fallback[/color] - when a mod leaves [font=Courier New]ModName[/font] blank or stores a stale display name on its quest, Lodestar automatically checks [font=Courier New]MCM/Config/<PluginName>/config.json[/font][/*]
+[*][color=#fbbf24]SkyUI translation parity[/color] - supports [font=Courier New]$KEY[/font] tokens wrapped in Flash HTML tags, nested [font=Courier New]$Key{sub}[/font] placeholders, keys with punctuation, and literal [font=Courier New]\n[/font] newlines[/*]
+[*][color=#fbbf24]OpenConfig() lifecycle parity (0.97.5)[/color] - [font=Courier New]SKI_ConfigBase.OpenConfig()[/font] calls [font=Courier New]OnConfigOpen()[/font] before [font=Courier New]SetPage("", -1)[/font], matching SkyUI's exact page-open ordering[/*]
+[*][color=#fbbf24]MCM Memory exclusions[/color] - default exclusions ship in [font=Courier New]Data/SKSE/Plugins/Lodestar/MCM Memory/default-exclusions.ini[/font]; user exclusions persist in [font=Courier New]exclusions.ini[/font] (never overwritten on updates)[/*]
+[/list]
+
+
+[center][color=#382c1f]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[/color][/center]
+
+[size=5][b][color=#f59e0b]Other Stand-In DLLs & Menu Hooks[/color][/b][/size]
+
+[list]
+[*][color=#fbbf24]SkyrimScripting.MessageBox.dll (SkyMessage)[/color] - built-in stand-in handles native [font=Courier New]SkyMessage[/font] calls and renders themed Lodestar dialogs; users should disable the standalone Papyrus MessageBox mod[/*]
+[*][color=#fbbf24]FlatMapMarkersSSE.dll[/color] - loaded from [font=Courier New]SKSE/Plugins/Lodestar/[/font] to supply map marker integration without extra plugins[/*]
+[*][color=#fbbf24]UIExtensions, UILib & Alternate Perspective[/color] - Lodestar wraps [font=Courier New]CustomMenu[/font] list, text entry, and wheel menus, hooks [font=Courier New]*_LoadMenu[/font] and [font=Courier New]UILIB_1_*[/font] open events early to prevent Papyrus/Scaleform timing races, harvests early [font=Courier New]_linearChildren[/font] entries, pauses the game while open, and falls back to the native menu if no entries arrive[/*]
+[*][color=#fbbf24]The Dragonborn's Bestiary[/color] - provides a synthetic menu carrier when SkyUI is absent, guards against null [font=Courier New]uiMovie[/font] crashes even when the Bestiary surface is disabled, and routes unlock notices through Lodestar Notifications[/*]
+[/list]
+
+
+[center][color=#382c1f]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[/color][/center]
+
+[size=5][b][color=#f59e0b]Automatic Runtime Integrations[/color][/b][/size]
+
+[list]
+[*][color=#fbbf24]True Directional Movement[/color] - queries [font=Courier New]IVTDM1[/font] ([font=Courier New]GetTargetLockState[/font] / [font=Courier New]GetCurrentTarget[/font]) to project Lodestar's target-lock reticle onto the active lock bone[/*]
+[*][color=#fbbf24]OStim Standalone[/color] - monitors [font=Courier New]OStim.dll[/font], OStim scene mod events, OStim menus, and documented API factions ([font=Courier New]OStimActorCountFaction 0xECA[/font], [font=Courier New]OStimExcitementFaction 0xD93[/font]); suppresses Lodestar windows (except Console) and HUD during active player scenes and restores them afterward[/*]
+[*][color=#fbbf24]Cinematic Conversation Camera (SceneDirector.dll)[/color] - reads active letterbox bar height (including live config edits) so Dialogue and Subtitles stay clear of black bars[/*]
+[*][color=#fbbf24]Theo's Render Pipeline (TheosRenderPipeline.dll)[/color] - automatically yields the Main Menu to the game when loaded[/*]
+[*][color=#fbbf24]Flat World Map Framework (FWMF)[/color] - if FWMF is installed, Lodestar steps aside and lets FWMF draw the map[/*]
+[/list]
+
+
+[center][color=#382c1f]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[/color]
+
+[color=#b8a285]Created by[/color] [color=#f59e0b]ColdSun[/color]
+[color=#b8a285]Website & Issue Tracker: [url=https://www.coldsunscreations.com]coldsunscreations.com[/url][/color][/center]

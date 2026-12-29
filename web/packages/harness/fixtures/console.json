@@ -1,0 +1,189 @@
+{
+  "invented": true,
+  "scenarios": {
+    "typical": {
+      "label": "Lydia Selected (Full Inspector)",
+      "data": {
+      "state": {
+        "inspectorOpen": true,
+        "pick": { "index": 1, "total": 3 },
+        "history": [
+          "tgm",
+          "help \"ebony blade\" 4",
+          "player.additem f 5000",
+          "prid 000A2C94"
+        ],
+        "log": [
+          { "text": "help \"ebony\" 4", "kind": "cmd", "formId": "" },
+          { "text": "----WEAPONS----", "kind": "header", "formId": "" },
+          { "text": "WEAP: (000139B9) 'Ebony Sword'", "kind": "out", "formId": "000139B9" },
+          { "text": "WEAP: (000139BA) 'Ebony Greatsword'", "kind": "out", "formId": "000139BA" },
+          { "text": "prid 000A2C94", "kind": "cmd", "formId": "" },
+          { "text": "Selected reference: Lydia (000A2C94)", "kind": "out", "formId": "000A2C94" }
+        ],
+        "selected": {
+          "isRef": true,
+          "id": "000A2C94",
+          "baseId": "000A2C8E",
+          "name": "Lydia",
+          "editorId": "HousecarlWhiterunRef",
+          "baseEditorId": "HousecarlWhiterun",
+          "formType": "NPC_",
+          "refFormType": "ACHR",
+          "isActor": true,
+          "isContainer": true,
+          "isPlayer": false,
+          "disabled": false,
+          "deleted": false,
+          "dynamic": false,
+          "definedIn": "Skyrim.esm",
+          "lastModifiedBy": "NordicSouls_Followers.esp",
+          "baseDefinedIn": "Skyrim.esm",
+          "baseLastModifiedBy": "CS_Visions_Lydia.esp",
+          "modChain": ["Skyrim.esm", "Unofficial Skyrim Special Edition Patch.esp", "NordicSouls_Followers.esp"],
+          "baseModChain": ["Skyrim.esm", "Unofficial Skyrim Special Edition Patch.esp", "CS_Visions_Lydia.esp"],
+          "position": { "x": 1842.4, "y": -6412.8, "z": -3198.2 },
+          "rotation": { "x": 0.0, "y": 0.0, "z": 142.5 },
+          "scale": 1.0,
+          "cell": { "id": "0001A26F", "name": "Whiterun", "editorId": "WhiterunExterior01", "type": "CELL", "mod": "Skyrim.esm" },
+          "location": { "id": "00018A56", "name": "Whiterun", "editorId": "WhiterunLocation", "type": "LCTN", "mod": "Skyrim.esm" },
+          "worldspace": { "id": "0001A26F", "name": "WhiterunWorld", "editorId": "WhiterunWorld", "type": "WRLD", "mod": "Skyrim.esm" },
+          "enableParent": null,
+          "lock": null,
+          "owner": null,
+          "model": { "path": "Actors\\Character\\Character Assets\\SkeletonFemale.nif", "swaps": [] },
+          "keywords": [
+            { "id": "00013794", "editorId": "ActorTypeNPC", "mod": "Skyrim.esm" },
+            { "id": "00013795", "editorId": "ActorTypeHumanoid", "mod": "Skyrim.esm" },
+            { "id": "000F23C5", "editorId": "WeapTypeSword", "mod": "Skyrim.esm" }
+          ],
+          "actor": {
+            "level": 28,
+            "isPcLevelMult": true,
+            "levelMin": 6,
+            "levelMax": 50,
+            "sex": "Female",
+            "height": 1.0,
+            "weight": 100.0,
+            "essential": false,
+            "protected": true,
+            "ghost": false,
+            "dead": false,
+            "inCombat": false,
+            "follower": true,
+            "race": { "id": "00013746", "name": "Nord", "editorId": "NordRace", "type": "RACE", "mod": "Skyrim.esm" },
+            "classForm": { "id": "00013176", "name": "CombatWarrior1H", "editorId": "CombatWarrior1H", "type": "CLAS", "mod": "Skyrim.esm" },
+            "combatStyle": { "id": "0003BE1C", "name": "csHumanBoss1H", "editorId": "csHumanBoss1H", "type": "CSTY", "mod": "Skyrim.esm" },
+            "voiceType": { "id": "00013ADE", "name": "FemaleEvenToned", "editorId": "FemaleEvenToned", "type": "VTYP", "mod": "Skyrim.esm" },
+            "outfit": { "id": "000D3E09", "name": "SteelArmorNoHelmetOutfit", "editorId": "SteelArmorNoHelmetOutfit", "type": "OTFT", "mod": "Skyrim.esm" },
+            "sleepOutfit": null,
+            "crimeFaction": { "id": "000267EA", "name": "Whiterun Crime Faction", "editorId": "CrimeFactionWhiterun", "type": "FACT", "mod": "Skyrim.esm" },
+            "currentPackage": { "id": "000750BA", "name": "DialogueFollowerFollow", "editorId": "DialogueFollowerFollow", "type": "PACK", "mod": "Skyrim.esm" },
+            "vitals": {
+              "health": 342, "healthBase": 342, "healthMax": 342,
+              "magicka": 50, "magickaBase": 50, "magickaMax": 50,
+              "stamina": 195, "staminaBase": 195, "staminaMax": 195
+            },
+            "actorValues": [
+              { "group": "Vitals", "name": "Health", "current": 342, "base": 342, "max": 342 },
+              { "group": "Vitals", "name": "Carry Weight", "current": 300, "base": 300, "max": 300 },
+              { "group": "Combat", "name": "Armor Rating", "current": 148, "base": 0, "max": 148 },
+              { "group": "Combat", "name": "Speed Mult", "current": 100, "base": 100, "max": 100 },
+              { "group": "Resistances", "name": "Frost Resist", "current": 50, "base": 50, "max": 50 },
+              { "group": "Skills", "name": "One-Handed", "current": 74, "base": 74, "max": 74 },
+              { "group": "Skills", "name": "Heavy Armor", "current": 78, "base": 78, "max": 78 },
+              { "group": "Skills", "name": "Block", "current": 64, "base": 64, "max": 64 },
+              { "group": "AI", "name": "Aggression", "current": 0, "base": 0, "max": 0 },
+              { "group": "AI", "name": "Confidence", "current": 3, "base": 3, "max": 3 }
+            ],
+            "factions": [
+              { "id": "0005C84D", "name": "Current Follower Faction", "editorId": "CurrentFollowerFaction", "rank": 0, "mod": "Skyrim.esm" },
+              { "id": "0005C84E", "name": "Potential Follower Faction", "editorId": "PotentialFollowerFaction", "rank": 0, "mod": "Skyrim.esm" },
+              { "id": "00028172", "name": "Town Whiterun Faction", "editorId": "TownWhiterunFaction", "rank": 0, "mod": "Skyrim.esm" }
+            ],
+            "spells": [
+              { "id": "00012FCC", "name": "Flames", "type": "SPEL", "cost": 14, "source": "Base", "mod": "Skyrim.esm" },
+              { "id": "000AA020", "name": "Resist Frost", "type": "SPEL", "cost": 0, "source": "Base", "mod": "Skyrim.esm" }
+            ],
+            "perks": [
+              { "id": "000BABE4", "name": "Armsman", "editorId": "Armsman00", "rank": 0, "mod": "Skyrim.esm" },
+              { "id": "000BCD2A", "name": "Juggernaut", "editorId": "Juggernaut00", "rank": 0, "mod": "Skyrim.esm" }
+            ],
+            "activeEffects": [
+              { "id": "00048C8B", "name": "Resist Frost", "spellId": "000AA020", "spellName": "Resist Frost", "magnitude": 50, "duration": 0, "remaining": 0, "inactive": false, "detrimental": false }
+            ],
+            "headParts": [
+              { "id": "FE041802", "name": "CS_LydiaHair", "editorId": "CS_LydiaHair", "partType": "Hair", "mod": "CS_Visions_Lydia.esp" },
+              { "id": "0005163B", "name": "FemaleEyesHumanHazel", "editorId": "FemaleEyesHumanHazel", "partType": "Eyes", "mod": "Skyrim.esm" }
+            ]
+          },
+          "inventory": [
+            { "id": "000139B9", "name": "Ebony Sword", "type": "WEAP", "count": 1, "value": 720, "weight": 15, "equipped": true, "enchanted": true, "mod": "Skyrim.esm" },
+            { "id": "00013952", "name": "Steel Plate Armor", "type": "ARMO", "count": 1, "value": 625, "weight": 38, "equipped": true, "enchanted": false, "mod": "Skyrim.esm" },
+            { "id": "0003EADE", "name": "Potion of Ultimate Healing", "type": "ALCH", "count": 3, "value": 250, "weight": 0.5, "equipped": false, "enchanted": false, "mod": "Skyrim.esm" },
+            { "id": "0001D4EC", "name": "Torch", "type": "LIGH", "count": 2, "value": 2, "weight": 0.5, "equipped": false, "enchanted": false, "mod": "Skyrim.esm" }
+          ]
+        },
+        "world": {
+          "cell": {
+            "id": "0001A26F",
+            "name": "Whiterun",
+            "editorId": "WhiterunExterior01",
+            "interior": false,
+            "gridX": 5,
+            "gridY": -2,
+            "definedIn": "Skyrim.esm",
+            "lastModifiedBy": "JKs Whiterun.esp",
+            "modChain": ["Skyrim.esm", "JKs Whiterun.esp"],
+            "lightingTemplate": null,
+            "acousticSpace": { "id": "0001989E", "name": "ExtCityWhiterun", "editorId": "ExtCityWhiterun", "type": "ASPC", "mod": "Skyrim.esm" },
+            "musicType": { "id": "00094BDD", "name": "MUSTown", "editorId": "MUSTown", "type": "MUSC", "mod": "Skyrim.esm" },
+            "imageSpace": { "id": "00000161", "name": "DefaultImageSpace", "editorId": "DefaultImageSpace", "type": "IMGS", "mod": "Skyrim.esm" }
+          },
+          "worldspace": { "id": "0001A26F", "name": "WhiterunWorld", "editorId": "WhiterunWorld", "type": "WRLD", "mod": "Skyrim.esm" },
+          "location": { "id": "00018A56", "name": "Whiterun", "editorId": "WhiterunLocation", "cleared": false, "parent": null, "mod": "Skyrim.esm" },
+          "weather": {
+            "current": { "id": "0000081A", "name": "SkyrimClear", "editorId": "SkyrimClear", "type": "WTHR", "mod": "Azurite Weathers.esp" },
+            "last": { "id": "0010E1F2", "name": "SkyrimCloudy", "editorId": "SkyrimCloudy", "type": "WTHR", "mod": "Azurite Weathers.esp" },
+            "transition": 1.0,
+            "climate": { "id": "0000015F", "name": "SkyrimClimate", "editorId": "SkyrimClimate", "type": "CLMT", "mod": "Skyrim.esm" }
+          },
+          "time": { "hour": 14.5, "day": 17, "month": "Last Seed", "year": 201, "timescale": 20, "daysPassed": 12.4 },
+          "playerPos": { "x": 1820.1, "y": -6480.4, "z": -3198.0, "yaw": 318.2 }
+        }
+      }
+      }
+    },
+    "empty": {
+      "label": "No Reference Selected",
+      "data": {
+      "state": {
+        "inspectorOpen": true,
+        "pick": null,
+        "history": ["tgm", "tfc 1"],
+        "log": [],
+        "selected": null,
+        "world": {
+          "cell": {
+            "id": "000165A8",
+            "name": "Breezehome",
+            "editorId": "WhiterunBreezehome",
+            "interior": true,
+            "gridX": 0,
+            "gridY": 0,
+            "definedIn": "Skyrim.esm",
+            "lastModifiedBy": "Skyrim.esm",
+            "modChain": ["Skyrim.esm"],
+            "lightingTemplate": { "id": "000300E2", "name": "FarmhouseInteriorLT", "editorId": "FarmhouseInteriorLT", "type": "LGTM", "mod": "Skyrim.esm" }
+          },
+          "worldspace": null,
+          "location": { "id": "0001F879", "name": "Breezehome", "editorId": "WhiterunBreezehomeLocation", "cleared": false, "parent": null, "mod": "Skyrim.esm" },
+          "weather": null,
+          "time": { "hour": 9.25, "day": 18, "month": "Last Seed", "year": 201, "timescale": 20, "daysPassed": 13.1 },
+          "playerPos": { "x": 112.0, "y": -44.2, "z": 0.0, "yaw": 90.0 }
+        }
+      }
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+[
+  {"name": "01-fight", "scenario": "typical", "sizes": ["1080", "1440", "wide"], "backdrop": "dungeon"},
+  {"name": "02-fight-snow", "scenario": "typical", "backdrop": "snow"},
+  {"name": "03-fight-chief-hit", "scenario": "typical", "keys": "event:hit,wait:150", "backdrop": "tundra"},
+  {"name": "10-one-foe", "scenario": "oneFoe", "backdrop": "dungeon"},
+  {"name": "11-friend", "scenario": "friend", "backdrop": "tundra"},
+  {"name": "12-friend-then-guard", "scenario": "friend", "keys": "event:aimNext", "backdrop": "tundra"},
+  {"name": "20-long-names", "scenario": "longName", "sizes": ["1080", "1440"], "backdrop": "dungeon"},
+  {"name": "21-health", "scenario": "health", "backdrop": "dungeon"},
+  {"name": "22-health-snow", "scenario": "health", "backdrop": "snow"},
+  {"name": "30-twelve", "scenario": "stress", "sizes": ["1080", "1440", "wide"], "backdrop": "dungeon"},
+  {"name": "31-overlap", "scenario": "overlap", "backdrop": "dungeon"},
+  {"name": "32-edges", "scenario": "edges", "sizes": ["1080", "wide"], "backdrop": "dungeon"},
+  {"name": "40-moving-start", "scenario": "moving", "keys": "event:still", "backdrop": "dungeon"},
+  {"name": "41-moving-a-second-on", "scenario": "moving", "keys": "event:still,event:move,event:frames,event:still", "backdrop": "dungeon"},
+  {"name": "42-moving-three-seconds-on", "scenario": "moving", "keys": "event:still,event:move,event:frames,event:frames,event:frames,event:still", "backdrop": "snow"},
+  {"name": "50-none", "scenario": "empty", "backdrop": "dungeon"}
+]

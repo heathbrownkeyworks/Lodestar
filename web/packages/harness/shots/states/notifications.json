@@ -1,0 +1,9 @@
+[
+  {"name": "01-typical", "scenario": "typical", "sizes": ["1080", "1440", "wide"], "backdrop": "dungeon"},
+  {"name": "02-held-snow", "scenario": "held", "backdrop": "snow"},
+  {"name": "03-held-tundra", "scenario": "held", "keys": "event:item,event:line", "backdrop": "tundra"},
+  {"name": "04-burst", "scenario": "held", "keys": "event:burst", "sizes": ["1080", "1440"], "backdrop": "dungeon"},
+  {"name": "05-stress", "scenario": "stress", "sizes": ["1080", "wide"], "backdrop": "dungeon"},
+  {"name": "06-stress-snow", "scenario": "stress", "backdrop": "snow"},
+  {"name": "07-least", "scenario": "empty", "keys": "event:line,event:line,event:line", "backdrop": "dungeon"}
+]

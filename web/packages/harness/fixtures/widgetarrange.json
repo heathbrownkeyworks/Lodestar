@@ -1,0 +1,341 @@
+{
+  "menu": "widgetarrange",
+  "invented": true,
+  "note": "Invented data, not captured from the game. Replace with a capture in phase 2.",
+  "scenarios": {
+    "typical": {
+      "label": "Two skinned meters in the column and B612 at its own place",
+      "data": {
+        "screen": { "w": 1920, "h": 1080 },
+        "zones": [
+          { "name": "Vitals", "x": 56, "y": 953, "w": 465, "h": 71 },
+          { "name": "Follower frame", "x": 48, "y": 345, "w": 128, "h": 550 },
+          { "name": "Target", "x": 600, "y": 112, "w": 720, "h": 55 },
+          { "name": "Crosshair", "x": 931, "y": 511, "w": 58, "h": 58 },
+          { "name": "Active effects", "x": 1436, "y": 56, "w": 428, "h": 287 },
+          { "name": "Quest tracker", "x": 1424, "y": 400, "w": 440, "h": 488 },
+          { "name": "Compass", "x": 580, "y": 18, "w": 760, "h": 36 },
+          { "name": "Notifications", "x": 56, "y": 56, "w": 470, "h": 231 },
+          { "name": "Banners", "x": 260, "y": 236, "w": 1400, "h": 272 },
+          { "name": "Subtitles", "x": 370, "y": 748, "w": 1180, "h": 200 }
+        ],
+        "widgets": [
+          {
+            "script": "_JSW_SUB_WidgetCycle",
+            "movie": "Fertility Mode/BeeingFemaleWid1.swf",
+            "skin": { "name": "Fertility", "kind": "meter", "icons": { "7": "cycle", "8": "other", "20": "pregnant", "0-3": "cycle", "4-6": "pregnant" } },
+            "w": 304,
+            "h": 64,
+            "alpha": 100,
+            "direction": "right",
+            "flash": 0,
+            "text": "Ovulation",
+            "icon": 1,
+            "fill": 0.42,
+            "color": 14704794,
+            "color2": 9054810
+          },
+          {
+            "script": "_Frost_ExposureMeter",
+            "movie": "frostfall/exposure_meter.swf",
+            "skin": { "name": "Exposure", "kind": "meter", "icons": { "0": "frost", "1": "fire" } },
+            "w": 304,
+            "h": 64,
+            "alpha": 100,
+            "fill": 0.7,
+            "color": 9226480,
+            "color2": 3828378,
+            "direction": "left",
+            "flash": 0,
+            "text": "",
+            "icon": 0
+          },
+          { "script": "B612_Announcement", "movie": "B612/announcement.swf", "w": 320, "h": 80, "x": 800, "y": 172 }
+        ],
+        "hud": { "visible": true, "mode": "All" }
+      }
+    },
+    "placed": {
+      "label": "Fertility Mode and B612 where the player put them before",
+      "data": {
+        "screen": { "w": 1920, "h": 1080 },
+        "zones": [
+          { "name": "Vitals", "x": 56, "y": 953, "w": 465, "h": 71 },
+          { "name": "Follower frame", "x": 48, "y": 345, "w": 128, "h": 550 },
+          { "name": "Target", "x": 600, "y": 112, "w": 720, "h": 55 },
+          { "name": "Crosshair", "x": 931, "y": 511, "w": 58, "h": 58 },
+          { "name": "Active effects", "x": 1436, "y": 56, "w": 428, "h": 287 },
+          { "name": "Quest tracker", "x": 1424, "y": 400, "w": 440, "h": 488 },
+          { "name": "Compass", "x": 580, "y": 18, "w": 760, "h": 36 },
+          { "name": "Notifications", "x": 56, "y": 56, "w": 470, "h": 231 },
+          { "name": "Banners", "x": 260, "y": 236, "w": 1400, "h": 272 },
+          { "name": "Subtitles", "x": 370, "y": 748, "w": 1180, "h": 200 }
+        ],
+        "widgets": [
+          {
+            "script": "_JSW_SUB_WidgetCycle",
+            "movie": "Fertility Mode/BeeingFemaleWid1.swf",
+            "skin": { "name": "Fertility", "kind": "meter", "icons": { "7": "cycle", "8": "other", "20": "pregnant", "0-3": "cycle", "4-6": "pregnant" } },
+            "w": 304,
+            "h": 64,
+            "alpha": 100,
+            "direction": "right",
+            "flash": 0,
+            "text": "Pregnant: second trimester",
+            "icon": 5,
+            "fill": 0.5,
+            "color": 15775960,
+            "color2": 11036816,
+            "place": { "x": 56, "y": 872 }
+          },
+          {
+            "script": "_Frost_ExposureMeter",
+            "movie": "frostfall/exposure_meter.swf",
+            "skin": { "name": "Exposure", "kind": "meter", "icons": { "0": "frost", "1": "fire" } },
+            "w": 304,
+            "h": 64,
+            "alpha": 100,
+            "fill": 0.7,
+            "color": 9226480,
+            "color2": 3828378,
+            "direction": "left",
+            "flash": 0,
+            "text": "",
+            "icon": 0
+          },
+          { "script": "B612_Announcement", "movie": "B612/announcement.swf", "w": 320, "h": 80, "x": 800, "y": 172, "place": { "x": 1536, "y": 952 } }
+        ],
+        "hud": { "visible": true, "mode": "All" }
+      }
+    },
+    "ultrawide": {
+      "label": "An ultrawide screen (21:9)",
+      "data": {
+        "screen": { "w": 2580, "h": 1080 },
+        "zones": [
+          { "name": "Vitals", "x": 56, "y": 953, "w": 465, "h": 71 },
+          { "name": "Follower frame", "x": 48, "y": 345, "w": 128, "h": 550 },
+          { "name": "Target", "x": 930, "y": 112, "w": 720, "h": 55 },
+          { "name": "Crosshair", "x": 1261, "y": 511, "w": 58, "h": 58 },
+          { "name": "Active effects", "x": 2096, "y": 56, "w": 428, "h": 287 },
+          { "name": "Quest tracker", "x": 2084, "y": 400, "w": 440, "h": 488 },
+          { "name": "Compass", "x": 910, "y": 18, "w": 760, "h": 36 },
+          { "name": "Notifications", "x": 56, "y": 56, "w": 470, "h": 231 },
+          { "name": "Banners", "x": 590, "y": 236, "w": 1400, "h": 272 },
+          { "name": "Subtitles", "x": 700, "y": 748, "w": 1180, "h": 200 }
+        ],
+        "widgets": [
+          {
+            "script": "_JSW_SUB_WidgetCycle",
+            "movie": "Fertility Mode/BeeingFemaleWid1.swf",
+            "skin": { "name": "Fertility", "kind": "meter", "icons": { "7": "cycle", "8": "other", "20": "pregnant", "0-3": "cycle", "4-6": "pregnant" } },
+            "w": 304,
+            "h": 64,
+            "alpha": 100,
+            "direction": "right",
+            "flash": 0,
+            "text": "Ovulation",
+            "icon": 1,
+            "fill": 0.42,
+            "color": 14704794,
+            "color2": 9054810
+          },
+          {
+            "script": "_Frost_ExposureMeter",
+            "movie": "frostfall/exposure_meter.swf",
+            "skin": { "name": "Exposure", "kind": "meter", "icons": { "0": "frost", "1": "fire" } },
+            "w": 304,
+            "h": 64,
+            "alpha": 100,
+            "fill": 0.7,
+            "color": 9226480,
+            "color2": 3828378,
+            "direction": "left",
+            "flash": 0,
+            "text": "",
+            "icon": 0
+          },
+          { "script": "B612_Announcement", "movie": "B612/announcement.swf", "w": 320, "h": 80, "x": 800, "y": 172 }
+        ],
+        "hud": { "visible": true, "mode": "All" }
+      }
+    },
+    "frameOff": {
+      "label": "The follower frame off: its room is still sent but not drawn, and the column stands at the vitals' left edge",
+      "data": {
+        "screen": { "w": 1920, "h": 1080 },
+        "zones": [
+          { "name": "Vitals", "x": 56, "y": 953, "w": 465, "h": 71 },
+          { "name": "Follower frame", "x": 48, "y": 345, "w": 128, "h": 550 },
+          { "name": "Target", "x": 600, "y": 112, "w": 720, "h": 55 },
+          { "name": "Crosshair", "x": 931, "y": 511, "w": 58, "h": 58 },
+          { "name": "Active effects", "x": 1436, "y": 56, "w": 428, "h": 287 },
+          { "name": "Quest tracker", "x": 1424, "y": 400, "w": 440, "h": 488 },
+          { "name": "Compass", "x": 580, "y": 18, "w": 760, "h": 36 },
+          { "name": "Notifications", "x": 56, "y": 56, "w": 470, "h": 231 },
+          { "name": "Banners", "x": 260, "y": 236, "w": 1400, "h": 272 },
+          { "name": "Subtitles", "x": 370, "y": 748, "w": 1180, "h": 200 }
+        ],
+        "widgets": [
+          {
+            "script": "_JSW_SUB_WidgetCycle",
+            "movie": "Fertility Mode/BeeingFemaleWid1.swf",
+            "skin": { "name": "Fertility", "kind": "meter", "icons": { "7": "cycle", "8": "other", "20": "pregnant", "0-3": "cycle", "4-6": "pregnant" } },
+            "w": 304,
+            "h": 64,
+            "alpha": 100,
+            "direction": "right",
+            "flash": 0,
+            "text": "Ovulation",
+            "icon": 1,
+            "fill": 0.42,
+            "color": 14704794,
+            "color2": 9054810
+          },
+          {
+            "script": "_Frost_ExposureMeter",
+            "movie": "frostfall/exposure_meter.swf",
+            "skin": { "name": "Exposure", "kind": "meter", "icons": { "0": "frost", "1": "fire" } },
+            "w": 304,
+            "h": 64,
+            "alpha": 100,
+            "fill": 0.7,
+            "color": 9226480,
+            "color2": 3828378,
+            "direction": "left",
+            "flash": 0,
+            "text": "",
+            "icon": 0
+          },
+          { "script": "B612_Announcement", "movie": "B612/announcement.swf", "w": 320, "h": 80, "x": 800, "y": 172 }
+        ],
+        "hud": { "visible": true, "mode": "All" },
+        "frameOn": false
+      }
+    },
+    "flashOnly": {
+      "label": "B612 alone: a Flash widget with no skin",
+      "data": {
+        "screen": { "w": 1920, "h": 1080 },
+        "zones": [
+          { "name": "Vitals", "x": 56, "y": 953, "w": 465, "h": 71 },
+          { "name": "Follower frame", "x": 48, "y": 345, "w": 128, "h": 550 },
+          { "name": "Target", "x": 600, "y": 112, "w": 720, "h": 55 },
+          { "name": "Crosshair", "x": 931, "y": 511, "w": 58, "h": 58 },
+          { "name": "Active effects", "x": 1436, "y": 56, "w": 428, "h": 287 },
+          { "name": "Quest tracker", "x": 1424, "y": 400, "w": 440, "h": 488 },
+          { "name": "Compass", "x": 580, "y": 18, "w": 760, "h": 36 },
+          { "name": "Notifications", "x": 56, "y": 56, "w": 470, "h": 231 },
+          { "name": "Banners", "x": 260, "y": 236, "w": 1400, "h": 272 },
+          { "name": "Subtitles", "x": 370, "y": 748, "w": 1180, "h": 200 }
+        ],
+        "widgets": [{ "script": "B612_Announcement", "movie": "B612/announcement.swf", "w": 320, "h": 80, "x": 800, "y": 172 }],
+        "hud": { "visible": true, "mode": "All" }
+      }
+    },
+    "empty": {
+      "label": "No widget registered",
+      "data": {
+        "screen": { "w": 1920, "h": 1080 },
+        "zones": [
+          { "name": "Vitals", "x": 56, "y": 953, "w": 465, "h": 71 },
+          { "name": "Follower frame", "x": 48, "y": 345, "w": 128, "h": 550 },
+          { "name": "Target", "x": 600, "y": 112, "w": 720, "h": 55 },
+          { "name": "Crosshair", "x": 931, "y": 511, "w": 58, "h": 58 },
+          { "name": "Active effects", "x": 1436, "y": 56, "w": 428, "h": 287 },
+          { "name": "Quest tracker", "x": 1424, "y": 400, "w": 440, "h": 488 },
+          { "name": "Compass", "x": 580, "y": 18, "w": 760, "h": 36 },
+          { "name": "Notifications", "x": 56, "y": 56, "w": 470, "h": 231 },
+          { "name": "Banners", "x": 260, "y": 236, "w": 1400, "h": 272 },
+          { "name": "Subtitles", "x": 370, "y": 748, "w": 1180, "h": 200 }
+        ],
+        "widgets": [],
+        "hud": { "visible": true, "mode": "All" }
+      }
+    },
+    "stress": {
+      "label": "Seven widgets: long names, a large Flash widget, one off the screen",
+      "data": {
+        "screen": { "w": 1920, "h": 1080 },
+        "zones": [
+          { "name": "Vitals", "x": 56, "y": 953, "w": 465, "h": 71 },
+          { "name": "Follower frame", "x": 48, "y": 345, "w": 128, "h": 550 },
+          { "name": "Target", "x": 600, "y": 112, "w": 720, "h": 55 },
+          { "name": "Crosshair", "x": 931, "y": 511, "w": 58, "h": 58 },
+          { "name": "Active effects", "x": 1436, "y": 56, "w": 428, "h": 287 },
+          { "name": "Quest tracker", "x": 1424, "y": 400, "w": 440, "h": 488 },
+          { "name": "Compass", "x": 580, "y": 18, "w": 760, "h": 36 },
+          { "name": "Notifications", "x": 56, "y": 56, "w": 470, "h": 231 },
+          { "name": "Banners", "x": 260, "y": 236, "w": 1400, "h": 272 },
+          { "name": "Subtitles", "x": 370, "y": 748, "w": 1180, "h": 200 }
+        ],
+        "widgets": [
+          {
+            "script": "_JSW_SUB_WidgetCycle",
+            "movie": "Fertility Mode/BeeingFemaleWid1.swf",
+            "skin": { "name": "Fertility", "kind": "meter", "icons": { "7": "cycle", "8": "other", "20": "pregnant", "0-3": "cycle", "4-6": "pregnant" } },
+            "w": 304,
+            "h": 64,
+            "alpha": 100,
+            "direction": "right",
+            "flash": 0,
+            "text": "Ovulation",
+            "icon": 1,
+            "fill": 0.42,
+            "color": 14704794,
+            "color2": 9054810
+          },
+          {
+            "script": "_Frost_ExposureMeter",
+            "movie": "frostfall/exposure_meter.swf",
+            "skin": { "name": "Exposure", "kind": "meter", "icons": { "0": "frost", "1": "fire" } },
+            "w": 304,
+            "h": 64,
+            "alpha": 100,
+            "fill": 0.7,
+            "color": 9226480,
+            "color2": 3828378,
+            "direction": "left",
+            "flash": 0,
+            "text": "",
+            "icon": 0
+          },
+          {
+            "script": "Test_Wetness",
+            "movie": "frostfall/exposure_meter.swf",
+            "skin": { "name": "Wetness of a very long name that goes on", "kind": "meter" },
+            "w": 304,
+            "h": 64,
+            "alpha": 100,
+            "fill": 0.9,
+            "color": 9226480,
+            "color2": 3828378,
+            "direction": "left",
+            "flash": 0,
+            "text": "Soaked",
+            "icon": 0
+          },
+          {
+            "script": "Test_Hunger",
+            "movie": "frostfall/exposure_meter.swf",
+            "skin": { "name": "Hunger", "kind": "meter" },
+            "w": 304,
+            "h": 64,
+            "alpha": 100,
+            "fill": 0.35,
+            "color": 6344832,
+            "color2": 3828378,
+            "direction": "left",
+            "flash": 0,
+            "text": "Peckish",
+            "icon": 0
+          },
+          { "script": "B612_Announcement", "movie": "B612/announcement.swf", "w": 320, "h": 80, "x": 800, "y": 172 },
+          { "script": "Test_FlashWithAVeryLongScriptNameIndeed_Quest", "movie": "test/big.swf", "w": 400, "h": 200, "x": 660, "y": 560 },
+          { "script": "Test_Offscreen", "movie": "test/off.swf", "w": 200, "h": 60, "x": 1840, "y": 1060 }
+        ],
+        "hud": { "visible": true, "mode": "All" }
+      }
+    }
+  }
+}

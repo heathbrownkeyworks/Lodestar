@@ -1,0 +1,7 @@
+{
+  "$schema": "schemas/masters.schema.json",
+  "masters": [
+    "Skyrim.esm"
+  ],
+  "own_plugin": "SkyUI_SE.esp"
+}

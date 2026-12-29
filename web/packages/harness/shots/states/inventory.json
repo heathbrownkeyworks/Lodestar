@@ -1,0 +1,21 @@
+[
+  {"name": "01-all", "scenario": "typical", "keys": "KeyS,KeyS,KeyS,KeyS,KeyS", "sizes": ["1080", "1440", "wide"]},
+  {"name": "02-weapons", "scenario": "typical", "keys": "KeyD,KeyD,KeyS"},
+  {"name": "03-weapons-enchanted", "scenario": "typical", "keys": "KeyD,KeyD"},
+  {"name": "04-apparel", "scenario": "typical", "keys": "KeyD,KeyD,KeyD,KeyS,KeyS,KeyS,KeyS,KeyS,KeyS", "backdrop": "snow"},
+  {"name": "05-potions", "scenario": "typical", "keys": "KeyD,KeyD,KeyD,KeyD,KeyS"},
+  {"name": "06-ingredients", "scenario": "typical", "keys": "KeyD,KeyD,KeyD,KeyD,KeyD,KeyD,KeyD,KeyS,KeyS,KeyS"},
+  {"name": "07-books", "scenario": "typical", "keys": "KeyD,KeyD,KeyD,KeyD,KeyD,KeyD,KeyD,KeyD,KeyS,KeyS,KeyS,KeyS"},
+  {"name": "08-misc-last", "scenario": "typical", "keys": "KeyA,KeyW"},
+  {"name": "09-favorites", "scenario": "typical", "keys": "KeyD,KeyS", "backdrop": "tundra"},
+  {"name": "10-drop-how-many", "scenario": "typical", "keys": "KeyD,KeyD,KeyD,KeyD,KeyD,KeyD,KeyD,KeyS,KeyR,KeyA,KeyA,wait:400", "sizes": ["1080", "1440", "wide"]},
+  {"name": "11-pad", "scenario": "typical", "keys": "pad:dpadDown,pad:dpadDown,pad:dpadRight"},
+  {"name": "12-item-arrives", "scenario": "typical", "keys": "event:itemAdded,wait:400"},
+  {"name": "20-empty", "scenario": "empty"},
+  {"name": "21-fresh", "scenario": "fresh", "keys": "KeyS,KeyS"},
+  {"name": "30-stress", "scenario": "stress", "sizes": ["1080", "1440", "wide"]},
+  {"name": "31-stress-deep", "scenario": "stress", "keys": "PageDown,PageDown,PageDown,KeyS"},
+  {"name": "32-stress-end", "scenario": "stress", "keys": "KeyW"},
+  {"name": "33-stress-weapons", "scenario": "stress", "keys": "KeyD,KeyD,PageDown,KeyS,KeyS"},
+  {"name": "34-stress-misc", "scenario": "stress", "keys": "KeyA,KeyS,KeyS,KeyS,KeyS", "backdrop": "snow"}
+]

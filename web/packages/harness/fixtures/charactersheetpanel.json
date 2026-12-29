@@ -1,0 +1,704 @@
+{
+ "menu": "charactersheetpanel",
+ "invented": true,
+ "note": "The rows, names, columns and icon keys are the mod's own, read from its config and English translation in the Lodestar Test profile; the numbers and who the character is are invented. Replace with a capture in phase 2.",
+ "scenarios": {
+  "typical": {
+   "label": "Over the inventory: equipment, armor, weapon, effect",
+   "data": {
+    "headers": {
+     "equip": "Equipment",
+     "armor": "Armor",
+     "weapon": "Weapon",
+     "effect": "Effect"
+    },
+    "lists": {
+     "equip": [
+      {
+       "displayName": "Head",
+       "displayValue": "Steel Helmet",
+       "iconKey": ""
+      },
+      {
+       "displayName": "Body",
+       "displayValue": "Dragonplate Armor",
+       "iconKey": ""
+      },
+      {
+       "displayName": "Hands",
+       "displayValue": "Dragonplate Gauntlets",
+       "iconKey": ""
+      },
+      {
+       "displayName": "Feet",
+       "displayValue": "Dragonplate Boots",
+       "iconKey": ""
+      },
+      {
+       "displayName": "Amulet",
+       "displayValue": "Amulet of Talos",
+       "iconKey": ""
+      },
+      {
+       "displayName": "Ring",
+       "displayValue": "Ring of Namira",
+       "iconKey": ""
+      },
+      {
+       "displayName": "Right hand",
+       "displayValue": "Dawnbreaker",
+       "iconKey": ""
+      },
+      {
+       "displayName": "Left hand",
+       "displayValue": "Dragonplate Shield",
+       "iconKey": ""
+      }
+     ],
+     "armor": [
+      {
+       "displayName": "Armor",
+       "displayValue": "412",
+       "iconKey": "av_armor"
+      },
+      {
+       "displayName": "Health",
+       "displayValue": "380 (300)",
+       "iconKey": "av_health"
+      },
+      {
+       "displayName": "Health Rate",
+       "displayValue": "0.7%",
+       "iconKey": "av_health_regen"
+      },
+      {
+       "displayName": "Magicka",
+       "displayValue": "260 (260)",
+       "iconKey": "av_magicka"
+      },
+      {
+       "displayName": "Magicka Rate",
+       "displayValue": "3%",
+       "iconKey": "av_magicka_regen"
+      },
+      {
+       "displayName": "Stamina",
+       "displayValue": "340 (340)",
+       "iconKey": "av_stamina"
+      },
+      {
+       "displayName": "Stamina Rate",
+       "displayValue": "1.6%",
+       "iconKey": "av_stamina_regen"
+      }
+     ],
+     "weapon": [
+      {
+       "displayName": "Damage Weapon",
+       "displayValue": "58.4",
+       "iconKey": "av_damage"
+      },
+      {
+       "displayName": "Weapon Speed",
+       "displayValue": "1",
+       "iconKey": "av_weapon_speed_mult"
+      },
+      {
+       "displayName": "Damage Arrow",
+       "displayValue": "34",
+       "iconKey": "av_damage_arrow"
+      },
+      {
+       "displayName": "Reach",
+       "displayValue": "0.7",
+       "iconKey": "default_misc"
+      },
+      {
+       "displayName": "Stagger",
+       "displayValue": "0.3",
+       "iconKey": "default_misc"
+      }
+     ],
+     "effect": [
+      {
+       "displayName": "Resist Damage",
+       "displayValue": "78% (80%)",
+       "iconKey": "av_resist_damage"
+      },
+      {
+       "displayName": "Resist Disease",
+       "displayValue": "100%",
+       "iconKey": "default_misc"
+      },
+      {
+       "displayName": "Resist Poison",
+       "displayValue": "50%",
+       "iconKey": "av_resist_poison"
+      },
+      {
+       "displayName": "Resist Fire",
+       "displayValue": "50%",
+       "iconKey": "av_resist_fire"
+      },
+      {
+       "displayName": "Resist Shock",
+       "displayValue": "25%",
+       "iconKey": "av_resist_shock"
+      },
+      {
+       "displayName": "Resist Frost",
+       "displayValue": "25%",
+       "iconKey": "av_resist_frost"
+      },
+      {
+       "displayName": "Resist Magic",
+       "displayValue": "10%",
+       "iconKey": "av_resist_magic"
+      },
+      {
+       "displayName": "Crit. Chance",
+       "displayValue": "12%",
+       "iconKey": "av_critical_chance"
+      },
+      {
+       "displayName": "Shout Recovery Multi",
+       "displayValue": "0.85",
+       "iconKey": "av_shout_recovery_mult"
+      },
+      {
+       "displayName": "Noise",
+       "displayValue": "1",
+       "iconKey": "av_movement_noise_mult"
+      },
+      {
+       "displayName": "One Handed Mod",
+       "displayValue": "20%",
+       "iconKey": "av_onehanded"
+      },
+      {
+       "displayName": "Block Mod",
+       "displayValue": "10%",
+       "iconKey": "av_block"
+      },
+      {
+       "displayName": "Smithing Mod",
+       "displayValue": "30%",
+       "iconKey": "av_smithing"
+      },
+      {
+       "displayName": "Heavy Armor Mod",
+       "displayValue": "15%",
+       "iconKey": "av_heavy_armor"
+      },
+      {
+       "displayName": "Sneak Mod",
+       "displayValue": "10%",
+       "iconKey": "av_sneak"
+      },
+      {
+       "displayName": "Alchemy Mod",
+       "displayValue": "20%",
+       "iconKey": "av_alchemy"
+      },
+      {
+       "displayName": "Speech Mod",
+       "displayValue": "12%",
+       "iconKey": "default_misc"
+      },
+      {
+       "displayName": "Enchanting Mod",
+       "displayValue": "12%",
+       "iconKey": "av_enchanting"
+      },
+      {
+       "displayName": "Destruction Mod",
+       "displayValue": "25%",
+       "iconKey": "av_destruction"
+      },
+      {
+       "displayName": "Restoration Mod",
+       "displayValue": "5%",
+       "iconKey": "av_restoration"
+      }
+     ]
+    }
+   }
+  },
+  "empty": {
+   "label": "A new character with nothing on",
+   "data": {
+    "headers": {
+     "equip": "Equipment",
+     "armor": "Armor",
+     "weapon": "Weapon",
+     "effect": "Effect"
+    },
+    "lists": {
+     "equip": [],
+     "armor": [
+      {
+       "displayName": "Armor",
+       "displayValue": "0",
+       "iconKey": "av_armor"
+      },
+      {
+       "displayName": "Health",
+       "displayValue": "100 (100)",
+       "iconKey": "av_health"
+      },
+      {
+       "displayName": "Health Rate",
+       "displayValue": "0.7%",
+       "iconKey": "av_health_regen"
+      },
+      {
+       "displayName": "Magicka",
+       "displayValue": "100 (100)",
+       "iconKey": "av_magicka"
+      },
+      {
+       "displayName": "Magicka Rate",
+       "displayValue": "3%",
+       "iconKey": "av_magicka_regen"
+      },
+      {
+       "displayName": "Stamina",
+       "displayValue": "100 (100)",
+       "iconKey": "av_stamina"
+      },
+      {
+       "displayName": "Stamina Rate",
+       "displayValue": "1.6%",
+       "iconKey": "av_stamina_regen"
+      }
+     ],
+     "weapon": [
+      {
+       "displayName": "Weapon Speed",
+       "displayValue": "1",
+       "iconKey": "av_weapon_speed_mult"
+      }
+     ],
+     "effect": [
+      {
+       "displayName": "Resist Damage",
+       "displayValue": "0%",
+       "iconKey": "av_resist_damage"
+      },
+      {
+       "displayName": "Resist Disease",
+       "displayValue": "25%",
+       "iconKey": "default_misc"
+      },
+      {
+       "displayName": "Resist Poison",
+       "displayValue": "0%",
+       "iconKey": "av_resist_poison"
+      },
+      {
+       "displayName": "Resist Fire",
+       "displayValue": "0%",
+       "iconKey": "av_resist_fire"
+      },
+      {
+       "displayName": "Resist Shock",
+       "displayValue": "0%",
+       "iconKey": "av_resist_shock"
+      },
+      {
+       "displayName": "Resist Frost",
+       "displayValue": "50%",
+       "iconKey": "av_resist_frost"
+      },
+      {
+       "displayName": "Resist Magic",
+       "displayValue": "0%",
+       "iconKey": "av_resist_magic"
+      },
+      {
+       "displayName": "Shout Recovery Multi",
+       "displayValue": "1",
+       "iconKey": "av_shout_recovery_mult"
+      },
+      {
+       "displayName": "Noise",
+       "displayValue": "1",
+       "iconKey": "av_movement_noise_mult"
+      }
+     ]
+    }
+   }
+  },
+  "stress": {
+   "label": "Twenty-eight effect rows and more, long names and values, a made-up icon",
+   "data": {
+    "headers": {
+     "equip": "Equipment",
+     "armor": "Armor",
+     "weapon": "Weapon",
+     "effect": "Effect"
+    },
+    "lists": {
+     "equip": [
+      {
+       "displayName": "Head",
+       "displayValue": "Steel Helmet",
+       "iconKey": ""
+      },
+      {
+       "displayName": "Body",
+       "displayValue": "Dragonplate Armor",
+       "iconKey": ""
+      },
+      {
+       "displayName": "Hands",
+       "displayValue": "Dragonplate Gauntlets",
+       "iconKey": ""
+      },
+      {
+       "displayName": "Feet",
+       "displayValue": "Dragonplate Boots",
+       "iconKey": ""
+      },
+      {
+       "displayName": "Amulet",
+       "displayValue": "Amulet of Talos",
+       "iconKey": ""
+      },
+      {
+       "displayName": "Ring",
+       "displayValue": "Ring of Namira",
+       "iconKey": ""
+      },
+      {
+       "displayName": "Right hand",
+       "displayValue": "Dawnbreaker",
+       "iconKey": ""
+      },
+      {
+       "displayName": "Left hand",
+       "displayValue": "Dragonplate Shield",
+       "iconKey": ""
+      },
+      {
+       "displayName": "A slot with a very long name indeed",
+       "displayValue": "Helm of the Ancient Nords of the Northern Reaches (Legendary, Tempered, Enchanted)",
+       "iconKey": ""
+      }
+     ],
+     "armor": [
+      {
+       "displayName": "Armor",
+       "displayValue": "412",
+       "iconKey": "av_armor"
+      },
+      {
+       "displayName": "Health",
+       "displayValue": "380 (300)",
+       "iconKey": "av_health"
+      },
+      {
+       "displayName": "Health Rate",
+       "displayValue": "0.7%",
+       "iconKey": "av_health_regen"
+      },
+      {
+       "displayName": "Magicka",
+       "displayValue": "260 (260)",
+       "iconKey": "av_magicka"
+      },
+      {
+       "displayName": "Magicka Rate",
+       "displayValue": "3%",
+       "iconKey": "av_magicka_regen"
+      },
+      {
+       "displayName": "Stamina",
+       "displayValue": "340 (340)",
+       "iconKey": "av_stamina"
+      },
+      {
+       "displayName": "Stamina Rate",
+       "displayValue": "1.6%",
+       "iconKey": "av_stamina_regen"
+      },
+      {
+       "displayName": "Armor rating multiplier of the ancestral Dragonborn plate harness with every Matching Set and Juggernaut bonus counted in",
+       "displayValue": "1.35 (1.5) (2.0)",
+       "iconKey": ""
+      }
+     ],
+     "weapon": [
+      {
+       "displayName": "Damage Weapon",
+       "displayValue": "58.4",
+       "iconKey": "av_damage"
+      },
+      {
+       "displayName": "Weapon Speed",
+       "displayValue": "1",
+       "iconKey": "av_weapon_speed_mult"
+      },
+      {
+       "displayName": "Damage Arrow",
+       "displayValue": "34",
+       "iconKey": "av_damage_arrow"
+      },
+      {
+       "displayName": "Reach",
+       "displayValue": "0.7",
+       "iconKey": "default_misc"
+      },
+      {
+       "displayName": "Stagger",
+       "displayValue": "0.3",
+       "iconKey": "default_misc"
+      }
+     ],
+     "effect": [
+      {
+       "displayName": "Resist Damage",
+       "displayValue": "12%",
+       "iconKey": "av_resist_damage"
+      },
+      {
+       "displayName": "Resist Disease",
+       "displayValue": "12%",
+       "iconKey": "default_misc"
+      },
+      {
+       "displayName": "Resist Poison",
+       "displayValue": "12%",
+       "iconKey": "av_resist_poison"
+      },
+      {
+       "displayName": "Resist Fire",
+       "displayValue": "12%",
+       "iconKey": "av_resist_fire"
+      },
+      {
+       "displayName": "Resist Shock",
+       "displayValue": "12%",
+       "iconKey": "av_resist_shock"
+      },
+      {
+       "displayName": "Resist Frost",
+       "displayValue": "12%",
+       "iconKey": "av_resist_frost"
+      },
+      {
+       "displayName": "Resist Magic",
+       "displayValue": "12%",
+       "iconKey": "av_resist_magic"
+      },
+      {
+       "displayName": "Crit. Chance",
+       "displayValue": "12%",
+       "iconKey": "av_critical_chance"
+      },
+      {
+       "displayName": "Shout Recovery Multi",
+       "displayValue": "12%",
+       "iconKey": "av_shout_recovery_mult"
+      },
+      {
+       "displayName": "Noise",
+       "displayValue": "12%",
+       "iconKey": "av_movement_noise_mult"
+      },
+      {
+       "displayName": "One Handed Mod",
+       "displayValue": "12%",
+       "iconKey": "av_onehanded"
+      },
+      {
+       "displayName": "Two Handed Mod",
+       "displayValue": "12%",
+       "iconKey": "av_twohanded"
+      },
+      {
+       "displayName": "Archery Mod",
+       "displayValue": "12%",
+       "iconKey": "av_archery"
+      },
+      {
+       "displayName": "Block Mod",
+       "displayValue": "12%",
+       "iconKey": "av_block"
+      },
+      {
+       "displayName": "Smithing Mod",
+       "displayValue": "12%",
+       "iconKey": "av_smithing"
+      },
+      {
+       "displayName": "Heavy Armor Mod",
+       "displayValue": "12%",
+       "iconKey": "av_heavy_armor"
+      },
+      {
+       "displayName": "Light Armor Mod",
+       "displayValue": "12%",
+       "iconKey": "av_light_armor"
+      },
+      {
+       "displayName": "Pickpocket Mod",
+       "displayValue": "12%",
+       "iconKey": "av_pickpocket"
+      },
+      {
+       "displayName": "Lockpicking Mod",
+       "displayValue": "12%",
+       "iconKey": "av_lockpicking"
+      },
+      {
+       "displayName": "Sneak Mod",
+       "displayValue": "12%",
+       "iconKey": "av_sneak"
+      },
+      {
+       "displayName": "Alchemy Mod",
+       "displayValue": "12%",
+       "iconKey": "av_alchemy"
+      },
+      {
+       "displayName": "Speech Mod",
+       "displayValue": "12%",
+       "iconKey": "default_misc"
+      },
+      {
+       "displayName": "Enchanting Mod",
+       "displayValue": "12%",
+       "iconKey": "av_enchanting"
+      },
+      {
+       "displayName": "Alteration Mod",
+       "displayValue": "12%",
+       "iconKey": "av_alteration"
+      },
+      {
+       "displayName": "Conjuration Mod",
+       "displayValue": "12%",
+       "iconKey": "av_conjuration"
+      },
+      {
+       "displayName": "Destruction Mod",
+       "displayValue": "12%",
+       "iconKey": "av_destruction"
+      },
+      {
+       "displayName": "Illusion Mod",
+       "displayValue": "12%",
+       "iconKey": "av_illusion"
+      },
+      {
+       "displayName": "Restoration Mod",
+       "displayValue": "12%",
+       "iconKey": "av_restoration"
+      },
+      {
+       "displayName": "Added effect 1",
+       "displayValue": "0%",
+       "iconKey": "av_made_up_icon"
+      },
+      {
+       "displayName": "Added effect 2",
+       "displayValue": "1%",
+       "iconKey": "av_made_up_icon"
+      },
+      {
+       "displayName": "Added effect 3",
+       "displayValue": "2%",
+       "iconKey": "av_made_up_icon"
+      },
+      {
+       "displayName": "Added effect 4",
+       "displayValue": "3%",
+       "iconKey": "av_made_up_icon"
+      },
+      {
+       "displayName": "Added effect 5",
+       "displayValue": "4%",
+       "iconKey": "av_made_up_icon"
+      },
+      {
+       "displayName": "Added effect 6",
+       "displayValue": "5%",
+       "iconKey": "av_made_up_icon"
+      },
+      {
+       "displayName": "Added effect 7",
+       "displayValue": "6%",
+       "iconKey": "av_made_up_icon"
+      },
+      {
+       "displayName": "Added effect 8",
+       "displayValue": "7%",
+       "iconKey": "av_made_up_icon"
+      },
+      {
+       "displayName": "Added effect 9",
+       "displayValue": "8%",
+       "iconKey": "av_made_up_icon"
+      },
+      {
+       "displayName": "Added effect 10",
+       "displayValue": "9%",
+       "iconKey": "av_made_up_icon"
+      },
+      {
+       "displayName": "Added effect 11",
+       "displayValue": "10%",
+       "iconKey": "av_made_up_icon"
+      },
+      {
+       "displayName": "Added effect 12",
+       "displayValue": "11%",
+       "iconKey": "av_made_up_icon"
+      },
+      {
+       "displayName": "Added effect 13",
+       "displayValue": "12%",
+       "iconKey": "av_made_up_icon"
+      },
+      {
+       "displayName": "Added effect 14",
+       "displayValue": "13%",
+       "iconKey": "av_made_up_icon"
+      },
+      {
+       "displayName": "Added effect 15",
+       "displayValue": "14%",
+       "iconKey": "av_made_up_icon"
+      },
+      {
+       "displayName": "Added effect 16",
+       "displayValue": "15%",
+       "iconKey": "av_made_up_icon"
+      },
+      {
+       "displayName": "Added effect 17",
+       "displayValue": "16%",
+       "iconKey": "av_made_up_icon"
+      },
+      {
+       "displayName": "Added effect 18",
+       "displayValue": "17%",
+       "iconKey": "av_made_up_icon"
+      },
+      {
+       "displayName": "Added effect 19",
+       "displayValue": "18%",
+       "iconKey": "av_made_up_icon"
+      },
+      {
+       "displayName": "Added effect 20",
+       "displayValue": "19%",
+       "iconKey": "av_made_up_icon"
+      }
+     ]
+    }
+   }
+  }
+ }
+}

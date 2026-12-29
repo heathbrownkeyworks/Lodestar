@@ -1,0 +1,1011 @@
+/* Regal, one of Lodestar's themes (Heath's pick, 2026-12-02): html[data-theme="regal"].
+   Deep black glass under ivory ink with a cool silver glow. A plate is crowned by a rule that is brightest in
+   the middle and a shorter, fainter rule under it whose ends carry small round studs; its foot is a faint
+   rule. Titles, headings, the main menu's entries and the tabs are carved in Cinzel capitals; everything that
+   is read is Jost. No corner knots, no diamonds: where Lodestar sets a diamond this theme sets a stud.
+   Cinzel: Copyright 2020 The Cinzel Project Authors, OFL 1.1 (../fonts/OFL-1.1.txt), Latin subset, WOFF. */
+
+@font-face { font-family: 'Lodestar Cinzel'; font-style: normal; font-weight: 600; src: url('../fonts/cinzel-latin-600-normal.woff') format('woff'); }
+
+/* ================================================================== tokens */
+
+html[data-theme="regal"] {
+    --lsreg-display: 'Lodestar Cinzel', 'Cinzel', Georgia, serif;
+    --ls-font-display: var(--lsreg-display);
+    /* The cool silver of the glow, as channels. */
+    --lsreg-silver-rgb: 206, 214, 226;
+
+    --ls-ink-rgb: 243, 237, 226;
+    --ls-canvas-rgb: 5, 5, 6;
+    --ls-ice-rgb: 206, 214, 226;
+    --ls-aurora-a-rgb: 206, 214, 226;
+    --ls-aurora-b-rgb: 150, 158, 170;
+    --ls-warm-rgb: 226, 218, 200;
+
+    --ls-canvas: #050506;
+    --ls-surface: #0c0c0e;
+    --ls-raised: #141416;
+    --ls-plate: rgba(6, 6, 7, .84);
+    --ls-plate-deep: rgba(4, 4, 5, .94);
+    --ls-scrim: rgba(3, 3, 4, .62);
+    --ls-plate-fall: linear-gradient(180deg, rgba(20, 20, 22, .9), rgba(9, 9, 10, .87) 36%, rgba(3, 3, 4, .91));
+
+    --ls-ink: #f3ede2;
+    --ls-ink-2: #d5cfc4;
+    --ls-mute: #a8a399;
+    --ls-faint: #7a766f;
+
+    --ls-hairline: rgba(243, 237, 226, .12);
+    --ls-bracket: rgba(243, 237, 226, .46);
+    --ls-metal: rgba(243, 237, 226, .46);
+    --ls-metal-soft: rgba(243, 237, 226, .24);
+    --ls-metal-0: rgba(243, 237, 226, 0);
+
+    /* Steel: here ivory silver, for a key cap's rim and the like. */
+    --ls-gold-rgb: 222, 222, 226;
+    --ls-gold-lit: #efece6;
+    --ls-gold-ink: #f6f1e8;
+    --ls-gold-foot: #2a2a2d;
+    --ls-gold: linear-gradient(180deg, #f6f2ea, #b4b3b0 45%, #4a4a4d);
+
+    --ls-ice: #ced6e2;
+    --ls-ice-deep: #98a1ae;
+    --ls-ice-glow: rgba(206, 214, 226, .3);
+    --ls-ice-veil: rgba(206, 214, 226, .1);
+    --ls-ice-0: rgba(206, 214, 226, 0);
+    --ls-aurora-a: #ced6e2;
+    --ls-aurora-b: #969eaa;
+    --ls-warm: #e2dac8;
+
+    --ls-heading-weight: 500;
+    --ls-track-caps: .2em;
+    --ls-radius: 1px;
+
+    /* Rules that are strongest in the middle and fade to both ends. */
+    --ls-rule: linear-gradient(90deg, rgba(243, 237, 226, 0), rgba(243, 237, 226, .26) 22%, rgba(243, 237, 226, .58) 50%, rgba(243, 237, 226, .26) 78%, rgba(243, 237, 226, 0));
+    --ls-rule-soft: linear-gradient(90deg, rgba(243, 237, 226, 0), rgba(243, 237, 226, .1) 22%, rgba(243, 237, 226, .22) 50%, rgba(243, 237, 226, .1) 78%, rgba(243, 237, 226, 0));
+    --ls-rule-lead: linear-gradient(90deg, rgba(243, 237, 226, .46), rgba(243, 237, 226, .18) 55%, rgba(243, 237, 226, 0));
+    --ls-frame:
+        linear-gradient(90deg, rgba(243, 237, 226, 0), rgba(243, 237, 226, .26) 22%, rgba(243, 237, 226, .7) 50%, rgba(243, 237, 226, .26) 78%, rgba(243, 237, 226, 0)) left top / 100% 1px no-repeat,
+        linear-gradient(90deg, rgba(243, 237, 226, 0), rgba(243, 237, 226, .14) 50%, rgba(243, 237, 226, 0)) left bottom / 100% 1px no-repeat;
+    /* No side lines in this theme. */
+    --ls-sides: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0));
+    --ls-outline:
+        linear-gradient(var(--ls-metal), var(--ls-metal)) left top / 100% 1px no-repeat,
+        linear-gradient(var(--ls-metal), var(--ls-metal)) left bottom / 100% 1px no-repeat,
+        linear-gradient(var(--ls-metal), var(--ls-metal)) left top / 1px 100% no-repeat,
+        linear-gradient(var(--ls-metal), var(--ls-metal)) right top / 1px 100% no-repeat;
+    --ls-outline-soft:
+        linear-gradient(var(--ls-hairline), var(--ls-hairline)) left top / 100% 1px no-repeat,
+        linear-gradient(var(--ls-hairline), var(--ls-hairline)) left bottom / 100% 1px no-repeat,
+        linear-gradient(var(--ls-hairline), var(--ls-hairline)) left top / 1px 100% no-repeat,
+        linear-gradient(var(--ls-hairline), var(--ls-hairline)) right top / 1px 100% no-repeat;
+
+    --ls-gradient: linear-gradient(118deg, #ffffff, #ced6e2);
+    --ls-gradient-flat: linear-gradient(90deg, #f3ede2, #ced6e2);
+    --ls-toplight: linear-gradient(180deg, rgba(243, 237, 226, .05), rgba(243, 237, 226, 0) 40%);
+    --ls-mist: radial-gradient(ellipse 70% 46% at 50% 0%, rgba(206, 214, 226, .07), rgba(206, 214, 226, 0) 72%);
+    --ls-wash: linear-gradient(90deg, rgba(243, 237, 226, 0), rgba(243, 237, 226, .1) 30%, rgba(206, 214, 226, .14) 50%, rgba(243, 237, 226, .1) 70%, rgba(243, 237, 226, 0));
+    --ls-wash-soft: linear-gradient(90deg, rgba(243, 237, 226, 0), rgba(243, 237, 226, .05) 30%, rgba(206, 214, 226, .07) 50%, rgba(243, 237, 226, .05) 70%, rgba(243, 237, 226, 0));
+    /* No aurora: a pale silver light from above and darkness gathering at the sides. */
+    --ls-aura:
+        radial-gradient(62% 48% at 50% -8%, rgba(206, 214, 226, .1), rgba(206, 214, 226, 0) 74%),
+        radial-gradient(40% 30% at 50% 108%, rgba(243, 237, 226, .06), rgba(243, 237, 226, 0) 75%),
+        radial-gradient(120% 90% at 50% 46%, rgba(0, 0, 0, 0) 55%, rgba(0, 0, 0, .42));
+
+    --ls-glow-near: rgba(243, 237, 226, .5);
+    --ls-glow-far: rgba(206, 214, 226, .32);
+    --ls-halo:
+        0 0 0 1px rgba(243, 237, 226, .36),
+        0 0 calc(var(--u) * 16) calc(var(--u) * -2) rgba(243, 237, 226, .46),
+        0 0 calc(var(--u) * 44) calc(var(--u) * -8) rgba(206, 214, 226, .3);
+    --ls-halo-soft:
+        0 0 calc(var(--u) * 22) calc(var(--u) * -6) rgba(243, 237, 226, .46),
+        0 0 calc(var(--u) * 58) calc(var(--u) * -18) rgba(206, 214, 226, .3);
+    --ls-ring:
+        0 0 0 1px rgba(243, 237, 226, .72),
+        0 0 0 calc(var(--u) * 4) rgba(243, 237, 226, .1),
+        0 0 calc(var(--u) * 22) calc(var(--u) * -3) rgba(206, 214, 226, .5);
+    --ls-elevation:
+        0 1px 2px -1px rgba(0, 0, 0, .7),
+        0 calc(var(--u) * 12) calc(var(--u) * 30) calc(var(--u) * -12) rgba(0, 0, 0, .72),
+        0 calc(var(--u) * 30) calc(var(--u) * 60) calc(var(--u) * -30) rgba(0, 0, 0, .66);
+
+    /* Terminal: matches Regal's deep black glass, warm ivory ink, and cool silver glow */
+    --ls-term-plate:
+        radial-gradient(ellipse 54% 36% at 50% 0%, rgba(var(--lsreg-silver-rgb), .08), rgba(var(--lsreg-silver-rgb), 0)),
+        var(--ls-toplight),
+        linear-gradient(180deg, rgba(20, 20, 22, .93), rgba(9, 9, 10, .9) 36%, rgba(3, 3, 4, .94));
+    --ls-term-bg: rgba(6, 6, 7, .91);
+    --ls-term-bg-deep: rgba(3, 3, 4, .72);
+    --ls-term-bg-raised: rgba(18, 18, 20, .82);
+    --ls-term-bg-head:
+        radial-gradient(ellipse 50% 150% at 50% 0%, rgba(var(--lsreg-silver-rgb), .08), rgba(var(--lsreg-silver-rgb), 0)),
+        linear-gradient(180deg, rgba(243, 237, 226, .04), rgba(243, 237, 226, 0));
+    --ls-term-fg: var(--ls-ink-2);
+    --ls-term-dim: var(--ls-mute);
+    --ls-term-accent: var(--ls-ink);
+    --ls-term-accent-rgb: var(--ls-ink-rgb);
+    --ls-term-accent-2: var(--ls-ice);
+    --ls-term-accent-2-rgb: var(--lsreg-silver-rgb);
+    --ls-term-prompt: var(--ls-ink);
+    --ls-term-formid: var(--ls-ice);
+    --ls-term-warn: var(--ls-warm);
+    --ls-term-error: var(--ls-loss);
+    --ls-term-border: rgba(243, 237, 226, .34);
+    --ls-term-border-soft: var(--ls-hairline);
+    --ls-term-glow: rgba(206, 214, 226, .32);
+    --ls-term-btn-ink: var(--ls-canvas);
+}
+
+/* ================================================================== motion
+   lsreg-draw: a rule drawing itself out from its middle. lsreg-lead: one drawing out from its left end.
+   lsreg-stud: a stud arriving once its rule is drawn. lsreg-carve: a heading arriving, slowly, as its glow
+   comes up. Transform and opacity only. */
+
+@keyframes lsreg-draw {
+    from { opacity: 0; transform: scaleX(0); }
+    35% { opacity: 1; }
+    to { opacity: 1; transform: none; }
+}
+@keyframes lsreg-lead {
+    from { opacity: 0; transform: scaleX(0); }
+    40% { opacity: 1; }
+    to { opacity: 1; transform: none; }
+}
+@keyframes lsreg-stud {
+    from { opacity: 0; transform: scale(.2); }
+    60% { opacity: 1; transform: scale(1.25); }
+    to { opacity: 1; transform: none; }
+}
+@keyframes lsreg-carve {
+    from { opacity: 0; transform: translateY(calc(100vh / 1080 * 6)); }
+    45% { opacity: .75; }
+    to { opacity: 1; transform: none; }
+}
+
+/* ================================================================== the plate (Panel)
+   Its two Lodestar knots are not drawn. The crown (two rules over the top edge) and the faint rule at the foot
+   are the Panel's own crown and foot, which only a theme shows. Both draw out from the middle as the plate
+   arrives; the studs at the ends of the crown's second rule (the plate's ::before and ::after) come after them. */
+
+html[data-theme="regal"] .panel.plate {
+    background:
+        radial-gradient(ellipse 54% 36% at 50% 0%, rgba(var(--lsreg-silver-rgb), .075), rgba(var(--lsreg-silver-rgb), 0)),
+        var(--ls-toplight),
+        var(--ls-plate-fall);
+}
+
+html[data-theme="regal"] .panel.deep {
+    background:
+        radial-gradient(ellipse 54% 36% at 50% 0%, rgba(var(--lsreg-silver-rgb), .075), rgba(var(--lsreg-silver-rgb), 0)),
+        var(--ls-toplight),
+        linear-gradient(180deg, rgba(12, 12, 13, .95), rgba(4, 4, 5, .95));
+}
+
+html[data-theme="regal"] .panel > .corner,
+html[data-theme="regal"] .dialog > .corner {
+    display: none;
+}
+
+html[data-theme="regal"] .panel > .trim-crown {
+    display: block;
+    height: calc(var(--u) * 6 + 1px);
+    background:
+        linear-gradient(90deg, rgba(var(--ls-ink-rgb), 0), rgba(var(--ls-ink-rgb), .22) 20%, rgba(var(--ls-ink-rgb), .95) 50%, rgba(var(--ls-ink-rgb), .22) 80%, rgba(var(--ls-ink-rgb), 0)) left top / 100% 1px no-repeat,
+        linear-gradient(90deg, rgba(var(--ls-ink-rgb), 0) 34%, rgba(var(--ls-ink-rgb), .3) 34%, rgba(var(--ls-ink-rgb), .42) 50%, rgba(var(--ls-ink-rgb), .3) 66%, rgba(var(--ls-ink-rgb), 0) 66%) left bottom / 100% 1px no-repeat;
+    transform-origin: 50% 0;
+    animation: lsreg-draw .9s var(--ls-ease-out) .06s both;
+}
+
+html[data-theme="regal"] .panel > .trim-foot {
+    display: block;
+    height: 1px;
+    background: linear-gradient(90deg, rgba(var(--ls-ink-rgb), 0), rgba(var(--ls-ink-rgb), .09) 25%, rgba(var(--ls-ink-rgb), .2) 50%, rgba(var(--ls-ink-rgb), .09) 75%, rgba(var(--ls-ink-rgb), 0));
+    transform-origin: 50% 100%;
+    animation: lsreg-draw 1.1s var(--ls-ease-out) .2s both;
+}
+
+/* The studs at the ends of the crown's second rule. */
+html[data-theme="regal"] .panel.plate::before,
+html[data-theme="regal"] .panel.plate::after,
+html[data-theme="regal"] .panel.deep::before,
+html[data-theme="regal"] .panel.deep::after {
+    content: '';
+    position: absolute;
+    top: calc(var(--u) * 6 - 2px);
+    left: 34%;
+    width: 5px;
+    height: 5px;
+    margin-left: -2px;
+    border-radius: 50%;
+    background: var(--ls-ink);
+    box-shadow: 0 0 calc(var(--u) * 8) rgba(var(--lsreg-silver-rgb), .9);
+    pointer-events: none;
+    animation: lsreg-stud .5s var(--ls-ease-out) .62s both;
+}
+
+html[data-theme="regal"] .panel.plate::after,
+html[data-theme="regal"] .panel.deep::after {
+    left: 66%;
+    margin-left: -3px;
+}
+
+/* The heading: Cinzel capitals with a soft silver glow, under a kicker in Jost's spaced capitals. */
+html[data-theme="regal"] .panel > header {
+    background: radial-gradient(ellipse 46% 150% at 0% 0%, rgba(var(--lsreg-silver-rgb), .05), rgba(var(--lsreg-silver-rgb), 0));
+}
+
+html[data-theme="regal"] .panel > header.lit {
+    background: radial-gradient(ellipse 50% 160% at 0% 0%, rgba(var(--stone), .06), rgba(var(--stone), 0) 60%), radial-gradient(ellipse 46% 150% at 0% 0%, rgba(var(--lsreg-silver-rgb), .06), rgba(var(--lsreg-silver-rgb), 0));
+}
+
+html[data-theme="regal"] .panel.bare > header {
+    background: none;
+}
+
+html[data-theme="regal"] .panel > header .kicker {
+    margin-bottom: calc(var(--u) * 4);
+    font-size: calc(var(--u) * 13.5);
+    font-weight: 500;
+    letter-spacing: .3em;
+    color: var(--ls-mute);
+}
+
+html[data-theme="regal"] .panel > header h2 {
+    font-family: var(--lsreg-display);
+    font-size: calc(var(--u) * 25);
+    font-weight: 600;
+    letter-spacing: .12em;
+    line-height: 1.3;
+    text-transform: uppercase;
+    color: var(--ls-ink);
+    text-shadow: 0 0 calc(var(--u) * 16) rgba(var(--lsreg-silver-rgb), .42), 0 1px 2px rgba(0, 0, 0, .8);
+    animation: lsreg-carve 1.2s var(--ls-ease-out) .1s both;
+}
+
+html[data-theme="regal"] .panel > header .aside {
+    color: var(--ls-ink-2);
+}
+
+/* The rule under the heading: from the left, fading to the right, with a ring at its head under the icon. */
+html[data-theme="regal"] .panel > .under {
+    margin: 0 var(--ls-s5);
+    background: linear-gradient(90deg, rgba(var(--ls-ink-rgb), .5), rgba(var(--ls-ink-rgb), .2) 38%, rgba(var(--ls-ink-rgb), .06) 72%, rgba(var(--ls-ink-rgb), 0));
+    transform-origin: 0 50%;
+    animation: lsreg-lead 1s var(--ls-ease-out) .25s both;
+}
+
+html[data-theme="regal"] .panel.bare > .under {
+    margin: 0;
+}
+
+html[data-theme="regal"] .panel > .under > .pip {
+    top: calc(var(--u) * -3.5);
+    left: calc(var(--u) * 30.5);
+    width: calc(var(--u) * 8);
+    height: calc(var(--u) * 8);
+    box-sizing: border-box;
+    border: 1px solid rgba(var(--ls-ink-rgb), .9);
+    border-radius: 50%;
+    background: var(--ls-canvas);
+    transform: none;
+    box-shadow: 0 0 calc(var(--u) * 10) rgba(var(--lsreg-silver-rgb), .7);
+}
+
+/* ================================================================== a page's title (Title) */
+
+html[data-theme="regal"] .title h1 {
+    font-family: var(--lsreg-display);
+    font-size: calc(var(--u) * 50);
+    font-weight: 600;
+    letter-spacing: .14em;
+    line-height: 1.15;
+    text-transform: uppercase;
+    color: var(--ls-ink);
+    text-shadow: 0 1px 2px rgba(0, 0, 0, .9), 0 0 calc(var(--u) * 14) rgba(var(--lsreg-silver-rgb), .38), 0 0 calc(var(--u) * 40) rgba(var(--lsreg-silver-rgb), .3);
+    animation: lsreg-carve 1.4s var(--ls-ease-out) both;
+}
+
+html[data-theme="regal"] .title .words > .under {
+    margin-top: calc(var(--u) * 8);
+    background: linear-gradient(90deg, rgba(var(--ls-ink-rgb), .7), rgba(var(--ls-ink-rgb), .26) 40%, rgba(var(--ls-ink-rgb), 0));
+    transform-origin: 0 50%;
+    animation: lsreg-lead 1.2s var(--ls-ease-out) .3s both;
+}
+
+html[data-theme="regal"] .title .words > .under > .pip {
+    top: calc(var(--u) * -3.5);
+    width: calc(var(--u) * 8);
+    height: calc(var(--u) * 8);
+    box-sizing: border-box;
+    border: 1px solid rgba(var(--ls-ink-rgb), .9);
+    border-radius: 50%;
+    background: var(--ls-canvas);
+    transform: none;
+    box-shadow: 0 0 calc(var(--u) * 10) rgba(var(--lsreg-silver-rgb), .7);
+    animation: lsreg-stud .6s var(--ls-ease-out) .9s both;
+}
+
+/* ================================================================== the whole screen (Screen) */
+
+/* Snow, all of it white: the default's aurora-tinted flake is gone. */
+html[data-theme="regal"] .screen .fall {
+    background:
+        radial-gradient(circle at 16% 12%, #fff 0, #fff 1px, rgba(255, 255, 255, 0) 2.4px),
+        radial-gradient(circle at 72% 31%, #fff 0, #fff .7px, rgba(255, 255, 255, 0) 1.8px),
+        radial-gradient(circle at 41% 58%, #fff 0, #fff 1.3px, rgba(206, 214, 226, .22) 2.6px, rgba(206, 214, 226, 0) 6px),
+        radial-gradient(circle at 86% 83%, #fff 0, #fff .8px, rgba(255, 255, 255, 0) 2px);
+    background-size: 210px 420px;
+}
+
+html[data-theme="regal"] .screen .snow {
+    opacity: .38;
+}
+
+/* ================================================================== a list's chosen row (List, Row)
+   A band of light centred on the row, fading out at both ends, with a fine line above it and below it. It
+   glides from row to row. */
+
+html[data-theme="regal"] .list .light {
+    background:
+        linear-gradient(90deg, rgba(var(--ls-ink-rgb), 0), rgba(var(--ls-ink-rgb), .2) 18%, rgba(var(--ls-ink-rgb), .7) 50%, rgba(var(--ls-ink-rgb), .2) 82%, rgba(var(--ls-ink-rgb), 0)) left top / 100% 1px no-repeat,
+        linear-gradient(90deg, rgba(var(--ls-ink-rgb), 0), rgba(var(--ls-ink-rgb), .2) 18%, rgba(var(--ls-ink-rgb), .7) 50%, rgba(var(--ls-ink-rgb), .2) 82%, rgba(var(--ls-ink-rgb), 0)) left bottom / 100% 1px no-repeat,
+        radial-gradient(ellipse 52% 130% at 50% 50%, rgba(var(--lsreg-silver-rgb), .2), rgba(var(--lsreg-silver-rgb), 0)),
+        linear-gradient(90deg, rgba(var(--ls-ink-rgb), 0), rgba(var(--ls-ink-rgb), .06) 15%, rgba(var(--ls-ink-rgb), .1) 50%, rgba(var(--ls-ink-rgb), .06) 85%, rgba(var(--ls-ink-rgb), 0));
+    transition: transform .22s var(--ls-ease-out);
+}
+
+html[data-theme="regal"] .list .light .bar {
+    display: none;
+}
+
+html[data-theme="regal"] .row.selected .label {
+    color: var(--ls-ink);
+    text-shadow: 0 0 calc(var(--u) * 14) rgba(var(--lsreg-silver-rgb), .55);
+}
+
+/* Worn or in hand: an ivory wash at the left and a fine bright bar, not the default's gold. */
+html[data-theme="regal"] .row.equipped {
+    background:
+        linear-gradient(90deg, rgba(255, 255, 255, 0), rgba(255, 255, 255, .07) 12%, rgba(255, 255, 255, .07) 80%, rgba(255, 255, 255, 0)) left bottom / 100% 1px no-repeat,
+        linear-gradient(90deg, rgba(var(--ls-ink-rgb), .13), rgba(var(--ls-ink-rgb), .04) 45%, rgba(var(--ls-ink-rgb), 0));
+}
+
+html[data-theme="regal"] .row.equipped::before {
+    width: 2px;
+    background: linear-gradient(180deg, rgba(var(--ls-ink-rgb), 0), var(--ls-ink) 30%, var(--ls-ink) 70%, rgba(var(--ls-ink-rgb), 0));
+    box-shadow: 0 0 calc(var(--u) * 10) rgba(var(--lsreg-silver-rgb), .6);
+}
+
+/* An icon's second form in place of its first (Icon.svelte): the tracked-quest mark and every other diamond
+   icon (icons.js 'marker', 'markerDone') is a stud. */
+html[data-theme="regal"] svg.icon .main {
+    display: none;
+}
+
+html[data-theme="regal"] svg.icon .alt {
+    display: inline;
+}
+
+/* ================================================================== tabs (TabBar) */
+
+html[data-theme="regal"] .tabs .tab {
+    font-family: var(--lsreg-display);
+    font-size: calc(var(--u) * 21);
+    font-weight: 600;
+    letter-spacing: .18em;
+    color: var(--ls-mute);
+}
+
+html[data-theme="regal"] .tabs.small .tab {
+    font-size: calc(var(--u) * 16);
+    font-weight: 600;
+}
+
+/* Under an icon the word is a caption: Jost's spaced capitals read better that small. */
+html[data-theme="regal"] .tabs.stacked .tab {
+    font-family: var(--ls-font);
+    font-size: calc(var(--u) * 13);
+    font-weight: 500;
+    letter-spacing: .16em;
+}
+
+html[data-theme="regal"] .tabs.stacked.large .tab {
+    font-size: calc(var(--u) * 15);
+}
+
+html[data-theme="regal"] .tabs .tab[aria-selected='true'] {
+    color: var(--ls-ink);
+    text-shadow: 0 0 calc(var(--u) * 16) rgba(var(--lsreg-silver-rgb), .6);
+}
+
+/* The chosen tab's light: a band centred on it that fades to both sides, with no side lines. */
+html[data-theme="regal"] .tabs .tab::before {
+    background:
+        linear-gradient(90deg, rgba(var(--ls-ink-rgb), 0), rgba(var(--ls-ink-rgb), .3) 50%, rgba(var(--ls-ink-rgb), 0)) center top / 80% 1px no-repeat,
+        radial-gradient(ellipse 58% 70% at 50% 60%, rgba(var(--lsreg-silver-rgb), .16), rgba(var(--lsreg-silver-rgb), 0)),
+        linear-gradient(90deg, rgba(var(--ls-ink-rgb), 0), rgba(var(--ls-ink-rgb), .05) 50%, rgba(var(--ls-ink-rgb), 0));
+    transform: scaleX(.7);
+    transition: opacity var(--ls-t3) ease, transform var(--ls-t4) var(--ls-ease-out);
+}
+
+html[data-theme="regal"] .tabs .tab[aria-selected='true']::before {
+    transform: none;
+}
+
+/* A dot between one section and the next. */
+html[data-theme="regal"] .tabs.large .tab + .tab::after {
+    width: 4px;
+    height: 4px;
+    margin: -2px 0 0 -2px;
+    border-radius: 50%;
+    background: rgba(var(--ls-ink-rgb), .3);
+    transform: none;
+}
+
+/* The line under the chosen tab: fine, brightest in its middle. */
+html[data-theme="regal"] .tabs .strip > .mark {
+    height: 1px;
+    background: linear-gradient(90deg, rgba(var(--ls-ink-rgb), 0), rgba(var(--ls-ink-rgb), .95) 50%, rgba(var(--ls-ink-rgb), 0));
+    box-shadow: 0 0 calc(var(--u) * 10) rgba(var(--lsreg-silver-rgb), .55);
+}
+
+/* At its middle, a ring (round, so the turn the page gives it does not show). */
+html[data-theme="regal"] .tabs .strip > .pip {
+    width: calc(var(--u) * 8);
+    height: calc(var(--u) * 8);
+    margin: 0 0 calc(var(--u) * -3.5) calc(var(--u) * -4);
+    box-sizing: border-box;
+    border: 1px solid rgba(var(--ls-ink-rgb), .95);
+    border-radius: 50%;
+    background: var(--ls-canvas);
+    box-shadow: 0 0 calc(var(--u) * 10) rgba(var(--lsreg-silver-rgb), .7);
+}
+
+html[data-theme="regal"] .tabs .count {
+    color: var(--ls-canvas);
+    background: var(--ls-ink-2);
+}
+
+html[data-theme="regal"] .tabs .strip::after {
+    background: var(--ls-rule-soft);
+}
+
+html[data-theme="regal"] .tabs.start .strip::after {
+    background: linear-gradient(90deg, rgba(var(--ls-ink-rgb), .26), rgba(var(--ls-ink-rgb), .1) 55%, rgba(var(--ls-ink-rgb), 0));
+}
+
+/* ================================================================== buttons (Button)
+   Black glass in a fine ivory rim, Jost in spaced capitals. The sheen still crosses a button as it is reached;
+   the pins at its sides are studs. */
+
+html[data-theme="regal"] .button {
+    --rim: linear-gradient(180deg, rgba(243, 237, 226, .62), rgba(243, 237, 226, .2));
+    --warm: var(--lsreg-silver-rgb);
+    border-radius: 1px;
+    font-size: calc(var(--u) * 16);
+    font-weight: 500;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+    color: var(--ls-ink-2);
+    background:
+        linear-gradient(180deg, rgba(255, 255, 255, .07), rgba(255, 255, 255, 0) 50%) padding-box,
+        linear-gradient(180deg, rgba(20, 20, 22, .94), rgba(6, 6, 7, .96)) padding-box,
+        var(--rim) border-box;
+}
+
+html[data-theme="regal"] .button.ghost {
+    border-color: rgba(var(--ls-ink-rgb), .22);
+    color: var(--ls-ink-2);
+    background: rgba(5, 5, 6, .5);
+}
+
+html[data-theme="regal"] .button.danger {
+    --rim: linear-gradient(180deg, #f2b0a8, #b84a40 50%, #5e1d19);
+    --warm: var(--ls-stone-ruby-rgb);
+    color: #f6d3cd;
+    background:
+        linear-gradient(180deg, rgba(255, 255, 255, .07), rgba(255, 255, 255, 0) 50%) padding-box,
+        linear-gradient(180deg, rgba(36, 18, 17, .95), rgba(12, 6, 6, .96)) padding-box,
+        var(--rim) border-box;
+}
+
+html[data-theme="regal"] .button .lit {
+    border-radius: 0;
+    background:
+        radial-gradient(ellipse 60% 120% at 50% 50%, rgba(var(--warm), .2), rgba(var(--warm), 0)),
+        linear-gradient(90deg, rgba(var(--ls-ink-rgb), 0), rgba(var(--ls-ink-rgb), .06) 50%, rgba(var(--ls-ink-rgb), 0));
+}
+
+html[data-theme="regal"] .button .edge {
+    background: linear-gradient(90deg, rgba(var(--ls-ink-rgb), 0), var(--ls-ink) 50%, rgba(var(--ls-ink-rgb), 0));
+}
+
+html[data-theme="regal"] .button.selected,
+html[data-theme="regal"] .button:hover:enabled,
+html[data-theme="regal"] .button.hover {
+    color: var(--ls-ink);
+    text-shadow: 0 0 calc(var(--u) * 12) rgba(var(--lsreg-silver-rgb), .55);
+}
+
+html[data-theme="regal"] .button .pin {
+    left: calc(var(--u) * -4);
+    width: calc(var(--u) * 7);
+    height: calc(var(--u) * 7);
+    margin-top: calc(var(--u) * -3.5);
+    border-radius: 50%;
+    background: var(--ls-ink);
+    box-shadow: 0 0 calc(var(--u) * 10) rgba(var(--lsreg-silver-rgb), .8);
+    transform: scale(.2);
+}
+
+html[data-theme="regal"] .button .pin.far {
+    left: auto;
+    right: calc(var(--u) * -4);
+}
+
+html[data-theme="regal"] .button.selected .pin {
+    transform: none;
+}
+
+/* ================================================================== a dialog (Dialog)
+   The knots go; its lit top edge gets a second rule under it (the Dialog's crown), and a faint rule at its foot. */
+
+html[data-theme="regal"] .veil > .dialog {
+    background:
+        radial-gradient(ellipse 40% 34% at 50% 0%, rgba(var(--stone), .05), rgba(var(--stone), 0)),
+        radial-gradient(ellipse 56% 40% at 50% 0%, rgba(var(--lsreg-silver-rgb), .09), rgba(var(--lsreg-silver-rgb), 0)),
+        var(--ls-toplight),
+        linear-gradient(180deg, rgba(18, 18, 20, .97), rgba(8, 8, 9, .96) 40%, rgba(3, 3, 4, .97));
+    box-shadow: var(--ls-elevation-high), 0 0 calc(var(--u) * 90) calc(var(--u) * -34) rgba(var(--lsreg-silver-rgb), .4);
+}
+
+html[data-theme="regal"] .dialog > .top {
+    background: linear-gradient(90deg, rgba(var(--ls-ink-rgb), 0), rgba(var(--ls-ink-rgb), .24) 20%, var(--ls-ink) 50%, rgba(var(--ls-ink-rgb), .24) 80%, rgba(var(--ls-ink-rgb), 0));
+    box-shadow: 0 0 calc(var(--u) * 12) rgba(var(--lsreg-silver-rgb), .55);
+    animation: lsreg-draw 1s var(--ls-ease-out) .08s both;
+}
+
+/* The second rule under the dialog's lit top edge, and the faint rule at its foot: the Dialog's crown and foot. */
+html[data-theme="regal"] .dialog > .trim-crown {
+    display: block;
+    top: calc(var(--u) * 6);
+    height: 1px;
+    background: linear-gradient(90deg, rgba(var(--ls-ink-rgb), 0) 34%, rgba(var(--ls-ink-rgb), .3) 34%, rgba(var(--ls-ink-rgb), .44) 50%, rgba(var(--ls-ink-rgb), .3) 66%, rgba(var(--ls-ink-rgb), 0) 66%);
+    animation: lsreg-draw 1s var(--ls-ease-out) .16s both;
+}
+
+html[data-theme="regal"] .dialog > .trim-foot {
+    display: block;
+    height: 1px;
+    background: linear-gradient(90deg, rgba(var(--ls-ink-rgb), 0), rgba(var(--ls-ink-rgb), .1) 25%, rgba(var(--ls-ink-rgb), .24) 50%, rgba(var(--ls-ink-rgb), .1) 75%, rgba(var(--ls-ink-rgb), 0));
+    animation: lsreg-draw 1s var(--ls-ease-out) .24s both;
+}
+
+html[data-theme="regal"] .veil > .dialog::before,
+html[data-theme="regal"] .veil > .dialog::after {
+    content: '';
+    position: absolute;
+    top: calc(var(--u) * 6 - 2px);
+    left: 34%;
+    width: 5px;
+    height: 5px;
+    margin-left: -2px;
+    border-radius: 50%;
+    background: var(--ls-ink);
+    box-shadow: 0 0 calc(var(--u) * 8) rgba(var(--lsreg-silver-rgb), .9);
+    pointer-events: none;
+    animation: lsreg-stud .5s var(--ls-ease-out) .7s both;
+}
+
+html[data-theme="regal"] .veil > .dialog::after {
+    left: 66%;
+    margin-left: -3px;
+}
+
+html[data-theme="regal"] .dialog > header .kicker {
+    letter-spacing: .3em;
+    color: var(--ls-mute);
+}
+
+html[data-theme="regal"] .dialog > header h2 {
+    font-family: var(--lsreg-display);
+    font-size: calc(var(--u) * 27);
+    font-weight: 600;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--ls-ink);
+    text-shadow: 0 0 calc(var(--u) * 18) rgba(var(--lsreg-silver-rgb), .45), 0 1px 2px rgba(0, 0, 0, .8);
+    animation: lsreg-carve 1.2s var(--ls-ease-out) .12s both;
+}
+
+/* ================================================================== rules (Rule) */
+
+html[data-theme="regal"] .rule .toward {
+    background: linear-gradient(90deg, rgba(var(--ls-ink-rgb), 0), rgba(var(--ls-ink-rgb), .5));
+    transform-origin: 100% 50%;
+    animation: lsreg-lead .9s var(--ls-ease-out) .2s both;
+}
+
+html[data-theme="regal"] .rule .away {
+    background: linear-gradient(90deg, rgba(var(--ls-ink-rgb), .5), rgba(var(--ls-ink-rgb), 0));
+    transform-origin: 0 50%;
+    animation: lsreg-lead .9s var(--ls-ease-out) .2s both;
+}
+
+/* The middle mark is a ring between two dots. */
+html[data-theme="regal"] .rule .diamond {
+    width: calc(var(--u) * 8);
+    height: calc(var(--u) * 8);
+    margin: 0 calc(var(--u) * 6);
+    box-sizing: border-box;
+    border: 1px solid rgba(var(--ls-ink-rgb), .9);
+    border-radius: 50%;
+    background: none;
+    box-shadow: 0 0 calc(var(--u) * 10) rgba(var(--lsreg-silver-rgb), .6);
+    transform: none;
+    animation: lsreg-stud .6s var(--ls-ease-out) .5s both;
+}
+
+html[data-theme="regal"] .rule .stud {
+    width: 3px;
+    height: 3px;
+    margin: 0 calc(var(--u) * 4);
+    border-radius: 50%;
+    background: rgba(var(--ls-ink-rgb), .8);
+    transform: none;
+    animation: lsreg-stud .5s var(--ls-ease-out) .7s both;
+}
+
+/* ================================================================== the bar of hints (HintBar) */
+
+html[data-theme="regal"] footer.bar::before {
+    background:
+        var(--ls-rule) left top / 100% 1px no-repeat,
+        radial-gradient(ellipse 40% 100% at 50% 0%, rgba(var(--lsreg-silver-rgb), .07), rgba(var(--lsreg-silver-rgb), 0));
+    transform-origin: 50% 0;
+    animation: lsreg-draw 1.1s var(--ls-ease-out) .1s both;
+}
+
+html[data-theme="regal"] footer.bar > .line > .pip {
+    top: calc(var(--u) * -3.5);
+    width: calc(var(--u) * 8);
+    height: calc(var(--u) * 8);
+    margin-left: calc(var(--u) * -4);
+    box-sizing: border-box;
+    border: 1px solid rgba(var(--ls-ink-rgb), .9);
+    border-radius: 50%;
+    background: var(--ls-canvas);
+    box-shadow: 0 0 calc(var(--u) * 10) rgba(var(--lsreg-silver-rgb), .7);
+    transform: none;
+    animation: lsreg-stud .6s var(--ls-ease-out) .7s both;
+}
+
+html[data-theme="regal"] footer.bar > .row {
+    background: none;
+}
+
+html[data-theme="regal"] footer.bar .dot {
+    width: 3px;
+    height: 3px;
+    border-radius: 50%;
+    background: rgba(var(--ls-ink-rgb), .3);
+    transform: none;
+}
+
+/* ================================================================== key caps (KeyCap) */
+
+html[data-theme="regal"] .cap.key,
+html[data-theme="regal"] .cap.bumper {
+    background:
+        linear-gradient(180deg, rgba(255, 255, 255, .12), rgba(255, 255, 255, 0) 52%) padding-box,
+        linear-gradient(180deg, #1c1c1f, #0b0b0c) padding-box,
+        linear-gradient(180deg, rgba(243, 237, 226, .8), rgba(243, 237, 226, .26)) border-box;
+    box-shadow:
+        0 calc(var(--u) * 2) 0 0 #1d1d20,
+        0 calc(var(--u) * 4) calc(var(--u) * 8) rgba(0, 0, 0, .7);
+}
+
+html[data-theme="regal"] .cap.key {
+    border-radius: calc(var(--u) * 2);
+}
+
+/* ================================================================== the scroll bar (Scrollbar) */
+
+html[data-theme="regal"] .bar .thumb::after {
+    width: 2px;
+    margin-left: -1px;
+    background: linear-gradient(180deg, rgba(var(--ls-ink-rgb), .3), var(--ls-ink) 50%, rgba(var(--ls-ink-rgb), .3));
+}
+
+html[data-theme="regal"] .bar .thumb::before {
+    width: calc(var(--u) * 8);
+    height: calc(var(--u) * 8);
+    margin: calc(var(--u) * -4) 0 0 calc(var(--u) * -4);
+    box-sizing: border-box;
+    border: 1px solid rgba(var(--ls-ink-rgb), .9);
+    border-radius: 50%;
+    background: var(--ls-canvas);
+    box-shadow: 0 0 calc(var(--u) * 8) rgba(var(--lsreg-silver-rgb), .7);
+    transform: none;
+}
+
+/* ================================================================== measures (Meter, Pips, Slider, Choice, Toggle) */
+
+html[data-theme="regal"] .meter .track {
+    border-radius: calc(var(--u) * 2);
+    background:
+        linear-gradient(180deg, rgba(0, 0, 0, .82), rgba(14, 14, 16, .92)) padding-box,
+        linear-gradient(180deg, rgba(243, 237, 226, .14), rgba(243, 237, 226, .46)) border-box;
+}
+
+html[data-theme="regal"] .meter .bar > .stud {
+    border-radius: 50%;
+    background: var(--ls-ink);
+    box-shadow: 0 0 calc(var(--u) * 6) rgba(var(--lsreg-silver-rgb), .7);
+    transform: scale(.6);
+}
+
+html[data-theme="regal"] .meter.ice .fill {
+    background:
+        linear-gradient(90deg, rgba(255, 255, 255, 0) calc(100% - 6px), rgba(255, 255, 255, .85)),
+        linear-gradient(180deg, rgba(255, 255, 255, .5), rgba(255, 255, 255, .08) 42%, rgba(0, 0, 0, .3)),
+        linear-gradient(90deg, #8e959f, #ced6e2 60%, #f6f1e8);
+}
+
+html[data-theme="regal"] .pips .pip,
+html[data-theme="regal"] .pips .pip.lit {
+    border-radius: 50%;
+    transform: none;
+}
+
+html[data-theme="regal"] .pips .pip.lit {
+    transform: scale(1.15);
+}
+
+html[data-theme="regal"] .slider .track {
+    border-radius: 1px;
+    height: calc(var(--u) * 4);
+    background: rgba(0, 0, 0, .6);
+    box-shadow: 0 1px 0 rgba(var(--ls-ink-rgb), .2), 0 -1px 0 rgba(0, 0, 0, .7);
+}
+
+html[data-theme="regal"] .slider .fill {
+    border-radius: 1px;
+    background: linear-gradient(90deg, rgba(var(--lsreg-silver-rgb), .2), rgba(var(--lsreg-silver-rgb), .75) 70%, var(--ls-ink));
+    box-shadow: 0 0 calc(var(--u) * 10) calc(var(--u) * -1) rgba(var(--lsreg-silver-rgb), .7);
+}
+
+html[data-theme="regal"] .slider .tick {
+    top: calc(var(--u) * 9);
+    background: rgba(var(--ls-ink-rgb), .26);
+}
+
+/* The thumb: a pearl in a fine silver ring. */
+html[data-theme="regal"] .slider .thumb {
+    width: calc(var(--u) * 16);
+    height: calc(var(--u) * 16);
+    margin: calc(var(--u) * -8) 0 0 calc(var(--u) * -8);
+    border-radius: 50%;
+    background:
+        radial-gradient(circle at 34% 30%, #ffffff, rgba(255, 255, 255, 0) 42%) padding-box,
+        radial-gradient(circle at 50% 40%, #f3ede2, #9d9a95 88%) padding-box,
+        linear-gradient(180deg, #f6f2ea, #6b6b6e) border-box;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, .8), 0 0 calc(var(--u) * 10) calc(var(--u) * -1) rgba(var(--lsreg-silver-rgb), .7);
+    transform: none;
+}
+
+html[data-theme="regal"] .slider:hover .thumb,
+html[data-theme="regal"] .slider.selected .thumb {
+    transform: scale(1.15);
+}
+
+html[data-theme="regal"] ls-slider [role="slider"]:focus-visible .thumb {
+    transform: scale(1.15);
+}
+
+html[data-theme="regal"] .slider.dragging .thumb {
+    transform: scale(.96);
+}
+
+html[data-theme="regal"] .slider.disabled .thumb {
+    transform: none;
+}
+
+html[data-theme="regal"] .choice .step {
+    border-radius: 1px;
+    background:
+        linear-gradient(180deg, rgba(255, 255, 255, .08), rgba(255, 255, 255, 0) 52%) padding-box,
+        linear-gradient(180deg, #1c1c1f, #0b0b0c) padding-box,
+        linear-gradient(180deg, rgba(243, 237, 226, .7), rgba(243, 237, 226, .22)) border-box;
+}
+
+html[data-theme="regal"] .choice .pips span {
+    width: 4px;
+    height: 4px;
+    margin: 0 calc(var(--u) * 4);
+    border-radius: 50%;
+    background: rgba(var(--ls-ink-rgb), .3);
+    transform: none;
+}
+
+html[data-theme="regal"] .choice .pips .lit {
+    background: var(--ls-ink);
+    box-shadow: 0 0 calc(var(--u) * 8) rgba(var(--lsreg-silver-rgb), .9);
+    transform: scale(1.5);
+}
+
+html[data-theme="regal"] .toggle .lit {
+    background: linear-gradient(90deg, rgba(var(--lsreg-silver-rgb), .04), rgba(var(--lsreg-silver-rgb), .34));
+    box-shadow: 0 0 calc(var(--u) * 14) calc(var(--u) * -2) rgba(var(--lsreg-silver-rgb), .6);
+}
+
+html[data-theme="regal"] .toggle .gem {
+    background:
+        radial-gradient(circle at 34% 28%, #ffffff, rgba(255, 255, 255, 0) 40%),
+        radial-gradient(circle at 50% 40%, #f3ede2, #a29f99 88%);
+}
+
+/* ================================================================== the smaller parts */
+
+/* A tooltip's point was a square on its corner: this theme's tips have none. */
+html[data-theme="regal"] .tip .point {
+    display: none;
+}
+
+html[data-theme="regal"] .ls-tip {
+    border-radius: 1px;
+    background:
+        linear-gradient(180deg, rgba(255, 255, 255, .06), rgba(255, 255, 255, 0) 46%) padding-box,
+        linear-gradient(180deg, #19191b, #09090a) padding-box,
+        linear-gradient(180deg, rgba(243, 237, 226, .6), rgba(243, 237, 226, .18)) border-box;
+    box-shadow: var(--ls-elevation), 0 0 calc(var(--u) * 24) calc(var(--u) * -8) rgba(var(--lsreg-silver-rgb), .5);
+}
+
+html[data-theme="regal"] .tag {
+    border-radius: 1px;
+    letter-spacing: .16em;
+}
+
+html[data-theme="regal"] .segmented {
+    border-radius: 1px;
+}
+
+/* A trait's mark on an item's card. */
+html[data-theme="regal"] .trait .pip {
+    border-radius: 50%;
+    transform: none;
+}
+
+/* ================================================================== pages
+   What a page draws itself in Lodestar's way: its headings in this theme's type, its diamonds as studs. */
+
+/* The Tab menu: the four menus' names carved, the rose's four diagonal stones cut to round studs (the stone's
+   outline becomes one round dash, moved down onto the ring). */
+html[data-theme="regal"] .hub .entry .label {
+    font-family: var(--lsreg-display);
+    font-size: calc(var(--u) * 26);
+    font-weight: 600;
+    letter-spacing: .24em;
+    color: var(--ls-ink-2);
+    text-shadow: var(--ls-text-shadow), 0 0 calc(var(--u) * 16) rgba(var(--lsreg-silver-rgb), .3);
+}
+
+html[data-theme="regal"] .hub .entry:hover .label,
+html[data-theme="regal"] .hub .entry.chosen .label,
+html[data-theme="regal"] .hub .entry.levelup .label {
+    color: var(--ls-ink);
+    text-shadow: var(--ls-text-shadow), 0 0 calc(var(--u) * 18) rgba(var(--lsreg-silver-rgb), .7);
+}
+
+/* The rose's four stones are studs (the hub's own .stud circles). */
+html[data-theme="regal"] .hub .rose .stone {
+    display: none;
+}
+
+html[data-theme="regal"] .hub .rose .stud {
+    display: inline;
+    fill: var(--ls-ink);
+    stroke: none;
+}
+
+html[data-theme="regal"] .stats h2.name {
+    font-family: var(--lsreg-display);
+    font-weight: 600;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+}
+
+/* The main menu: its entries in carved capitals. */
+html[data-theme="regal"] .menu > .sheet > .entries .rows .row .label {
+    font-family: var(--lsreg-display);
+    font-size: calc(var(--u) * 21);
+    font-weight: 600;
+    letter-spacing: .22em;
+    text-transform: uppercase;
+}
+
+/* The skills menu: the chosen skill's name over its stars. */
+html[data-theme="regal"] .sky header.of h1 {
+    font-family: var(--lsreg-display);
+    font-size: calc(var(--u) * 36);
+    font-weight: 600;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    text-shadow: var(--ls-text-shadow), 0 0 calc(var(--u) * 22) rgba(var(--lsreg-silver-rgb), .4);
+    animation: lsreg-carve 1.2s var(--ls-ease-out) both;
+}
+
+html[data-theme="regal"] .sky header.of .kicker {
+    letter-spacing: .3em;
+    color: var(--ls-mute);
+}
+
+/* The character menu: the chosen part of the rail in the lists' band, and the race's name carved. */
+html[data-theme="regal"] .rail .tab .niche {
+    background:
+        linear-gradient(90deg, rgba(var(--ls-ink-rgb), 0), rgba(var(--ls-ink-rgb), .42) 45%, rgba(var(--ls-ink-rgb), 0)) left top / 100% 1px no-repeat,
+        linear-gradient(90deg, rgba(var(--ls-ink-rgb), 0), rgba(var(--ls-ink-rgb), .42) 45%, rgba(var(--ls-ink-rgb), 0)) left bottom / 100% 1px no-repeat,
+        radial-gradient(ellipse 55% 130% at 45% 50%, rgba(var(--lsreg-silver-rgb), .14), rgba(var(--lsreg-silver-rgb), 0));
+}
+
+html[data-theme="regal"] .rail .tab.on .count {
+    color: var(--ls-ink);
+}
+
+html[data-theme="regal"] .race h2,
+html[data-theme="regal"] .detail h2 {
+    font-family: var(--lsreg-display);
+    font-weight: 600;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+}
+
+/* The sculpt view's knots go; its edge studs are round. */
+html[data-theme="regal"] img.knot {
+    display: none;
+}
+
+/* Every other small square on its corner Lodestar draws: round, so the turn it is given does not show. */
+html[data-theme="regal"] .search .dot,
+html[data-theme="regal"] .menu .topic .pip,
+html[data-theme="regal"] .menu .choice .pin,
+html[data-theme="regal"] .menu .pips .pip,
+html[data-theme="regal"] .menu .pips .pip .gem,
+html[data-theme="regal"] .factions .cut,
+html[data-theme="regal"] .rail .bead,
+html[data-theme="regal"] .stats .legend i,
+html[data-theme="regal"] .about .dot,
+html[data-theme="regal"] .controls .awaited i,
+html[data-theme="regal"] .lodestar .rule .gem,
+html[data-theme="regal"] .bar .fill::after,
+html[data-theme="regal"] .detail .bead,
+html[data-theme="regal"] .history .dot,
+html[data-theme="regal"] .cell .stud,
+html[data-theme="regal"] .cell .lamp,
+html[data-theme="regal"] .horizon .gem,
+html[data-theme="regal"] .speech .stud,
+html[data-theme="regal"] .speech .star,
+html[data-theme="regal"] .tracker .lozenge,
+html[data-theme="regal"] .compass .foe,
+html[data-theme="regal"] .compass .needle,
+html[data-theme="regal"] .compass .wings .dot,
+html[data-theme="regal"] .crosshair .mark,
+html[data-theme="regal"] .nameplate .stone,
+html[data-theme="regal"] .target .stone,
+html[data-theme="regal"] .toast .mark,
+html[data-theme="regal"] .plate .dot,
+html[data-theme="regal"] .plate .pip,
+html[data-theme="regal"] .meter > .pip,
+html[data-theme="regal"] .wheel .mark,
+html[data-theme="regal"] .pointer span,
+html[data-theme="regal"] .arrange .zone .pip,
+html[data-theme="regal"] .arrange .name .pip {
+    border-radius: 50%;
+}
+
+html[data-theme="regal"] .bead,
+html[data-theme="regal"] .layer .bead {
+    border-radius: 50%;
+}

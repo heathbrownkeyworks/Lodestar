@@ -1,0 +1,140 @@
+[center][color=#f59e0b][size=6][b]L O D E S T A R[/b][/size][/color]
+[color=#b8a285][size=3]Mod Author Guide: Syncing With Lodestar's Theme Engine[/size][/color]
+[color=#b8a285]SKSE Theme Broadcast API, CSS Tokens & Ultralight 2.0 Notes[/color]
+
+[color=#382c1f]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[/color][/center]
+
+[size=5][b][color=#f59e0b]Overview[/color][/b][/size]
+
+[b][color=#fbbf24]Make your Magelight UI mod follow the player's Lodestar theme and UI scale automatically.[/color][/b]
+
+Lodestar ships five built-in themes and broadcasts theme and scale changes over SKSE messaging. If your mod draws its own UI through Magelight UI, you can listen for one lightweight message using a single standalone header ([font=Courier New]LodestarAPI.h[/font]) with zero dependency on Lodestar or CommonLibSSE headers. If Lodestar is not installed, no message ever arrives and your mod simply stays on its own default theme.
+
+
+[center][color=#382c1f]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[/color][/center]
+
+[size=5][b][color=#f59e0b]Built-In Theme IDs[/color][/b][/size]
+
+[list]
+[*][font=Courier New]skyrim[/font] - [color=#fbbf24]Lodestar[/color] (default: frosted silver, mountain mist, compass brackets, ice accent, Jost font)[/*]
+[*][font=Courier New]regal[/font] - [color=#fbbf24]Regal[/color] (dark glass, ivory ink, Cinzel capital headings, clean rules, round corner studs)[/*]
+[*][font=Courier New]obsidian[/font] - [color=#fbbf24]Obsidian[/color] (strict monochrome black glass, hairline plates, white L-tick corners)[/*]
+[*][font=Courier New]frost[/font] - [color=#fbbf24]Frost[/color] (faint cool-tinted glass, open frame, traveling rim highlight along lists)[/*]
+[*][font=Courier New]ostim[/font] - [color=#fbbf24]OStim[/color] (nocturnal Art-Deco salon, stepped twilight-blue and rose-blush corner clasps, corner jewels, velvet glass)[/*]
+[/list]
+
+Theme IDs are always plain lowercase strings and are applied via [font=Courier New]data-theme="<id>"[/font] on [font=Courier New]<html>[/font]. The default [font=Courier New]skyrim[/font] theme needs no attribute.
+
+
+[center][color=#382c1f]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[/color][/center]
+
+[size=5][b][color=#f59e0b]LodestarAPI.h (Verbatim Header)[/color][/b][/size]
+
+Copy this file directly into your SKSE plugin project. It requires only [font=Courier New]<cstdint>[/font].
+
+[font=Courier New]#pragma once
+#include <cstdint>
+
+namespace LodestarAPI
+{
+    inline constexpr const char*   kPluginName = "Lodestar";
+    inline constexpr std::uint32_t kThemeMessage = 0x4C54484D;  // 'LTHM'
+    inline constexpr std::uint32_t kThemeMessageVersion = 1;
+
+    // Sent once at kDataLoaded and again each time the player changes theme or scale.
+    // The payload lives only for the call: copy it.
+    struct ThemeMessage
+    {
+        std::uint32_t version;    // kThemeMessageVersion (1 or more)
+        char          theme[32];  // null-terminated theme id (e.g. "skyrim")
+        float         scale;      // Lodestar UI scale (1.0 is native design size)
+    };
+    static_assert(sizeof(ThemeMessage) == 40);
+}[/font]
+
+[color=#b8a285][b]Forward compatibility:[/b] The struct only ever grows at the end. Always check [font=Courier New]a_message->dataLen >= sizeof(LodestarAPI::ThemeMessage)[/font] and [font=Courier New]m.version >= 1[/font], and read only the fields your plugin knows about.[/color]
+
+
+[center][color=#382c1f]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[/color][/center]
+
+[size=5][b][color=#f59e0b]Registering the SKSE Listener & Pushing to Magelight[/color][/b][/size]
+
+Register once during [font=Courier New]SKSEPluginLoad[/font] (remember SKSE retains only one listener per plugin/sender pair):
+
+[font=Courier New]SKSE::GetMessagingInterface()->RegisterListener("Lodestar", OnLodestar);[/font]
+
+Copy the message and call [font=Courier New]InvokeJS[/font] on your Magelight view. Also invoke [font=Courier New]PushThemeToPage()[/font] on Magelight's [font=Courier New]ViewDomReady[/font] event as a safety net in case Lodestar's [font=Courier New]kDataLoaded[/font] message arrived before your view finished loading:
+
+[font=Courier New]#include <cstring>
+#include <format>
+#include <string>
+#include "LodestarAPI.h"
+#include "MagelightUI_API.h"
+
+static std::string g_theme;
+static float       g_scale = 1.0f;
+
+void PushThemeToPage()
+{
+    if (g_theme.empty() || !g_view) return;
+    const auto js = std::format(
+        "if (window.lodestarTheme) lodestarTheme('{}', {{ fromLodestar: true, scale: {} }});",
+        g_theme, g_scale);
+    g_api->InvokeJS(g_view, js.c_str());
+}
+
+void OnLodestar(SKSE::MessagingInterface::Message* a_message)
+{
+    if (a_message->type != LodestarAPI::kThemeMessage ||
+        a_message->dataLen < sizeof(LodestarAPI::ThemeMessage)) return;
+    const auto& m = *static_cast<const LodestarAPI::ThemeMessage*>(a_message->data);
+    if (m.version < 1) return;
+    g_theme.assign(m.theme, strnlen(m.theme, sizeof m.theme));
+    g_scale = m.scale;
+    PushThemeToPage();
+}[/font]
+
+If your page does not use a [font=Courier New]lodestarTheme()[/font] helper, update [font=Courier New]document.documentElement.dataset.theme[/font] and [font=Courier New]document.documentElement.style.setProperty('--ls-scale', scale)[/font] directly inside your JS callback.
+
+
+[center][color=#382c1f]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[/color][/center]
+
+[size=5][b][color=#f59e0b]Core CSS Design Tokens[/color][/b][/size]
+
+Lodestar views measure layout from a 1080-line reference height so sizes stay consistent across resolutions:
+
+[list]
+[*][color=#fbbf24]Scaling variables[/color] - [font=Courier New]--ls-scale[/font] (default [font=Courier New]0.8[/font], range [font=Courier New]0.5[/font] to [font=Courier New]1.1[/font]), [font=Courier New]--uf: calc(100vh / 1080)[/font] (frame anchors), [font=Courier New]--u: calc(var(--uf) * var(--ls-scale))[/font] (text, icons, rows, padding)[/*]
+[*][color=#fbbf24]Surfaces & glass[/color] - [font=Courier New]--ls-canvas[/font], [font=Courier New]--ls-surface[/font], [font=Courier New]--ls-raised[/font], [font=Courier New]--ls-plate[/font], [font=Courier New]--ls-plate-deep[/font], [font=Courier New]--ls-scrim[/font], [font=Courier New]--ls-plate-fall[/font][/*]
+[*][color=#fbbf24]Text & lines[/color] - [font=Courier New]--ls-ink[/font], [font=Courier New]--ls-ink-2[/font], [font=Courier New]--ls-mute[/font], [font=Courier New]--ls-faint[/font], [font=Courier New]--ls-hairline[/font], [font=Courier New]--ls-bracket[/font], [font=Courier New]--ls-metal[/font], [font=Courier New]--ls-metal-soft[/font][/*]
+[*][color=#fbbf24]Accents & meaning[/color] - [font=Courier New]--ls-ice[/font], [font=Courier New]--ls-ice-deep[/font], [font=Courier New]--ls-ice-glow[/font], [font=Courier New]--ls-ice-veil[/font], [font=Courier New]--ls-warm[/font], [font=Courier New]--ls-loss[/font], [font=Courier New]--ls-gain[/font], [font=Courier New]--ls-enchanted[/font], [font=Courier New]--ls-consumable[/font], [font=Courier New]--ls-stolen[/font][/*]
+[*][color=#fbbf24]Vitals & typography[/color] - [font=Courier New]--ls-health[/font], [font=Courier New]--ls-magicka[/font], [font=Courier New]--ls-stamina[/font], [font=Courier New]--ls-font[/font], [font=Courier New]--ls-font-display[/font], [font=Courier New]--ls-font-mono[/font], [font=Courier New]--ls-font-book[/font], [font=Courier New]--ls-font-book-title[/font], [font=Courier New]--ls-font-hand[/font][/*]
+[*][color=#fbbf24]RGB channel helpers[/color] - [font=Courier New]--ls-ink-rgb[/font], [font=Courier New]--ls-ice-rgb[/font], [font=Courier New]--ls-warm-rgb[/font], [font=Courier New]--ls-loss-rgb[/font], [font=Courier New]--ls-gain-rgb[/font], and stone RGB tokens for pairing with [font=Courier New]rgba(var(--ls-ice-rgb), .3)[/font][/*]
+[/list]
+
+
+[center][color=#382c1f]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[/color][/center]
+
+[size=5][b][color=#f59e0b]Ultralight 2.0 (WebKit 615) Constraints[/color][/b][/size]
+
+[list]
+[*][color=#fbbf24]Fonts[/color] - bundle [font=Courier New].woff[/font] files only; Ultralight 2.0 does not decode [font=Courier New].woff2[/font][/*]
+[*][color=#fbbf24]No color-mix()[/color] - use RGB channel variables with [font=Courier New]rgba(var(--ls-*-rgb), alpha)[/font] instead[/*]
+[*][color=#fbbf24]No inset box-shadow[/color] - draw inner borders and top-edge highlights with linear gradients or pseudo-elements[/*]
+[*][color=#fbbf24]HTMLMediaElement shim[/color] - Ultralight 2.0 omits [font=Courier New]globalThis.HTMLMediaElement[/font], which Svelte 5 checks during non-delegated event wiring; add [font=Courier New]globalThis.HTMLMediaElement ??= class HTMLMediaElement {};[/font] in an inline script before loading Svelte 5 bundles or web components[/*]
+[/list]
+
+
+[center][color=#382c1f]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[/color][/center]
+
+[size=5][b][color=#f59e0b]Lodestar Kit Web Components (Status Note)[/color][/b][/size]
+
+Internal ColdSun mods (such as Tailor, Horde, and Romantasy) use an optional drop-in web component bundle ([font=Courier New]lodestar-kit[/font]) exposing custom tags like [font=Courier New]<ls-panel>[/font], [font=Courier New]<ls-toggle>[/font], [font=Courier New]<ls-slider>[/font], [font=Courier New]<ls-button>[/font], [font=Courier New]<ls-list>[/font], and [font=Courier New]<ls-theme-select>[/font], with stable [font=Courier New]data-part[/font] CSS hooks ([font=Courier New]frame[/font], [font=Courier New]track[/font], [font=Courier New]fill[/font], [font=Courier New]knob[/font], [font=Courier New]body[/font], [font=Courier New]content[/font]) for theme authors.
+
+[color=#b8a285][b]Licensing note:[/b] External redistribution terms for [font=Courier New]lodestar-kit[/font] have not been finalized yet during the beta. Any SKSE plugin may adopt the standalone [font=Courier New]LodestarAPI.h[/font] theme broadcast header and match Lodestar's palette tokens today; public kit redistribution will be announced before 1.0.[/color]
+
+
+[center][color=#382c1f]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[/color]
+
+[color=#b8a285]Created by[/color] [color=#f59e0b]ColdSun[/color]
+[color=#b8a285]Website & Issue Tracker: [url=https://www.coldsunscreations.com]coldsunscreations.com[/url][/color][/center]

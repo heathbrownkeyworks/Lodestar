@@ -1,0 +1,258 @@
+[
+ {
+  "name": "01-your-mods",
+  "scenario": "typical",
+  "sizes": [
+   "1080",
+   "1440",
+   "wide"
+  ],
+  "backdrop": "dungeon"
+ },
+ {
+  "name": "02-down-the-list",
+  "scenario": "typical",
+  "keys": "KeyS,KeyS,KeyS,KeyS,KeyS,KeyS,KeyS,KeyS,KeyS,KeyS,KeyS,KeyS,KeyS,KeyS",
+  "backdrop": "snow"
+ },
+ {
+  "name": "03-filter",
+  "scenario": "typical",
+  "keys": "Space,KeyT,KeyR,KeyU,KeyE",
+  "backdrop": "dungeon"
+ },
+ {
+  "name": "04-filter-none",
+  "scenario": "typical",
+  "keys": "Space,KeyZ,KeyZ,KeyZ,Enter",
+  "backdrop": "dungeon"
+ },
+ {
+  "name": "05-registering",
+  "scenario": "registering",
+  "backdrop": "tundra"
+ },
+ {
+  "name": "06-registered-more",
+  "scenario": "registering",
+  "keys": "KeyS,event:registered,event:registered,event:registered",
+  "backdrop": "tundra"
+ },
+ {
+  "name": "07-stress-top",
+  "scenario": "stress",
+  "sizes": [
+   "1080",
+   "1440"
+  ],
+  "backdrop": "dungeon"
+ },
+ {
+  "name": "08-stress-long-name",
+  "scenario": "stress",
+  "keys": "Space,KeyG,KeyI,KeyG,KeyA,KeyN,Enter",
+  "backdrop": "dungeon"
+ },
+ {
+  "name": "09-stress-thirty-pages",
+  "scenario": "stress",
+  "keys": "Space,KeyT,KeyH,KeyI,KeyR,KeyT,KeyY,Space,KeyP,Enter",
+  "backdrop": "dungeon"
+ },
+ {
+  "name": "10-stress-end",
+  "scenario": "stress",
+  "keys": "End",
+  "backdrop": "dungeon"
+ },
+ {
+  "name": "11-empty",
+  "scenario": "empty",
+  "sizes": [
+   "1080",
+   "1440"
+  ],
+  "backdrop": "dungeon"
+ },
+ {
+  "name": "12-pad",
+  "scenario": "typical",
+  "keys": "pad:dpadDown,pad:dpadDown,pad:dpadDown,pad:rightTrigger",
+  "backdrop": "dungeon"
+ },
+ {
+  "name": "20-thieves-guild-logo",
+  "scenario": "typical",
+  "keys": "Space,KeyT,KeyH,KeyI,KeyE,KeyV,KeyE,KeyS,Space,KeyG,KeyU,KeyI,KeyL,KeyD,Enter,KeyE,wait:700",
+  "sizes": [
+   "1080",
+   "1440",
+   "wide"
+  ],
+  "backdrop": "dungeon"
+ },
+ {
+  "name": "21-truehud-general",
+  "scenario": "typical",
+  "keys": "Space,KeyT,KeyR,KeyU,KeyE,KeyH,KeyU,KeyD,Enter,KeyE,wait:700",
+  "backdrop": "snow"
+ },
+ {
+  "name": "22-truehud-two-columns",
+  "scenario": "typical",
+  "keys": "Space,KeyT,KeyR,KeyU,KeyE,KeyH,KeyU,KeyD,Enter,KeyE,wait:700,Digit2,wait:500",
+  "sizes": [
+   "1080",
+   "1440",
+   "wide"
+  ],
+  "backdrop": "dungeon"
+ },
+ {
+  "name": "23-list-dialog",
+  "scenario": "typical",
+  "keys": "Space,KeyT,KeyR,KeyU,KeyE,KeyH,KeyU,KeyD,Enter,KeyE,wait:700,Digit2,wait:500,KeyE,wait:500,KeyS",
+  "backdrop": "dungeon"
+ },
+ {
+  "name": "24-slider-dialog",
+  "scenario": "typical",
+  "keys": "Space,KeyT,KeyR,KeyU,KeyE,KeyH,KeyU,KeyD,Enter,KeyE,wait:700,Digit2,wait:500,KeyD,KeyS,KeyS,KeyS,KeyE,wait:500,KeyD,KeyD",
+  "backdrop": "dungeon"
+ },
+ {
+  "name": "25-hotkeys-and-colours",
+  "scenario": "typical",
+  "keys": "Space,KeyH,KeyO,KeyT,KeyK,KeyE,KeyY,Space,KeyR,KeyE,KeyM,KeyI,KeyN,KeyD,KeyE,KeyR,Enter,KeyE,wait:700",
+  "backdrop": "tundra"
+ },
+ {
+  "name": "26-colour-dialog",
+  "scenario": "typical",
+  "keys": "Space,KeyH,KeyO,KeyT,KeyK,KeyE,KeyY,Space,KeyR,KeyE,KeyM,KeyI,KeyN,KeyD,KeyE,KeyR,Enter,KeyE,wait:700,KeyS,KeyE,wait:500,KeyS,KeyD",
+  "backdrop": "tundra"
+ },
+ {
+  "name": "27-press-a-key",
+  "scenario": "typical",
+  "keys": "Space,KeyH,KeyO,KeyT,KeyK,KeyE,KeyY,Space,KeyR,KeyE,KeyM,KeyI,KeyN,KeyD,KeyE,KeyR,Enter,KeyE,wait:700,KeyE,wait:500",
+  "backdrop": "tundra"
+ },
+ {
+  "name": "28-key-question",
+  "scenario": "typical",
+  "keys": "Space,KeyH,KeyO,KeyT,KeyK,KeyE,KeyY,Space,KeyR,KeyE,KeyM,KeyI,KeyN,KeyD,KeyE,KeyR,Enter,KeyE,wait:700,KeyE,wait:400,KeyR,wait:500",
+  "backdrop": "tundra"
+ },
+ {
+  "name": "29-horses-life-logo",
+  "scenario": "typical",
+  "keys": "Space,KeyH,KeyO,KeyR,KeyS,KeyE,Enter,KeyE,wait:700",
+  "backdrop": "dungeon"
+ },
+ {
+  "name": "30-horses-life-coloured",
+  "scenario": "typical",
+  "keys": "Space,KeyH,KeyO,KeyR,KeyS,KeyE,Enter,KeyE,wait:700,Digit1,wait:500",
+  "backdrop": "dungeon"
+ },
+ {
+  "name": "31-quickloot-flash-logo",
+  "scenario": "typical",
+  "keys": "Space,KeyQ,KeyU,KeyI,KeyC,KeyK,KeyL,KeyO,KeyO,KeyT,Enter,KeyE,wait:700",
+  "backdrop": "dungeon"
+ },
+ {
+  "name": "32-dyndolod-list",
+  "scenario": "typical",
+  "keys": "Space,KeyD,KeyY,KeyN,KeyD,KeyO,KeyL,KeyO,KeyD,Enter,KeyE,wait:700,Digit2,wait:500",
+  "backdrop": "snow"
+ },
+ {
+  "name": "33-precision-disabled",
+  "scenario": "typical",
+  "keys": "Space,KeyP,KeyR,KeyE,KeyC,KeyI,KeyS,KeyI,KeyO,KeyN,Enter,KeyE,wait:700",
+  "backdrop": "dungeon"
+ },
+ {
+  "name": "34-pages-zone",
+  "scenario": "typical",
+  "keys": "Space,KeyT,KeyR,KeyU,KeyE,KeyH,KeyU,KeyD,Enter,KeyE,wait:700,Digit2,wait:500,KeyA",
+  "backdrop": "dungeon"
+ },
+ {
+  "name": "35-stress-128",
+  "scenario": "stress",
+  "keys": "Space,KeyT,KeyH,KeyI,KeyR,KeyT,KeyY,Space,KeyP,KeyA,KeyG,KeyE,KeyS,Enter,KeyE,wait:700,Digit1,wait:500,PageDown,PageDown,PageDown",
+  "backdrop": "dungeon"
+ },
+ {
+  "name": "36-pad",
+  "scenario": "typical",
+  "keys": "Space,KeyT,KeyR,KeyU,KeyE,KeyH,KeyU,KeyD,Enter,KeyE,wait:700,Digit2,wait:500,pad:dpadRight,pad:dpadDown,pad:dpadDown",
+  "backdrop": "dungeon"
+ },
+ {
+  "name": "40-memory-strip",
+  "scenario": "typical",
+  "keys": "Space,KeyT,KeyR,KeyU,KeyE,KeyH,KeyU,KeyD,Enter",
+  "sizes": [
+   "1080",
+   "1440",
+   "wide"
+  ],
+  "backdrop": "dungeon"
+ },
+ {
+  "name": "41-memory-zone",
+  "scenario": "typical",
+  "keys": "Space,KeyT,KeyR,KeyU,KeyE,KeyH,KeyU,KeyD,Enter,KeyD,KeyD",
+  "backdrop": "snow"
+ },
+ {
+  "name": "42-restoring",
+  "scenario": "newgame",
+  "keys": "wait:900",
+  "sizes": [
+   "1080",
+   "1440"
+  ],
+  "backdrop": "dungeon"
+ },
+ {
+  "name": "43-restoring-refused",
+  "scenario": "newgame",
+  "keys": "wait:600,KeyE",
+  "backdrop": "dungeon"
+ },
+ {
+  "name": "44-restored",
+  "scenario": "newgame",
+  "keys": "event:restoreEnd",
+  "backdrop": "dungeon"
+ },
+ {
+  "name": "45-profiles",
+  "scenario": "typical",
+  "keys": "KeyP,wait:400,KeyS",
+  "backdrop": "dungeon"
+ },
+ {
+  "name": "46-new-profile",
+  "scenario": "typical",
+  "keys": "KeyP,wait:400,KeyS,KeyS,KeyE,wait:400,KeyH,KeyA,KeyR,KeyD",
+  "backdrop": "tundra"
+ },
+ {
+  "name": "47-forget",
+  "scenario": "typical",
+  "keys": "Space,KeyT,KeyR,KeyU,KeyE,KeyH,KeyU,KeyD,Enter,KeyD,KeyD,KeyE,wait:400",
+  "backdrop": "dungeon"
+ },
+ {
+  "name": "48-empty-profile",
+  "scenario": "typical",
+  "keys": "KeyP,wait:400,KeyS,KeyS,KeyE,wait:400,KeyH,KeyA,KeyR,KeyD,Enter,wait:400",
+  "backdrop": "dungeon"
+ }
+]

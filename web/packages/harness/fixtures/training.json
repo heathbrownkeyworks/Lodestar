@@ -1,0 +1,55 @@
+{
+  "menu": "training",
+  "invented": true,
+  "note": "Invented data, not captured from the game. Replace with a capture in phase 2.",
+  "scenarios": {
+    "typical": {
+      "label": "A master smith, gold for three lessons",
+      "data": { "skill": "Smithing", "level": 42, "progress": 37.5, "trainer": "Master", "limit": 90, "trained": 0, "allowed": 5, "gold": 3250, "costBase": 0, "costMult": 25 }
+    },
+    "broke": {
+      "label": "Not enough gold, and no word on the progress",
+      "data": { "skill": "Sneak", "level": 31, "trainer": "Expert", "limit": 75, "trained": 2, "allowed": 5, "gold": 12, "costBase": 0, "costMult": 15 }
+    },
+    "last": {
+      "label": "One lesson left this level, in a skill of two words",
+      "data": { "skill": "Heavy Armor", "level": 63, "progress": 92, "trainer": "Expert", "limit": 75, "trained": 4, "allowed": 5, "gold": 21480, "costBase": 0, "costMult": 30 }
+    },
+    "spent": {
+      "label": "This level's five lessons taken",
+      "data": { "skill": "Archery", "level": 48, "progress": 81.25, "trainer": "Journeyman", "limit": 50, "trained": 5, "allowed": 5, "gold": 9400, "costBase": 0, "costMult": 10 }
+    },
+    "taught": {
+      "label": "One lesson short of all the trainer can teach",
+      "data": { "skill": "Archery", "level": 49, "progress": 4, "trainer": "Journeyman", "limit": 50, "trained": 0, "allowed": 5, "gold": 9400, "costBase": 0, "costMult": 10 }
+    },
+    "told": {
+      "label": "A game in German, and what the page would like to be told: the skill's id, the trainer's name and limit",
+      "data": { "wanted": true, "id": "Enchanting", "trainerName": "Sergius Turrianus", "skill": "Verzauberung", "level": 74, "progress": 58, "trainer": "Experte", "limit": 75, "trained": 1, "allowed": 5, "gold": 18250, "costBase": 0, "costMult": 60 }
+    },
+    "empty": { "label": "Text the plugin could not read: every field empty, no progress", "data": {} },
+    "garbled": {
+      "label": "Texts that are not numbers: a skill with no level, a cost in words, lessons in words, no rank, progress below nothing",
+      "data": {
+        "progress": -12,
+        "texts": { "skill": "Wayfarer's Lore", "trained": "twice", "cost": "Free", "gold": "1,250 septims" }
+      }
+    },
+    "stress": {
+      "label": "A mod's skill with a very long name and markup in it, huge numbers, 12/5, a token for the rank, progress past the end",
+      "data": {
+        "skill": "Hand-to-Hand & Unarmed Combat <img src=x onerror=\"window.__ran = 1\"> (Þórr’s School of the Æsir-Blessed Fist, 龍の拳) $SkillNameSuffix",
+        "level": 2147483,
+        "progress": 250.75,
+        "trainer": "<b>$TrainerRankGrandmasterOfTheCollegeOfWinterholdAndAllItsHalls</b>",
+        "limit": 2147483647,
+        "trained": 12,
+        "allowed": 5,
+        "gold": 2147483647,
+        "costBase": 999999,
+        "costMult": 100,
+        "windfall": -2147483000
+      }
+    }
+  }
+}

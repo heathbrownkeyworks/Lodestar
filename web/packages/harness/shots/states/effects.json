@@ -1,0 +1,9 @@
+[
+  {"name": "01-paused", "scenario": "paused", "sizes": ["1080", "1440", "wide"], "backdrop": "dungeon"},
+  {"name": "02-snow", "scenario": "paused", "backdrop": "snow"},
+  {"name": "03-tundra-added", "scenario": "paused", "keys": "event:added,event:poisoned,event:added", "backdrop": "tundra"},
+  {"name": "04-always", "scenario": "always", "keys": "event:pause", "sizes": ["1080", "1440"], "backdrop": "dungeon"},
+  {"name": "05-stress", "scenario": "stress", "keys": "event:pause", "sizes": ["1080", "wide"], "backdrop": "dungeon"},
+  {"name": "06-stress-snow", "scenario": "stress", "keys": "event:pause", "backdrop": "snow"},
+  {"name": "07-one", "scenario": "paused", "keys": "event:minute", "backdrop": "dungeon"}
+]

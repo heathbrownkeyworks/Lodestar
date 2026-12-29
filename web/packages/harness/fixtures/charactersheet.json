@@ -1,0 +1,5896 @@
+{
+ "menu": "charactersheet",
+ "invented": true,
+ "note": "The rows, names, columns and icon keys are the mod's own, read from its config and English translation in the Lodestar Test profile; the numbers and who the character is are invented. Replace with a capture in phase 2.",
+ "scenarios": {
+  "typical": {
+   "label": "A level 34 vampire Nord: the stats screen",
+   "data": {
+    "open": "stats",
+    "input": {
+     "open": [
+      [
+       22
+      ]
+     ],
+     "close": [
+      [
+       22
+      ]
+     ]
+    },
+    "stats": {
+     "headers": {
+      "player": "Player",
+      "defence": "Defence",
+      "attack": "Attack",
+      "magic": "Magic",
+      "warrior": "Warrior",
+      "thief": "Thief"
+     },
+     "facts": {
+      "name": [
+       "Name",
+       "Dovahkiin"
+      ],
+      "level": [
+       "Level",
+       "34"
+      ],
+      "race": [
+       "Race",
+       "Nord"
+      ],
+      "perks": [
+       "Open Perks",
+       "3"
+      ],
+      "beast": [
+       "Beast",
+       "Vampire"
+      ],
+      "xp": [
+       "XP",
+       "412 / 760"
+      ]
+     },
+     "lists": {
+      "player": [
+       {
+        "displayName": "Trainings This Level",
+        "displayValue": "3",
+        "iconKey": "av_training"
+       },
+       {
+        "displayName": "Speed",
+        "displayValue": "100",
+        "iconKey": "av_speedmult"
+       },
+       {
+        "displayName": "Inventory Weight",
+        "displayValue": "187.3",
+        "iconKey": "av_inventory_weight"
+       },
+       {
+        "displayName": "Carry Weight",
+        "displayValue": "300",
+        "iconKey": "av_carry_weight"
+       },
+       {
+        "displayName": "Shout Recovery Multi",
+        "displayValue": "0.85",
+        "iconKey": "av_shout_recovery_mult"
+       },
+       {
+        "displayName": "Noise",
+        "displayValue": "1",
+        "iconKey": "av_movement_noise_mult"
+       },
+       {
+        "displayName": "Dragon Souls",
+        "displayValue": "14",
+        "iconKey": "av_dragon_souls"
+       },
+       {
+        "displayName": "Fall Damage Mod",
+        "displayValue": "1",
+        "iconKey": "default_misc"
+       }
+      ],
+      "defence": [
+       {
+        "displayName": "Armor",
+        "displayValue": "412",
+        "iconKey": "av_armor"
+       },
+       {
+        "displayName": "Health",
+        "displayValue": "380 (300)",
+        "iconKey": "av_health"
+       },
+       {
+        "displayName": "Health Rate",
+        "displayValue": "0.7%",
+        "iconKey": "av_health_regen"
+       },
+       {
+        "displayName": "Magicka",
+        "displayValue": "260 (260)",
+        "iconKey": "av_magicka"
+       },
+       {
+        "displayName": "Magicka Rate",
+        "displayValue": "3%",
+        "iconKey": "av_magicka_regen"
+       },
+       {
+        "displayName": "Stamina",
+        "displayValue": "340 (340)",
+        "iconKey": "av_stamina"
+       },
+       {
+        "displayName": "Stamina Rate",
+        "displayValue": "1.6%",
+        "iconKey": "av_stamina_regen"
+       },
+       {
+        "displayName": "Resist Damage",
+        "displayValue": "78% (80%)",
+        "iconKey": "av_resist_damage"
+       },
+       {
+        "displayName": "Resist Disease",
+        "displayValue": "100%",
+        "iconKey": "default_misc"
+       },
+       {
+        "displayName": "Resist Poison",
+        "displayValue": "50%",
+        "iconKey": "av_resist_poison"
+       },
+       {
+        "displayName": "Resist Fire",
+        "displayValue": "50%",
+        "iconKey": "av_resist_fire"
+       },
+       {
+        "displayName": "Resist Shock",
+        "displayValue": "25%",
+        "iconKey": "av_resist_shock"
+       },
+       {
+        "displayName": "Resist Frost",
+        "displayValue": "25%",
+        "iconKey": "av_resist_frost"
+       },
+       {
+        "displayName": "Resist Magic",
+        "displayValue": "10%",
+        "iconKey": "av_resist_magic"
+       }
+      ],
+      "attack": [
+       {
+        "displayName": "Damage Weapon",
+        "displayValue": "58.4",
+        "iconKey": "av_damage"
+       },
+       {
+        "displayName": "Crit. Chance",
+        "displayValue": "12%",
+        "iconKey": "av_critical_chance"
+       },
+       {
+        "displayName": "Weapon Speed",
+        "displayValue": "1",
+        "iconKey": "av_weapon_speed_mult"
+       },
+       {
+        "displayName": "Damage Arrow",
+        "displayValue": "34",
+        "iconKey": "av_damage_arrow"
+       },
+       {
+        "displayName": "Reach",
+        "displayValue": "0.7",
+        "iconKey": "default_misc"
+       },
+       {
+        "displayName": "Stagger",
+        "displayValue": "0.3",
+        "iconKey": "default_misc"
+       }
+      ],
+      "magic": [
+       {
+        "displayName": "Enchanting",
+        "displayValue": "94",
+        "iconKey": "av_enchanting"
+       },
+       {
+        "displayName": "Alteration",
+        "displayValue": "45",
+        "iconKey": "av_alteration"
+       },
+       {
+        "displayName": "Conjuration",
+        "displayValue": "38",
+        "iconKey": "av_conjuration"
+       },
+       {
+        "displayName": "Destruction",
+        "displayValue": "67",
+        "iconKey": "av_destruction"
+       },
+       {
+        "displayName": "Illusion",
+        "displayValue": "41",
+        "iconKey": "av_illusion"
+       },
+       {
+        "displayName": "Restoration",
+        "displayValue": "52",
+        "iconKey": "av_restoration"
+       },
+       {
+        "displayName": "Enchanting Mod",
+        "displayValue": "12%",
+        "iconKey": "av_enchanting"
+       },
+       {
+        "displayName": "Destruction Mod",
+        "displayValue": "25%",
+        "iconKey": "av_destruction"
+       },
+       {
+        "displayName": "Restoration Mod",
+        "displayValue": "5%",
+        "iconKey": "av_restoration"
+       }
+      ],
+      "warrior": [
+       {
+        "displayName": "One Handed",
+        "displayValue": "100",
+        "iconKey": "av_onehanded"
+       },
+       {
+        "displayName": "Two Handed",
+        "displayValue": "32",
+        "iconKey": "av_twohanded"
+       },
+       {
+        "displayName": "Block",
+        "displayValue": "50",
+        "iconKey": "av_block"
+       },
+       {
+        "displayName": "Smithing",
+        "displayValue": "100",
+        "iconKey": "av_smithing"
+       },
+       {
+        "displayName": "Heavy Armor",
+        "displayValue": "100",
+        "iconKey": "av_heavy_armor"
+       },
+       {
+        "displayName": "Light Armor",
+        "displayValue": "20",
+        "iconKey": "av_light_armor"
+       },
+       {
+        "displayName": "One Handed Mod",
+        "displayValue": "20%",
+        "iconKey": "av_onehanded"
+       },
+       {
+        "displayName": "Block Mod",
+        "displayValue": "10%",
+        "iconKey": "av_block"
+       },
+       {
+        "displayName": "Smithing Mod",
+        "displayValue": "30%",
+        "iconKey": "av_smithing"
+       },
+       {
+        "displayName": "Heavy Armor Mod",
+        "displayValue": "15%",
+        "iconKey": "av_heavy_armor"
+       }
+      ],
+      "thief": [
+       {
+        "displayName": "Archery",
+        "displayValue": "42",
+        "iconKey": "av_archery"
+       },
+       {
+        "displayName": "Pickpocket",
+        "displayValue": "28",
+        "iconKey": "av_pickpocket"
+       },
+       {
+        "displayName": "Lockpicking",
+        "displayValue": "35",
+        "iconKey": "av_lockpicking"
+       },
+       {
+        "displayName": "Sneak",
+        "displayValue": "40",
+        "iconKey": "av_sneak"
+       },
+       {
+        "displayName": "Alchemy",
+        "displayValue": "63",
+        "iconKey": "av_alchemy"
+       },
+       {
+        "displayName": "Speech",
+        "displayValue": "58",
+        "iconKey": "default_misc"
+       },
+       {
+        "displayName": "Sneak Mod",
+        "displayValue": "10%",
+        "iconKey": "av_sneak"
+       },
+       {
+        "displayName": "Alchemy Mod",
+        "displayValue": "20%",
+        "iconKey": "av_alchemy"
+       },
+       {
+        "displayName": "Speech Mod",
+        "displayValue": "12%",
+        "iconKey": "default_misc"
+       }
+      ]
+     }
+    },
+    "factions": {
+     "headers": {
+      "faction": "Faction",
+      "thane": "Thane",
+      "champion": "Champion"
+     },
+     "lists": {
+      "faction": [
+       {
+        "displayName": "Companions",
+        "displayValue": "Member",
+        "iconKey": ""
+       },
+       {
+        "displayName": "The Dark Brotherhood",
+        "displayValue": "Listener",
+        "iconKey": ""
+       },
+       {
+        "displayName": "College of Winterhold",
+        "displayValue": "Arch-Mage",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thieves' Guild",
+        "displayValue": "Guildmaster",
+        "iconKey": ""
+       },
+       {
+        "displayName": "The Greybeards",
+        "displayValue": "Ysmir",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Volkihar Vampire Clan",
+        "displayValue": "Vampire Lord",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Bards College",
+        "displayValue": "Bard",
+        "iconKey": ""
+       }
+      ],
+      "thane": [
+       {
+        "displayName": "Windhelm",
+        "displayValue": "Thane Of Eastmarch",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Solitude",
+        "displayValue": "Thane Of Haafingar",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Markarth",
+        "displayValue": "Thane Of The Reach",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Riften",
+        "displayValue": "Thane Of The Rift",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Whiterun",
+        "displayValue": "Thane Of Whiterun",
+        "iconKey": ""
+       }
+      ],
+      "champion": [
+       {
+        "displayName": "Azura",
+        "displayValue": "In Favor",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Boethiah",
+        "displayValue": "Alternative",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hermaeus Mora",
+        "displayValue": "In Favor",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hircine",
+        "displayValue": "In Favor",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Mehrunes Dagon",
+        "displayValue": "Alternative",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Mephala",
+        "displayValue": "In Favor",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Sanguine",
+        "displayValue": "In Favor",
+        "iconKey": ""
+       }
+      ]
+     }
+    }
+   }
+  },
+  "factions": {
+   "label": "The same character: the factions screen",
+   "data": {
+    "open": "factions",
+    "input": {
+     "open": [
+      [
+       22
+      ]
+     ],
+     "close": [
+      [
+       22
+      ]
+     ]
+    },
+    "stats": {
+     "headers": {
+      "player": "Player",
+      "defence": "Defence",
+      "attack": "Attack",
+      "magic": "Magic",
+      "warrior": "Warrior",
+      "thief": "Thief"
+     },
+     "facts": {
+      "name": [
+       "Name",
+       "Dovahkiin"
+      ],
+      "level": [
+       "Level",
+       "34"
+      ],
+      "race": [
+       "Race",
+       "Nord"
+      ],
+      "perks": [
+       "Open Perks",
+       "3"
+      ],
+      "beast": [
+       "Beast",
+       "Vampire"
+      ],
+      "xp": [
+       "XP",
+       "412 / 760"
+      ]
+     },
+     "lists": {
+      "player": [
+       {
+        "displayName": "Trainings This Level",
+        "displayValue": "3",
+        "iconKey": "av_training"
+       },
+       {
+        "displayName": "Speed",
+        "displayValue": "100",
+        "iconKey": "av_speedmult"
+       },
+       {
+        "displayName": "Inventory Weight",
+        "displayValue": "187.3",
+        "iconKey": "av_inventory_weight"
+       },
+       {
+        "displayName": "Carry Weight",
+        "displayValue": "300",
+        "iconKey": "av_carry_weight"
+       },
+       {
+        "displayName": "Shout Recovery Multi",
+        "displayValue": "0.85",
+        "iconKey": "av_shout_recovery_mult"
+       },
+       {
+        "displayName": "Noise",
+        "displayValue": "1",
+        "iconKey": "av_movement_noise_mult"
+       },
+       {
+        "displayName": "Dragon Souls",
+        "displayValue": "14",
+        "iconKey": "av_dragon_souls"
+       },
+       {
+        "displayName": "Fall Damage Mod",
+        "displayValue": "1",
+        "iconKey": "default_misc"
+       }
+      ],
+      "defence": [
+       {
+        "displayName": "Armor",
+        "displayValue": "412",
+        "iconKey": "av_armor"
+       },
+       {
+        "displayName": "Health",
+        "displayValue": "380 (300)",
+        "iconKey": "av_health"
+       },
+       {
+        "displayName": "Health Rate",
+        "displayValue": "0.7%",
+        "iconKey": "av_health_regen"
+       },
+       {
+        "displayName": "Magicka",
+        "displayValue": "260 (260)",
+        "iconKey": "av_magicka"
+       },
+       {
+        "displayName": "Magicka Rate",
+        "displayValue": "3%",
+        "iconKey": "av_magicka_regen"
+       },
+       {
+        "displayName": "Stamina",
+        "displayValue": "340 (340)",
+        "iconKey": "av_stamina"
+       },
+       {
+        "displayName": "Stamina Rate",
+        "displayValue": "1.6%",
+        "iconKey": "av_stamina_regen"
+       },
+       {
+        "displayName": "Resist Damage",
+        "displayValue": "78% (80%)",
+        "iconKey": "av_resist_damage"
+       },
+       {
+        "displayName": "Resist Disease",
+        "displayValue": "100%",
+        "iconKey": "default_misc"
+       },
+       {
+        "displayName": "Resist Poison",
+        "displayValue": "50%",
+        "iconKey": "av_resist_poison"
+       },
+       {
+        "displayName": "Resist Fire",
+        "displayValue": "50%",
+        "iconKey": "av_resist_fire"
+       },
+       {
+        "displayName": "Resist Shock",
+        "displayValue": "25%",
+        "iconKey": "av_resist_shock"
+       },
+       {
+        "displayName": "Resist Frost",
+        "displayValue": "25%",
+        "iconKey": "av_resist_frost"
+       },
+       {
+        "displayName": "Resist Magic",
+        "displayValue": "10%",
+        "iconKey": "av_resist_magic"
+       }
+      ],
+      "attack": [
+       {
+        "displayName": "Damage Weapon",
+        "displayValue": "58.4",
+        "iconKey": "av_damage"
+       },
+       {
+        "displayName": "Crit. Chance",
+        "displayValue": "12%",
+        "iconKey": "av_critical_chance"
+       },
+       {
+        "displayName": "Weapon Speed",
+        "displayValue": "1",
+        "iconKey": "av_weapon_speed_mult"
+       },
+       {
+        "displayName": "Damage Arrow",
+        "displayValue": "34",
+        "iconKey": "av_damage_arrow"
+       },
+       {
+        "displayName": "Reach",
+        "displayValue": "0.7",
+        "iconKey": "default_misc"
+       },
+       {
+        "displayName": "Stagger",
+        "displayValue": "0.3",
+        "iconKey": "default_misc"
+       }
+      ],
+      "magic": [
+       {
+        "displayName": "Enchanting",
+        "displayValue": "94",
+        "iconKey": "av_enchanting"
+       },
+       {
+        "displayName": "Alteration",
+        "displayValue": "45",
+        "iconKey": "av_alteration"
+       },
+       {
+        "displayName": "Conjuration",
+        "displayValue": "38",
+        "iconKey": "av_conjuration"
+       },
+       {
+        "displayName": "Destruction",
+        "displayValue": "67",
+        "iconKey": "av_destruction"
+       },
+       {
+        "displayName": "Illusion",
+        "displayValue": "41",
+        "iconKey": "av_illusion"
+       },
+       {
+        "displayName": "Restoration",
+        "displayValue": "52",
+        "iconKey": "av_restoration"
+       },
+       {
+        "displayName": "Enchanting Mod",
+        "displayValue": "12%",
+        "iconKey": "av_enchanting"
+       },
+       {
+        "displayName": "Destruction Mod",
+        "displayValue": "25%",
+        "iconKey": "av_destruction"
+       },
+       {
+        "displayName": "Restoration Mod",
+        "displayValue": "5%",
+        "iconKey": "av_restoration"
+       }
+      ],
+      "warrior": [
+       {
+        "displayName": "One Handed",
+        "displayValue": "100",
+        "iconKey": "av_onehanded"
+       },
+       {
+        "displayName": "Two Handed",
+        "displayValue": "32",
+        "iconKey": "av_twohanded"
+       },
+       {
+        "displayName": "Block",
+        "displayValue": "50",
+        "iconKey": "av_block"
+       },
+       {
+        "displayName": "Smithing",
+        "displayValue": "100",
+        "iconKey": "av_smithing"
+       },
+       {
+        "displayName": "Heavy Armor",
+        "displayValue": "100",
+        "iconKey": "av_heavy_armor"
+       },
+       {
+        "displayName": "Light Armor",
+        "displayValue": "20",
+        "iconKey": "av_light_armor"
+       },
+       {
+        "displayName": "One Handed Mod",
+        "displayValue": "20%",
+        "iconKey": "av_onehanded"
+       },
+       {
+        "displayName": "Block Mod",
+        "displayValue": "10%",
+        "iconKey": "av_block"
+       },
+       {
+        "displayName": "Smithing Mod",
+        "displayValue": "30%",
+        "iconKey": "av_smithing"
+       },
+       {
+        "displayName": "Heavy Armor Mod",
+        "displayValue": "15%",
+        "iconKey": "av_heavy_armor"
+       }
+      ],
+      "thief": [
+       {
+        "displayName": "Archery",
+        "displayValue": "42",
+        "iconKey": "av_archery"
+       },
+       {
+        "displayName": "Pickpocket",
+        "displayValue": "28",
+        "iconKey": "av_pickpocket"
+       },
+       {
+        "displayName": "Lockpicking",
+        "displayValue": "35",
+        "iconKey": "av_lockpicking"
+       },
+       {
+        "displayName": "Sneak",
+        "displayValue": "40",
+        "iconKey": "av_sneak"
+       },
+       {
+        "displayName": "Alchemy",
+        "displayValue": "63",
+        "iconKey": "av_alchemy"
+       },
+       {
+        "displayName": "Speech",
+        "displayValue": "58",
+        "iconKey": "default_misc"
+       },
+       {
+        "displayName": "Sneak Mod",
+        "displayValue": "10%",
+        "iconKey": "av_sneak"
+       },
+       {
+        "displayName": "Alchemy Mod",
+        "displayValue": "20%",
+        "iconKey": "av_alchemy"
+       },
+       {
+        "displayName": "Speech Mod",
+        "displayValue": "12%",
+        "iconKey": "default_misc"
+       }
+      ]
+     }
+    },
+    "factions": {
+     "headers": {
+      "faction": "Faction",
+      "thane": "Thane",
+      "champion": "Champion"
+     },
+     "lists": {
+      "faction": [
+       {
+        "displayName": "Companions",
+        "displayValue": "Member",
+        "iconKey": ""
+       },
+       {
+        "displayName": "The Dark Brotherhood",
+        "displayValue": "Listener",
+        "iconKey": ""
+       },
+       {
+        "displayName": "College of Winterhold",
+        "displayValue": "Arch-Mage",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thieves' Guild",
+        "displayValue": "Guildmaster",
+        "iconKey": ""
+       },
+       {
+        "displayName": "The Greybeards",
+        "displayValue": "Ysmir",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Volkihar Vampire Clan",
+        "displayValue": "Vampire Lord",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Bards College",
+        "displayValue": "Bard",
+        "iconKey": ""
+       }
+      ],
+      "thane": [
+       {
+        "displayName": "Windhelm",
+        "displayValue": "Thane Of Eastmarch",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Solitude",
+        "displayValue": "Thane Of Haafingar",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Markarth",
+        "displayValue": "Thane Of The Reach",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Riften",
+        "displayValue": "Thane Of The Rift",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Whiterun",
+        "displayValue": "Thane Of Whiterun",
+        "iconKey": ""
+       }
+      ],
+      "champion": [
+       {
+        "displayName": "Azura",
+        "displayValue": "In Favor",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Boethiah",
+        "displayValue": "Alternative",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hermaeus Mora",
+        "displayValue": "In Favor",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hircine",
+        "displayValue": "In Favor",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Mehrunes Dagon",
+        "displayValue": "Alternative",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Mephala",
+        "displayValue": "In Favor",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Sanguine",
+        "displayValue": "In Favor",
+        "iconKey": ""
+       }
+      ]
+     }
+    }
+   }
+  },
+  "empty": {
+   "label": "A new character: no perks, no beast, no faction, no thane, no favour",
+   "data": {
+    "open": "stats",
+    "input": {
+     "open": [
+      [
+       22
+      ]
+     ],
+     "close": [
+      [
+       22
+      ]
+     ]
+    },
+    "stats": {
+     "headers": {
+      "player": "Player",
+      "defence": "Defence",
+      "attack": "Attack",
+      "magic": "Magic",
+      "warrior": "Warrior",
+      "thief": "Thief"
+     },
+     "facts": {
+      "name": [
+       "Name",
+       "Dovahkiin"
+      ],
+      "level": [
+       "Level",
+       "1"
+      ],
+      "race": [
+       "Race",
+       "Nord"
+      ],
+      "perks": [
+       "Open Perks",
+       "0"
+      ],
+      "beast": [
+       "",
+       ""
+      ],
+      "xp": [
+       "XP",
+       "0 / 25"
+      ]
+     },
+     "lists": {
+      "player": [
+       {
+        "displayName": "Trainings This Level",
+        "displayValue": "0",
+        "iconKey": "av_training"
+       },
+       {
+        "displayName": "Speed",
+        "displayValue": "100",
+        "iconKey": "av_speedmult"
+       },
+       {
+        "displayName": "Inventory Weight",
+        "displayValue": "2",
+        "iconKey": "av_inventory_weight"
+       },
+       {
+        "displayName": "Carry Weight",
+        "displayValue": "300",
+        "iconKey": "av_carry_weight"
+       },
+       {
+        "displayName": "Shout Recovery Multi",
+        "displayValue": "1",
+        "iconKey": "av_shout_recovery_mult"
+       },
+       {
+        "displayName": "Noise",
+        "displayValue": "1",
+        "iconKey": "av_movement_noise_mult"
+       },
+       {
+        "displayName": "Dragon Souls",
+        "displayValue": "0",
+        "iconKey": "av_dragon_souls"
+       }
+      ],
+      "defence": [
+       {
+        "displayName": "Armor",
+        "displayValue": "0",
+        "iconKey": "av_armor"
+       },
+       {
+        "displayName": "Health",
+        "displayValue": "100 (100)",
+        "iconKey": "av_health"
+       },
+       {
+        "displayName": "Health Rate",
+        "displayValue": "0.7%",
+        "iconKey": "av_health_regen"
+       },
+       {
+        "displayName": "Magicka",
+        "displayValue": "100 (100)",
+        "iconKey": "av_magicka"
+       },
+       {
+        "displayName": "Magicka Rate",
+        "displayValue": "3%",
+        "iconKey": "av_magicka_regen"
+       },
+       {
+        "displayName": "Stamina",
+        "displayValue": "100 (100)",
+        "iconKey": "av_stamina"
+       },
+       {
+        "displayName": "Stamina Rate",
+        "displayValue": "1.6%",
+        "iconKey": "av_stamina_regen"
+       },
+       {
+        "displayName": "Resist Damage",
+        "displayValue": "0%",
+        "iconKey": "av_resist_damage"
+       },
+       {
+        "displayName": "Resist Disease",
+        "displayValue": "25%",
+        "iconKey": "default_misc"
+       },
+       {
+        "displayName": "Resist Poison",
+        "displayValue": "0%",
+        "iconKey": "av_resist_poison"
+       },
+       {
+        "displayName": "Resist Fire",
+        "displayValue": "0%",
+        "iconKey": "av_resist_fire"
+       },
+       {
+        "displayName": "Resist Shock",
+        "displayValue": "0%",
+        "iconKey": "av_resist_shock"
+       },
+       {
+        "displayName": "Resist Frost",
+        "displayValue": "50%",
+        "iconKey": "av_resist_frost"
+       },
+       {
+        "displayName": "Resist Magic",
+        "displayValue": "0%",
+        "iconKey": "av_resist_magic"
+       }
+      ],
+      "attack": [
+       {
+        "displayName": "Weapon Speed",
+        "displayValue": "1",
+        "iconKey": "av_weapon_speed_mult"
+       }
+      ],
+      "magic": [
+       {
+        "displayName": "Enchanting",
+        "displayValue": "15",
+        "iconKey": "av_enchanting"
+       },
+       {
+        "displayName": "Alteration",
+        "displayValue": "15",
+        "iconKey": "av_alteration"
+       },
+       {
+        "displayName": "Conjuration",
+        "displayValue": "15",
+        "iconKey": "av_conjuration"
+       },
+       {
+        "displayName": "Destruction",
+        "displayValue": "15",
+        "iconKey": "av_destruction"
+       },
+       {
+        "displayName": "Illusion",
+        "displayValue": "15",
+        "iconKey": "av_illusion"
+       },
+       {
+        "displayName": "Restoration",
+        "displayValue": "15",
+        "iconKey": "av_restoration"
+       }
+      ],
+      "warrior": [
+       {
+        "displayName": "One Handed",
+        "displayValue": "15",
+        "iconKey": "av_onehanded"
+       },
+       {
+        "displayName": "Two Handed",
+        "displayValue": "15",
+        "iconKey": "av_twohanded"
+       },
+       {
+        "displayName": "Block",
+        "displayValue": "15",
+        "iconKey": "av_block"
+       },
+       {
+        "displayName": "Smithing",
+        "displayValue": "15",
+        "iconKey": "av_smithing"
+       },
+       {
+        "displayName": "Heavy Armor",
+        "displayValue": "15",
+        "iconKey": "av_heavy_armor"
+       },
+       {
+        "displayName": "Light Armor",
+        "displayValue": "15",
+        "iconKey": "av_light_armor"
+       }
+      ],
+      "thief": [
+       {
+        "displayName": "Archery",
+        "displayValue": "15",
+        "iconKey": "av_archery"
+       },
+       {
+        "displayName": "Pickpocket",
+        "displayValue": "15",
+        "iconKey": "av_pickpocket"
+       },
+       {
+        "displayName": "Lockpicking",
+        "displayValue": "15",
+        "iconKey": "av_lockpicking"
+       },
+       {
+        "displayName": "Sneak",
+        "displayValue": "15",
+        "iconKey": "av_sneak"
+       },
+       {
+        "displayName": "Alchemy",
+        "displayValue": "15",
+        "iconKey": "av_alchemy"
+       },
+       {
+        "displayName": "Speech",
+        "displayValue": "15",
+        "iconKey": "default_misc"
+       }
+      ]
+     }
+    },
+    "factions": {
+     "headers": {
+      "faction": "Faction",
+      "thane": "Thane",
+      "champion": "Champion"
+     },
+     "lists": {
+      "faction": [],
+      "thane": [],
+      "champion": []
+     }
+    }
+   }
+  },
+  "nofactions": {
+   "label": "The factions screen of a character who joined nothing",
+   "data": {
+    "open": "factions",
+    "input": {
+     "open": [
+      [
+       22
+      ]
+     ],
+     "close": [
+      [
+       22
+      ]
+     ]
+    },
+    "stats": {
+     "headers": {
+      "player": "Player",
+      "defence": "Defence",
+      "attack": "Attack",
+      "magic": "Magic",
+      "warrior": "Warrior",
+      "thief": "Thief"
+     },
+     "facts": {
+      "name": [
+       "Name",
+       "Dovahkiin"
+      ],
+      "level": [
+       "Level",
+       "1"
+      ],
+      "race": [
+       "Race",
+       "Nord"
+      ],
+      "perks": [
+       "Open Perks",
+       "0"
+      ],
+      "beast": [
+       "",
+       ""
+      ],
+      "xp": [
+       "XP",
+       "0 / 25"
+      ]
+     },
+     "lists": {
+      "player": [
+       {
+        "displayName": "Trainings This Level",
+        "displayValue": "0",
+        "iconKey": "av_training"
+       },
+       {
+        "displayName": "Speed",
+        "displayValue": "100",
+        "iconKey": "av_speedmult"
+       },
+       {
+        "displayName": "Inventory Weight",
+        "displayValue": "2",
+        "iconKey": "av_inventory_weight"
+       },
+       {
+        "displayName": "Carry Weight",
+        "displayValue": "300",
+        "iconKey": "av_carry_weight"
+       },
+       {
+        "displayName": "Shout Recovery Multi",
+        "displayValue": "1",
+        "iconKey": "av_shout_recovery_mult"
+       },
+       {
+        "displayName": "Noise",
+        "displayValue": "1",
+        "iconKey": "av_movement_noise_mult"
+       },
+       {
+        "displayName": "Dragon Souls",
+        "displayValue": "0",
+        "iconKey": "av_dragon_souls"
+       }
+      ],
+      "defence": [
+       {
+        "displayName": "Armor",
+        "displayValue": "0",
+        "iconKey": "av_armor"
+       },
+       {
+        "displayName": "Health",
+        "displayValue": "100 (100)",
+        "iconKey": "av_health"
+       },
+       {
+        "displayName": "Health Rate",
+        "displayValue": "0.7%",
+        "iconKey": "av_health_regen"
+       },
+       {
+        "displayName": "Magicka",
+        "displayValue": "100 (100)",
+        "iconKey": "av_magicka"
+       },
+       {
+        "displayName": "Magicka Rate",
+        "displayValue": "3%",
+        "iconKey": "av_magicka_regen"
+       },
+       {
+        "displayName": "Stamina",
+        "displayValue": "100 (100)",
+        "iconKey": "av_stamina"
+       },
+       {
+        "displayName": "Stamina Rate",
+        "displayValue": "1.6%",
+        "iconKey": "av_stamina_regen"
+       },
+       {
+        "displayName": "Resist Damage",
+        "displayValue": "0%",
+        "iconKey": "av_resist_damage"
+       },
+       {
+        "displayName": "Resist Disease",
+        "displayValue": "25%",
+        "iconKey": "default_misc"
+       },
+       {
+        "displayName": "Resist Poison",
+        "displayValue": "0%",
+        "iconKey": "av_resist_poison"
+       },
+       {
+        "displayName": "Resist Fire",
+        "displayValue": "0%",
+        "iconKey": "av_resist_fire"
+       },
+       {
+        "displayName": "Resist Shock",
+        "displayValue": "0%",
+        "iconKey": "av_resist_shock"
+       },
+       {
+        "displayName": "Resist Frost",
+        "displayValue": "50%",
+        "iconKey": "av_resist_frost"
+       },
+       {
+        "displayName": "Resist Magic",
+        "displayValue": "0%",
+        "iconKey": "av_resist_magic"
+       }
+      ],
+      "attack": [
+       {
+        "displayName": "Weapon Speed",
+        "displayValue": "1",
+        "iconKey": "av_weapon_speed_mult"
+       }
+      ],
+      "magic": [
+       {
+        "displayName": "Enchanting",
+        "displayValue": "15",
+        "iconKey": "av_enchanting"
+       },
+       {
+        "displayName": "Alteration",
+        "displayValue": "15",
+        "iconKey": "av_alteration"
+       },
+       {
+        "displayName": "Conjuration",
+        "displayValue": "15",
+        "iconKey": "av_conjuration"
+       },
+       {
+        "displayName": "Destruction",
+        "displayValue": "15",
+        "iconKey": "av_destruction"
+       },
+       {
+        "displayName": "Illusion",
+        "displayValue": "15",
+        "iconKey": "av_illusion"
+       },
+       {
+        "displayName": "Restoration",
+        "displayValue": "15",
+        "iconKey": "av_restoration"
+       }
+      ],
+      "warrior": [
+       {
+        "displayName": "One Handed",
+        "displayValue": "15",
+        "iconKey": "av_onehanded"
+       },
+       {
+        "displayName": "Two Handed",
+        "displayValue": "15",
+        "iconKey": "av_twohanded"
+       },
+       {
+        "displayName": "Block",
+        "displayValue": "15",
+        "iconKey": "av_block"
+       },
+       {
+        "displayName": "Smithing",
+        "displayValue": "15",
+        "iconKey": "av_smithing"
+       },
+       {
+        "displayName": "Heavy Armor",
+        "displayValue": "15",
+        "iconKey": "av_heavy_armor"
+       },
+       {
+        "displayName": "Light Armor",
+        "displayValue": "15",
+        "iconKey": "av_light_armor"
+       }
+      ],
+      "thief": [
+       {
+        "displayName": "Archery",
+        "displayValue": "15",
+        "iconKey": "av_archery"
+       },
+       {
+        "displayName": "Pickpocket",
+        "displayValue": "15",
+        "iconKey": "av_pickpocket"
+       },
+       {
+        "displayName": "Lockpicking",
+        "displayValue": "15",
+        "iconKey": "av_lockpicking"
+       },
+       {
+        "displayName": "Sneak",
+        "displayValue": "15",
+        "iconKey": "av_sneak"
+       },
+       {
+        "displayName": "Alchemy",
+        "displayValue": "15",
+        "iconKey": "av_alchemy"
+       },
+       {
+        "displayName": "Speech",
+        "displayValue": "15",
+        "iconKey": "default_misc"
+       }
+      ]
+     }
+    },
+    "factions": {
+     "headers": {
+      "faction": "Faction",
+      "thane": "Thane",
+      "champion": "Champion"
+     },
+     "lists": {
+      "faction": [],
+      "thane": [],
+      "champion": []
+     }
+    }
+   }
+  },
+  "stress": {
+   "label": "Every mod detected, 64 extra rows a column, very long names, an empty name, an empty value, an unknown icon, an empty fact",
+   "data": {
+    "open": "stats",
+    "input": {
+     "open": [
+      [
+       29,
+       22
+      ]
+     ],
+     "close": [
+      [
+       29,
+       22
+      ]
+     ]
+    },
+    "stats": {
+     "headers": {
+      "player": "Player",
+      "defence": "Defence",
+      "attack": "Attack",
+      "magic": "",
+      "warrior": "Warrior",
+      "thief": "Thief"
+     },
+     "facts": {
+      "name": [
+       "Name",
+       "Dovahkiin"
+      ],
+      "level": [
+       "Level",
+       "34"
+      ],
+      "race": [
+       "Race",
+       "Dunmer Dragonborn of the Ashlands and the Houses of the Seven Lesser Clans"
+      ],
+      "perks": [
+       "Open Perks",
+       "3"
+      ],
+      "beast": [
+       "Beast",
+       "Werewolf (Beast Form, Lycanthrope Level 7 of 7)"
+      ],
+      "xp": [
+       "",
+       ""
+      ]
+     },
+     "lists": {
+      "player": [
+       {
+        "displayName": "Trainings This Level",
+        "displayValue": "3",
+        "iconKey": "av_training"
+       },
+       {
+        "displayName": "Speed",
+        "displayValue": "100",
+        "iconKey": "av_speedmult"
+       },
+       {
+        "displayName": "Inventory Weight",
+        "displayValue": "187.3",
+        "iconKey": "av_inventory_weight"
+       },
+       {
+        "displayName": "Carry Weight",
+        "displayValue": "300",
+        "iconKey": "av_carry_weight"
+       },
+       {
+        "displayName": "Shout Recovery Multi",
+        "displayValue": "0.85",
+        "iconKey": "av_shout_recovery_mult"
+       },
+       {
+        "displayName": "Noise",
+        "displayValue": "1",
+        "iconKey": "av_movement_noise_mult"
+       },
+       {
+        "displayName": "Dragon Souls",
+        "displayValue": "14",
+        "iconKey": "av_dragon_souls"
+       },
+       {
+        "displayName": "Fall Damage Mod",
+        "displayValue": "1",
+        "iconKey": "default_misc"
+       },
+       {
+        "displayName": "Armor rating multiplier of the ancestral Dragonborn plate harness with every Matching Set and Juggernaut bonus counted in",
+        "displayValue": "100 (100) (200%)",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Player extra stat 2",
+        "displayValue": "13",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Player extra stat 3",
+        "displayValue": "26",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Player extra stat 4",
+        "displayValue": "39",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Player extra stat 5",
+        "displayValue": "52",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Player extra stat 6",
+        "displayValue": "65",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Player extra stat 7",
+        "displayValue": "78",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Player extra stat 8",
+        "displayValue": "121 (107) (207%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Player extra stat 9",
+        "displayValue": "104",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magicka regeneration while standing in the light of the Mountain of Winterhold on a clear night with a ward up",
+        "displayValue": "117",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Player extra stat 11",
+        "displayValue": "130",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Player extra stat 12",
+        "displayValue": "143",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Player extra stat 13",
+        "displayValue": "156",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Player extra stat 14",
+        "displayValue": "169",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Player extra stat 15",
+        "displayValue": "142 (114) (214%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Player extra stat 16",
+        "displayValue": "195",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Player extra stat 17",
+        "displayValue": "208",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Player extra stat 18",
+        "displayValue": "221",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Resist Fire from the Ring of the Flame-Touched, the Dragonscale Armor and the Blessing of Dibella taken together",
+        "displayValue": "234",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Player extra stat 20",
+        "displayValue": "247",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Player extra stat 21",
+        "displayValue": "260",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Player extra stat 22",
+        "displayValue": "163 (121) (221%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Player extra stat 23",
+        "displayValue": "286",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Player extra stat 24",
+        "displayValue": "299",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Player extra stat 25",
+        "displayValue": "312",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Player extra stat 26",
+        "displayValue": "325",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Player extra stat 27",
+        "displayValue": "338",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Armor rating multiplier of the ancestral Dragonborn plate harness with every Matching Set and Juggernaut bonus counted in",
+        "displayValue": "351",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Player extra stat 29",
+        "displayValue": "184 (128) (228%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Player extra stat 30",
+        "displayValue": "377",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Player extra stat 31",
+        "displayValue": "390",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Player extra stat 32",
+        "displayValue": "403",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Player extra stat 33",
+        "displayValue": "416",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Player extra stat 34",
+        "displayValue": "429",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Player extra stat 35",
+        "displayValue": "442",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Player extra stat 36",
+        "displayValue": "205 (135) (235%)",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Magicka regeneration while standing in the light of the Mountain of Winterhold on a clear night with a ward up",
+        "displayValue": "468",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Player extra stat 38",
+        "displayValue": "481",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Player extra stat 39",
+        "displayValue": "494",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Player extra stat 40",
+        "displayValue": "507",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Player extra stat 41",
+        "displayValue": "520",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Player extra stat 42",
+        "displayValue": "533",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Player extra stat 43",
+        "displayValue": "226 (142) (242%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Player extra stat 44",
+        "displayValue": "559",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Player extra stat 45",
+        "displayValue": "572",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Resist Fire from the Ring of the Flame-Touched, the Dragonscale Armor and the Blessing of Dibella taken together",
+        "displayValue": "585",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Player extra stat 47",
+        "displayValue": "598",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Player extra stat 48",
+        "displayValue": "611",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Player extra stat 49",
+        "displayValue": "624",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Player extra stat 50",
+        "displayValue": "247 (149) (249%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Player extra stat 51",
+        "displayValue": "650",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Player extra stat 52",
+        "displayValue": "663",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Player extra stat 53",
+        "displayValue": "676",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Player extra stat 54",
+        "displayValue": "689",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Armor rating multiplier of the ancestral Dragonborn plate harness with every Matching Set and Juggernaut bonus counted in",
+        "displayValue": "702",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Player extra stat 56",
+        "displayValue": "715",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Player extra stat 57",
+        "displayValue": "268 (156) (256%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Player extra stat 58",
+        "displayValue": "741",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Player extra stat 59",
+        "displayValue": "754",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Player extra stat 60",
+        "displayValue": "767",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Player extra stat 61",
+        "displayValue": "780",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Player extra stat 62",
+        "displayValue": "793",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Player extra stat 63",
+        "displayValue": "806",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magicka regeneration while standing in the light of the Mountain of Winterhold on a clear night with a ward up",
+        "displayValue": "289 (163) (263%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "",
+        "displayValue": "17",
+        "iconKey": "av_health"
+       },
+       {
+        "displayName": "A stat with no figure",
+        "displayValue": "",
+        "iconKey": "av_armor"
+       }
+      ],
+      "defence": [
+       {
+        "displayName": "Armor",
+        "displayValue": "412",
+        "iconKey": "av_armor"
+       },
+       {
+        "displayName": "Health",
+        "displayValue": "380 (300)",
+        "iconKey": "av_health"
+       },
+       {
+        "displayName": "Health Rate",
+        "displayValue": "0.7%",
+        "iconKey": "av_health_regen"
+       },
+       {
+        "displayName": "Magicka",
+        "displayValue": "260 (260)",
+        "iconKey": "av_magicka"
+       },
+       {
+        "displayName": "Magicka Rate",
+        "displayValue": "3%",
+        "iconKey": "av_magicka_regen"
+       },
+       {
+        "displayName": "Stamina",
+        "displayValue": "340 (340)",
+        "iconKey": "av_stamina"
+       },
+       {
+        "displayName": "Stamina Rate",
+        "displayValue": "1.6%",
+        "iconKey": "av_stamina_regen"
+       },
+       {
+        "displayName": "Resist Damage",
+        "displayValue": "78% (80%)",
+        "iconKey": "av_resist_damage"
+       },
+       {
+        "displayName": "Resist Disease",
+        "displayValue": "100%",
+        "iconKey": "default_misc"
+       },
+       {
+        "displayName": "Resist Poison",
+        "displayValue": "50%",
+        "iconKey": "av_resist_poison"
+       },
+       {
+        "displayName": "Resist Fire",
+        "displayValue": "50%",
+        "iconKey": "av_resist_fire"
+       },
+       {
+        "displayName": "Resist Shock",
+        "displayValue": "25%",
+        "iconKey": "av_resist_shock"
+       },
+       {
+        "displayName": "Resist Frost",
+        "displayValue": "25%",
+        "iconKey": "av_resist_frost"
+       },
+       {
+        "displayName": "Resist Magic",
+        "displayValue": "10%",
+        "iconKey": "av_resist_magic"
+       },
+       {
+        "displayName": "Magicka regeneration while standing in the light of the Mountain of Winterhold on a clear night with a ward up",
+        "displayValue": "100 (100) (200%)",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Defence extra stat 2",
+        "displayValue": "13",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Defence extra stat 3",
+        "displayValue": "26",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Defence extra stat 4",
+        "displayValue": "39",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Defence extra stat 5",
+        "displayValue": "52",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Defence extra stat 6",
+        "displayValue": "65",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Defence extra stat 7",
+        "displayValue": "78",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Defence extra stat 8",
+        "displayValue": "121 (107) (207%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Defence extra stat 9",
+        "displayValue": "104",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Resist Fire from the Ring of the Flame-Touched, the Dragonscale Armor and the Blessing of Dibella taken together",
+        "displayValue": "117",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Defence extra stat 11",
+        "displayValue": "130",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Defence extra stat 12",
+        "displayValue": "143",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Defence extra stat 13",
+        "displayValue": "156",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Defence extra stat 14",
+        "displayValue": "169",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Defence extra stat 15",
+        "displayValue": "142 (114) (214%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Defence extra stat 16",
+        "displayValue": "195",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Defence extra stat 17",
+        "displayValue": "208",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Defence extra stat 18",
+        "displayValue": "221",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Armor rating multiplier of the ancestral Dragonborn plate harness with every Matching Set and Juggernaut bonus counted in",
+        "displayValue": "234",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Defence extra stat 20",
+        "displayValue": "247",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Defence extra stat 21",
+        "displayValue": "260",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Defence extra stat 22",
+        "displayValue": "163 (121) (221%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Defence extra stat 23",
+        "displayValue": "286",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Defence extra stat 24",
+        "displayValue": "299",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Defence extra stat 25",
+        "displayValue": "312",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Defence extra stat 26",
+        "displayValue": "325",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Defence extra stat 27",
+        "displayValue": "338",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magicka regeneration while standing in the light of the Mountain of Winterhold on a clear night with a ward up",
+        "displayValue": "351",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Defence extra stat 29",
+        "displayValue": "184 (128) (228%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Defence extra stat 30",
+        "displayValue": "377",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Defence extra stat 31",
+        "displayValue": "390",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Defence extra stat 32",
+        "displayValue": "403",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Defence extra stat 33",
+        "displayValue": "416",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Defence extra stat 34",
+        "displayValue": "429",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Defence extra stat 35",
+        "displayValue": "442",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Defence extra stat 36",
+        "displayValue": "205 (135) (235%)",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Resist Fire from the Ring of the Flame-Touched, the Dragonscale Armor and the Blessing of Dibella taken together",
+        "displayValue": "468",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Defence extra stat 38",
+        "displayValue": "481",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Defence extra stat 39",
+        "displayValue": "494",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Defence extra stat 40",
+        "displayValue": "507",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Defence extra stat 41",
+        "displayValue": "520",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Defence extra stat 42",
+        "displayValue": "533",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Defence extra stat 43",
+        "displayValue": "226 (142) (242%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Defence extra stat 44",
+        "displayValue": "559",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Defence extra stat 45",
+        "displayValue": "572",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Armor rating multiplier of the ancestral Dragonborn plate harness with every Matching Set and Juggernaut bonus counted in",
+        "displayValue": "585",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Defence extra stat 47",
+        "displayValue": "598",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Defence extra stat 48",
+        "displayValue": "611",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Defence extra stat 49",
+        "displayValue": "624",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Defence extra stat 50",
+        "displayValue": "247 (149) (249%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Defence extra stat 51",
+        "displayValue": "650",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Defence extra stat 52",
+        "displayValue": "663",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Defence extra stat 53",
+        "displayValue": "676",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Defence extra stat 54",
+        "displayValue": "689",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magicka regeneration while standing in the light of the Mountain of Winterhold on a clear night with a ward up",
+        "displayValue": "702",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Defence extra stat 56",
+        "displayValue": "715",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Defence extra stat 57",
+        "displayValue": "268 (156) (256%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Defence extra stat 58",
+        "displayValue": "741",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Defence extra stat 59",
+        "displayValue": "754",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Defence extra stat 60",
+        "displayValue": "767",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Defence extra stat 61",
+        "displayValue": "780",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Defence extra stat 62",
+        "displayValue": "793",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Defence extra stat 63",
+        "displayValue": "806",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Resist Fire from the Ring of the Flame-Touched, the Dragonscale Armor and the Blessing of Dibella taken together",
+        "displayValue": "289 (163) (263%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "",
+        "displayValue": "17",
+        "iconKey": "av_health"
+       },
+       {
+        "displayName": "A stat with no figure",
+        "displayValue": "",
+        "iconKey": "av_armor"
+       },
+       {
+        "displayName": "Hand to Hand",
+        "displayValue": "46",
+        "iconKey": "av_unarmed"
+       },
+       {
+        "displayName": "Hand to Hand Mod",
+        "displayValue": "15%",
+        "iconKey": "av_unarmed"
+       },
+       {
+        "displayName": "Security",
+        "displayValue": "39",
+        "iconKey": "av_lockpicking"
+       },
+       {
+        "displayName": "Security Mod",
+        "displayValue": "10%",
+        "iconKey": "av_lockpicking"
+       },
+       {
+        "displayName": "Armor rating multiplier",
+        "displayValue": "1.35",
+        "iconKey": "default_misc"
+       },
+       {
+        "displayName": "Blade and Blunt: Bleed Chance",
+        "displayValue": "8%",
+        "iconKey": "default_misc"
+       },
+       {
+        "displayName": "Blade and Blunt: Stun Chance",
+        "displayValue": "6%",
+        "iconKey": "default_misc"
+       },
+       {
+        "displayName": "Skyrim Unbound: Weight Class",
+        "displayValue": "Heavy (3 of 5)",
+        "iconKey": "default_misc"
+       },
+       {
+        "displayName": "Skyrim Souls: Pause",
+        "displayValue": "Off",
+        "iconKey": "default_misc"
+       }
+      ],
+      "attack": [
+       {
+        "displayName": "Damage Weapon",
+        "displayValue": "58.4",
+        "iconKey": "av_damage"
+       },
+       {
+        "displayName": "Crit. Chance",
+        "displayValue": "12%",
+        "iconKey": "av_critical_chance"
+       },
+       {
+        "displayName": "Weapon Speed",
+        "displayValue": "1",
+        "iconKey": "av_weapon_speed_mult"
+       },
+       {
+        "displayName": "Damage Arrow",
+        "displayValue": "34",
+        "iconKey": "av_damage_arrow"
+       },
+       {
+        "displayName": "Reach",
+        "displayValue": "0.7",
+        "iconKey": "default_misc"
+       },
+       {
+        "displayName": "Stagger",
+        "displayValue": "0.3",
+        "iconKey": "default_misc"
+       },
+       {
+        "displayName": "Resist Fire from the Ring of the Flame-Touched, the Dragonscale Armor and the Blessing of Dibella taken together",
+        "displayValue": "100 (100) (200%)",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Attack extra stat 2",
+        "displayValue": "13",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Attack extra stat 3",
+        "displayValue": "26",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Attack extra stat 4",
+        "displayValue": "39",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Attack extra stat 5",
+        "displayValue": "52",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Attack extra stat 6",
+        "displayValue": "65",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Attack extra stat 7",
+        "displayValue": "78",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Attack extra stat 8",
+        "displayValue": "121 (107) (207%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Attack extra stat 9",
+        "displayValue": "104",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Armor rating multiplier of the ancestral Dragonborn plate harness with every Matching Set and Juggernaut bonus counted in",
+        "displayValue": "117",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Attack extra stat 11",
+        "displayValue": "130",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Attack extra stat 12",
+        "displayValue": "143",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Attack extra stat 13",
+        "displayValue": "156",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Attack extra stat 14",
+        "displayValue": "169",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Attack extra stat 15",
+        "displayValue": "142 (114) (214%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Attack extra stat 16",
+        "displayValue": "195",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Attack extra stat 17",
+        "displayValue": "208",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Attack extra stat 18",
+        "displayValue": "221",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magicka regeneration while standing in the light of the Mountain of Winterhold on a clear night with a ward up",
+        "displayValue": "234",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Attack extra stat 20",
+        "displayValue": "247",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Attack extra stat 21",
+        "displayValue": "260",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Attack extra stat 22",
+        "displayValue": "163 (121) (221%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Attack extra stat 23",
+        "displayValue": "286",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Attack extra stat 24",
+        "displayValue": "299",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Attack extra stat 25",
+        "displayValue": "312",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Attack extra stat 26",
+        "displayValue": "325",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Attack extra stat 27",
+        "displayValue": "338",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Resist Fire from the Ring of the Flame-Touched, the Dragonscale Armor and the Blessing of Dibella taken together",
+        "displayValue": "351",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Attack extra stat 29",
+        "displayValue": "184 (128) (228%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Attack extra stat 30",
+        "displayValue": "377",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Attack extra stat 31",
+        "displayValue": "390",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Attack extra stat 32",
+        "displayValue": "403",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Attack extra stat 33",
+        "displayValue": "416",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Attack extra stat 34",
+        "displayValue": "429",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Attack extra stat 35",
+        "displayValue": "442",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Attack extra stat 36",
+        "displayValue": "205 (135) (235%)",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Armor rating multiplier of the ancestral Dragonborn plate harness with every Matching Set and Juggernaut bonus counted in",
+        "displayValue": "468",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Attack extra stat 38",
+        "displayValue": "481",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Attack extra stat 39",
+        "displayValue": "494",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Attack extra stat 40",
+        "displayValue": "507",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Attack extra stat 41",
+        "displayValue": "520",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Attack extra stat 42",
+        "displayValue": "533",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Attack extra stat 43",
+        "displayValue": "226 (142) (242%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Attack extra stat 44",
+        "displayValue": "559",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Attack extra stat 45",
+        "displayValue": "572",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magicka regeneration while standing in the light of the Mountain of Winterhold on a clear night with a ward up",
+        "displayValue": "585",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Attack extra stat 47",
+        "displayValue": "598",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Attack extra stat 48",
+        "displayValue": "611",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Attack extra stat 49",
+        "displayValue": "624",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Attack extra stat 50",
+        "displayValue": "247 (149) (249%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Attack extra stat 51",
+        "displayValue": "650",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Attack extra stat 52",
+        "displayValue": "663",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Attack extra stat 53",
+        "displayValue": "676",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Attack extra stat 54",
+        "displayValue": "689",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Resist Fire from the Ring of the Flame-Touched, the Dragonscale Armor and the Blessing of Dibella taken together",
+        "displayValue": "702",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Attack extra stat 56",
+        "displayValue": "715",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Attack extra stat 57",
+        "displayValue": "268 (156) (256%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Attack extra stat 58",
+        "displayValue": "741",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Attack extra stat 59",
+        "displayValue": "754",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Attack extra stat 60",
+        "displayValue": "767",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Attack extra stat 61",
+        "displayValue": "780",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Attack extra stat 62",
+        "displayValue": "793",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Attack extra stat 63",
+        "displayValue": "806",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Armor rating multiplier of the ancestral Dragonborn plate harness with every Matching Set and Juggernaut bonus counted in",
+        "displayValue": "289 (163) (263%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "",
+        "displayValue": "17",
+        "iconKey": "av_health"
+       },
+       {
+        "displayName": "A stat with no figure",
+        "displayValue": "",
+        "iconKey": "av_armor"
+       }
+      ],
+      "magic": [
+       {
+        "displayName": "Enchanting",
+        "displayValue": "94",
+        "iconKey": "av_enchanting"
+       },
+       {
+        "displayName": "Alteration",
+        "displayValue": "45",
+        "iconKey": "av_alteration"
+       },
+       {
+        "displayName": "Conjuration",
+        "displayValue": "38",
+        "iconKey": "av_conjuration"
+       },
+       {
+        "displayName": "Destruction",
+        "displayValue": "67",
+        "iconKey": "av_destruction"
+       },
+       {
+        "displayName": "Illusion",
+        "displayValue": "41",
+        "iconKey": "av_illusion"
+       },
+       {
+        "displayName": "Restoration",
+        "displayValue": "52",
+        "iconKey": "av_restoration"
+       },
+       {
+        "displayName": "Enchanting Mod",
+        "displayValue": "12%",
+        "iconKey": "av_enchanting"
+       },
+       {
+        "displayName": "Destruction Mod",
+        "displayValue": "25%",
+        "iconKey": "av_destruction"
+       },
+       {
+        "displayName": "Restoration Mod",
+        "displayValue": "5%",
+        "iconKey": "av_restoration"
+       },
+       {
+        "displayName": "Armor rating multiplier of the ancestral Dragonborn plate harness with every Matching Set and Juggernaut bonus counted in",
+        "displayValue": "100 (100) (200%)",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Magic extra stat 2",
+        "displayValue": "13",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magic extra stat 3",
+        "displayValue": "26",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magic extra stat 4",
+        "displayValue": "39",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magic extra stat 5",
+        "displayValue": "52",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magic extra stat 6",
+        "displayValue": "65",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Magic extra stat 7",
+        "displayValue": "78",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magic extra stat 8",
+        "displayValue": "121 (107) (207%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magic extra stat 9",
+        "displayValue": "104",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magicka regeneration while standing in the light of the Mountain of Winterhold on a clear night with a ward up",
+        "displayValue": "117",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magic extra stat 11",
+        "displayValue": "130",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Magic extra stat 12",
+        "displayValue": "143",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magic extra stat 13",
+        "displayValue": "156",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magic extra stat 14",
+        "displayValue": "169",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magic extra stat 15",
+        "displayValue": "142 (114) (214%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magic extra stat 16",
+        "displayValue": "195",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Magic extra stat 17",
+        "displayValue": "208",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magic extra stat 18",
+        "displayValue": "221",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Resist Fire from the Ring of the Flame-Touched, the Dragonscale Armor and the Blessing of Dibella taken together",
+        "displayValue": "234",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magic extra stat 20",
+        "displayValue": "247",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magic extra stat 21",
+        "displayValue": "260",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Magic extra stat 22",
+        "displayValue": "163 (121) (221%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magic extra stat 23",
+        "displayValue": "286",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magic extra stat 24",
+        "displayValue": "299",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magic extra stat 25",
+        "displayValue": "312",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magic extra stat 26",
+        "displayValue": "325",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Magic extra stat 27",
+        "displayValue": "338",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Armor rating multiplier of the ancestral Dragonborn plate harness with every Matching Set and Juggernaut bonus counted in",
+        "displayValue": "351",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magic extra stat 29",
+        "displayValue": "184 (128) (228%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magic extra stat 30",
+        "displayValue": "377",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magic extra stat 31",
+        "displayValue": "390",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Magic extra stat 32",
+        "displayValue": "403",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magic extra stat 33",
+        "displayValue": "416",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magic extra stat 34",
+        "displayValue": "429",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magic extra stat 35",
+        "displayValue": "442",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magic extra stat 36",
+        "displayValue": "205 (135) (235%)",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Magicka regeneration while standing in the light of the Mountain of Winterhold on a clear night with a ward up",
+        "displayValue": "468",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magic extra stat 38",
+        "displayValue": "481",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magic extra stat 39",
+        "displayValue": "494",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magic extra stat 40",
+        "displayValue": "507",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magic extra stat 41",
+        "displayValue": "520",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Magic extra stat 42",
+        "displayValue": "533",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magic extra stat 43",
+        "displayValue": "226 (142) (242%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magic extra stat 44",
+        "displayValue": "559",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magic extra stat 45",
+        "displayValue": "572",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Resist Fire from the Ring of the Flame-Touched, the Dragonscale Armor and the Blessing of Dibella taken together",
+        "displayValue": "585",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Magic extra stat 47",
+        "displayValue": "598",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magic extra stat 48",
+        "displayValue": "611",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magic extra stat 49",
+        "displayValue": "624",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magic extra stat 50",
+        "displayValue": "247 (149) (249%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magic extra stat 51",
+        "displayValue": "650",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Magic extra stat 52",
+        "displayValue": "663",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magic extra stat 53",
+        "displayValue": "676",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magic extra stat 54",
+        "displayValue": "689",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Armor rating multiplier of the ancestral Dragonborn plate harness with every Matching Set and Juggernaut bonus counted in",
+        "displayValue": "702",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magic extra stat 56",
+        "displayValue": "715",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Magic extra stat 57",
+        "displayValue": "268 (156) (256%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magic extra stat 58",
+        "displayValue": "741",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magic extra stat 59",
+        "displayValue": "754",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magic extra stat 60",
+        "displayValue": "767",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magic extra stat 61",
+        "displayValue": "780",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Magic extra stat 62",
+        "displayValue": "793",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magic extra stat 63",
+        "displayValue": "806",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magicka regeneration while standing in the light of the Mountain of Winterhold on a clear night with a ward up",
+        "displayValue": "289 (163) (263%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "",
+        "displayValue": "17",
+        "iconKey": "av_health"
+       },
+       {
+        "displayName": "A stat with no figure",
+        "displayValue": "",
+        "iconKey": "av_armor"
+       }
+      ],
+      "warrior": [
+       {
+        "displayName": "One Handed",
+        "displayValue": "100",
+        "iconKey": "av_onehanded"
+       },
+       {
+        "displayName": "Two Handed",
+        "displayValue": "32",
+        "iconKey": "av_twohanded"
+       },
+       {
+        "displayName": "Block",
+        "displayValue": "50",
+        "iconKey": "av_block"
+       },
+       {
+        "displayName": "Smithing",
+        "displayValue": "100",
+        "iconKey": "av_smithing"
+       },
+       {
+        "displayName": "Heavy Armor",
+        "displayValue": "100",
+        "iconKey": "av_heavy_armor"
+       },
+       {
+        "displayName": "Light Armor",
+        "displayValue": "20",
+        "iconKey": "av_light_armor"
+       },
+       {
+        "displayName": "One Handed Mod",
+        "displayValue": "20%",
+        "iconKey": "av_onehanded"
+       },
+       {
+        "displayName": "Block Mod",
+        "displayValue": "10%",
+        "iconKey": "av_block"
+       },
+       {
+        "displayName": "Smithing Mod",
+        "displayValue": "30%",
+        "iconKey": "av_smithing"
+       },
+       {
+        "displayName": "Heavy Armor Mod",
+        "displayValue": "15%",
+        "iconKey": "av_heavy_armor"
+       },
+       {
+        "displayName": "Magicka regeneration while standing in the light of the Mountain of Winterhold on a clear night with a ward up",
+        "displayValue": "100 (100) (200%)",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Warrior extra stat 2",
+        "displayValue": "13",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Warrior extra stat 3",
+        "displayValue": "26",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Warrior extra stat 4",
+        "displayValue": "39",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Warrior extra stat 5",
+        "displayValue": "52",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Warrior extra stat 6",
+        "displayValue": "65",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Warrior extra stat 7",
+        "displayValue": "78",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Warrior extra stat 8",
+        "displayValue": "121 (107) (207%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Warrior extra stat 9",
+        "displayValue": "104",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Resist Fire from the Ring of the Flame-Touched, the Dragonscale Armor and the Blessing of Dibella taken together",
+        "displayValue": "117",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Warrior extra stat 11",
+        "displayValue": "130",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Warrior extra stat 12",
+        "displayValue": "143",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Warrior extra stat 13",
+        "displayValue": "156",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Warrior extra stat 14",
+        "displayValue": "169",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Warrior extra stat 15",
+        "displayValue": "142 (114) (214%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Warrior extra stat 16",
+        "displayValue": "195",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Warrior extra stat 17",
+        "displayValue": "208",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Warrior extra stat 18",
+        "displayValue": "221",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Armor rating multiplier of the ancestral Dragonborn plate harness with every Matching Set and Juggernaut bonus counted in",
+        "displayValue": "234",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Warrior extra stat 20",
+        "displayValue": "247",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Warrior extra stat 21",
+        "displayValue": "260",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Warrior extra stat 22",
+        "displayValue": "163 (121) (221%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Warrior extra stat 23",
+        "displayValue": "286",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Warrior extra stat 24",
+        "displayValue": "299",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Warrior extra stat 25",
+        "displayValue": "312",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Warrior extra stat 26",
+        "displayValue": "325",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Warrior extra stat 27",
+        "displayValue": "338",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magicka regeneration while standing in the light of the Mountain of Winterhold on a clear night with a ward up",
+        "displayValue": "351",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Warrior extra stat 29",
+        "displayValue": "184 (128) (228%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Warrior extra stat 30",
+        "displayValue": "377",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Warrior extra stat 31",
+        "displayValue": "390",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Warrior extra stat 32",
+        "displayValue": "403",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Warrior extra stat 33",
+        "displayValue": "416",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Warrior extra stat 34",
+        "displayValue": "429",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Warrior extra stat 35",
+        "displayValue": "442",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Warrior extra stat 36",
+        "displayValue": "205 (135) (235%)",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Resist Fire from the Ring of the Flame-Touched, the Dragonscale Armor and the Blessing of Dibella taken together",
+        "displayValue": "468",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Warrior extra stat 38",
+        "displayValue": "481",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Warrior extra stat 39",
+        "displayValue": "494",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Warrior extra stat 40",
+        "displayValue": "507",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Warrior extra stat 41",
+        "displayValue": "520",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Warrior extra stat 42",
+        "displayValue": "533",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Warrior extra stat 43",
+        "displayValue": "226 (142) (242%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Warrior extra stat 44",
+        "displayValue": "559",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Warrior extra stat 45",
+        "displayValue": "572",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Armor rating multiplier of the ancestral Dragonborn plate harness with every Matching Set and Juggernaut bonus counted in",
+        "displayValue": "585",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Warrior extra stat 47",
+        "displayValue": "598",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Warrior extra stat 48",
+        "displayValue": "611",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Warrior extra stat 49",
+        "displayValue": "624",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Warrior extra stat 50",
+        "displayValue": "247 (149) (249%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Warrior extra stat 51",
+        "displayValue": "650",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Warrior extra stat 52",
+        "displayValue": "663",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Warrior extra stat 53",
+        "displayValue": "676",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Warrior extra stat 54",
+        "displayValue": "689",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magicka regeneration while standing in the light of the Mountain of Winterhold on a clear night with a ward up",
+        "displayValue": "702",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Warrior extra stat 56",
+        "displayValue": "715",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Warrior extra stat 57",
+        "displayValue": "268 (156) (256%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Warrior extra stat 58",
+        "displayValue": "741",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Warrior extra stat 59",
+        "displayValue": "754",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Warrior extra stat 60",
+        "displayValue": "767",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Warrior extra stat 61",
+        "displayValue": "780",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Warrior extra stat 62",
+        "displayValue": "793",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Warrior extra stat 63",
+        "displayValue": "806",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Resist Fire from the Ring of the Flame-Touched, the Dragonscale Armor and the Blessing of Dibella taken together",
+        "displayValue": "289 (163) (263%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "",
+        "displayValue": "17",
+        "iconKey": "av_health"
+       },
+       {
+        "displayName": "A stat with no figure",
+        "displayValue": "",
+        "iconKey": "av_armor"
+       }
+      ],
+      "thief": [
+       {
+        "displayName": "Archery",
+        "displayValue": "42",
+        "iconKey": "av_archery"
+       },
+       {
+        "displayName": "Pickpocket",
+        "displayValue": "28",
+        "iconKey": "av_pickpocket"
+       },
+       {
+        "displayName": "Lockpicking",
+        "displayValue": "35",
+        "iconKey": "av_lockpicking"
+       },
+       {
+        "displayName": "Sneak",
+        "displayValue": "40",
+        "iconKey": "av_sneak"
+       },
+       {
+        "displayName": "Alchemy",
+        "displayValue": "63",
+        "iconKey": "av_alchemy"
+       },
+       {
+        "displayName": "Speech",
+        "displayValue": "58",
+        "iconKey": "default_misc"
+       },
+       {
+        "displayName": "Sneak Mod",
+        "displayValue": "10%",
+        "iconKey": "av_sneak"
+       },
+       {
+        "displayName": "Alchemy Mod",
+        "displayValue": "20%",
+        "iconKey": "av_alchemy"
+       },
+       {
+        "displayName": "Speech Mod",
+        "displayValue": "12%",
+        "iconKey": "default_misc"
+       },
+       {
+        "displayName": "Resist Fire from the Ring of the Flame-Touched, the Dragonscale Armor and the Blessing of Dibella taken together",
+        "displayValue": "100 (100) (200%)",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Thief extra stat 2",
+        "displayValue": "13",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thief extra stat 3",
+        "displayValue": "26",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thief extra stat 4",
+        "displayValue": "39",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thief extra stat 5",
+        "displayValue": "52",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thief extra stat 6",
+        "displayValue": "65",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Thief extra stat 7",
+        "displayValue": "78",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thief extra stat 8",
+        "displayValue": "121 (107) (207%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thief extra stat 9",
+        "displayValue": "104",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Armor rating multiplier of the ancestral Dragonborn plate harness with every Matching Set and Juggernaut bonus counted in",
+        "displayValue": "117",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thief extra stat 11",
+        "displayValue": "130",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Thief extra stat 12",
+        "displayValue": "143",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thief extra stat 13",
+        "displayValue": "156",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thief extra stat 14",
+        "displayValue": "169",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thief extra stat 15",
+        "displayValue": "142 (114) (214%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thief extra stat 16",
+        "displayValue": "195",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Thief extra stat 17",
+        "displayValue": "208",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thief extra stat 18",
+        "displayValue": "221",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magicka regeneration while standing in the light of the Mountain of Winterhold on a clear night with a ward up",
+        "displayValue": "234",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thief extra stat 20",
+        "displayValue": "247",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thief extra stat 21",
+        "displayValue": "260",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Thief extra stat 22",
+        "displayValue": "163 (121) (221%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thief extra stat 23",
+        "displayValue": "286",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thief extra stat 24",
+        "displayValue": "299",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thief extra stat 25",
+        "displayValue": "312",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thief extra stat 26",
+        "displayValue": "325",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Thief extra stat 27",
+        "displayValue": "338",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Resist Fire from the Ring of the Flame-Touched, the Dragonscale Armor and the Blessing of Dibella taken together",
+        "displayValue": "351",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thief extra stat 29",
+        "displayValue": "184 (128) (228%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thief extra stat 30",
+        "displayValue": "377",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thief extra stat 31",
+        "displayValue": "390",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Thief extra stat 32",
+        "displayValue": "403",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thief extra stat 33",
+        "displayValue": "416",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thief extra stat 34",
+        "displayValue": "429",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thief extra stat 35",
+        "displayValue": "442",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thief extra stat 36",
+        "displayValue": "205 (135) (235%)",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Armor rating multiplier of the ancestral Dragonborn plate harness with every Matching Set and Juggernaut bonus counted in",
+        "displayValue": "468",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thief extra stat 38",
+        "displayValue": "481",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thief extra stat 39",
+        "displayValue": "494",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thief extra stat 40",
+        "displayValue": "507",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thief extra stat 41",
+        "displayValue": "520",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Thief extra stat 42",
+        "displayValue": "533",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thief extra stat 43",
+        "displayValue": "226 (142) (242%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thief extra stat 44",
+        "displayValue": "559",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thief extra stat 45",
+        "displayValue": "572",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Magicka regeneration while standing in the light of the Mountain of Winterhold on a clear night with a ward up",
+        "displayValue": "585",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Thief extra stat 47",
+        "displayValue": "598",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thief extra stat 48",
+        "displayValue": "611",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thief extra stat 49",
+        "displayValue": "624",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thief extra stat 50",
+        "displayValue": "247 (149) (249%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thief extra stat 51",
+        "displayValue": "650",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Thief extra stat 52",
+        "displayValue": "663",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thief extra stat 53",
+        "displayValue": "676",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thief extra stat 54",
+        "displayValue": "689",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Resist Fire from the Ring of the Flame-Touched, the Dragonscale Armor and the Blessing of Dibella taken together",
+        "displayValue": "702",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thief extra stat 56",
+        "displayValue": "715",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Thief extra stat 57",
+        "displayValue": "268 (156) (256%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thief extra stat 58",
+        "displayValue": "741",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thief extra stat 59",
+        "displayValue": "754",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thief extra stat 60",
+        "displayValue": "767",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thief extra stat 61",
+        "displayValue": "780",
+        "iconKey": "av_made_up_icon"
+       },
+       {
+        "displayName": "Thief extra stat 62",
+        "displayValue": "793",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thief extra stat 63",
+        "displayValue": "806",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Armor rating multiplier of the ancestral Dragonborn plate harness with every Matching Set and Juggernaut bonus counted in",
+        "displayValue": "289 (163) (263%)",
+        "iconKey": ""
+       },
+       {
+        "displayName": "",
+        "displayValue": "17",
+        "iconKey": "av_health"
+       },
+       {
+        "displayName": "A stat with no figure",
+        "displayValue": "",
+        "iconKey": "av_armor"
+       }
+      ]
+     }
+    },
+    "factions": {
+     "headers": {
+      "faction": "Faction",
+      "thane": "Thane",
+      "champion": "Champion"
+     },
+     "lists": {
+      "faction": [
+       {
+        "displayName": "Companions",
+        "displayValue": "Member",
+        "iconKey": ""
+       },
+       {
+        "displayName": "The Dark Brotherhood",
+        "displayValue": "Member",
+        "iconKey": ""
+       },
+       {
+        "displayName": "College of Winterhold",
+        "displayValue": "Member",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Blood-Kin of the Orcs",
+        "displayValue": "Member",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thieves' Guild",
+        "displayValue": "Member",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Imperial Legion",
+        "displayValue": "Member",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Stormcloaks",
+        "displayValue": "Member",
+        "iconKey": ""
+       },
+       {
+        "displayName": "The Greybeards",
+        "displayValue": "Member",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Volkihar Vampire Clan",
+        "displayValue": "Member",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Vampire Hunter",
+        "displayValue": "Member",
+        "iconKey": ""
+       },
+       {
+        "displayName": "House Telvanni",
+        "displayValue": "Member",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Bards College",
+        "displayValue": "Member",
+        "iconKey": ""
+       },
+       {
+        "displayName": "The Honourable and Ancient Order of the Wardens of the Eastern Marches and the Reach",
+        "displayValue": "Second Lieutenant of the Third Company, Left Wing",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 2",
+        "displayValue": "Rank 1",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 3",
+        "displayValue": "Rank 2",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 4",
+        "displayValue": "Rank 3",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 5",
+        "displayValue": "Rank 4",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 6",
+        "displayValue": "Rank 5",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 7",
+        "displayValue": "Rank 0",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 8",
+        "displayValue": "Rank 1",
+        "iconKey": ""
+       },
+       {
+        "displayName": "The Honourable and Ancient Order of the Wardens of the Eastern Marches and the Reach",
+        "displayValue": "Second Lieutenant of the Third Company, Left Wing",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 10",
+        "displayValue": "Rank 3",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 11",
+        "displayValue": "Rank 4",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 12",
+        "displayValue": "Rank 5",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 13",
+        "displayValue": "Rank 0",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 14",
+        "displayValue": "Rank 1",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 15",
+        "displayValue": "Rank 2",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 16",
+        "displayValue": "Rank 3",
+        "iconKey": ""
+       },
+       {
+        "displayName": "The Honourable and Ancient Order of the Wardens of the Eastern Marches and the Reach",
+        "displayValue": "Second Lieutenant of the Third Company, Left Wing",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 18",
+        "displayValue": "Rank 5",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 19",
+        "displayValue": "Rank 0",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 20",
+        "displayValue": "Rank 1",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 21",
+        "displayValue": "Rank 2",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 22",
+        "displayValue": "Rank 3",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 23",
+        "displayValue": "Rank 4",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 24",
+        "displayValue": "Rank 5",
+        "iconKey": ""
+       },
+       {
+        "displayName": "The Honourable and Ancient Order of the Wardens of the Eastern Marches and the Reach",
+        "displayValue": "Second Lieutenant of the Third Company, Left Wing",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 26",
+        "displayValue": "Rank 1",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 27",
+        "displayValue": "Rank 2",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 28",
+        "displayValue": "Rank 3",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 29",
+        "displayValue": "Rank 4",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 30",
+        "displayValue": "Rank 5",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 31",
+        "displayValue": "Rank 0",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 32",
+        "displayValue": "Rank 1",
+        "iconKey": ""
+       },
+       {
+        "displayName": "The Honourable and Ancient Order of the Wardens of the Eastern Marches and the Reach",
+        "displayValue": "Second Lieutenant of the Third Company, Left Wing",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 34",
+        "displayValue": "Rank 3",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 35",
+        "displayValue": "Rank 4",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 36",
+        "displayValue": "Rank 5",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 37",
+        "displayValue": "Rank 0",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 38",
+        "displayValue": "Rank 1",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 39",
+        "displayValue": "Rank 2",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 40",
+        "displayValue": "Rank 3",
+        "iconKey": ""
+       },
+       {
+        "displayName": "The Honourable and Ancient Order of the Wardens of the Eastern Marches and the Reach",
+        "displayValue": "Second Lieutenant of the Third Company, Left Wing",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 42",
+        "displayValue": "Rank 5",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 43",
+        "displayValue": "Rank 0",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 44",
+        "displayValue": "Rank 1",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 45",
+        "displayValue": "Rank 2",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 46",
+        "displayValue": "Rank 3",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 47",
+        "displayValue": "Rank 4",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 48",
+        "displayValue": "Rank 5",
+        "iconKey": ""
+       },
+       {
+        "displayName": "The Honourable and Ancient Order of the Wardens of the Eastern Marches and the Reach",
+        "displayValue": "Second Lieutenant of the Third Company, Left Wing",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 50",
+        "displayValue": "Rank 1",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 51",
+        "displayValue": "Rank 2",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 52",
+        "displayValue": "Rank 3",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 53",
+        "displayValue": "Rank 4",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 54",
+        "displayValue": "Rank 5",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 55",
+        "displayValue": "Rank 0",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 56",
+        "displayValue": "Rank 1",
+        "iconKey": ""
+       },
+       {
+        "displayName": "The Honourable and Ancient Order of the Wardens of the Eastern Marches and the Reach",
+        "displayValue": "Second Lieutenant of the Third Company, Left Wing",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 58",
+        "displayValue": "Rank 3",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 59",
+        "displayValue": "Rank 4",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 60",
+        "displayValue": "Rank 5",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 61",
+        "displayValue": "Rank 0",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 62",
+        "displayValue": "Rank 1",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 63",
+        "displayValue": "Rank 2",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 64",
+        "displayValue": "Rank 3",
+        "iconKey": ""
+       }
+      ],
+      "thane": [
+       {
+        "displayName": "Windhelm",
+        "displayValue": "Thane Of Eastmarch",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Falkreath",
+        "displayValue": "Thane Of Falkreath",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Solitude",
+        "displayValue": "Thane Of Haafingar",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Morthal",
+        "displayValue": "Thane Of Hjaalmarch",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Dawnstar",
+        "displayValue": "Thane Of The Pale",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Markarth",
+        "displayValue": "Thane Of The Reach",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Riften",
+        "displayValue": "Thane Of The Rift",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Whiterun",
+        "displayValue": "Thane Of Whiterun",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Winterhold",
+        "displayValue": "Thane Of Winterhold",
+        "iconKey": ""
+       },
+       {
+        "displayName": "$ShowSolstheim",
+        "displayValue": "",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 1",
+        "displayValue": "Thane of the Very Remote Hold of Somewhere in the Far Reaches",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 2",
+        "displayValue": "Thane Of 2",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 3",
+        "displayValue": "Thane Of 3",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 4",
+        "displayValue": "Thane Of 4",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 5",
+        "displayValue": "Thane Of 5",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 6",
+        "displayValue": "Thane of the Very Remote Hold of Somewhere in the Far Reaches",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 7",
+        "displayValue": "Thane Of 7",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 8",
+        "displayValue": "Thane Of 8",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 9",
+        "displayValue": "Thane Of 9",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 10",
+        "displayValue": "Thane Of 10",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 11",
+        "displayValue": "Thane of the Very Remote Hold of Somewhere in the Far Reaches",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 12",
+        "displayValue": "Thane Of 12",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 13",
+        "displayValue": "Thane Of 13",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 14",
+        "displayValue": "Thane Of 14",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 15",
+        "displayValue": "Thane Of 15",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 16",
+        "displayValue": "Thane of the Very Remote Hold of Somewhere in the Far Reaches",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 17",
+        "displayValue": "Thane Of 17",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 18",
+        "displayValue": "Thane Of 18",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 19",
+        "displayValue": "Thane Of 19",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 20",
+        "displayValue": "Thane Of 20",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 21",
+        "displayValue": "Thane of the Very Remote Hold of Somewhere in the Far Reaches",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 22",
+        "displayValue": "Thane Of 22",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 23",
+        "displayValue": "Thane Of 23",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 24",
+        "displayValue": "Thane Of 24",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 25",
+        "displayValue": "Thane Of 25",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 26",
+        "displayValue": "Thane of the Very Remote Hold of Somewhere in the Far Reaches",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 27",
+        "displayValue": "Thane Of 27",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 28",
+        "displayValue": "Thane Of 28",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 29",
+        "displayValue": "Thane Of 29",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 30",
+        "displayValue": "Thane Of 30",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 31",
+        "displayValue": "Thane of the Very Remote Hold of Somewhere in the Far Reaches",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 32",
+        "displayValue": "Thane Of 32",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 33",
+        "displayValue": "Thane Of 33",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 34",
+        "displayValue": "Thane Of 34",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 35",
+        "displayValue": "Thane Of 35",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 36",
+        "displayValue": "Thane of the Very Remote Hold of Somewhere in the Far Reaches",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 37",
+        "displayValue": "Thane Of 37",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 38",
+        "displayValue": "Thane Of 38",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 39",
+        "displayValue": "Thane Of 39",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 40",
+        "displayValue": "Thane Of 40",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 41",
+        "displayValue": "Thane of the Very Remote Hold of Somewhere in the Far Reaches",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 42",
+        "displayValue": "Thane Of 42",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 43",
+        "displayValue": "Thane Of 43",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 44",
+        "displayValue": "Thane Of 44",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 45",
+        "displayValue": "Thane Of 45",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 46",
+        "displayValue": "Thane of the Very Remote Hold of Somewhere in the Far Reaches",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 47",
+        "displayValue": "Thane Of 47",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 48",
+        "displayValue": "Thane Of 48",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 49",
+        "displayValue": "Thane Of 49",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 50",
+        "displayValue": "Thane Of 50",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 51",
+        "displayValue": "Thane of the Very Remote Hold of Somewhere in the Far Reaches",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 52",
+        "displayValue": "Thane Of 52",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 53",
+        "displayValue": "Thane Of 53",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 54",
+        "displayValue": "Thane Of 54",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 55",
+        "displayValue": "Thane Of 55",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 56",
+        "displayValue": "Thane of the Very Remote Hold of Somewhere in the Far Reaches",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 57",
+        "displayValue": "Thane Of 57",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 58",
+        "displayValue": "Thane Of 58",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 59",
+        "displayValue": "Thane Of 59",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 60",
+        "displayValue": "Thane Of 60",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 61",
+        "displayValue": "Thane of the Very Remote Hold of Somewhere in the Far Reaches",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 62",
+        "displayValue": "Thane Of 62",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 63",
+        "displayValue": "Thane Of 63",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 64",
+        "displayValue": "Thane Of 64",
+        "iconKey": ""
+       }
+      ],
+      "champion": [
+       {
+        "displayName": "Azura",
+        "displayValue": "Alternative",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Boethiah",
+        "displayValue": "In Favor",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Clavicus Vile",
+        "displayValue": "Alternative",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hermaeus Mora",
+        "displayValue": "In Favor",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hircine",
+        "displayValue": "Alternative",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Malacath",
+        "displayValue": "In Favor",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Mehrunes Dagon",
+        "displayValue": "Alternative",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Mephala",
+        "displayValue": "In Favor",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Meridia",
+        "displayValue": "Alternative",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Molag Bal",
+        "displayValue": "In Favor",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Namira",
+        "displayValue": "Alternative",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Nocturnal",
+        "displayValue": "In Favor",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Peryite",
+        "displayValue": "Alternative",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Sanguine",
+        "displayValue": "In Favor",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Sheogorath",
+        "displayValue": "Alternative",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Vaermina",
+        "displayValue": "In Favor",
+        "iconKey": ""
+       }
+      ]
+     }
+    }
+   }
+  },
+  "stressFactions": {
+   "label": "The factions screen of the stress character",
+   "data": {
+    "open": "factions",
+    "input": {
+     "open": [
+      [
+       22
+      ]
+     ],
+     "close": [
+      [
+       22
+      ]
+     ]
+    },
+    "stats": {
+     "headers": {
+      "player": "Player",
+      "defence": "Defence",
+      "attack": "Attack",
+      "magic": "Magic",
+      "warrior": "Warrior",
+      "thief": "Thief"
+     },
+     "facts": {
+      "name": [
+       "Name",
+       "Dovahkiin"
+      ],
+      "level": [
+       "Level",
+       "34"
+      ],
+      "race": [
+       "Race",
+       "Nord"
+      ],
+      "perks": [
+       "Open Perks",
+       "3"
+      ],
+      "beast": [
+       "Beast",
+       "Vampire"
+      ],
+      "xp": [
+       "XP",
+       "412 / 760"
+      ]
+     },
+     "lists": {
+      "player": [
+       {
+        "displayName": "Trainings This Level",
+        "displayValue": "3",
+        "iconKey": "av_training"
+       },
+       {
+        "displayName": "Speed",
+        "displayValue": "100",
+        "iconKey": "av_speedmult"
+       },
+       {
+        "displayName": "Inventory Weight",
+        "displayValue": "187.3",
+        "iconKey": "av_inventory_weight"
+       },
+       {
+        "displayName": "Carry Weight",
+        "displayValue": "300",
+        "iconKey": "av_carry_weight"
+       },
+       {
+        "displayName": "Shout Recovery Multi",
+        "displayValue": "0.85",
+        "iconKey": "av_shout_recovery_mult"
+       },
+       {
+        "displayName": "Noise",
+        "displayValue": "1",
+        "iconKey": "av_movement_noise_mult"
+       },
+       {
+        "displayName": "Dragon Souls",
+        "displayValue": "14",
+        "iconKey": "av_dragon_souls"
+       },
+       {
+        "displayName": "Fall Damage Mod",
+        "displayValue": "1",
+        "iconKey": "default_misc"
+       }
+      ],
+      "defence": [
+       {
+        "displayName": "Armor",
+        "displayValue": "412",
+        "iconKey": "av_armor"
+       },
+       {
+        "displayName": "Health",
+        "displayValue": "380 (300)",
+        "iconKey": "av_health"
+       },
+       {
+        "displayName": "Health Rate",
+        "displayValue": "0.7%",
+        "iconKey": "av_health_regen"
+       },
+       {
+        "displayName": "Magicka",
+        "displayValue": "260 (260)",
+        "iconKey": "av_magicka"
+       },
+       {
+        "displayName": "Magicka Rate",
+        "displayValue": "3%",
+        "iconKey": "av_magicka_regen"
+       },
+       {
+        "displayName": "Stamina",
+        "displayValue": "340 (340)",
+        "iconKey": "av_stamina"
+       },
+       {
+        "displayName": "Stamina Rate",
+        "displayValue": "1.6%",
+        "iconKey": "av_stamina_regen"
+       },
+       {
+        "displayName": "Resist Damage",
+        "displayValue": "78% (80%)",
+        "iconKey": "av_resist_damage"
+       },
+       {
+        "displayName": "Resist Disease",
+        "displayValue": "100%",
+        "iconKey": "default_misc"
+       },
+       {
+        "displayName": "Resist Poison",
+        "displayValue": "50%",
+        "iconKey": "av_resist_poison"
+       },
+       {
+        "displayName": "Resist Fire",
+        "displayValue": "50%",
+        "iconKey": "av_resist_fire"
+       },
+       {
+        "displayName": "Resist Shock",
+        "displayValue": "25%",
+        "iconKey": "av_resist_shock"
+       },
+       {
+        "displayName": "Resist Frost",
+        "displayValue": "25%",
+        "iconKey": "av_resist_frost"
+       },
+       {
+        "displayName": "Resist Magic",
+        "displayValue": "10%",
+        "iconKey": "av_resist_magic"
+       }
+      ],
+      "attack": [
+       {
+        "displayName": "Damage Weapon",
+        "displayValue": "58.4",
+        "iconKey": "av_damage"
+       },
+       {
+        "displayName": "Crit. Chance",
+        "displayValue": "12%",
+        "iconKey": "av_critical_chance"
+       },
+       {
+        "displayName": "Weapon Speed",
+        "displayValue": "1",
+        "iconKey": "av_weapon_speed_mult"
+       },
+       {
+        "displayName": "Damage Arrow",
+        "displayValue": "34",
+        "iconKey": "av_damage_arrow"
+       },
+       {
+        "displayName": "Reach",
+        "displayValue": "0.7",
+        "iconKey": "default_misc"
+       },
+       {
+        "displayName": "Stagger",
+        "displayValue": "0.3",
+        "iconKey": "default_misc"
+       }
+      ],
+      "magic": [
+       {
+        "displayName": "Enchanting",
+        "displayValue": "94",
+        "iconKey": "av_enchanting"
+       },
+       {
+        "displayName": "Alteration",
+        "displayValue": "45",
+        "iconKey": "av_alteration"
+       },
+       {
+        "displayName": "Conjuration",
+        "displayValue": "38",
+        "iconKey": "av_conjuration"
+       },
+       {
+        "displayName": "Destruction",
+        "displayValue": "67",
+        "iconKey": "av_destruction"
+       },
+       {
+        "displayName": "Illusion",
+        "displayValue": "41",
+        "iconKey": "av_illusion"
+       },
+       {
+        "displayName": "Restoration",
+        "displayValue": "52",
+        "iconKey": "av_restoration"
+       },
+       {
+        "displayName": "Enchanting Mod",
+        "displayValue": "12%",
+        "iconKey": "av_enchanting"
+       },
+       {
+        "displayName": "Destruction Mod",
+        "displayValue": "25%",
+        "iconKey": "av_destruction"
+       },
+       {
+        "displayName": "Restoration Mod",
+        "displayValue": "5%",
+        "iconKey": "av_restoration"
+       }
+      ],
+      "warrior": [
+       {
+        "displayName": "One Handed",
+        "displayValue": "100",
+        "iconKey": "av_onehanded"
+       },
+       {
+        "displayName": "Two Handed",
+        "displayValue": "32",
+        "iconKey": "av_twohanded"
+       },
+       {
+        "displayName": "Block",
+        "displayValue": "50",
+        "iconKey": "av_block"
+       },
+       {
+        "displayName": "Smithing",
+        "displayValue": "100",
+        "iconKey": "av_smithing"
+       },
+       {
+        "displayName": "Heavy Armor",
+        "displayValue": "100",
+        "iconKey": "av_heavy_armor"
+       },
+       {
+        "displayName": "Light Armor",
+        "displayValue": "20",
+        "iconKey": "av_light_armor"
+       },
+       {
+        "displayName": "One Handed Mod",
+        "displayValue": "20%",
+        "iconKey": "av_onehanded"
+       },
+       {
+        "displayName": "Block Mod",
+        "displayValue": "10%",
+        "iconKey": "av_block"
+       },
+       {
+        "displayName": "Smithing Mod",
+        "displayValue": "30%",
+        "iconKey": "av_smithing"
+       },
+       {
+        "displayName": "Heavy Armor Mod",
+        "displayValue": "15%",
+        "iconKey": "av_heavy_armor"
+       }
+      ],
+      "thief": [
+       {
+        "displayName": "Archery",
+        "displayValue": "42",
+        "iconKey": "av_archery"
+       },
+       {
+        "displayName": "Pickpocket",
+        "displayValue": "28",
+        "iconKey": "av_pickpocket"
+       },
+       {
+        "displayName": "Lockpicking",
+        "displayValue": "35",
+        "iconKey": "av_lockpicking"
+       },
+       {
+        "displayName": "Sneak",
+        "displayValue": "40",
+        "iconKey": "av_sneak"
+       },
+       {
+        "displayName": "Alchemy",
+        "displayValue": "63",
+        "iconKey": "av_alchemy"
+       },
+       {
+        "displayName": "Speech",
+        "displayValue": "58",
+        "iconKey": "default_misc"
+       },
+       {
+        "displayName": "Sneak Mod",
+        "displayValue": "10%",
+        "iconKey": "av_sneak"
+       },
+       {
+        "displayName": "Alchemy Mod",
+        "displayValue": "20%",
+        "iconKey": "av_alchemy"
+       },
+       {
+        "displayName": "Speech Mod",
+        "displayValue": "12%",
+        "iconKey": "default_misc"
+       }
+      ]
+     }
+    },
+    "factions": {
+     "headers": {
+      "faction": "Faction",
+      "thane": "Thane",
+      "champion": "Champion"
+     },
+     "lists": {
+      "faction": [
+       {
+        "displayName": "Companions",
+        "displayValue": "Member",
+        "iconKey": ""
+       },
+       {
+        "displayName": "The Dark Brotherhood",
+        "displayValue": "Member",
+        "iconKey": ""
+       },
+       {
+        "displayName": "College of Winterhold",
+        "displayValue": "Member",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Blood-Kin of the Orcs",
+        "displayValue": "Member",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Thieves' Guild",
+        "displayValue": "Member",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Imperial Legion",
+        "displayValue": "Member",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Stormcloaks",
+        "displayValue": "Member",
+        "iconKey": ""
+       },
+       {
+        "displayName": "The Greybeards",
+        "displayValue": "Member",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Volkihar Vampire Clan",
+        "displayValue": "Member",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Vampire Hunter",
+        "displayValue": "Member",
+        "iconKey": ""
+       },
+       {
+        "displayName": "House Telvanni",
+        "displayValue": "Member",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Bards College",
+        "displayValue": "Member",
+        "iconKey": ""
+       },
+       {
+        "displayName": "The Honourable and Ancient Order of the Wardens of the Eastern Marches and the Reach",
+        "displayValue": "Second Lieutenant of the Third Company, Left Wing",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 2",
+        "displayValue": "Rank 1",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 3",
+        "displayValue": "Rank 2",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 4",
+        "displayValue": "Rank 3",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 5",
+        "displayValue": "Rank 4",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 6",
+        "displayValue": "Rank 5",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 7",
+        "displayValue": "Rank 0",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 8",
+        "displayValue": "Rank 1",
+        "iconKey": ""
+       },
+       {
+        "displayName": "The Honourable and Ancient Order of the Wardens of the Eastern Marches and the Reach",
+        "displayValue": "Second Lieutenant of the Third Company, Left Wing",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 10",
+        "displayValue": "Rank 3",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 11",
+        "displayValue": "Rank 4",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 12",
+        "displayValue": "Rank 5",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 13",
+        "displayValue": "Rank 0",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 14",
+        "displayValue": "Rank 1",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 15",
+        "displayValue": "Rank 2",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 16",
+        "displayValue": "Rank 3",
+        "iconKey": ""
+       },
+       {
+        "displayName": "The Honourable and Ancient Order of the Wardens of the Eastern Marches and the Reach",
+        "displayValue": "Second Lieutenant of the Third Company, Left Wing",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 18",
+        "displayValue": "Rank 5",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 19",
+        "displayValue": "Rank 0",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 20",
+        "displayValue": "Rank 1",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 21",
+        "displayValue": "Rank 2",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 22",
+        "displayValue": "Rank 3",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 23",
+        "displayValue": "Rank 4",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 24",
+        "displayValue": "Rank 5",
+        "iconKey": ""
+       },
+       {
+        "displayName": "The Honourable and Ancient Order of the Wardens of the Eastern Marches and the Reach",
+        "displayValue": "Second Lieutenant of the Third Company, Left Wing",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 26",
+        "displayValue": "Rank 1",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 27",
+        "displayValue": "Rank 2",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 28",
+        "displayValue": "Rank 3",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 29",
+        "displayValue": "Rank 4",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 30",
+        "displayValue": "Rank 5",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 31",
+        "displayValue": "Rank 0",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 32",
+        "displayValue": "Rank 1",
+        "iconKey": ""
+       },
+       {
+        "displayName": "The Honourable and Ancient Order of the Wardens of the Eastern Marches and the Reach",
+        "displayValue": "Second Lieutenant of the Third Company, Left Wing",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 34",
+        "displayValue": "Rank 3",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 35",
+        "displayValue": "Rank 4",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 36",
+        "displayValue": "Rank 5",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 37",
+        "displayValue": "Rank 0",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 38",
+        "displayValue": "Rank 1",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 39",
+        "displayValue": "Rank 2",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 40",
+        "displayValue": "Rank 3",
+        "iconKey": ""
+       },
+       {
+        "displayName": "The Honourable and Ancient Order of the Wardens of the Eastern Marches and the Reach",
+        "displayValue": "Second Lieutenant of the Third Company, Left Wing",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 42",
+        "displayValue": "Rank 5",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 43",
+        "displayValue": "Rank 0",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 44",
+        "displayValue": "Rank 1",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 45",
+        "displayValue": "Rank 2",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 46",
+        "displayValue": "Rank 3",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 47",
+        "displayValue": "Rank 4",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 48",
+        "displayValue": "Rank 5",
+        "iconKey": ""
+       },
+       {
+        "displayName": "The Honourable and Ancient Order of the Wardens of the Eastern Marches and the Reach",
+        "displayValue": "Second Lieutenant of the Third Company, Left Wing",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 50",
+        "displayValue": "Rank 1",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 51",
+        "displayValue": "Rank 2",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 52",
+        "displayValue": "Rank 3",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 53",
+        "displayValue": "Rank 4",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 54",
+        "displayValue": "Rank 5",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 55",
+        "displayValue": "Rank 0",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 56",
+        "displayValue": "Rank 1",
+        "iconKey": ""
+       },
+       {
+        "displayName": "The Honourable and Ancient Order of the Wardens of the Eastern Marches and the Reach",
+        "displayValue": "Second Lieutenant of the Third Company, Left Wing",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 58",
+        "displayValue": "Rank 3",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 59",
+        "displayValue": "Rank 4",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 60",
+        "displayValue": "Rank 5",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 61",
+        "displayValue": "Rank 0",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 62",
+        "displayValue": "Rank 1",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 63",
+        "displayValue": "Rank 2",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Added Faction 64",
+        "displayValue": "Rank 3",
+        "iconKey": ""
+       }
+      ],
+      "thane": [
+       {
+        "displayName": "Windhelm",
+        "displayValue": "Thane Of Eastmarch",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Falkreath",
+        "displayValue": "Thane Of Falkreath",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Solitude",
+        "displayValue": "Thane Of Haafingar",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Morthal",
+        "displayValue": "Thane Of Hjaalmarch",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Dawnstar",
+        "displayValue": "Thane Of The Pale",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Markarth",
+        "displayValue": "Thane Of The Reach",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Riften",
+        "displayValue": "Thane Of The Rift",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Whiterun",
+        "displayValue": "Thane Of Whiterun",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Winterhold",
+        "displayValue": "Thane Of Winterhold",
+        "iconKey": ""
+       },
+       {
+        "displayName": "$ShowSolstheim",
+        "displayValue": "",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 1",
+        "displayValue": "Thane of the Very Remote Hold of Somewhere in the Far Reaches",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 2",
+        "displayValue": "Thane Of 2",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 3",
+        "displayValue": "Thane Of 3",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 4",
+        "displayValue": "Thane Of 4",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 5",
+        "displayValue": "Thane Of 5",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 6",
+        "displayValue": "Thane of the Very Remote Hold of Somewhere in the Far Reaches",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 7",
+        "displayValue": "Thane Of 7",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 8",
+        "displayValue": "Thane Of 8",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 9",
+        "displayValue": "Thane Of 9",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 10",
+        "displayValue": "Thane Of 10",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 11",
+        "displayValue": "Thane of the Very Remote Hold of Somewhere in the Far Reaches",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 12",
+        "displayValue": "Thane Of 12",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 13",
+        "displayValue": "Thane Of 13",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 14",
+        "displayValue": "Thane Of 14",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 15",
+        "displayValue": "Thane Of 15",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 16",
+        "displayValue": "Thane of the Very Remote Hold of Somewhere in the Far Reaches",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 17",
+        "displayValue": "Thane Of 17",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 18",
+        "displayValue": "Thane Of 18",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 19",
+        "displayValue": "Thane Of 19",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 20",
+        "displayValue": "Thane Of 20",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 21",
+        "displayValue": "Thane of the Very Remote Hold of Somewhere in the Far Reaches",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 22",
+        "displayValue": "Thane Of 22",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 23",
+        "displayValue": "Thane Of 23",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 24",
+        "displayValue": "Thane Of 24",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 25",
+        "displayValue": "Thane Of 25",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 26",
+        "displayValue": "Thane of the Very Remote Hold of Somewhere in the Far Reaches",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 27",
+        "displayValue": "Thane Of 27",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 28",
+        "displayValue": "Thane Of 28",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 29",
+        "displayValue": "Thane Of 29",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 30",
+        "displayValue": "Thane Of 30",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 31",
+        "displayValue": "Thane of the Very Remote Hold of Somewhere in the Far Reaches",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 32",
+        "displayValue": "Thane Of 32",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 33",
+        "displayValue": "Thane Of 33",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 34",
+        "displayValue": "Thane Of 34",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 35",
+        "displayValue": "Thane Of 35",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 36",
+        "displayValue": "Thane of the Very Remote Hold of Somewhere in the Far Reaches",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 37",
+        "displayValue": "Thane Of 37",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 38",
+        "displayValue": "Thane Of 38",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 39",
+        "displayValue": "Thane Of 39",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 40",
+        "displayValue": "Thane Of 40",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 41",
+        "displayValue": "Thane of the Very Remote Hold of Somewhere in the Far Reaches",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 42",
+        "displayValue": "Thane Of 42",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 43",
+        "displayValue": "Thane Of 43",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 44",
+        "displayValue": "Thane Of 44",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 45",
+        "displayValue": "Thane Of 45",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 46",
+        "displayValue": "Thane of the Very Remote Hold of Somewhere in the Far Reaches",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 47",
+        "displayValue": "Thane Of 47",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 48",
+        "displayValue": "Thane Of 48",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 49",
+        "displayValue": "Thane Of 49",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 50",
+        "displayValue": "Thane Of 50",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 51",
+        "displayValue": "Thane of the Very Remote Hold of Somewhere in the Far Reaches",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 52",
+        "displayValue": "Thane Of 52",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 53",
+        "displayValue": "Thane Of 53",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 54",
+        "displayValue": "Thane Of 54",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 55",
+        "displayValue": "Thane Of 55",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 56",
+        "displayValue": "Thane of the Very Remote Hold of Somewhere in the Far Reaches",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 57",
+        "displayValue": "Thane Of 57",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 58",
+        "displayValue": "Thane Of 58",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 59",
+        "displayValue": "Thane Of 59",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 60",
+        "displayValue": "Thane Of 60",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 61",
+        "displayValue": "Thane of the Very Remote Hold of Somewhere in the Far Reaches",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 62",
+        "displayValue": "Thane Of 62",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 63",
+        "displayValue": "Thane Of 63",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hold of Somewhere 64",
+        "displayValue": "Thane Of 64",
+        "iconKey": ""
+       }
+      ],
+      "champion": [
+       {
+        "displayName": "Azura",
+        "displayValue": "Alternative",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Boethiah",
+        "displayValue": "In Favor",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Clavicus Vile",
+        "displayValue": "Alternative",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hermaeus Mora",
+        "displayValue": "In Favor",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Hircine",
+        "displayValue": "Alternative",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Malacath",
+        "displayValue": "In Favor",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Mehrunes Dagon",
+        "displayValue": "Alternative",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Mephala",
+        "displayValue": "In Favor",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Meridia",
+        "displayValue": "Alternative",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Molag Bal",
+        "displayValue": "In Favor",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Namira",
+        "displayValue": "Alternative",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Nocturnal",
+        "displayValue": "In Favor",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Peryite",
+        "displayValue": "Alternative",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Sanguine",
+        "displayValue": "In Favor",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Sheogorath",
+        "displayValue": "Alternative",
+        "iconKey": ""
+       },
+       {
+        "displayName": "Vaermina",
+        "displayValue": "In Favor",
+        "iconKey": ""
+       }
+      ]
+     }
+    }
+   }
+  }
+ }
+}

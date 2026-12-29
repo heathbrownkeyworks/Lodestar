@@ -1,0 +1,18 @@
+{
+  "$schema": "schemas/plugin.schema.json",
+  "format": "racer-native-project",
+  "format_version": 1,
+  "own_plugin": "SkyUI_SE.esp",
+  "record_count": 8,
+  "source_of_truth": {
+    "generated": ".racer/",
+    "masters": "masters.jsonc",
+    "plugin": "plugin.jsonc",
+    "raw_records": "raw/records/",
+    "record_index": "records.jsonc",
+    "records": "records/",
+    "semantic_records": "semantic/"
+  },
+  "source_plugin": "built by hand: see README.md",
+  "type_count": 2
+}

@@ -1,0 +1,131 @@
+/* The stage around a page: what stands in for the game behind it. None of this reaches the game. */
+html,
+body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+}
+
+/* The page is transparent over the game, so what is behind it decides whether it reads. These are stand-ins
+   for the hard cases: a dark interior, bright snow, and the middle. */
+body[data-backdrop='dungeon'] {
+  background:
+    radial-gradient(60% 50% at 70% 35%, rgba(214, 138, 60, 0.34), rgba(214, 138, 60, 0) 70%),
+    radial-gradient(40% 60% at 15% 80%, rgba(60, 80, 110, 0.4), rgba(60, 80, 110, 0) 70%),
+    linear-gradient(180deg, #17120e, #0a0908 60%, #050505);
+}
+
+body[data-backdrop='snow'] {
+  background:
+    radial-gradient(70% 50% at 50% 100%, #ffffff, rgba(255, 255, 255, 0) 70%),
+    linear-gradient(180deg, #9fb6cf, #dbe6f0 45%, #f4f7fa 60%, #e6edf3);
+}
+
+body[data-backdrop='tundra'] {
+  background:
+    radial-gradient(50% 40% at 30% 30%, rgba(255, 226, 170, 0.5), rgba(255, 226, 170, 0) 70%),
+    linear-gradient(180deg, #5f7791, #8d9aa0 48%, #5b5a48 52%, #3c3a2c);
+}
+
+/* The main menu's scene: Lodestar's wallpaper, which the mod ships as the game's own
+   (data/textures/interface/objects/mainmenuwallpaper.dds on the plane of data/meshes/interface/logo/). */
+body[data-backdrop='title'] {
+  background: #000 url('./backdrops/mainmenu.jpg') center / cover no-repeat;
+}
+
+/* The world map: tilted terrain under cloud, painted for the harness (src/backdrops/worldmap.jpg). */
+body[data-backdrop='worldmap'] {
+  background: #4a5660 url('./backdrops/worldmap.jpg') center / cover no-repeat;
+}
+
+/* A loading screen: the game's art for it, a lit figure in the middle of a dark hall with fire at its sides,
+   standing where a model of the game's loading screens stands. The overlay must leave it clear. */
+body[data-backdrop='loading'] {
+  background:
+    radial-gradient(9% 30% at 50% 46%, rgba(196, 170, 128, 0.5), rgba(196, 170, 128, 0) 72%),
+    radial-gradient(22% 42% at 50% 50%, rgba(120, 96, 70, 0.34), rgba(120, 96, 70, 0) 70%),
+    radial-gradient(16% 34% at 6% 72%, rgba(255, 150, 50, 0.55), rgba(255, 150, 50, 0) 70%),
+    radial-gradient(18% 40% at 90% 62%, rgba(255, 170, 70, 0.6), rgba(255, 170, 70, 0) 70%),
+    radial-gradient(40% 50% at 20% 30%, rgba(120, 30, 30, 0.35), rgba(120, 30, 30, 0) 70%),
+    linear-gradient(180deg, #1a1c22, #101116 60%, #0a0a0c);
+}
+
+body[data-backdrop='black'] {
+  background: #000;
+}
+
+/* RaceMenu's room: dim and cool, a soft light on the floor, and a figure standing where the game puts the
+   character (src/backdrops/character.svg: 85% of the screen's height, centred 62% across). */
+body[data-backdrop='character'] {
+  background:
+    url('./backdrops/character.svg') calc(62vw - 17vh) 7vh / auto 85vh no-repeat,
+    radial-gradient(26vw 7vh at 62% 91%, rgba(150, 178, 210, 0.22), rgba(150, 178, 210, 0) 70%),
+    radial-gradient(40% 60% at 62% 40%, rgba(70, 92, 118, 0.32), rgba(70, 92, 118, 0) 70%),
+    linear-gradient(180deg, #11151b, #0b0e12 70%, #07090b);
+}
+
+/* What the game draws itself under the page (game.scene): skee's sculpt head. */
+/* What the game draws under the page where it asks: skee's head picture on the canvas colour, which the plugin
+   fills the rect with first so the 3D character does not show through the picture's clear background. */
+.harness-scene {
+  position: absolute;
+  background: #07080a center / contain no-repeat;
+  pointer-events: none;
+}
+
+#app {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+.harness-view {
+  position: absolute;
+  border: 0;
+}
+
+.harness-fail {
+  margin: 40px;
+  font: 16px/1.5 Consolas, monospace;
+  color: #fff;
+  white-space: pre-wrap;
+}
+
+/* The stand-in for the game's own message box, which opens above a page. Plain on purpose: it is not a
+   Lodestar page. */
+.harness-box {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 520px;
+  margin: -120px 0 0 -280px;
+  padding: 24px 20px 14px;
+  border: 1px dashed #8b929c;
+  background: #1d2025;
+  color: #d6d9de;
+  font: 16px/1.5 'Segoe UI', system-ui, sans-serif;
+  text-align: center;
+}
+
+.harness-box p {
+  margin: 0 0 16px;
+  white-space: pre-wrap;
+}
+
+.harness-box button {
+  margin: 0 4px 8px;
+  padding: 6px 14px;
+  border: 1px solid #56606e;
+  background: #262a31;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.harness-box small {
+  display: block;
+  color: #8b929c;
+  font-size: 12px;
+}

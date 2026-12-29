@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- The harness's stand-in for skee's sculpt picture (img://headMesh): a grey head and neck seen three-quarters
+       from the front, softly lit, with faint wireframe, on nothing. -->
+  <defs>
+    <radialGradient id="skin" gradientUnits="userSpaceOnUse" cx="320" cy="190" r="260">
+      <stop offset="0" stop-color="#d4d7db"/>
+      <stop offset="0.45" stop-color="#a7abb1"/>
+      <stop offset="0.8" stop-color="#7b8087"/>
+      <stop offset="1" stop-color="#5c6168"/>
+    </radialGradient>
+    <linearGradient id="neck" gradientUnits="userSpaceOnUse" x1="200" y1="0" x2="350" y2="0">
+      <stop offset="0" stop-color="#62676e"/>
+      <stop offset="0.6" stop-color="#8d9298"/>
+      <stop offset="1" stop-color="#a3a7ad"/>
+    </linearGradient>
+    <radialGradient id="hollow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#4b5056" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#4b5056" stop-opacity="0"/>
+    </radialGradient>
+    <path id="head" d="M240,70 C320,68 362,120 356,190 C356,205 364,215 366,228 C370,250 382,268 394,288 C398,296 390,304 374,306 C376,318 380,326 374,334 C378,342 374,352 366,356 C368,368 366,382 352,392 C330,408 300,412 278,406 C248,398 224,380 212,356 C196,340 150,320 140,280 C122,240 120,180 140,140 C160,96 196,72 240,70 Z"/>
+    <path id="neckShape" d="M214,320 C216,400 210,452 198,512 L352,512 C340,470 332,432 330,380 C300,370 250,350 214,320 Z"/>
+    <clipPath id="clip">
+      <use href="#head"/>
+      <use href="#neckShape"/>
+    </clipPath>
+  </defs>
+  <use href="#neckShape" fill="url(#neck)"/>
+  <use href="#head" fill="url(#skin)"/>
+  <!-- The ear, the eye socket, the shadow down the side of the nose, the mouth. -->
+  <ellipse cx="206" cy="256" rx="17" ry="33" transform="rotate(-10 206 256)" fill="#80858c"/>
+  <ellipse cx="206" cy="256" rx="8" ry="20" transform="rotate(-10 206 256)" fill="#6a6f76"/>
+  <ellipse cx="326" cy="246" rx="30" ry="17" fill="url(#hollow)"/>
+  <ellipse cx="333" cy="248" rx="11" ry="5.5" fill="#6d7177"/>
+  <path d="M352,236 C360,256 368,276 366,300 C358,300 352,296 348,290 C350,272 350,254 352,236 Z" fill="#6f747a" opacity="0.35"/>
+  <path d="M348,334 C358,338 366,338 375,334" fill="none" stroke="#656a70" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M214,350 C236,382 262,398 294,404" fill="none" stroke="#5e6369" stroke-width="2" opacity="0.5"/>
+  <!-- The mesh's wireframe, faint. -->
+  <g clip-path="url(#clip)" fill="none" stroke="#e8edf2" stroke-opacity="0.16" stroke-width="1">
+    <ellipse cx="262" cy="250" rx="40" ry="240"/>
+    <ellipse cx="262" cy="250" rx="80" ry="240"/>
+    <ellipse cx="262" cy="250" rx="120" ry="240"/>
+    <ellipse cx="262" cy="250" rx="160" ry="240"/>
+    <ellipse cx="262" cy="250" rx="200" ry="240"/>
+    <path d="M100,96 Q260,116 420,96"/>
+    <path d="M100,124 Q260,144 420,124"/>
+    <path d="M100,152 Q260,172 420,152"/>
+    <path d="M100,180 Q260,200 420,180"/>
+    <path d="M100,208 Q260,228 420,208"/>
+    <path d="M100,236 Q260,256 420,236"/>
+    <path d="M100,264 Q260,284 420,264"/>
+    <path d="M100,292 Q260,312 420,292"/>
+    <path d="M100,320 Q260,340 420,320"/>
+    <path d="M100,348 Q260,368 420,348"/>
+    <path d="M100,376 Q260,396 420,376"/>
+    <path d="M100,404 Q260,424 420,404"/>
+    <path d="M100,432 Q260,452 420,432"/>
+    <path d="M100,460 Q260,480 420,460"/>
+    <path d="M100,488 Q260,508 420,488"/>
+  </g>
+</svg>

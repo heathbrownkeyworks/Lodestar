@@ -1,0 +1,34 @@
+{
+  "model": "gpt-image-2.6-sunburst",
+  "brief": "The reference image is an accurate survey of the province of Skyrim from The Elder Scrolls, seen from straight above with north up. Repaint it as {style}\n\nKeep the geography exactly as surveyed: every coastline, island, lake and river stays in the same place and at the same scale, and the landmass fills the square frame exactly as it does in the reference. Do not move, rotate, crop, zoom, tilt or simplify it. In the reference, blue is water: the Sea of Ghosts across the north, and the lakes and rivers inland. White is snow and high mountain, and the shaded relief shows where the mountain ranges run: draw mountains only there, and leave the plains open. The grey-green land is tundra plain and pine forest; the brown-orange land in the south-east is autumn birch forest. The washed-out land outside the outer red line is the neighbouring provinces: paint it fainter and with less detail than Skyrim.\n\nThe red lines are the borders of Skyrim's nine holds. Keep every border exactly where it is and mark it clearly: {borders}\n\nLettering, {lettering} Write exactly these names where the reference has them, spelled exactly, and no other words. The nine holds, largest: HAAFINGAR, HJAALMARCH, THE PALE, WINTERHOLD, THE REACH, WHITERUN HOLD, EASTMARCH, FALKREATH HOLD, THE RIFT. The nine capitals, small, each beside one small plain dot: Solitude, Morthal, Dawnstar, Winterhold, Windhelm, Markarth, Whiterun, Falkreath, Riften. Draw no city icons, castles, towers, shields or pins: the dot only. Also: Sea of Ghosts, Lake Ilinalta, Lake Honrich, Throat of the World, and the lands beyond: High Rock, Hammerfell, Cyrodiil, Morrowind. In the open sea at the top, a title: SKYRIM. {extras}\n\nNo roads. The map fills the whole square from edge to edge, flat and evenly lit as if scanned: no perspective, no table or desk, no curled corners, no shadow or light falling across it from one side.",
+  "styles": {
+    "jarls-atlas": {
+      "title": "Jarl's Atlas",
+      "style": "a master cartographer's hand-inked antique atlas map: fine sepia and iron-gall ink linework on warm aged parchment, mountain ranges drawn as hand-hachured peaks in side profile, forests as clusters of tiny inked pines, delicate ripple lines along every shore, and soft transparent watercolour washes over the land.",
+      "borders": "a bold dashed crimson line, with each hold washed in its own muted watercolour tint so the nine holds read apart at a glance.",
+      "lettering": "in elegant hand-engraved roman capitals and a flowing italic hand, in dark sepia ink.",
+      "extras": "A finely engraved compass rose in the lower left corner, and a thin ruled neatline around the edge."
+    },
+    "painted-realm": {
+      "title": "Painted Realm",
+      "style": "a lavish hand-painted fantasy map in gouache, richly coloured and full of depth: luminous blue-white snowfields and glaciers, golden tundra, deep green pine forest, burning orange and red autumn woods, mountains painted as sculpted snow-capped ridges, and a deep teal sea with pale drifting ice floes and soft painted swells.",
+      "borders": "a crisp line of dark red dots edged in gold leaf, with a soft band of colour along the inside of each hold's border in that hold's own hue.",
+      "lettering": "hand-painted in ivory with a dark outline for the holds and a small neat dark serif for the towns.",
+      "extras": "An ornate gilded compass rose in the lower left corner, and a narrow painted border of gold and dark blue around the edge."
+    },
+    "nordic-woodcut": {
+      "title": "Nordic Woodcut",
+      "style": "a bold Nordic woodcut block print: strong carved black ink lines on bone-coloured paper, with a limited palette of flat printed colours (oxblood red, slate blue, moss green, pale ochre), mountains as rows of stylised carved peaks, forests as stamped fir shapes, and the sea as rhythmic carved wave lines with a dragon-prowed longship and a sea serpent.",
+      "borders": "a thick oxblood-red line of short stitches, like sewn thread, with each hold printed in its own flat tint.",
+      "lettering": "in heavy angular carved capitals with a runic flavour, still easy to read, in black.",
+      "extras": "A frame of interlaced Nordic knotwork around the edge, and a carved compass star in the lower left corner."
+    },
+    "steel-and-silver": {
+      "title": "Steel and Silver",
+      "style": "a cold northern map in steel and silver: smooth slate-blue vellum, terrain drawn in fine silver-white and pale ice-blue ink, snow and glaciers left as frosted white, mountains as precise engraved ridgelines touched with white, forests as fine dark-blue stippled firs, and a deep midnight-blue sea with faint silver wave lines and pale ice.",
+      "borders": "a fine double line of burnished gold, dashed, with a faint gold glow along it, each hold a slightly different shade of blue-grey.",
+      "lettering": "in refined engraved capitals in burnished gold for the holds and silver-white small capitals for the towns.",
+      "extras": "A slender eight-pointed lodestar compass in silver and gold in the lower left corner, and a thin gold neatline around the edge."
+    }
+  }
+}

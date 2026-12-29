@@ -1,0 +1,406 @@
+[center][color=#f59e0b][size=6][b]L O D E S T A R[/b][/size][/color]
+[color=#b8a285][size=3]A complete, modern user interface for Skyrim SE/AE.[/size][/color]
+[color=#b8a285]Built on Magelight UI. Faster, sharper, and built to replace SkyUI and your entire UI stack.[/color]
+
+[color=#382c1f]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[/color][/center]
+
+[size=5][b][color=#f59e0b]Before You Install (Early Access Beta)[/color][/b][/size]
+
+[color=#f43f5e][b]ALWAYS START A NEW GAME[/b] when running Lodestar for the first time. Saves created while SkyUI was installed can crash when saving after switching to Lodestar. Do not convert an existing playthrough mid-save during this beta.[/color]
+
+[color=#f43f5e][b]Create a new profile in MO2 or Vortex before installing Lodestar.[/b] Clone or copy your working profile first so you can return cleanly to a non-Lodestar setup whenever you need to.[/color]
+
+[color=#f43f5e][b]Disable SkyUI, MCM Helper, TrueHUD, and legacy UI reskins before launching.[/b] Lodestar ships its own ESL-flagged stand-in plugins and replaces these mods outright. Leaving them enabled alongside Lodestar will cause conflicts. See the full disable list below.[/color]
+
+[color=#b8a285][b]Runtime note:[/b] Tested on both Skyrim SE 1.5.97 and Skyrim AE 1.6.1170. Skyrim VR is not supported. All DLLs shipped with Lodestar are digitally signed.[/color]
+
+
+[center][color=#382c1f]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[/color][/center]
+
+[size=5][b][color=#f59e0b]Bug Reports, Feature Ideas & Logs (Please Read)[/color][/b][/size]
+
+[color=#f43f5e][b]Do not post bug reports, crash logs, or feature requests in the Nexus comments section or in Nexus's own bug tracker.[/b] I do not use Nexus comments or the Nexus bug tracker to track issues or ideas, and anything posted there will be missed.[/color]
+
+[b][color=#fbbf24]Submit all issues, logs, and feature ideas directly on my website: [url=https://www.coldsunscreations.com]coldsunscreations.com[/url][/color][/b]
+
+When reporting an issue, please include:
+[list]
+[*][color=#fbbf24]Logs[/color] - [font=Courier New]Lodestar.log[/font] and [font=Courier New]Magelight.log[/font] from [font=Courier New]Documents/My Games/Skyrim Special Edition/SKSE/[/font] (plus your crash log if applicable)[/*]
+[*][color=#fbbf24]Setup details[/color] - confirm whether you started a new game on a fresh profile, and note your Skyrim version (1.5.97 or 1.6.1170)[/*]
+[*][color=#fbbf24]Steps & screenshots[/color] - what you were doing when the problem happened, plus screenshots or a short clip if it helps show the issue[/*]
+[/list]
+
+[color=#b8a285]You can also submit new feature ideas, track fixes, and see what is currently in progress at [url=https://www.coldsunscreations.com]coldsunscreations.com[/url].[/color]
+
+
+[center][color=#382c1f]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[/color][/center]
+
+[size=5][b][color=#f59e0b]Overview[/color][/b][/size]
+
+[b][color=#fbbf24]Every menu, the entire HUD, the console, books, lockpicking, map search, and the MCM rebuilt from the ground up.[/color][/b]
+One SKSE plugin. One consistent look. Zero SkyUI dependency.
+
+Lodestar replaces SkyUI and dozens of separate HUD, menu, console, book, lockpicking, and map mods with a single unified interface drawn through [url=https://www.nexusmods.com/skyrimspecialedition/mods/193303]Magelight UI[/url]. Every screen renders as a crisp, resolution-independent web view instead of legacy Scaleform Flash, giving you sharper typography, faster response times, smoother lists, and full keyboard, mouse, and controller support.
+
+Every individual screen and HUD element has its own on/off switch in [color=#fbbf24]Lodestar Settings[/color]. If you prefer another mod for a specific screen, turn that piece off and Lodestar hands it straight back to the game or your preferred mod.
+
+Lodestar also ships two tiny ESL-flagged stand-in plugins: [font=Courier New]SkyUI_SE.esp[/font] and [font=Courier New]MCMHelper.esp[/font]. They use zero plugin slots and satisfy mods that check for SkyUI or MCM Helper as masters or via quest FormIDs, while running Lodestar's own native C++ MCM instead of SkyUI scripts. On launch, a built-in startup compatibility checker warns you right on the Main Menu if conflicting plugins, DLLs, or leftover legacy SWF files are still active.
+
+[color=#b8a285][b]Beta notice:[/b] This 0.97.5 release is the first public beta. It has been heavily tested across long play sessions, but your load order is unique. Please install it in a separate profile, start a [b]new game[/b], and report bugs with logs at [url=https://www.coldsunscreations.com]coldsunscreations.com[/url].[/color]
+
+
+[center][color=#382c1f]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[/color][/center]
+
+[size=5][b][color=#f59e0b]The Screens & Features[/color][/b][/size]
+
+[size=4][b][color=#d99563]Main Menu & Loading Screens[/color][/b][/size]
+[list]
+[*][color=#fbbf24]Main Menu[/color] - clean Continue, New, Load, and system navigation with 10 rotating Lodestar backgrounds visible from boot frame 0 and a built-in Save/Load panel[/*]
+[*][color=#fbbf24]Snow & Atmosphere[/color] - theme-matched snowfall, starlit dust, drifting ash, or glacial flurries with rolling horizon mist; automatically hides vanilla [font=Courier New]MistMenu[/font] fog on the main menu without affecting loading screens[/*]
+[*][color=#fbbf24]Startup Compatibility Checker[/color] - flags leftover full SkyUI files, MCM Helper, MCM Recorder, TrueHUD, More Informative Console, Papyrus MessageBox, missing stand-ins, or loose legacy [font=Courier New]craftingmenu.swf[/font] files right on launch[/*]
+[*][color=#fbbf24]Loading Screen Overlay[/color] - displays your character portrait, level, best skills, followers, in-game date, and tracked quest over loading screen art, paired with the Celestial Astrolabe spinner and a dedicated "A new life begins" screen when starting a new game[/*]
+[*][color=#fbbf24]Hide Game Load Text[/color] - optionally hides the vanilla level meter, tip text, and mod-added loading text while Lodestar's overlay is active[/*]
+[/list]
+
+[size=4][b][color=#d99563]HUD, Unit Frames & Portraits[/color][/b][/size]
+[list]
+[*][color=#fbbf24]Frost Aperture Frames (Default)[/color] - borderless player frame featuring your circular live camera portrait inside a halo ring traced by a gold XP progress arc, hairline Health, Magicka, and Stamina bars with delayed damage trails, plus weapon charges and arrow count; follower frames show circular portraits for up to 6 followers and auto-switch to Chalkline if your party exceeds 6[/*]
+[*][color=#fbbf24]Chalkline Frames[/color] - portrait-free minimalist frame with a slim XP rule and crisp hairline vitals; supports up to [color=#fbbf24]20 followers[/color] in two columns of 10[/*]
+[*][color=#fbbf24]Live Camera Portraits[/color] - captured directly from your live backbuffer with proper sRGB tagging so portraits match your ENB, Community Shaders, lighting, and skin setup without washout; followers' frames glow gold while speaking[/*]
+[*][color=#fbbf24]Custom Portraits Importer[/color] - browse images on your PC directly from Lodestar Settings to replace your portrait or any follower's portrait, with automatic locking so outfit changes never overwrite custom images[/*]
+[*][color=#fbbf24]Per-Character Retake & Lock[/color] - retake a single character's portrait or lock any portrait in place so "Retake all" never touches it; hiding the follower frame stops follower portrait captures completely for weaker GPUs[/*]
+[*][color=#fbbf24]Carry Weight HUD[/color] - compact live weight readout with Always, Near full, and On change visibility modes and a configurable 50% to 95% warning threshold[/*]
+[*][color=#fbbf24]Casting Bar[/color] - hairline gauge for spells (tinted by school and element with icons, remaining cast timer, DUAL badge, CHANNEL state, and twin stacked L/R bars when casting two different spells), 3-word Shout charging (lighting each word as you hold), and Bow draw tension with full-draw flare[/*]
+[*][color=#fbbf24]Shout Cooldown Gauge[/color] - center dragon gauge counting down your voice recovery, flaring when ready and shaking red if you try to shout too soon; when disabled, the compass displays shout cooldown instead[/*]
+[*][color=#fbbf24]Oxygen / Breath Meter[/color] - hairline underwater breath bar draining inward with live countdown, crimson low-breath warning at 25% and below, smooth refill on surfacing, and optional Waterbreathing indicator[/*]
+[/list]
+
+[size=4][b][color=#d99563]Crosshair, Activation Prompt, Nameplates & Compass[/color][/b][/size]
+[list]
+[*][color=#fbbf24]Crosshair & Stealth Eye[/color] - clean Lodestar crosshair with stealth eye, opacity slider, and native [color=#fbbf24]True Directional Movement[/color] target-lock reticle support[/*]
+[*][color=#fbbf24]Centered Activation Prompt[/color] - locked centered below the crosshair with background-only opacity slider (text and icons stay sharp), native [color=#fbbf24]LoreBox[/color] tooltip lines, and an optional [color=#fbbf24]Stealing requires sneaking[/color] guard to prevent accidental theft[/*]
+[*][color=#fbbf24]Target Bar & Boss Bars[/color] - displays the name, level, health, and native TrueHUD special resource/boss bars for whoever you fight or aim at[/*]
+[*][color=#fbbf24]Floating Nameplates[/color] - crisp name, level, and health bars over actors with four display modes (Combat & aimed, Always, In combat, Hostile only), follower toggle, line-of-sight wall hiding, and neutral cool gray plates for passive wildlife and livestock[/*]
+[*][color=#fbbf24]Compass & Floating Markers[/color] - shows facing marker name and distance, height arrows past 30 feet, configurable marker distances (Quest markers, All markers, Only when facing), Feet or Meters units, undiscovered place display modes (Shown, "?", Hidden), enemy markers, walled-city interior locations from outside, optional [color=#fbbf24]Clock and Date[/color] (season, in-game date/time, and real-world time), opacity slider, and Lodestar's own floating 3D quest and door markers[/*]
+[/list]
+
+[size=4][b][color=#d99563]Quest Tracker, Effects, Notifications, Subtitles, FastLoot & Widgets[/color][/b][/size]
+[list]
+[*][color=#fbbf24]Quest Tracker[/color] - right-side column showing tracked quests and objectives with a configurable opacity slider[/*]
+[*][color=#fbbf24]Active Effects & Survival Needs[/color] - live active magic effects filtered by remaining time; with Survival Mode active, hunger, cold, fatigue, thirst, dirt, stress, and diseases sit pinned at the top with stage progress bars and warming indicators[/*]
+[*][color=#fbbf24]Notifications & Banners[/color] - tidy corner notifications with icons, full SkyUI [font=Courier New]$KEY[/font] and Flash HTML translation support, configurable animation timing and max rows, full Notification History, and center banners for quests, skills, words of power, dragon souls, and discoveries[/*]
+[*][color=#fbbf24]Subtitles[/color] - styled to match dialogue, with an automatic watcher that clears orphaned combat barks or interrupted lines (fixing stuck subtitles and stuck follower talking glows) plus Cinematic Conversation Camera letterbox awareness[/*]
+[*][color=#fbbf24]FastLoot[/color] - instant non-pausing container and body looting with scrollbar rail, dropped-weapon support, read-book badges, context filters, 9-point anchoring, offset/scale/opacity controls, configurable columns and sort order, and rebindable Take All and Search keys[/*]
+[*][color=#fbbf24]Arrange HUD & Widgets[/color] - visual drag-and-drop layout editor for all movable Lodestar HUD elements and third-party SkyUI widgets, with grid snapping and one-click Reset; supports JSON widget skins (such as Fertility Mode) to draw mod widgets in Lodestar's native look[/*]
+[/list]
+
+[size=4][b][color=#d99563]Core Menus, Character Tools, Books, Lockpicking & Console[/color][/b][/size]
+[list]
+[*][color=#fbbf24]Tab Hub & Character Sheets[/color] - quick access to Magic, Skills, Inventory, Map, date, level, Notification History, your built-in [color=#fbbf24]Character Sheet[/color] (stats, ranks, factions, portrait), [color=#fbbf24]Follower Character Sheets[/color] (up to 20 followers with Skills, Gear, and Spells tabs), RaceMenu, and the Cheat Menu[/*]
+[*][color=#fbbf24]Inventory, Magic, Containers, Barter & Gift[/color] - unified item screen with crisp icons, sortable columns, 3D preview model, read-book badges, native [color=#fbbf24]LoreBox[/color] tooltips, Dragon Soul shout-word unlocking directly inside Magic, optional [color=#fbbf24]Favorite miscellaneous items[/color], and [color=#fbbf24]Protect favorites from selling and dropping[/color][/*]
+[*][color=#fbbf24]Favorites & Groups[/color] - tabs for All, Gear, Aid, and Magic, eight hotkeys, and [color=#fbbf24]eight Favorite Groups[/color] to equip complete loadouts in one press[/*]
+[*][color=#fbbf24]Crafting Stations[/color] - redesigned forge, smelter, tanning rack, cooking pot, grindstone, workbench, alchemy lab, and enchanter with a left category sidebar showing item counts (remembering your last selection at forge and alchemy lab), usable-first or A-to-Z sorting, exact ingredient counts ("Enough for 4", "2 short"), skill progress bar, carry weight, and gold[/*]
+[*][color=#fbbf24]World Map & 3D Local Map[/color] - themed top bar, custom Lodestar marker icons, standalone location search (works on vanilla [font=Courier New]map.swf[/font] with zero SkyUI dependency), glowing searched markers, themed hover tooltips, themed 3D Local Map frame, custom Lodestar cursor, configurable marker scale (80% to 150%), native CoMAP [font=Courier New]Data/MapMarkers/*.json[/font] support, smart borrowed-castle marker detection (mapping Hendraheim and similar longhouses properly instead of Jarl's Palace icons), and support for optional Lodestar Paper Maps[/*]
+[*][color=#fbbf24]Journal, Skills, Level-Up & Training[/color] - quests, general stats, saves (proper DDHHMM played-time formatting past 24 hours), settings, controls, help, About, Lodestar Settings, perk trees, level-up choice screen, and trainer menu[/*]
+[*][color=#fbbf24]RaceMenu Integration[/color] - full sliders and tabs from your load order, sex-aware female and male race portraits for characters and presets, MO2 USVFS-safe preset browsing and Sculpt head NIF importing, explicit read-error messages, paint/overlays, and full Sculpt viewport controls[/*]
+[*][color=#fbbf24]Books & Notes[/color] - painted reading screen with theme-forged bound tomes, wax-sealed parchment notes, offline serif and calligraphy fonts (EB Garamond, Fondamento, Cinzel), animated two-phase page turns synced to game audio, live text size cycling ([color=#fbbf24]F[/color] / [color=#fbbf24]X[/color]), Warm Parchment / Smoked Night Vellum toggle ([color=#fbbf24]V[/color] / [color=#fbbf24]Y[/color]), and skill book/spell tome/stolen/read tags[/*]
+[*][color=#fbbf24]Lockpicking[/color] - painted vault door, blued-steel lockplate, rotating keyhole cylinder, optional engraved -90 to +90 degree protractor, pick, Skeleton Key, and tension wrench framed in Lodestar panels (or toggle off to keep your 3D lock mesh under Lodestar's panels)[/*]
+[*][color=#fbbf24]Console & Reference Inspector[/color] - replaces vanilla console, More Informative Console, and ConsolePlusPlus with persistent command history, autocomplete, clipboard copy/paste, clickable FormIDs, 3D mouse click-picking, Nearby References picker, Quick Commands palette, and a docked Inspector drawer showing live plugins, attached Papyrus scripts/variables, quest aliases, cell/weather info, working quick-action buttons (Resurrect, Unlock, Summon, Disable/Enable), and live [font=Courier New]prid[/font] / [font=Courier New]pickrefbyid[/font] selection sync[/*]
+[*][color=#fbbf24]Dialogue, Sleep/Wait, Message Boxes, Tutorials & Cheat Menu[/color] - themed conversations (with SceneDirector letterbox awareness), Wait/Sleep menu, message boxes, tutorial popups with topic medals and live keyboard/gamepad keycaps, and an optional search-by-mod / search-by-item Cheat Menu (Shift+5 / Shift+6 by default, can be disabled completely)[/*]
+[/list]
+
+[size=4][b][color=#d99563]Native Mod Configuration Menu (MCM), Star Pinning & MCM Memory[/color][/b][/size]
+[list]
+[*][color=#fbbf24]Native C++ MCM[/color] - runs every SkyUI-style MCM and native MCM Helper menu directly in C++ with zero SkyUI Flash overhead, automatic plugin-name config fallback discovery, and full SkyUI HTML and nested [font=Courier New]$KEY[/font] translation support[/*]
+[*][color=#fbbf24]Star Pinning[/color] - pin your favorite MCMs using [color=#fbbf24]Gold, Silver, and Bronze stars[/color] with persistent storage so your go-to menus always stay at the top[/*]
+[*][color=#fbbf24]MCM Memory[/color] - automatically records every MCM setting you change and restores them on new games and/or loads with named profiles, per-mod exclusions (in-menu or via [font=Courier New]MCM Memory\exclusions.ini[/font]), clear reporting if any option could not be restored, and one-click forget per setting, per mod, or profile-wide[/*]
+[/list]
+
+
+[center][color=#382c1f]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[/color][/center]
+
+[size=5][b][color=#f59e0b]Theming Engine[/color][/b][/size]
+
+[b][color=#fbbf24]Five built-in themes. Switch instantly in game with zero restart.[/color][/b]
+
+Lodestar's interface is driven by a CSS token theming engine ([font=Courier New]data-theme[/font] on [font=Courier New]<html>[/font] plus [font=Courier New]--ls-*[/font] color, typography, surface, and plate variables). Every length scales cleanly from a single UI scale variable ([font=Courier New]--ls-scale[/font]) so text, icons, and spacing remain razor-sharp at 1080p, 1440p, 4K, and ultrawide resolutions. Switching themes in [color=#fbbf24]Lodestar Settings > General[/color] updates every open menu, HUD widget, console, book, and lockpick instantly.
+
+[list]
+[*][color=#fbbf24]Lodestar[/color] ([font=Courier New]skyrim[/font]) - default frosted silver, mountain mist, fine compass brackets, and crisp ice accents with Jost typography[/*]
+[*][color=#fbbf24]Regal[/color] ([font=Courier New]regal[/font]) - dark glass with ivory ink, Cinzel capital headings, clean rules, and round corner studs[/*]
+[*][color=#fbbf24]Obsidian[/color] ([font=Courier New]obsidian[/font]) - strict monochrome black glass, hairline plates, and crisp white L-tick corners[/*]
+[*][color=#fbbf24]Frost[/color] ([font=Courier New]frost[/font]) - airy cool-tinted glass in an open frame with traveling rim highlights along lists[/*]
+[*][color=#fbbf24]OStim[/color] ([font=Courier New]ostim[/font]) - nocturnal Art-Deco salon with stepped twilight-blue and rose-blush corner clasps, corner jewels, and velvet glass[/*]
+[/list]
+
+Lodestar also broadcasts active theme and UI scale changes over SKSE messaging via [font=Courier New]LodestarAPI.h[/font] so other Magelight UI mods (such as Tailor) can sync automatically. An optional 5-theme Photo Mode Patch matches [font=Courier New]po3_PhotoMode.dll[/font] to any Lodestar theme. Mod authors can find the full API header, CSS variables, and integration guide in the [color=#fbbf24]Articles[/color] tab.
+
+
+[center][color=#382c1f]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[/color][/center]
+
+[size=5][b][color=#f59e0b]Lodestar Settings[/color][/b][/size]
+
+Open [color=#fbbf24]Journal > System > Lodestar Settings[/color] to configure every part of Lodestar live. All changes apply immediately without restarting the game.
+
+Defaults ship in [font=Courier New]Data/SKSE/Plugins/Lodestar.json[/font]. Your personal changes save automatically to [font=Courier New]Data/SKSE/Plugins/Lodestar.User.json[/font], which is never included in release archives so your settings survive mod updates. Invalid or obsolete entries left over from older versions are repaired automatically with a backup.
+
+Turning any section's main toggle [color=#fbbf24]Off[/color] hands that specific screen back to vanilla Skyrim or another installed mod for that surface.
+
+[size=4][b][color=#d99563]1. General[/color][/b][/size]
+[list]
+[*][color=#fbbf24]UI Scale[/color] - scales text, icons, and bars inside every menu and HUD frame without moving screen anchors (50% to 110%, step 5%, default: 80%)[/*]
+[*][color=#fbbf24]Theme[/color] - Lodestar, Regal, Obsidian, Frost, or OStim (default: Lodestar)[/*]
+[*][color=#fbbf24]Arrange HUD and widgets[/color] - opens the drag-and-drop HUD and widget layout editor[/*]
+[*][color=#fbbf24]Enable Cheats[/color] - turns the built-in Cheat Menu on or off completely (default: On)[/*]
+[/list]
+
+[size=4][b][color=#d99563]2. Main Menu[/color][/b][/size]
+[list]
+[*][color=#fbbf24]Main menu toggle[/color] - enable or hand back to vanilla main menu[/*]
+[*][color=#fbbf24]Snow & atmosphere[/color] - theme-matched animated snowfall, dust, ash, or flurries with mist (default: On)[/*]
+[*][color=#fbbf24]Rotating backgrounds[/color] - cycles through the 10 Lodestar main menu backgrounds (default: On)[/*]
+[/list]
+
+[size=4][b][color=#d99563]3. HUD[/color][/b][/size]
+[list]
+[*][color=#fbbf24]Health, magicka and stamina[/color] - toggle + [color=#fbbf24]Player frame[/color] style: Frost Aperture or Chalkline (default: Frost Aperture)[/*]
+[*][color=#fbbf24]Portraits[/color] - [color=#fbbf24]Retake portraits[/color] (all unlocked), [color=#fbbf24]Custom Portraits[/color] importer, and per-character [color=#fbbf24]Lock/Unlock[/color] and [color=#fbbf24]Retake[/color] buttons[/*]
+[*][color=#fbbf24]Follower frame[/color] - toggle (turn Off to stop follower portrait captures entirely) + [color=#fbbf24]Style[/color]: Frost Aperture or Chalkline (default: Frost Aperture)[/*]
+[*][color=#fbbf24]Shout cooldown[/color] - center dragon cooldown gauge toggle (default: On)[/*]
+[*][color=#fbbf24]Oxygen meter[/color] - toggle + [color=#fbbf24]Show while waterbreathing[/color] (default: Off)[/*]
+[*][color=#fbbf24]Casting bar[/color] - toggle + individual toggles for [color=#fbbf24]Spell casting[/color], [color=#fbbf24]Shout charging[/color], and [color=#fbbf24]Bow draw[/color] (all default: On)[/*]
+[*][color=#fbbf24]Carry weight[/color] - toggle + [color=#fbbf24]Show[/color] (Always, Near full, On change; default: Always) + [color=#fbbf24]Warning threshold[/color] (50% to 95%, step 5%, default: 75%)[/*]
+[*][color=#fbbf24]Active effects[/color] - toggle + [color=#fbbf24]Show once this little is left[/color] (0 to 3600 s, step 10 s, 0 = always, default: 180 s) + [color=#fbbf24]Survival needs and diseases[/color] (default: On)[/*]
+[*][color=#fbbf24]Quest tracker[/color] - toggle + [color=#fbbf24]Opacity[/color] (0% to 100%, step 5%, default: 50%)[/*]
+[/list]
+
+[size=4][b][color=#d99563]4. Notifications[/color][/b][/size]
+[list]
+[*][color=#fbbf24]Notifications[/color] - toggle + timing sliders ([color=#fbbf24]holdMs[/color] 5000, [color=#fbbf24]openMs[/color] 620, [color=#fbbf24]closeMs[/color] 560, [color=#fbbf24]rowInMs[/color] 240, [color=#fbbf24]rowOutMs[/color] 200, [color=#fbbf24]moveMs[/color] 240) + [color=#fbbf24]Max rows[/color] (default: 3)[/*]
+[*][color=#fbbf24]Banners[/color] - center quest/skill/discovery banner toggle[/*]
+[/list]
+
+[size=4][b][color=#d99563]5. Floating Bars[/color][/b][/size]
+[list]
+[*][color=#fbbf24]Nameplates[/color] - toggle + [color=#fbbf24]Show bars[/color] (Combat & aimed, Always, In combat, Hostile only; default: Combat & aimed) + [color=#fbbf24]Show followers[/color] (default: On) + [color=#fbbf24]Hide behind walls[/color] (default: On)[/*]
+[/list]
+
+[size=4][b][color=#d99563]6. Target Cards[/color][/b][/size]
+[list]
+[*][color=#fbbf24]Target bar[/color] - enemy/aimed target and boss bar toggle[/*]
+[/list]
+
+[size=4][b][color=#d99563]7. Crosshair[/color][/b][/size]
+[list]
+[*][color=#fbbf24]Crosshair and stealth[/color] - toggle + [color=#fbbf24]Opacity[/color] (0% to 100%, step 5%, default: 70%) + [color=#fbbf24]Target lock reticle[/color] (TDM integration, default: On)[/*]
+[*][color=#fbbf24]Activation prompt[/color] - toggle + [color=#fbbf24]Window opacity[/color] (background plate only, 0% to 100%, default: 30%) + [color=#fbbf24]Stealing requires sneaking[/color] (default: Off)[/*]
+[/list]
+
+[size=4][b][color=#d99563]8. FastLoot[/color][/b][/size]
+[list]
+[*][color=#fbbf24]FastLoot toggle[/color] - off opens containers normally[/*]
+[*][color=#fbbf24]Context toggles[/color] - [color=#fbbf24]Show in combat[/color] (On), [color=#fbbf24]Show when empty[/color] (Off), [color=#fbbf24]Show in third person[/color] (On), [color=#fbbf24]Show on horseback[/color] (Off), [color=#fbbf24]Dead people[/color] (On), [color=#fbbf24]Dead animals and creatures[/color] (On), [color=#fbbf24]Dead dragons[/color] (On)[/*]
+[*][color=#fbbf24]Position & sizing[/color] - [color=#fbbf24]Stands at[/color] 9-point anchor (default: Middle), [color=#fbbf24]Moved across[/color] (-960 to 960 px, default: 370), [color=#fbbf24]Moved down[/color] (-540 to 540 px, default: -35), [color=#fbbf24]Size[/color] (0.5x to 2.0x, default: 1.0x), [color=#fbbf24]Opacity[/color] (default: 100%), [color=#fbbf24]Opacity when empty[/color] (default: 30%), [color=#fbbf24]Fewest rows[/color] (default: 0), [color=#fbbf24]Most rows[/color] (default: 7)[/*]
+[*][color=#fbbf24]Columns & sorting[/color] - [color=#fbbf24]Columns[/color] (Value/Weight/V/W, Value/V/W/Weight, Value/Weight, None; default: Value, Weight, V/W) + [color=#fbbf24]Order[/color] (Gold/quest/most valuable, Most valuable, Most value per weight, Lightest, Name)[/*]
+[*][color=#fbbf24]Keys[/color] - [color=#fbbf24]Take All key[/color] (default: R; gamepad X) and [color=#fbbf24]Search key[/color] (default: Q; gamepad Back)[/*]
+[/list]
+
+[size=4][b][color=#d99563]9. Compass[/color][/b][/size]
+[list]
+[*][color=#fbbf24]Compass toggle[/color] - enable or hand back to vanilla compass[/*]
+[*][color=#fbbf24]Markers & details[/color] - [color=#fbbf24]Show what you face[/color] (On), [color=#fbbf24]Height arrow[/color] (On), [color=#fbbf24]Quest marker shows[/color] (The objective / Who or where; default: The objective), [color=#fbbf24]Undiscovered places[/color] (Shown / As "?" / Hidden; default: Shown), [color=#fbbf24]Enemy markers[/color] (On), [color=#fbbf24]City places from outside[/color] (On), [color=#fbbf24]Clock and date[/color] (On)[/*]
+[*][color=#fbbf24]Distances & opacity[/color] - [color=#fbbf24]Marker distances[/color] (Quest markers / All markers / Only when facing; default: Quest markers), [color=#fbbf24]Distance units[/color] (Feet / Meters; default: Feet), [color=#fbbf24]Opacity[/color] (0% to 100%, step 5%, default: 100%)[/*]
+[/list]
+
+[size=4][b][color=#d99563]10. Dialogue[/color][/b][/size]
+[list]
+[*][color=#fbbf24]Dialogue[/color] - conversation screen toggle[/*]
+[*][color=#fbbf24]Subtitles[/color] - styled subtitles toggle (respects Skyrim's subtitle settings)[/*]
+[/list]
+
+[size=4][b][color=#d99563]11. Loading Screens[/color][/b][/size]
+[list]
+[*][color=#fbbf24]Loading screens[/color] - toggle + [color=#fbbf24]Hide the game's level meter and tip[/color] (default: On)[/*]
+[/list]
+
+[size=4][b][color=#d99563]12. Items[/color][/b][/size]
+[list]
+[*][color=#fbbf24]Favorites menu[/color] - toggle[/*]
+[*][color=#fbbf24]Item and spell lore[/color] - native LoreBox toggle + [color=#fbbf24]Show on world prompts[/color] (default: On)[/*]
+[*][color=#fbbf24]Inventory[/color] - toggle + [color=#fbbf24]Favorite miscellaneous items[/color] (default: On) + [color=#fbbf24]Protect favorites from selling and dropping[/color] (default: On)[/*]
+[*][color=#fbbf24]Magic, Container, Barter, Gift, Crafting[/color] - individual on/off toggle for each menu[/*]
+[/list]
+
+[size=4][b][color=#d99563]13. Character[/color][/b][/size]
+[list]
+[*][color=#fbbf24]Skills and perks, Level up, Character (RaceMenu), Training[/color] - individual on/off toggle for each screen[/*]
+[/list]
+
+[size=4][b][color=#d99563]14. Cheats[/color][/b][/size]
+[list]
+[*][color=#fbbf24]Cheats toggle[/color] + rebindable [color=#fbbf24]Mod Search[/color] (default: Shift+5) and [color=#fbbf24]Item Search[/color] (default: Shift+6) hotkeys[/*]
+[/list]
+
+[size=4][b][color=#d99563]15. Map[/color][/b][/size]
+[list]
+[*][color=#fbbf24]Map toggle[/color] + [color=#fbbf24]Marker size[/color] (80% to 150%, step 10%, default: 100%) + [color=#fbbf24]Highlight quest markers[/color] (default: On)[/*]
+[/list]
+
+[size=4][b][color=#d99563]16. Mod Configuration[/color][/b][/size]
+[list]
+[*][color=#fbbf24]Mod Configuration toggle[/color] + [color=#fbbf24]MCM memory auto-restore[/color] (New game & load, New game only, Manual only; default: New game & load)[/*]
+[/list]
+
+[size=4][b][color=#d99563]17. Other Menus[/color][/b][/size]
+[list]
+[*][color=#fbbf24]Books & Notes[/color] - toggle + [color=#fbbf24]Default text size[/color] (Small, Medium, Large; default: Medium) + [color=#fbbf24]Default paper tone[/color] (Warm Parchment, Smoked Night Vellum; default: Warm Parchment)[/*]
+[*][color=#fbbf24]Console[/color] - toggle + [color=#fbbf24]Open Inspector by default[/color] (default: On)[/*]
+[*][color=#fbbf24]Lockpicking[/color] - toggle + [color=#fbbf24]Show degree markings[/color] (default: On) + [color=#fbbf24]Use Lodestar painted lock[/color] (default: On)[/*]
+[*][color=#fbbf24]Message boxes, Tutorials, UIExtensions menus, Waiting and sleeping, The Dragonborn's Bestiary, Skyrim Character Sheet[/color] - individual on/off toggle for each screen[/*]
+[/list]
+
+[size=4][b][color=#d99563]18. Widgets[/color][/b][/size]
+[list]
+[*][color=#fbbf24]HUD widgets in Lodestar's look[/color] - toggle; Off restores skinned widgets back to their original Flash movies[/*]
+[/list]
+
+
+[center][color=#382c1f]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[/color][/center]
+
+[size=5][b][color=#f59e0b]Requirements[/color][/b][/size]
+
+[list]
+[*][url=https://www.nexusmods.com/skyrimspecialedition/mods/30379]SKSE64[/url] matching your Skyrim runtime (tested on SE 1.5.97 and AE 1.6.1170)[/*]
+[*][url=https://www.nexusmods.com/skyrimspecialedition/mods/32444]Address Library for SKSE Plugins[/url] matching your Skyrim runtime[/*]
+[*][url=https://www.nexusmods.com/skyrimspecialedition/mods/193303]Magelight UI[/url] (1.9.2+ minimum; latest version strongly recommended)[/*]
+[*]Microsoft Visual C++ Redistributable 2015-2022 (x64)[/*]
+[/list]
+
+[size=5][b][color=#f59e0b]Installation[/color][/b][/size]
+
+[list=1]
+[*][color=#fbbf24]Create a new profile in MO2 or Vortex.[/color] Copy or clone your existing working profile first so you can easily switch back to a non-Lodestar setup if needed.[/*]
+[*]Disable or uninstall all replaced and conflicting UI mods listed in the next section.[/*]
+[*]Install SKSE64, Address Library, Magelight UI, and Lodestar in your new profile.[/*]
+[*]Make sure [font=Courier New]SkyUI_SE.esp[/font] and [font=Courier New]MCMHelper.esp[/font] (both ESL-flagged stand-ins shipped with Lodestar) are [color=#fbbf24]enabled[/color] in your plugin list. They take zero load-order slots and let mods that depend on SkyUI or MCM Helper load and register their MCMs cleanly.[/*]
+[*]Launch Skyrim through SKSE and check the Main Menu for any startup compatibility warnings.[/*]
+[*][color=#f43f5e][b]Start a NEW GAME.[/b] Never load an old SkyUI save to test Lodestar.[/color][/*]
+[/list]
+
+[color=#b8a285][b]Updating note:[/b] [font=Courier New]Lodestar.User.json[/font] and [font=Courier New]MCM Memory\exclusions.ini[/font] are never included in releases, so your settings and exclusions stay intact when updating.[/color]
+
+
+[center][color=#382c1f]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[/color][/center]
+
+[size=5][b][color=#f59e0b]Mods Lodestar Replaces & Mods to Disable[/color][/b][/size]
+
+Disable these mods in your Lodestar profile before launching. Leaving replaced UI mods, reskins, or legacy Flash files active can cause overlapping HUD bars, broken crafting stations, missing menus, or click-through console bugs.
+
+[size=4][b][color=#ef4444]Must Disable (Direct Conflicts - Replaced Outright)[/color][/b][/size]
+[list]
+[*][color=#fbbf24]SkyUI[/color] (including [font=Courier New]SkyUI_SE.esp[/font], [font=Courier New]SkyUI_SE.bsa[/font], and patches such as Fix Note Icon) - Lodestar ships its own stand-in [font=Courier New]SkyUI_SE.esp[/font][/*]
+[*][color=#fbbf24]MCM Helper[/color] ([font=Courier New]MCMHelper.dll[/font]) - replaced by Lodestar's native MCM Helper support and stand-in [font=Courier New]MCMHelper.esp[/font][/*]
+[*][color=#fbbf24]MCM Recorder[/color] ([font=Courier New]MCMRecorder.esp[/font]) - replaced by built-in MCM Memory[/*]
+[*][color=#fbbf24]Menu Maid / Menu Maid 2[/color] - conflicts with Lodestar's native MCM[/*]
+[*][color=#fbbf24]TrueHUD[/color] (and TrueHUD - HUD Additions, Inventory Injector patch, boss bars) - Lodestar provides a native [font=Courier New]TrueHUD.dll[/font] API stand-in for combat mods[/*]
+[*][color=#fbbf24]More Informative Console[/color] ([font=Courier New]MoreInformativeConsole.dll[/font]) - replaced by Lodestar's Console & Reference Inspector[/*]
+[*][color=#fbbf24]ConsolePlusPlus[/color] - replaced by Lodestar's persistent history, autocomplete, and clipboard support[/*]
+[*][color=#fbbf24]Papyrus MessageBox[/color] ([font=Courier New]SkyrimScripting.MessageBox.dll[/font]) - Lodestar includes native SkyMessage support[/*]
+[*][color=#fbbf24]Item Stacking Tweaks[/color] - conflicts with Lodestar's inventory, container, barter, and crafting lists[/*]
+[*][color=#fbbf24]Smart Talk[/color] - conflicts with Lodestar's Dialogue menu[/*]
+[*][color=#fbbf24]Notification Filter[/color] - conflicts with Lodestar's notification system[/*]
+[/list]
+
+[size=4][b][color=#d99563]No Longer Needed (HUD, Menus, Books, Lockpicking & Map)[/color][/b][/size]
+[list]
+[*]Infinity UI, Tween Menu Overhaul (and reskins), Stay At The System Page, Modern Wait Menu[/*]
+[*]Loading Menu Overhaul (DLL and reskins), Start Menu Redesigned, and other main menu replacers[/*]
+[*]Character Menu SE (and addons), Skyrim Character Sheet, AddItemMenu, Modex[/*]
+[*]Convenient Reading UI - SE ([font=Courier New]Convenient Reading.esp[/font] and [font=Courier New]bookmenu.swf[/font] / [font=Courier New]book.swf[/font] replacers)[/*]
+[*]JS Lockpicking UI SE and lockpicking UI replacers (keep a 3D lock mesh replacer only if you turn off [font=Courier New]Use Lodestar painted lock[/font])[/*]
+[*]SkyHUD, moreHUD SE, moreHUD Inventory Edition, Compass Navigation Overhaul[/*]
+[*]QuickLoot IE / QuickLoot EE (and reskin patches), Detection Meter, Reticle Arcs, Contextual Crosshair, Simple Activate SKSE, Better Third Person Selection (BTPS), Floating Subtitles[/*]
+[*]Casting Bar (and reskins), Oxygen Meter 2 (and reskins), LoreBox UI reskin patches (keep only LoreBox data/translation packs if you want native lore text)[/*]
+[*]Flat World Map Framework (FWMF) and FWMF paper map packs when using optional Lodestar Paper Maps (if FWMF is left installed, Lodestar steps aside), Legendary Map, CoMAP (keep only [font=Courier New]Data/MapMarkers/*.json[/font] packs), Norden UI Map Markers[/*]
+[/list]
+
+[size=4][b][color=#d99563]Legacy UI Overhauls, Reskins, Cursors, Icons & Fonts[/color][/b][/size]
+[list]
+[*]Untarnished UI and ALL patches ([font=Courier New]UntarnishedUI_Blur.esp[/font], [font=Courier New]UntarnishedUI_Subtitle.esp[/font], Difficulty Persistence Fix, RaceMenu/UIExtensions/Bestiary/QuickLoot/Tween/Loading/Casting/Oxygen/LoreBox patches)[/*]
+[*]Dear Diary, Dear Diary Dark Mode, Nordic UI, Vel'dun UI, and similar SkyUI-based reskins[/*]
+[*]ESO Style Cursor and other [font=Courier New]cursormenu.swf[/font] replacers (Lodestar ships its own cursor)[/*]
+[*]Colored And Animated Celtic Icons For SkyUI SE and other SkyUI SWF icon packs[/*]
+[*]Sovngarde - A Nordic Font, FONTS, and other Scaleform [font=Courier New]fontconfig.txt[/font] / [font=Courier New]fonts_*.swf[/font] replacers (Lodestar bundles offline fonts for every theme)[/*]
+[/list]
+
+[color=#b8a285][b]Watch out for leftover loose SWF files:[/b] If a legacy UI overhaul leaves behind [font=Courier New]Data/Interface/craftingmenu.swf[/font] without [font=Courier New]SkyUI_SE.bsa[/font], crafting stations may refuse to open. Lodestar's startup checker flags this automatically.[/color]
+
+
+[center][color=#382c1f]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[/color][/center]
+
+[size=5][b][color=#f59e0b]Built-In Mod Compatibility[/color][/b][/size]
+
+[color=#34d399][b]Built-in integrations and supported mods:[/b][/color]
+[list]
+[*][color=#fbbf24]RaceMenu[/color] - required for Lodestar's character creation screen; RaceMenu handles all underlying morphs and Sculpt operations[/*]
+[*][color=#fbbf24]UIExtensions & UILib[/color] - list, text entry, and wheel menus (used by VioLens, Fertility Mode, and others) render in Lodestar's look[/*]
+[*][color=#fbbf24]Alternate Perspective[/color] - custom themed starting-origin picker with category/sub-location lists and live descriptions[/*]
+[*][color=#fbbf24]The Dragonborn's Bestiary[/color] - themed Bestiary screen, synthetic menu carrier without SkyUI, null-[font=Courier New]uiMovie[/font] crash protection, and unlock notifications routed through Lodestar[/*]
+[*][color=#fbbf24]Swiftly Order Squad, Streamlined Fishing & Biggie Traits (B612)[/color] - themed menus matching Lodestar[/*]
+[*][color=#fbbf24]Fertility Mode HUD Widget[/color] - ships with a built-in JSON widget skin and works in Arrange HUD & Widgets[/*]
+[*][color=#fbbf24]Valhalla Combat Reborn, Poise, Stun & Precision[/color] - supported through Lodestar's native [font=Courier New]TrueHUD.dll[/font] stand-in ([font=Courier New]IVTrueHUD1[/font] to [font=Courier New]IVTrueHUD4[/font]) for special resource bars, bar color overrides, flashes, actor info bars, and boss bars[/*]
+[*][color=#fbbf24]True Directional Movement[/color] - native API integration renders a matching target-lock reticle[/*]
+[*][color=#fbbf24]OStim Standalone[/color] - automatic scene detection suppresses Lodestar windows (except Console) and HUD during active scenes and restores them when finished[/*]
+[*][color=#fbbf24]Cinematic Conversation Camera (SceneDirector.dll)[/color] - Dialogue and Subtitles automatically shift clear of active letterbox bars[/*]
+[*][color=#fbbf24]Survival Mods[/color] - Creation Club Survival Mode, Survival Mode Improved, Starfrost, Tears of Kyne, Bathing in Skyrim, and Stress and Fear needs and diseases integrate directly into Active Effects[/*]
+[*][color=#fbbf24]LoreBox Data & Translation Packs[/color] - native reading of [font=Courier New]$LoreBox_*[/font] and [font=Courier New]LoreBox_*[/font] keywords across menus and world prompts (no UI reskin patches required)[/*]
+[*][color=#fbbf24]CoMAP JSON Marker Packs[/color] - native reading of [font=Courier New]Data/MapMarkers/*.json[/font] custom map icons without CoMAP or SkyUI[/*]
+[*][color=#fbbf24]Papyrus MessageBox / SkyMessage[/color] - native stand-in DLL supports mods calling [font=Courier New]SkyMessage[/font] directly[/*]
+[*][color=#fbbf24]Photo Mode (po3_PhotoMode.dll)[/color] - optional 5-theme Photo Mode Patch matches Photo Mode to every Lodestar theme[/*]
+[*][color=#fbbf24]Theo's Render Pipeline (TheosRenderPipeline.dll)[/color] - automatically yields the Main Menu to the game when loaded so the menu stays visible[/*]
+[*][color=#fbbf24]Works alongside untouched[/color] - Wheeler, SkyPrompt, SkyInteract, Inventory Interface Information Injector (I4), and SKSE Menu Framework[/*]
+[/list]
+
+
+[center][color=#382c1f]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[/color][/center]
+
+[size=5][b][color=#f59e0b]For Mod Authors (See the Articles Tab)[/color][/b][/size]
+
+Check the [color=#fbbf24]Articles[/color] tab on this page for full technical guides covering:
+[list]
+[*][color=#fbbf24]Syncing With Lodestar's Theme Engine[/color] - [font=Courier New]LodestarAPI.h[/font], SKSE theme/scale broadcasts, CSS design tokens, Ultralight 2.0 notes, and web component status[/*]
+[*][color=#fbbf24]Widget Skins, CoMAP Markers & LoreBox[/color] - JSON widget skins for SkyUI meters, custom map marker packs, and native item/spell lore support[/*]
+[*][color=#fbbf24]Stand-In APIs & Compatibility[/color] - TrueHUD API stand-in, [font=Courier New]SkyUI_SE.esp[/font] FormIDs, MCM Helper config discovery, SkyMessage, UIExtensions, and automatic integrations[/*]
+[/list]
+
+
+[center][color=#382c1f]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[/color][/center]
+
+[size=5][b][color=#f59e0b]Troubleshooting & Bug Reports[/color][/b][/size]
+
+[color=#fbbf24][b]My game crashes when saving after installing Lodestar[/b][/color]
+Make sure you started a [b]new game[/b]. Existing saves created with SkyUI installed can crash when saving after switching over to Lodestar in this beta.
+
+[color=#fbbf24][b]I see compatibility warnings on the Main Menu[/b][/color]
+Disable the flagged conflicting mod in your mod manager (or enable Lodestar's stand-in [font=Courier New]SkyUI_SE.esp[/font] if it warns that it is missing), then relaunch.
+
+[color=#fbbf24][b]Crafting stations do not open[/b][/color]
+Check your Data folder (and MO2/Vortex overrides) for a leftover loose [font=Courier New]Data/Interface/craftingmenu.swf[/font] from an old UI overhaul such as Dear Diary, Untarnished UI, or Nordic UI. Disable that mod or hide that file.
+
+[color=#fbbf24][b]A mod's MCM is missing[/b][/color]
+Confirm Lodestar's stand-in [font=Courier New]SkyUI_SE.esp[/font] is enabled in your plugin list, and check that the original [font=Courier New]MCMHelper.dll[/font] is disabled.
+
+[color=#fbbf24][b]I want to keep another mod's version of one screen[/b][/color]
+Open [color=#fbbf24]Journal > System > Lodestar Settings[/color] and toggle that specific screen off. Lodestar hands it straight back.
+
+[color=#fbbf24][b]Where do I report bugs and submit logs?[/b][/color]
+Please do not use the Nexus comments section or Nexus's own bug tracker - I do not use them to track issues or ideas. Submit all bug reports, feature ideas, screenshots, and your [font=Courier New]Lodestar.log[/font] and [font=Courier New]Magelight.log[/font] (from [font=Courier New]Documents/My Games/Skyrim Special Edition/SKSE/[/font]) at [url=https://www.coldsunscreations.com]coldsunscreations.com[/url]. Always mention whether you started a new game, your Skyrim version (1.5.97 or 1.6.1170), and what you were doing when the issue happened.
+
+
+[center][color=#382c1f]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[/color]
+
+[color=#b8a285]Created by[/color] [color=#f59e0b]ColdSun[/color]
+[color=#b8a285]Developed by an engineer with 35 years of experience in the field
+All DLLs included with Lodestar are digitally signed
+Website & Issue Tracker: [url=https://www.coldsunscreations.com]coldsunscreations.com[/url]
+Built with CommonLibSSE-NG | Magelight UI | Svelte 5 | C++23[/color][/center]

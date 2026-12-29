@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/record-manifest.schema.json",
+  "compressed": false,
+  "form_id": "00000000",
+  "form_key": "000000:SkyUI_SE.esp",
+  "group_path": [],
+  "header": {
+    "data_size": 198,
+    "flags": 512,
+    "revision": 0,
+    "unknown": 0,
+    "version": 44
+  },
+  "raw_record": "raw/records/TES4/TES4.00000000.bin",
+  "record_type": "TES4",
+  "semantic_status": "raw_only"
+}

@@ -1,0 +1,24 @@
+# Reference clones (Magelight UI, CommonLibVR)
+/external/
+
+# Build output
+/build/
+/out/
+vcpkg_installed/
+node_modules/
+/web/packages/*/dist/
+/data/Magelight/Lodestar/views/
+
+# Other authors' MCM logos, converted for the harness by tools/mcm-survey/logos.py
+/web/packages/harness/mcm-art/
+
+# Other authors' Bestiary pictures, converted for the harness by tools/bestiary/art.py
+/web/packages/harness/bestiary-art/
+
+# Playwright test output
+/web/packages/harness/test-results/
+/web/packages/harness/playwright-report/
+
+# Python bytecode
+__pycache__/
+*.pyc

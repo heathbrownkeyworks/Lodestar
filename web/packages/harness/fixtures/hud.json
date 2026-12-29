@@ -1,0 +1,521 @@
+{
+  "menu": "hud",
+  "invented": true,
+  "note": "Invented data, not captured from the game. The player's numbers are the game's actor values; a thing's text is what the game is believed to hand its own movie for the crosshair's target (the deed, a line feed, the name; a red font tag round a crime); a thing's facts are what the plugin reads of the reference for the prompt's window (HudFacts::Seen), and its distance is from the player; the eye is the game's own stealth meter (the frame its clip stands on, and its word). Replace with a capture in phase 2: the plugin's log has every one of these at debug level.",
+  "scenarios": {
+    "typical": {
+      "label": "A fight in a barrow: the three bars, both weapons' charge, a draugr under the crosshair",
+      "data": {
+        "player": {
+          "raceId": "NordRace",
+          "level": 27,
+          "xp": 64,
+          "health": { "value": 148.2, "max": 260 },
+          "magicka": { "value": 96.5, "max": 160 },
+          "stamina": { "value": 131, "max": 190 },
+          "combat": true,
+          "drawn": true,
+          "left": { "value": 640, "max": 1000, "art": "dagger" },
+          "right": { "value": 1810.4, "max": 3000, "art": "sword" }
+        },
+        "actors": [
+          { "name": "Draugr Wight", "hostile": true, "level": 24, "health": 312, "max": 450, "art": "" },
+          { "name": "Lydia", "teammate": true, "level": 22, "health": 280, "max": 381, "art": "follower" }
+        ],
+        "aimed": { "actor": 0 },
+        "things": [
+          { "text": "Search\nDraugr", "art": "corpse", "facts": { "kind": "corpse" } },
+          {
+            "text": "Take\nAncient Nord Sword",
+            "weight": 12,
+            "cost": 13,
+            "field": { "label": "Damage", "value": 8 },
+            "kind": "weapon",
+            "art": "sword",
+            "facts": { "kind": "item" }
+          }
+        ]
+      }
+    },
+    "shout": {
+      "label": "After a shout: the voice comes back, 31 of 45 seconds to go",
+      "data": {
+        "player": {
+          "raceId": "NordRace",
+          "level": 27,
+          "xp": 64,
+          "health": { "value": 148.2, "max": 260 },
+          "magicka": { "value": 96.5, "max": 160 },
+          "stamina": { "value": 131, "max": 190 }
+        },
+        "shout": { "left": 31, "total": 45 }
+      }
+    },
+    "shoutEnding": {
+      "label": "The voice is all but back: 2 of 45 seconds to go, then the dragon flares",
+      "data": {
+        "player": {
+          "raceId": "NordRace",
+          "level": 27,
+          "xp": 64,
+          "health": { "value": 148.2, "max": 260 },
+          "magicka": { "value": 96.5, "max": 160 },
+          "stamina": { "value": 131, "max": 190 }
+        },
+        "shout": { "left": 2, "total": 45 }
+      }
+    },
+    "road": {
+      "label": "On the road, whole and at peace: the crosshair alone, until something happens",
+      "data": {
+        "player": {
+          "raceId": "KhajiitRace",
+          "level": 14,
+          "health": { "value": 260, "max": 260 },
+          "magicka": { "value": 160, "max": 160 },
+          "stamina": { "value": 190, "max": 190 },
+          "right": { "value": 1810, "max": 3000, "art": "greatsword" }
+        },
+        "actors": [
+          { "name": "Frost Troll", "hostile": true, "level": 22, "health": 460, "max": 460, "art": "" },
+          { "name": "Elk", "level": 3, "health": 50, "max": 50, "art": "" }
+        ],
+        "things": [{ "text": "Take\nMountain Flower (3)", "weight": 0.1, "cost": 2, "art": "cat-ingredients" }, { "text": "Talk\nBelethor", "art": "person" }]
+      }
+    },
+    "quickloot": {
+      "label": "The crosshair on the Thief Cache, where quick loot shows its items",
+      "data": {
+        "player": {"raceId": "DarkElfRace", "level": 31, "health": {"value": 260, "max": 260}, "magicka": {"value": 160, "max": 160}, "stamina": {"value": 190, "max": 190}},
+        "look": 0,
+        "things": [{"text": "Search\nThief Cache", "art": "chest", "facts": {"kind": "container"}}]
+      }
+    },
+    "loot": {
+      "label": "A house in Whiterun: a sword to take, and everything else the crosshair can be on",
+      "data": {
+        "player": {
+          "raceId": "DarkElfRace",
+          "level": 31,
+          "health": { "value": 260, "max": 260 },
+          "magicka": { "value": 160, "max": 160 },
+          "stamina": { "value": 190, "max": 190 }
+        },
+        "look": 0,
+        "things": [
+          {
+            "text": "Take\nSkyforge Steel Sword",
+            "weight": 9,
+            "cost": 70,
+            "field": { "label": "Damage", "value": 11 },
+            "kind": "weapon",
+            "art": "sword",
+            "facts": { "kind": "item" }
+          },
+          {
+            "text": "<font color='#FF0000'>Steal</font>\nSilver Ingot",
+            "weight": 1,
+            "cost": 50,
+            "crime": true,
+            "art": "clutter",
+            "facts": { "kind": "item", "crime": true, "owner": "Adrianne Avenicci" }
+          },
+          { "text": "Search\nBarrel (Empty)", "art": "chest", "facts": { "kind": "container" } },
+          { "text": "Unlock\nStrongbox", "art": "chest", "facts": { "kind": "container", "lock": 2 } },
+          { "text": "Take\nSteel Plate Armor", "weight": 38, "cost": 625, "field": { "label": "Armor", "value": 40 }, "kind": "armor", "art": "cuirass" },
+          { "text": "Take\nIron Arrow (12)", "weight": 0, "cost": 1, "field": { "label": "Damage", "value": 8 }, "kind": "ammo", "art": "arrow" },
+          { "text": "Read\nThe Lusty Argonian Maid, v1", "weight": 1, "cost": 15, "art": "cat-books", "facts": { "kind": "book", "read": true } },
+          { "text": "Take\nGrand Soul Gem", "weight": 0.5, "cost": 500, "field": { "label": "Soul", "value": 0 }, "art": "soul-gem" },
+          { "text": "Talk\nLydia", "art": "follower", "facts": { "kind": "person", "level": 22, "race": "Nord", "role": "Warrior", "follower": true, "essential": true } },
+          { "text": "<font color='#FF0000'>Pickpocket</font>\nNazeem", "crime": true, "art": "person" },
+          { "text": "Dragonsreach", "nameOnly": true, "button": false, "art": "map-door" },
+          { "text": "Open\nBreezehome", "art": "map-door", "facts": { "kind": "door" } },
+          { "text": "Whiterun Guard", "button": false, "activate": false, "art": "guard" }
+        ]
+      }
+    },
+    "afar": {
+      "label": "Whiterun at dusk: what the crosshair finds from a few steps off, before the player walks up",
+      "data": {
+        "player": {
+          "raceId": "ImperialRace",
+          "level": 22,
+          "health": { "value": 260, "max": 260 },
+          "magicka": { "value": 160, "max": 160 },
+          "stamina": { "value": 190, "max": 190 }
+        },
+        "actors": [
+          { "name": "Belethor", "level": 10, "health": 120, "max": 120, "art": "person" },
+          { "name": "Eorlund Gray-Mane", "level": 30, "health": 300, "max": 300, "art": "person" },
+          { "name": "Wolf", "hostile": true, "level": 6, "health": 60, "max": 60, "art": "" },
+          { "name": "Lydia", "teammate": true, "level": 22, "health": 381, "max": 381, "art": "follower" }
+        ],
+        "aimed": { "actor": 0 },
+        "look": 0,
+        "things": [
+          {
+            "text": "Talk\nBelethor",
+            "name": "Belethor",
+            "distance": 300,
+            "actor": 0,
+            "art": "person",
+            "facts": { "kind": "person", "level": 10, "race": "Breton", "standing": "friend", "services": ["Merchant"] }
+          },
+          { "text": "Unlock\nBreezehome", "name": "Breezehome", "distance": 320, "art": "map-door", "facts": { "kind": "door", "lock": 1, "haveKey": true } },
+          {
+            "text": "<font color='#FF0000'>Unlock</font>\nChest",
+            "name": "Chest",
+            "distance": 250,
+            "art": "chest",
+            "crime": true,
+            "facts": { "kind": "container", "lock": 3, "crime": true, "owner": "Belethor" }
+          },
+          {
+            "text": "<font color='#FF0000'>Steal</font>\nSteel Sword of Burning",
+            "name": "Steel Sword of Burning",
+            "distance": 290,
+            "weight": 10,
+            "cost": 345,
+            "field": { "label": "Damage", "value": 8 },
+            "kind": "weapon",
+            "art": "sword",
+            "crime": true,
+            "facts": { "kind": "item", "enchanted": true, "crime": true, "owner": "Belethor" }
+          },
+          {
+            "text": "Read\nThe Last Scabbard of Akrash",
+            "name": "The Last Scabbard of Akrash",
+            "distance": 220,
+            "weight": 1,
+            "cost": 50,
+            "art": "cat-books",
+            "facts": { "kind": "book", "skill": "One-Handed" }
+          },
+          { "text": "Harvest\nJuniper", "name": "Juniper", "distance": 200, "art": "cat-ingredients", "facts": { "kind": "plant", "yields": "Juniper Berries" } },
+          { "text": "Craft\nBlacksmith Forge", "name": "Blacksmith Forge", "distance": 340, "art": "forge", "facts": { "kind": "station", "bench": "forge" } },
+          {
+            "text": "Talk\nEorlund Gray-Mane",
+            "name": "Eorlund Gray-Mane",
+            "distance": 300,
+            "actor": 1,
+            "art": "person",
+            "facts": { "kind": "person", "level": 30, "race": "Nord", "services": ["Blacksmith"], "trains": "Smithing", "trainsTo": 90 }
+          },
+          {
+            "text": "<font color='#FF0000'>Sleep</font>\nBed",
+            "name": "Bed",
+            "distance": 260,
+            "art": "sleep",
+            "crime": true,
+            "facts": { "kind": "bed", "crime": true, "owner": "Hulda" }
+          },
+          {
+            "text": "Wolf",
+            "activate": false,
+            "button": false,
+            "name": "Wolf",
+            "distance": 330,
+            "actor": 2,
+            "art": "",
+            "facts": { "kind": "creature", "race": "Wolf", "level": 6, "hostile": true }
+          },
+          {
+            "text": "Talk\nLydia",
+            "name": "Lydia",
+            "distance": 280,
+            "actor": 3,
+            "art": "follower",
+            "facts": { "kind": "person", "level": 22, "race": "Nord", "role": "Warrior", "follower": true, "essential": true }
+          },
+          { "text": "Open\nDragonsreach", "name": "Dragonsreach", "distance": 900, "art": "map-door", "facts": { "kind": "door" } },
+          {
+            "text": "Take\nIron Arrow (12)",
+            "name": "Iron Arrow",
+            "count": 12,
+            "distance": 240,
+            "weight": 0,
+            "cost": 1,
+            "field": { "label": "Damage", "value": 8 },
+            "kind": "ammo",
+            "art": "arrow",
+            "facts": { "kind": "item" }
+          }
+        ]
+      }
+    },
+    "sneak": {
+      "label": "Crouched in a cellar: the eye in place of the crosshair, a pocket to pick",
+      "data": {
+        "hud": { "mode": "StealthMode" },
+        "player": {
+          "raceId": "WoodElfRace",
+          "level": 19,
+          "health": { "value": 260, "max": 260 },
+          "magicka": { "value": 160, "max": 160 },
+          "stamina": { "value": 190, "max": 190 },
+          "sneaking": true
+        },
+        "eye": {
+          "frame": 1,
+          "frames": 100,
+          "word": "Hidden",
+          "steps": [{ "frame": 38, "word": "Hidden" }, { "frame": 80.2, "word": "Hidden" }, { "frame": 100, "word": " Detected " }, { "frame": 1, "word": "Hidden" }]
+        },
+        "things": [
+          { "text": "<font color='#FF0000'>Pickpocket</font>\nNazeem", "crime": true, "art": "person" },
+          { "text": "<font color='#FF0000'>Steal</font>\nGold Ingot", "weight": 1, "cost": 100, "crime": true, "art": "clutter" }
+        ]
+      }
+    },
+    "bow": {
+      "label": "A hunt: a bow drawn, the bow's charge and the arrows under the bars, an elk under the crosshair",
+      "data": {
+        "player": {
+          "raceId": "WoodElfRace",
+          "level": 33,
+          "health": { "value": 260, "max": 260 },
+          "magicka": { "value": 160, "max": 160 },
+          "stamina": { "value": 74.3, "max": 190 },
+          "drawn": true,
+          "right": { "value": 220, "max": 1500, "art": "bow" },
+          "ammo": { "name": "Steel Arrow", "count": 34 }
+        },
+        "actors": [{ "name": "Elk", "level": 3, "health": 50, "max": 50, "art": "" }, { "name": "Wolf", "hostile": true, "level": 6, "health": 22, "max": 60, "art": "" }],
+        "aimed": { "actor": 0 }
+      }
+    },
+    "follower": {
+      "label": "With a follower: hers is a friend's bar, with her health",
+      "data": {
+        "player": {
+          "raceId": "BretonRace",
+          "level": 12,
+          "health": { "value": 201, "max": 260 },
+          "magicka": { "value": 160, "max": 160 },
+          "stamina": { "value": 190, "max": 190 }
+        },
+        "actors": [
+          { "name": "Lydia", "teammate": true, "level": 22, "health": 143.5, "max": 381, "art": "follower" },
+          { "name": "Whiterun Guard", "level": 20, "health": 300, "max": 300, "art": "guard" },
+          { "name": "Bandit Chief", "hostile": true, "level": 28, "health": 9.2, "max": 489, "art": "person" }
+        ],
+        "aimed": { "actor": 0 },
+        "things": [{ "text": "Talk\nLydia", "art": "follower" }]
+      }
+    },
+    "named": {
+      "label": "Close enough to talk: the prompt names her, so the target's bar leaves her to it",
+      "data": {
+        "player": {
+          "raceId": "RedguardRace",
+          "level": 40,
+          "health": { "value": 260, "max": 260 },
+          "magicka": { "value": 160, "max": 160 },
+          "stamina": { "value": 190, "max": 190 }
+        },
+        "actors": [{ "name": "Ysolda", "level": 6, "health": 80, "max": 80, "art": "person" }],
+        "aimed": { "actor": 0, "named": true },
+        "look": 0,
+        "things": [{ "text": "Talk\nYsolda", "art": "person" }]
+      }
+    },
+    "pad": {
+      "label": "On a pad: the prompt shows the pad's control",
+      "data": {
+        "player": {
+          "raceId": "ArgonianRace",
+          "level": 8,
+          "health": { "value": 260, "max": 260 },
+          "magicka": { "value": 160, "max": 160 },
+          "stamina": { "value": 190, "max": 190 },
+          "pad": true
+        },
+        "look": 0,
+        "things": [{ "text": "Open\nChest", "art": "chest" }, { "text": "Take\nLockpick (4)", "weight": 0, "cost": 2, "art": "lockpick" }]
+      }
+    },
+    "horse": {
+      "label": "In the saddle: health and magicka, and the game shows nothing else of these",
+      "data": {
+        "hud": { "mode": "HorseMode" },
+        "player": {
+          "raceId": "OrcRace",
+          "level": 45,
+          "health": { "value": 120, "max": 260 },
+          "magicka": { "value": 40, "max": 160 },
+          "stamina": { "value": 60, "max": 190 },
+          "combat": true
+        },
+        "actors": [{ "name": "Wolf", "hostile": true, "level": 6, "health": 44, "max": 60, "art": "" }],
+        "struck": 0,
+        "look": 0,
+        "things": [{ "text": "Take\nLavender", "weight": 0.1, "cost": 1, "art": "cat-ingredients" }]
+      }
+    },
+    "menu": {
+      "label": "A menu is open: nothing is drawn until it closes",
+      "data": {
+        "hud": { "mode": "TweenMode" },
+        "player": {
+          "raceId": "NordRaceVampire",
+          "level": 50,
+          "health": { "value": 90, "max": 260 },
+          "magicka": { "value": 160, "max": 160 },
+          "stamina": { "value": 190, "max": 190 }
+        },
+        "look": 0,
+        "things": [{ "text": "Take\nSweet Roll", "weight": 0.1, "cost": 2, "art": "food-meat" }]
+      }
+    },
+    "off": {
+      "label": "Every part switched off: the game draws its own, and the view never shows",
+      "data": {
+        "settings": {
+          "vitals": { "enabled": false },
+          "crosshair": { "enabled": false },
+          "prompt": { "enabled": false },
+          "target": { "enabled": false }
+        },
+        "player": {
+          "raceId": "HighElfRace",
+          "level": 3,
+          "health": { "value": 90, "max": 260 },
+          "magicka": { "value": 160, "max": 160 },
+          "stamina": { "value": 190, "max": 190 },
+          "combat": true
+        },
+        "actors": [{ "name": "Wolf", "hostile": true, "level": 6, "health": 44, "max": 60, "art": "" }],
+        "aimed": { "actor": 0 },
+        "look": 0,
+        "things": [{ "text": "Take\nSweet Roll", "weight": 0.1, "cost": 2, "art": "food-meat" }]
+      }
+    },
+    "empty": {
+      "label": "Nothing known of the player and nothing about: the crosshair alone",
+      "data": {}
+    },
+    "stress": {
+      "label": "Unkind: very long names, a maximum of nothing, numbers out of range, a text the plugin does not know, two keys",
+      "data": {
+        "keys": ["KeyE", "Enter"],
+        "pad": ["A"],
+        "player": {
+          "raceId": "MyModdedElfRace",
+          "name": "Dovahkiin, Who Wears the Crown of the Long Winter",
+          "file": "",
+          "level": 2147483647,
+          "health": { "value": 0.2, "max": 99999.6 },
+          "magicka": { "value": 50, "max": 0 },
+          "stamina": { "value": 5000, "max": 190 },
+          "combat": true,
+          "drawn": true,
+          "left": { "value": -40, "max": 3000, "art": "staff" },
+          "right": { "value": 1, "max": 0, "art": "" },
+          "ammo": { "name": "Ancient Nord Arrow of the Unrelenting Storm and the Long Winter That Came After It, Blessed", "count": 9999 }
+        },
+        "actors": [
+          {
+            "name": "Krosulhah the Ever-Watchful, Last Jarl of the Sunken Hold Beneath Bleakwind Bluff and Keeper of Its Thousand Lamps",
+            "hostile": true,
+            "level": 81,
+            "health": 100000,
+            "max": 250000,
+            "art": "person"
+          },
+          { "name": "Nameless Thing", "hostile": true, "level": 0, "health": 12, "max": 0, "art": "" },
+          { "name": "", "hostile": true, "level": 5, "health": 10, "max": 10, "art": "" },
+          { "name": "Вьючная лошадь", "teammate": true, "level": 1, "health": 0, "max": 120, "art": "horse" }
+        ],
+        "aimed": { "actor": 0 },
+        "look": 0,
+        "things": [
+          {
+            "text": "<font color='#FF0000'>Steal</font>\nThe Collected Letters of Curator Calixto Corrium Concerning the House of Curiosities, Annotated, Volume the Seventeenth (Stolen)",
+            "weight": 12345.678,
+            "cost": 1000000,
+            "field": { "label": "Damage", "value": 9999.5 },
+            "kind": "weapon",
+            "crime": true,
+            "art": "cat-books",
+            "facts": {
+              "kind": "item",
+              "enchanted": true,
+              "crime": true,
+              "owner": "Calixto Corrium, Curator of the House of Curiosities in Windhelm and Collector of Strange Things"
+            }
+          },
+          { "text": "Unlock\nStrongbox\nMaster\n<font color='#FF", "art": "chest", "facts": { "kind": "container", "lock": 4 } },
+          { "text": "Взять\nСтальной меч & <щит>", "weight": 0, "cost": 0, "art": "sword" },
+          { "text": "  \n<br>", "art": "" },
+          { "text": "Activate", "art": "" },
+          { "text": "Take\nA &amp; B &lt;C&gt; (x)", "field": { "label": "Charge of the Uncommonly Long Label", "value": 3 }, "art": "" },
+          {
+            "text": "Talk\nFarengar Secret-Fire, Court Wizard to the Jarl of Whiterun, Scholar of Dragons and Reader of Very Old Tablets",
+            "name": "Farengar Secret-Fire, Court Wizard to the Jarl of Whiterun, Scholar of Dragons and Reader of Very Old Tablets",
+            "distance": 300,
+            "art": "person",
+            "facts": {
+              "kind": "person",
+              "level": 81,
+              "race": "Nord of the Old Blood Who Came Over the Sea of Ghosts",
+              "role": "Battlemage",
+              "follower": true,
+              "essential": true,
+              "services": ["Court wizard", "Spell vendor", "Apothecary"],
+              "trains": "Destruction",
+              "trainsTo": 50
+            }
+          }
+        ]
+      }
+    },
+    "party": {
+      "label": "The follower frame: Kelsa hurt and near, Vulkus away, Meeko the hound near (no magicka, no picture yet), Lydia whole",
+      "data": {
+        "player": { "raceId": "NordRace", "level": 27, "health": { "value": 260, "max": 260 }, "magicka": { "value": 160, "max": 160 }, "stamina": { "value": 190, "max": 190 } },
+        "party": [
+          { "form": 20, "name": "Dragonborn", "file": "", "nearby": true, "raceId": "NordRace", "beast": false, "health": { "value": 100, "max": 100 }, "magicka": { "value": 100, "max": 100 } },
+          { "form": 4097, "name": "Kelsa", "file": "Lodestar/portraits/kelsa-389fd227ec349de0.png", "nearby": true, "raceId": "NordRace", "beast": false, "health": { "value": 84, "max": 200 }, "magicka": { "value": 85, "max": 100 } },
+          { "form": 4098, "name": "Vulkus", "file": "Lodestar/portraits/vulkus-ee94684da3be4918.png", "nearby": false, "raceId": "NordRaceVampire", "beast": false, "health": { "value": 0, "max": 0 }, "magicka": { "value": 0, "max": 0 } },
+          { "form": 4099, "name": "Meeko", "file": "", "nearby": true, "raceId": "", "beast": true, "health": { "value": 100, "max": 100 }, "magicka": { "value": 0, "max": 0 } },
+          { "form": 4100, "name": "Lydia", "file": "Lodestar/portraits/kelsa-389fd227ec349de0.png", "nearby": true, "raceId": "ElinRace", "beast": false, "health": { "value": 100, "max": 100 }, "magicka": { "value": 100, "max": 100 } }
+        ]
+      }
+    },
+    "party-many": {
+      "label": "Seven followers: the frame draws four, with a long name and one that is not to be read as markup",
+      "data": {
+        "player": { "raceId": "NordRace", "level": 27, "health": { "value": 260, "max": 260 }, "magicka": { "value": 160, "max": 160 }, "stamina": { "value": 190, "max": 190 } },
+        "party": [
+          { "form": 20, "name": "Dragonborn", "file": "", "nearby": true, "beast": false, "health": { "value": 100, "max": 100 }, "magicka": { "value": 100, "max": 100 } },
+          { "form": 4097, "name": "Lydia", "file": "Lodestar/portraits/kelsa-389fd227ec349de0.png", "nearby": true, "beast": false, "health": { "value": 100, "max": 100 }, "magicka": { "value": 100, "max": 100 } },
+          { "form": 4098, "name": "Serana, Daughter of Coldharbour's Lord", "file": "Lodestar/portraits/vulkus-ee94684da3be4918.png", "nearby": true, "beast": false, "health": { "value": 100, "max": 100 }, "magicka": { "value": 100, "max": 100 } },
+          { "form": 4099, "name": "J'zargo <b>", "file": "Lodestar/portraits/kelsa-389fd227ec349de0.png", "nearby": true, "beast": false, "health": { "value": 100, "max": 100 }, "magicka": { "value": 100, "max": 100 } },
+          { "form": 4100, "name": "Jenassa", "file": "Lodestar/portraits/vulkus-ee94684da3be4918.png", "nearby": true, "beast": false, "health": { "value": 100, "max": 100 }, "magicka": { "value": 100, "max": 100 } },
+          { "form": 4101, "name": "Marcurio", "file": "Lodestar/portraits/kelsa-389fd227ec349de0.png", "nearby": true, "beast": false, "health": { "value": 100, "max": 100 }, "magicka": { "value": 100, "max": 100 } },
+          { "form": 4102, "name": "Mjoll", "file": "Lodestar/portraits/vulkus-ee94684da3be4918.png", "nearby": true, "beast": false, "health": { "value": 100, "max": 100 }, "magicka": { "value": 100, "max": 100 } },
+          { "form": 4103, "name": "Aela", "file": "Lodestar/portraits/kelsa-389fd227ec349de0.png", "nearby": true, "beast": false, "health": { "value": 100, "max": 100 }, "magicka": { "value": 100, "max": 100 } }
+        ]
+      }
+    },
+    "party-one": {
+      "label": "One follower, near and whole",
+      "data": {
+        "player": { "raceId": "NordRace", "level": 27, "health": { "value": 260, "max": 260 }, "magicka": { "value": 160, "max": 160 }, "stamina": { "value": 190, "max": 190 } },
+        "party": [
+          { "form": 20, "name": "Dragonborn", "file": "", "nearby": true, "beast": false, "health": { "value": 100, "max": 100 }, "magicka": { "value": 100, "max": 100 } },
+          { "form": 4097, "name": "Kelsa", "file": "Lodestar/portraits/kelsa-389fd227ec349de0.png", "nearby": true, "beast": false, "health": { "value": 100, "max": 100 }, "magicka": { "value": 100, "max": 100 } }
+        ]
+      }
+    },
+    "party-none": {
+      "label": "The player alone: no frame",
+      "data": {
+        "player": { "raceId": "NordRace", "level": 27, "health": { "value": 260, "max": 260 }, "magicka": { "value": 160, "max": 160 }, "stamina": { "value": 190, "max": 190 } },
+        "party": [
+          { "form": 20, "name": "Dragonborn", "file": "", "nearby": true, "beast": false, "health": { "value": 100, "max": 100 }, "magicka": { "value": 100, "max": 100 } }
+        ]
+      }
+    }
+  }
+}

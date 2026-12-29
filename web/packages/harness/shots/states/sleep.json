@@ -1,0 +1,19 @@
+[
+  {"name": "01-wait", "scenario": "typical", "sizes": ["1080", "1440", "wide"], "backdrop": "dungeon"},
+  {"name": "02-wait-8", "scenario": "typical", "keys": "KeyD,KeyD,KeyD,KeyD,KeyD,KeyD,KeyD", "sizes": ["1080", "1440"], "backdrop": "tundra"},
+  {"name": "03-wait-24-pad", "scenario": "typical", "keys": "pad:dpadLeft,pad:dpadRight,pad:dpadRight,pad:dpadRight,pad:dpadRight,pad:dpadRight,pad:dpadRight,pad:dpadRight,pad:dpadRight,pad:dpadRight,pad:dpadRight,pad:dpadRight,pad:dpadRight,pad:dpadRight,pad:dpadRight,pad:dpadRight,pad:dpadRight,pad:dpadRight,pad:dpadRight,pad:dpadRight,pad:dpadRight,pad:dpadRight,pad:dpadRight,pad:dpadRight,pad:dpadRight", "backdrop": "dungeon"},
+  {"name": "04-waiting", "scenario": "typical", "keys": "KeyD,KeyD,KeyD,KeyD,KeyD,KeyD,KeyD,KeyE,wait:1400", "sizes": ["1080", "1440", "wide"], "backdrop": "dungeon"},
+  {"name": "05-waiting-snow", "scenario": "typical", "keys": "KeyD,KeyD,KeyD,KeyE,wait:2400", "backdrop": "snow"},
+  {"name": "10-sleep", "scenario": "sleeping", "sizes": ["1080", "1440", "wide"], "backdrop": "dungeon"},
+  {"name": "11-sleep-snow", "scenario": "sleeping", "keys": "KeyD,KeyD", "backdrop": "snow"},
+  {"name": "12-sleeping", "scenario": "sleeping", "keys": "KeyE,wait:2400", "sizes": ["1080", "1440"], "backdrop": "dungeon"},
+  {"name": "20-passing", "scenario": "passing", "sizes": ["1080", "1440", "wide"], "backdrop": "dungeon"},
+  {"name": "21-passing-an-hour-on", "scenario": "passing", "keys": "event:hour,event:hour", "backdrop": "tundra"},
+  {"name": "30-empty", "scenario": "empty", "sizes": ["1080", "1440", "wide"], "backdrop": "dungeon"},
+  {"name": "31-empty-waiting", "scenario": "empty", "keys": "KeyD,KeyD,KeyE,wait:400", "backdrop": "snow"},
+  {"name": "40-stress", "scenario": "stress", "sizes": ["1080", "1440", "wide"], "backdrop": "dungeon"},
+  {"name": "41-stress-fewer", "scenario": "stress", "keys": "BracketLeft,BracketLeft,BracketLeft", "backdrop": "snow"},
+  {"name": "42-stress-sleeping", "scenario": "stress", "keys": "ShiftRight,wait:1400", "sizes": ["1080", "1440", "wide"], "backdrop": "dungeon"},
+  {"name": "50-odd", "scenario": "odd", "sizes": ["1080", "1440"], "backdrop": "dungeon"},
+  {"name": "51-least", "scenario": "least", "sizes": ["1080"], "backdrop": "dungeon"}
+]

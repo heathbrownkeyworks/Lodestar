@@ -1,0 +1,23 @@
+[
+  {"name": "01-road", "scenario": "typical", "sizes": ["1080", "1440", "wide"], "backdrop": "tundra"},
+  {"name": "02-road-snow", "scenario": "typical", "backdrop": "snow"},
+  {"name": "03-road-turned", "scenario": "typical", "keys": "event:right,event:right,event:right", "backdrop": "dungeon"},
+  {"name": "10-fight", "scenario": "fight", "sizes": ["1080", "1440"], "backdrop": "snow"},
+  {"name": "11-fight-one-more", "scenario": "fight", "keys": "event:foe", "backdrop": "dungeon"},
+  {"name": "20-aside", "scenario": "aside", "sizes": ["1080", "1440"], "backdrop": "dungeon"},
+  {"name": "21-aside-snow", "scenario": "aside", "backdrop": "snow"},
+  {"name": "30-north", "scenario": "north", "backdrop": "dungeon"},
+  {"name": "31-north-passed", "scenario": "north", "keys": "event:step", "backdrop": "dungeon"},
+  {"name": "40-places", "scenario": "places", "sizes": ["1080", "1440"], "backdrop": "tundra"},
+  {"name": "41-places-snow", "scenario": "places", "backdrop": "snow"},
+  {"name": "50-shout-used", "scenario": "shout", "backdrop": "dungeon"},
+  {"name": "51-shout-half-back", "scenario": "shout", "keys": "event:recovers,event:recovers", "backdrop": "snow"},
+  {"name": "52-shout-back", "scenario": "shout", "keys": "event:recovers,event:recovers,event:recovers,event:recovers", "backdrop": "dungeon"},
+  {"name": "53-voice-alone", "scenario": "voice", "backdrop": "dungeon"},
+  {"name": "60-dialogue", "scenario": "dialogue", "backdrop": "dungeon"},
+  {"name": "61-menu-open", "scenario": "menu", "backdrop": "dungeon"},
+  {"name": "62-another-mods-compass", "scenario": "silent", "backdrop": "dungeon"},
+  {"name": "70-empty", "scenario": "empty", "sizes": ["1080", "1440", "wide"], "backdrop": "dungeon"},
+  {"name": "80-stress", "scenario": "stress", "sizes": ["1080", "1440", "wide"], "backdrop": "dungeon"},
+  {"name": "81-stress-snow", "scenario": "stress", "backdrop": "snow"}
+]

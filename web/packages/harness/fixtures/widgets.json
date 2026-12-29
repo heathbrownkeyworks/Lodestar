@@ -1,0 +1,838 @@
+{
+  "menu": "widgets",
+  "invented": true,
+  "note": "Invented data, not captured from the game. Replace with a capture in phase 2.",
+  "scenarios": {
+    "typical": {
+      "label": "Fertility Mode's cycle and an exposure meter, in the column",
+      "data": {
+        "screen": { "w": 1920, "h": 1080 },
+        "zones": [
+          { "name": "Vitals", "x": 56, "y": 953, "w": 465, "h": 71 },
+          { "name": "Prompt", "x": 1488, "y": 767, "w": 368, "h": 177 },
+          { "name": "Target", "x": 600, "y": 112, "w": 720, "h": 55 },
+          { "name": "Crosshair", "x": 931, "y": 511, "w": 58, "h": 58 },
+          { "name": "Active effects", "x": 1436, "y": 56, "w": 428, "h": 287 },
+          { "name": "Quest tracker", "x": 1424, "y": 400, "w": 440, "h": 488 },
+          { "name": "Compass", "x": 580, "y": 18, "w": 760, "h": 36 },
+          { "name": "Notifications", "x": 56, "y": 56, "w": 470, "h": 231 },
+          { "name": "Banners", "x": 260, "y": 236, "w": 1400, "h": 272 },
+          { "name": "Subtitles", "x": 370, "y": 748, "w": 1180, "h": 200 }
+        ],
+        "widgets": [
+          {
+            "script": "_JSW_SUB_WidgetCycle",
+            "movie": "Fertility Mode/BeeingFemaleWid1.swf",
+            "skin": { "name": "Fertility", "kind": "meter", "icons": { "7": "cycle", "8": "other", "20": "pregnant", "0-3": "cycle", "4-6": "pregnant" } },
+            "w": 304,
+            "h": 64,
+            "alpha": 100,
+            "direction": "right",
+            "flash": 0,
+            "text": "Ovulation",
+            "icon": 1,
+            "fill": 0.42,
+            "color": 14704794,
+            "color2": 9054810
+          },
+          {
+            "script": "_Frost_ExposureMeter",
+            "movie": "frostfall/exposure_meter.swf",
+            "skin": { "name": "Exposure", "kind": "meter", "icons": { "0": "frost", "1": "fire" } },
+            "w": 304,
+            "h": 64,
+            "alpha": 100,
+            "fill": 0.7,
+            "color": 9226480,
+            "color2": 3828378,
+            "direction": "left",
+            "flash": 0,
+            "text": "",
+            "icon": 0
+          },
+          { "script": "B612_Announcement", "movie": "B612/announcement.swf", "w": 320, "h": 80, "x": 800, "y": 172 }
+        ],
+        "hud": { "visible": true, "mode": "All" },
+        "phases": [
+          { "text": "Follicular phase", "icon": 0, "fill": 0, "color": 8912964, "color2": 8912964 },
+          { "text": "Ovulation", "icon": 1, "fill": 0.42, "color": 14704794, "color2": 9054810 },
+          { "text": "Luteal phase", "icon": 2, "fill": 0.8, "color": 12611760, "color2": 12611760 },
+          { "text": "Menstruation", "icon": 3, "fill": 1, "color": 11544632, "color2": 6295576 },
+          { "text": "Pregnant: second trimester", "icon": 5, "fill": 0.5, "color": 15775960, "color2": 11036816 },
+          { "text": "Pregnant: third trimester", "icon": 20, "fill": 1, "color": 15775960, "color2": 11036816 },
+          { "text": "Recovery", "icon": 8, "fill": 0.3, "color": 7387336, "color2": 3696760 }
+        ]
+      }
+    },
+    "frame": {
+      "label": "The column beside the follower frame, 16 units past its room",
+      "data": {
+        "screen": { "w": 1920, "h": 1080 },
+        "zones": [
+          { "name": "Vitals", "x": 56, "y": 953, "w": 465, "h": 71 },
+          { "name": "Follower frame", "x": 48, "y": 345, "w": 128, "h": 550 },
+          { "name": "Prompt", "x": 1488, "y": 767, "w": 368, "h": 177 },
+          { "name": "Target", "x": 600, "y": 112, "w": 720, "h": 55 },
+          { "name": "Crosshair", "x": 931, "y": 511, "w": 58, "h": 58 },
+          { "name": "Active effects", "x": 1436, "y": 56, "w": 428, "h": 287 },
+          { "name": "Quest tracker", "x": 1424, "y": 400, "w": 440, "h": 488 },
+          { "name": "Compass", "x": 580, "y": 18, "w": 760, "h": 36 },
+          { "name": "Notifications", "x": 56, "y": 56, "w": 470, "h": 231 },
+          { "name": "Banners", "x": 260, "y": 236, "w": 1400, "h": 272 },
+          { "name": "Subtitles", "x": 370, "y": 748, "w": 1180, "h": 200 }
+        ],
+        "widgets": [
+          {
+            "script": "_JSW_SUB_WidgetCycle",
+            "movie": "Fertility Mode/BeeingFemaleWid1.swf",
+            "skin": { "name": "Fertility", "kind": "meter", "icons": { "7": "cycle", "8": "other", "20": "pregnant", "0-3": "cycle", "4-6": "pregnant" } },
+            "w": 304,
+            "h": 64,
+            "alpha": 100,
+            "direction": "right",
+            "flash": 0,
+            "text": "Ovulation",
+            "icon": 1,
+            "fill": 0.42,
+            "color": 14704794,
+            "color2": 9054810
+          },
+          {
+            "script": "_Frost_ExposureMeter",
+            "movie": "frostfall/exposure_meter.swf",
+            "skin": { "name": "Exposure", "kind": "meter", "icons": { "0": "frost", "1": "fire" } },
+            "w": 304,
+            "h": 64,
+            "alpha": 100,
+            "fill": 0.7,
+            "color": 9226480,
+            "color2": 3828378,
+            "direction": "left",
+            "flash": 0,
+            "text": "",
+            "icon": 0
+          },
+          { "script": "B612_Announcement", "movie": "B612/announcement.swf", "w": 320, "h": 80, "x": 800, "y": 172 }
+        ],
+        "hud": { "visible": true, "mode": "All" },
+        "phases": [
+          { "text": "Follicular phase", "icon": 0, "fill": 0, "color": 8912964, "color2": 8912964 },
+          { "text": "Ovulation", "icon": 1, "fill": 0.42, "color": 14704794, "color2": 9054810 },
+          { "text": "Luteal phase", "icon": 2, "fill": 0.8, "color": 12611760, "color2": 12611760 },
+          { "text": "Menstruation", "icon": 3, "fill": 1, "color": 11544632, "color2": 6295576 },
+          { "text": "Pregnant: second trimester", "icon": 5, "fill": 0.5, "color": 15775960, "color2": 11036816 },
+          { "text": "Pregnant: third trimester", "icon": 20, "fill": 1, "color": 15775960, "color2": 11036816 },
+          { "text": "Recovery", "icon": 8, "fill": 0.3, "color": 7387336, "color2": 3696760 }
+        ]
+      }
+    },
+    "frameOff": {
+      "label": "The follower frame is off: its room is still sent, and the column stands at the vitals' left edge",
+      "data": {
+        "screen": { "w": 1920, "h": 1080 },
+        "zones": [
+          { "name": "Vitals", "x": 56, "y": 953, "w": 465, "h": 71 },
+          { "name": "Follower frame", "x": 48, "y": 345, "w": 128, "h": 550 },
+          { "name": "Prompt", "x": 1488, "y": 767, "w": 368, "h": 177 },
+          { "name": "Target", "x": 600, "y": 112, "w": 720, "h": 55 },
+          { "name": "Crosshair", "x": 931, "y": 511, "w": 58, "h": 58 },
+          { "name": "Active effects", "x": 1436, "y": 56, "w": 428, "h": 287 },
+          { "name": "Quest tracker", "x": 1424, "y": 400, "w": 440, "h": 488 },
+          { "name": "Compass", "x": 580, "y": 18, "w": 760, "h": 36 },
+          { "name": "Notifications", "x": 56, "y": 56, "w": 470, "h": 231 },
+          { "name": "Banners", "x": 260, "y": 236, "w": 1400, "h": 272 },
+          { "name": "Subtitles", "x": 370, "y": 748, "w": 1180, "h": 200 }
+        ],
+        "widgets": [
+          {
+            "script": "_JSW_SUB_WidgetCycle",
+            "movie": "Fertility Mode/BeeingFemaleWid1.swf",
+            "skin": { "name": "Fertility", "kind": "meter", "icons": { "7": "cycle", "8": "other", "20": "pregnant", "0-3": "cycle", "4-6": "pregnant" } },
+            "w": 304,
+            "h": 64,
+            "alpha": 100,
+            "direction": "right",
+            "flash": 0,
+            "text": "Ovulation",
+            "icon": 1,
+            "fill": 0.42,
+            "color": 14704794,
+            "color2": 9054810
+          },
+          {
+            "script": "_Frost_ExposureMeter",
+            "movie": "frostfall/exposure_meter.swf",
+            "skin": { "name": "Exposure", "kind": "meter", "icons": { "0": "frost", "1": "fire" } },
+            "w": 304,
+            "h": 64,
+            "alpha": 100,
+            "fill": 0.7,
+            "color": 9226480,
+            "color2": 3828378,
+            "direction": "left",
+            "flash": 0,
+            "text": "",
+            "icon": 0
+          },
+          { "script": "B612_Announcement", "movie": "B612/announcement.swf", "w": 320, "h": 80, "x": 800, "y": 172 }
+        ],
+        "hud": { "visible": true, "mode": "All" },
+        "phases": [
+          { "text": "Follicular phase", "icon": 0, "fill": 0, "color": 8912964, "color2": 8912964 },
+          { "text": "Ovulation", "icon": 1, "fill": 0.42, "color": 14704794, "color2": 9054810 },
+          { "text": "Luteal phase", "icon": 2, "fill": 0.8, "color": 12611760, "color2": 12611760 },
+          { "text": "Menstruation", "icon": 3, "fill": 1, "color": 11544632, "color2": 6295576 },
+          { "text": "Pregnant: second trimester", "icon": 5, "fill": 0.5, "color": 15775960, "color2": 11036816 },
+          { "text": "Pregnant: third trimester", "icon": 20, "fill": 1, "color": 15775960, "color2": 11036816 },
+          { "text": "Recovery", "icon": 8, "fill": 0.3, "color": 7387336, "color2": 3696760 }
+        ],
+        "frameOn": false
+      }
+    },
+    "cycle": {
+      "label": "Fertility Mode: its cycle starting, the bar empty, in a colour too dark to read",
+      "data": {
+        "screen": { "w": 1920, "h": 1080 },
+        "zones": [
+          { "name": "Vitals", "x": 56, "y": 953, "w": 465, "h": 71 },
+          { "name": "Prompt", "x": 1488, "y": 767, "w": 368, "h": 177 },
+          { "name": "Target", "x": 600, "y": 112, "w": 720, "h": 55 },
+          { "name": "Crosshair", "x": 931, "y": 511, "w": 58, "h": 58 },
+          { "name": "Active effects", "x": 1436, "y": 56, "w": 428, "h": 287 },
+          { "name": "Quest tracker", "x": 1424, "y": 400, "w": 440, "h": 488 },
+          { "name": "Compass", "x": 580, "y": 18, "w": 760, "h": 36 },
+          { "name": "Notifications", "x": 56, "y": 56, "w": 470, "h": 231 },
+          { "name": "Banners", "x": 260, "y": 236, "w": 1400, "h": 272 },
+          { "name": "Subtitles", "x": 370, "y": 748, "w": 1180, "h": 200 }
+        ],
+        "widgets": [
+          {
+            "script": "_JSW_SUB_WidgetCycle",
+            "movie": "Fertility Mode/BeeingFemaleWid1.swf",
+            "skin": { "name": "Fertility", "kind": "meter", "icons": { "7": "cycle", "8": "other", "20": "pregnant", "0-3": "cycle", "4-6": "pregnant" } },
+            "w": 304,
+            "h": 64,
+            "alpha": 100,
+            "direction": "right",
+            "flash": 0,
+            "text": "Follicular phase",
+            "icon": 0,
+            "fill": 0,
+            "color": 8912964,
+            "color2": 8912964
+          }
+        ],
+        "hud": { "visible": true, "mode": "All" },
+        "phases": [
+          { "text": "Follicular phase", "icon": 0, "fill": 0, "color": 8912964, "color2": 8912964 },
+          { "text": "Ovulation", "icon": 1, "fill": 0.42, "color": 14704794, "color2": 9054810 },
+          { "text": "Luteal phase", "icon": 2, "fill": 0.8, "color": 12611760, "color2": 12611760 },
+          { "text": "Menstruation", "icon": 3, "fill": 1, "color": 11544632, "color2": 6295576 },
+          { "text": "Pregnant: second trimester", "icon": 5, "fill": 0.5, "color": 15775960, "color2": 11036816 },
+          { "text": "Pregnant: third trimester", "icon": 20, "fill": 1, "color": 15775960, "color2": 11036816 },
+          { "text": "Recovery", "icon": 8, "fill": 0.3, "color": 7387336, "color2": 3696760 }
+        ]
+      }
+    },
+    "pregnant": {
+      "label": "Fertility Mode: pregnant, the bar half full",
+      "data": {
+        "screen": { "w": 1920, "h": 1080 },
+        "zones": [
+          { "name": "Vitals", "x": 56, "y": 953, "w": 465, "h": 71 },
+          { "name": "Prompt", "x": 1488, "y": 767, "w": 368, "h": 177 },
+          { "name": "Target", "x": 600, "y": 112, "w": 720, "h": 55 },
+          { "name": "Crosshair", "x": 931, "y": 511, "w": 58, "h": 58 },
+          { "name": "Active effects", "x": 1436, "y": 56, "w": 428, "h": 287 },
+          { "name": "Quest tracker", "x": 1424, "y": 400, "w": 440, "h": 488 },
+          { "name": "Compass", "x": 580, "y": 18, "w": 760, "h": 36 },
+          { "name": "Notifications", "x": 56, "y": 56, "w": 470, "h": 231 },
+          { "name": "Banners", "x": 260, "y": 236, "w": 1400, "h": 272 },
+          { "name": "Subtitles", "x": 370, "y": 748, "w": 1180, "h": 200 }
+        ],
+        "widgets": [
+          {
+            "script": "_JSW_SUB_WidgetCycle",
+            "movie": "Fertility Mode/BeeingFemaleWid1.swf",
+            "skin": { "name": "Fertility", "kind": "meter", "icons": { "7": "cycle", "8": "other", "20": "pregnant", "0-3": "cycle", "4-6": "pregnant" } },
+            "w": 304,
+            "h": 64,
+            "alpha": 100,
+            "direction": "right",
+            "flash": 0,
+            "text": "Pregnant: second trimester",
+            "icon": 5,
+            "fill": 0.5,
+            "color": 15775960,
+            "color2": 11036816
+          }
+        ],
+        "hud": { "visible": true, "mode": "All" },
+        "phases": [
+          { "text": "Follicular phase", "icon": 0, "fill": 0, "color": 8912964, "color2": 8912964 },
+          { "text": "Ovulation", "icon": 1, "fill": 0.42, "color": 14704794, "color2": 9054810 },
+          { "text": "Luteal phase", "icon": 2, "fill": 0.8, "color": 12611760, "color2": 12611760 },
+          { "text": "Menstruation", "icon": 3, "fill": 1, "color": 11544632, "color2": 6295576 },
+          { "text": "Pregnant: second trimester", "icon": 5, "fill": 0.5, "color": 15775960, "color2": 11036816 },
+          { "text": "Pregnant: third trimester", "icon": 20, "fill": 1, "color": 15775960, "color2": 11036816 },
+          { "text": "Recovery", "icon": 8, "fill": 0.3, "color": 7387336, "color2": 3696760 }
+        ]
+      }
+    },
+    "other": {
+      "label": "Fertility Mode: recovering, one of its other states",
+      "data": {
+        "screen": { "w": 1920, "h": 1080 },
+        "zones": [
+          { "name": "Vitals", "x": 56, "y": 953, "w": 465, "h": 71 },
+          { "name": "Prompt", "x": 1488, "y": 767, "w": 368, "h": 177 },
+          { "name": "Target", "x": 600, "y": 112, "w": 720, "h": 55 },
+          { "name": "Crosshair", "x": 931, "y": 511, "w": 58, "h": 58 },
+          { "name": "Active effects", "x": 1436, "y": 56, "w": 428, "h": 287 },
+          { "name": "Quest tracker", "x": 1424, "y": 400, "w": 440, "h": 488 },
+          { "name": "Compass", "x": 580, "y": 18, "w": 760, "h": 36 },
+          { "name": "Notifications", "x": 56, "y": 56, "w": 470, "h": 231 },
+          { "name": "Banners", "x": 260, "y": 236, "w": 1400, "h": 272 },
+          { "name": "Subtitles", "x": 370, "y": 748, "w": 1180, "h": 200 }
+        ],
+        "widgets": [
+          {
+            "script": "_JSW_SUB_WidgetCycle",
+            "movie": "Fertility Mode/BeeingFemaleWid1.swf",
+            "skin": { "name": "Fertility", "kind": "meter", "icons": { "7": "cycle", "8": "other", "20": "pregnant", "0-3": "cycle", "4-6": "pregnant" } },
+            "w": 304,
+            "h": 64,
+            "alpha": 100,
+            "direction": "right",
+            "flash": 0,
+            "text": "Recovery",
+            "icon": 8,
+            "fill": 0.3,
+            "color": 7387336,
+            "color2": 3696760
+          }
+        ],
+        "hud": { "visible": true, "mode": "All" },
+        "phases": [
+          { "text": "Follicular phase", "icon": 0, "fill": 0, "color": 8912964, "color2": 8912964 },
+          { "text": "Ovulation", "icon": 1, "fill": 0.42, "color": 14704794, "color2": 9054810 },
+          { "text": "Luteal phase", "icon": 2, "fill": 0.8, "color": 12611760, "color2": 12611760 },
+          { "text": "Menstruation", "icon": 3, "fill": 1, "color": 11544632, "color2": 6295576 },
+          { "text": "Pregnant: second trimester", "icon": 5, "fill": 0.5, "color": 15775960, "color2": 11036816 },
+          { "text": "Pregnant: third trimester", "icon": 20, "fill": 1, "color": 15775960, "color2": 11036816 },
+          { "text": "Recovery", "icon": 8, "fill": 0.3, "color": 7387336, "color2": 3696760 }
+        ]
+      }
+    },
+    "full": {
+      "label": "Fertility Mode: the bar full",
+      "data": {
+        "screen": { "w": 1920, "h": 1080 },
+        "zones": [
+          { "name": "Vitals", "x": 56, "y": 953, "w": 465, "h": 71 },
+          { "name": "Prompt", "x": 1488, "y": 767, "w": 368, "h": 177 },
+          { "name": "Target", "x": 600, "y": 112, "w": 720, "h": 55 },
+          { "name": "Crosshair", "x": 931, "y": 511, "w": 58, "h": 58 },
+          { "name": "Active effects", "x": 1436, "y": 56, "w": 428, "h": 287 },
+          { "name": "Quest tracker", "x": 1424, "y": 400, "w": 440, "h": 488 },
+          { "name": "Compass", "x": 580, "y": 18, "w": 760, "h": 36 },
+          { "name": "Notifications", "x": 56, "y": 56, "w": 470, "h": 231 },
+          { "name": "Banners", "x": 260, "y": 236, "w": 1400, "h": 272 },
+          { "name": "Subtitles", "x": 370, "y": 748, "w": 1180, "h": 200 }
+        ],
+        "widgets": [
+          {
+            "script": "_JSW_SUB_WidgetCycle",
+            "movie": "Fertility Mode/BeeingFemaleWid1.swf",
+            "skin": { "name": "Fertility", "kind": "meter", "icons": { "7": "cycle", "8": "other", "20": "pregnant", "0-3": "cycle", "4-6": "pregnant" } },
+            "w": 304,
+            "h": 64,
+            "alpha": 100,
+            "direction": "right",
+            "flash": 0,
+            "text": "Menstruation",
+            "icon": 3,
+            "fill": 1,
+            "color": 11544632,
+            "color2": 6295576
+          },
+          {
+            "script": "_Frost_ExposureMeter",
+            "movie": "frostfall/exposure_meter.swf",
+            "skin": { "name": "Exposure", "kind": "meter", "icons": { "0": "frost", "1": "fire" } },
+            "w": 304,
+            "h": 64,
+            "alpha": 100,
+            "fill": 0.15,
+            "color": 15769664,
+            "color2": 9453584,
+            "direction": "left",
+            "flash": 2,
+            "text": "",
+            "icon": 1
+          }
+        ],
+        "hud": { "visible": true, "mode": "All" },
+        "phases": [
+          { "text": "Follicular phase", "icon": 0, "fill": 0, "color": 8912964, "color2": 8912964 },
+          { "text": "Ovulation", "icon": 1, "fill": 0.42, "color": 14704794, "color2": 9054810 },
+          { "text": "Luteal phase", "icon": 2, "fill": 0.8, "color": 12611760, "color2": 12611760 },
+          { "text": "Menstruation", "icon": 3, "fill": 1, "color": 11544632, "color2": 6295576 },
+          { "text": "Pregnant: second trimester", "icon": 5, "fill": 0.5, "color": 15775960, "color2": 11036816 },
+          { "text": "Pregnant: third trimester", "icon": 20, "fill": 1, "color": 15775960, "color2": 11036816 },
+          { "text": "Recovery", "icon": 8, "fill": 0.3, "color": 7387336, "color2": 3696760 }
+        ]
+      }
+    },
+    "faded": {
+      "label": "Fertility Mode faded to 40%, the exposure meter whole",
+      "data": {
+        "screen": { "w": 1920, "h": 1080 },
+        "zones": [
+          { "name": "Vitals", "x": 56, "y": 953, "w": 465, "h": 71 },
+          { "name": "Prompt", "x": 1488, "y": 767, "w": 368, "h": 177 },
+          { "name": "Target", "x": 600, "y": 112, "w": 720, "h": 55 },
+          { "name": "Crosshair", "x": 931, "y": 511, "w": 58, "h": 58 },
+          { "name": "Active effects", "x": 1436, "y": 56, "w": 428, "h": 287 },
+          { "name": "Quest tracker", "x": 1424, "y": 400, "w": 440, "h": 488 },
+          { "name": "Compass", "x": 580, "y": 18, "w": 760, "h": 36 },
+          { "name": "Notifications", "x": 56, "y": 56, "w": 470, "h": 231 },
+          { "name": "Banners", "x": 260, "y": 236, "w": 1400, "h": 272 },
+          { "name": "Subtitles", "x": 370, "y": 748, "w": 1180, "h": 200 }
+        ],
+        "widgets": [
+          {
+            "script": "_JSW_SUB_WidgetCycle",
+            "movie": "Fertility Mode/BeeingFemaleWid1.swf",
+            "skin": { "name": "Fertility", "kind": "meter", "icons": { "7": "cycle", "8": "other", "20": "pregnant", "0-3": "cycle", "4-6": "pregnant" } },
+            "w": 304,
+            "h": 64,
+            "alpha": 40,
+            "direction": "right",
+            "flash": 0,
+            "text": "Ovulation",
+            "icon": 1,
+            "fill": 0.42,
+            "color": 14704794,
+            "color2": 9054810
+          },
+          {
+            "script": "_Frost_ExposureMeter",
+            "movie": "frostfall/exposure_meter.swf",
+            "skin": { "name": "Exposure", "kind": "meter", "icons": { "0": "frost", "1": "fire" } },
+            "w": 304,
+            "h": 64,
+            "alpha": 100,
+            "fill": 0.7,
+            "color": 9226480,
+            "color2": 3828378,
+            "direction": "left",
+            "flash": 0,
+            "text": "",
+            "icon": 0
+          }
+        ],
+        "hud": { "visible": true, "mode": "All" },
+        "phases": [
+          { "text": "Follicular phase", "icon": 0, "fill": 0, "color": 8912964, "color2": 8912964 },
+          { "text": "Ovulation", "icon": 1, "fill": 0.42, "color": 14704794, "color2": 9054810 },
+          { "text": "Luteal phase", "icon": 2, "fill": 0.8, "color": 12611760, "color2": 12611760 },
+          { "text": "Menstruation", "icon": 3, "fill": 1, "color": 11544632, "color2": 6295576 },
+          { "text": "Pregnant: second trimester", "icon": 5, "fill": 0.5, "color": 15775960, "color2": 11036816 },
+          { "text": "Pregnant: third trimester", "icon": 20, "fill": 1, "color": 15775960, "color2": 11036816 },
+          { "text": "Recovery", "icon": 8, "fill": 0.3, "color": 7387336, "color2": 3696760 }
+        ]
+      }
+    },
+    "dialogue": {
+      "label": "In dialogue: Fertility Mode leaves DialogueMode out of its modes, the exposure meter does not",
+      "data": {
+        "screen": { "w": 1920, "h": 1080 },
+        "zones": [
+          { "name": "Vitals", "x": 56, "y": 953, "w": 465, "h": 71 },
+          { "name": "Prompt", "x": 1488, "y": 767, "w": 368, "h": 177 },
+          { "name": "Target", "x": 600, "y": 112, "w": 720, "h": 55 },
+          { "name": "Crosshair", "x": 931, "y": 511, "w": 58, "h": 58 },
+          { "name": "Active effects", "x": 1436, "y": 56, "w": 428, "h": 287 },
+          { "name": "Quest tracker", "x": 1424, "y": 400, "w": 440, "h": 488 },
+          { "name": "Compass", "x": 580, "y": 18, "w": 760, "h": 36 },
+          { "name": "Notifications", "x": 56, "y": 56, "w": 470, "h": 231 },
+          { "name": "Banners", "x": 260, "y": 236, "w": 1400, "h": 272 },
+          { "name": "Subtitles", "x": 370, "y": 748, "w": 1180, "h": 200 }
+        ],
+        "widgets": [
+          {
+            "script": "_JSW_SUB_WidgetCycle",
+            "movie": "Fertility Mode/BeeingFemaleWid1.swf",
+            "skin": { "name": "Fertility", "kind": "meter", "icons": { "7": "cycle", "8": "other", "20": "pregnant", "0-3": "cycle", "4-6": "pregnant" } },
+            "w": 304,
+            "h": 64,
+            "alpha": 100,
+            "direction": "right",
+            "flash": 0,
+            "text": "Ovulation",
+            "icon": 1,
+            "fill": 0.42,
+            "color": 14704794,
+            "color2": 9054810,
+            "modes": ["All", "StealthMode"]
+          },
+          {
+            "script": "_Frost_ExposureMeter",
+            "movie": "frostfall/exposure_meter.swf",
+            "skin": { "name": "Exposure", "kind": "meter", "icons": { "0": "frost", "1": "fire" } },
+            "w": 304,
+            "h": 64,
+            "alpha": 100,
+            "fill": 0.7,
+            "color": 9226480,
+            "color2": 3828378,
+            "direction": "left",
+            "flash": 0,
+            "text": "",
+            "icon": 0
+          }
+        ],
+        "hud": { "visible": true, "mode": "DialogueMode" },
+        "phases": [
+          { "text": "Follicular phase", "icon": 0, "fill": 0, "color": 8912964, "color2": 8912964 },
+          { "text": "Ovulation", "icon": 1, "fill": 0.42, "color": 14704794, "color2": 9054810 },
+          { "text": "Luteal phase", "icon": 2, "fill": 0.8, "color": 12611760, "color2": 12611760 },
+          { "text": "Menstruation", "icon": 3, "fill": 1, "color": 11544632, "color2": 6295576 },
+          { "text": "Pregnant: second trimester", "icon": 5, "fill": 0.5, "color": 15775960, "color2": 11036816 },
+          { "text": "Pregnant: third trimester", "icon": 20, "fill": 1, "color": 15775960, "color2": 11036816 },
+          { "text": "Recovery", "icon": 8, "fill": 0.3, "color": 7387336, "color2": 3696760 }
+        ]
+      }
+    },
+    "placed": {
+      "label": "Fertility Mode where the player put it, over the bars",
+      "data": {
+        "screen": { "w": 1920, "h": 1080 },
+        "zones": [
+          { "name": "Vitals", "x": 56, "y": 953, "w": 465, "h": 71 },
+          { "name": "Prompt", "x": 1488, "y": 767, "w": 368, "h": 177 },
+          { "name": "Target", "x": 600, "y": 112, "w": 720, "h": 55 },
+          { "name": "Crosshair", "x": 931, "y": 511, "w": 58, "h": 58 },
+          { "name": "Active effects", "x": 1436, "y": 56, "w": 428, "h": 287 },
+          { "name": "Quest tracker", "x": 1424, "y": 400, "w": 440, "h": 488 },
+          { "name": "Compass", "x": 580, "y": 18, "w": 760, "h": 36 },
+          { "name": "Notifications", "x": 56, "y": 56, "w": 470, "h": 231 },
+          { "name": "Banners", "x": 260, "y": 236, "w": 1400, "h": 272 },
+          { "name": "Subtitles", "x": 370, "y": 748, "w": 1180, "h": 200 }
+        ],
+        "widgets": [
+          {
+            "script": "_JSW_SUB_WidgetCycle",
+            "movie": "Fertility Mode/BeeingFemaleWid1.swf",
+            "skin": { "name": "Fertility", "kind": "meter", "icons": { "7": "cycle", "8": "other", "20": "pregnant", "0-3": "cycle", "4-6": "pregnant" } },
+            "w": 304,
+            "h": 64,
+            "alpha": 100,
+            "direction": "right",
+            "flash": 0,
+            "text": "Ovulation",
+            "icon": 1,
+            "fill": 0.42,
+            "color": 14704794,
+            "color2": 9054810,
+            "place": { "x": 56, "y": 872 }
+          },
+          {
+            "script": "_Frost_ExposureMeter",
+            "movie": "frostfall/exposure_meter.swf",
+            "skin": { "name": "Exposure", "kind": "meter", "icons": { "0": "frost", "1": "fire" } },
+            "w": 304,
+            "h": 64,
+            "alpha": 100,
+            "fill": 0.7,
+            "color": 9226480,
+            "color2": 3828378,
+            "direction": "left",
+            "flash": 0,
+            "text": "",
+            "icon": 0
+          }
+        ],
+        "hud": { "visible": true, "mode": "All" },
+        "phases": [
+          { "text": "Follicular phase", "icon": 0, "fill": 0, "color": 8912964, "color2": 8912964 },
+          { "text": "Ovulation", "icon": 1, "fill": 0.42, "color": 14704794, "color2": 9054810 },
+          { "text": "Luteal phase", "icon": 2, "fill": 0.8, "color": 12611760, "color2": 12611760 },
+          { "text": "Menstruation", "icon": 3, "fill": 1, "color": 11544632, "color2": 6295576 },
+          { "text": "Pregnant: second trimester", "icon": 5, "fill": 0.5, "color": 15775960, "color2": 11036816 },
+          { "text": "Pregnant: third trimester", "icon": 20, "fill": 1, "color": 15775960, "color2": 11036816 },
+          { "text": "Recovery", "icon": 8, "fill": 0.3, "color": 7387336, "color2": 3696760 }
+        ]
+      }
+    },
+    "colours": {
+      "label": "Colours: the mod's own, none (-1), white, nearly black, and a dark colour of its own; placed by the player in the open middle",
+      "data": {
+        "screen": { "w": 1920, "h": 1080 },
+        "zones": [
+          { "name": "Vitals", "x": 56, "y": 953, "w": 465, "h": 71 },
+          { "name": "Prompt", "x": 1488, "y": 767, "w": 368, "h": 177 },
+          { "name": "Target", "x": 600, "y": 112, "w": 720, "h": 55 },
+          { "name": "Crosshair", "x": 931, "y": 511, "w": 58, "h": 58 },
+          { "name": "Active effects", "x": 1436, "y": 56, "w": 428, "h": 287 },
+          { "name": "Quest tracker", "x": 1424, "y": 400, "w": 440, "h": 488 },
+          { "name": "Compass", "x": 580, "y": 18, "w": 760, "h": 36 },
+          { "name": "Notifications", "x": 56, "y": 56, "w": 470, "h": 231 },
+          { "name": "Banners", "x": 260, "y": 236, "w": 1400, "h": 272 },
+          { "name": "Subtitles", "x": 370, "y": 748, "w": 1180, "h": 200 }
+        ],
+        "widgets": [
+          {
+            "script": "_JSW_SUB_WidgetCycle",
+            "movie": "Fertility Mode/BeeingFemaleWid1.swf",
+            "skin": { "name": "Fertility", "kind": "meter", "icons": { "7": "cycle", "8": "other", "20": "pregnant", "0-3": "cycle", "4-6": "pregnant" } },
+            "w": 304,
+            "h": 64,
+            "alpha": 100,
+            "direction": "right",
+            "flash": 0,
+            "text": "Ovulation",
+            "icon": 1,
+            "fill": 0.42,
+            "color": 14704794,
+            "color2": 9054810,
+            "place": { "x": 560, "y": 520 }
+          },
+          {
+            "script": "Test_NoColour",
+            "movie": "frostfall/exposure_meter.swf",
+            "skin": { "name": "No colour", "kind": "meter" },
+            "w": 304,
+            "h": 64,
+            "alpha": 100,
+            "fill": 0.6,
+            "color": -1,
+            "color2": -1,
+            "direction": "left",
+            "flash": 0,
+            "text": "Not set",
+            "icon": 0,
+            "place": { "x": 560, "y": 600 }
+          },
+          {
+            "script": "Test_White",
+            "movie": "frostfall/exposure_meter.swf",
+            "skin": { "name": "White", "kind": "meter" },
+            "w": 304,
+            "h": 64,
+            "alpha": 100,
+            "fill": 0.5,
+            "color": 16777215,
+            "color2": -1,
+            "direction": "right",
+            "flash": 0,
+            "text": "White",
+            "icon": 0,
+            "place": { "x": 560, "y": 680 }
+          },
+          {
+            "script": "Test_Black",
+            "movie": "frostfall/exposure_meter.swf",
+            "skin": { "name": "Nearly black", "kind": "meter" },
+            "w": 304,
+            "h": 64,
+            "alpha": 100,
+            "fill": 0.8,
+            "color": 1052688,
+            "color2": 0,
+            "direction": "both",
+            "flash": 0,
+            "text": "Nearly black",
+            "icon": 0,
+            "place": { "x": 1000, "y": 520 }
+          }
+        ],
+        "hud": { "visible": true, "mode": "All" }
+      }
+    },
+    "ultrawide": {
+      "label": "An ultrawide screen (21:9): the column at its right",
+      "data": {
+        "screen": { "w": 2580, "h": 1080 },
+        "zones": [
+          { "name": "Vitals", "x": 56, "y": 953, "w": 465, "h": 71 },
+          { "name": "Prompt", "x": 2148, "y": 767, "w": 368, "h": 177 },
+          { "name": "Target", "x": 930, "y": 112, "w": 720, "h": 55 },
+          { "name": "Crosshair", "x": 1261, "y": 511, "w": 58, "h": 58 },
+          { "name": "Active effects", "x": 2096, "y": 56, "w": 428, "h": 287 },
+          { "name": "Quest tracker", "x": 2084, "y": 400, "w": 440, "h": 488 },
+          { "name": "Compass", "x": 910, "y": 18, "w": 760, "h": 36 },
+          { "name": "Notifications", "x": 56, "y": 56, "w": 470, "h": 231 },
+          { "name": "Banners", "x": 590, "y": 236, "w": 1400, "h": 272 },
+          { "name": "Subtitles", "x": 700, "y": 748, "w": 1180, "h": 200 }
+        ],
+        "widgets": [
+          {
+            "script": "_JSW_SUB_WidgetCycle",
+            "movie": "Fertility Mode/BeeingFemaleWid1.swf",
+            "skin": { "name": "Fertility", "kind": "meter", "icons": { "7": "cycle", "8": "other", "20": "pregnant", "0-3": "cycle", "4-6": "pregnant" } },
+            "w": 304,
+            "h": 64,
+            "alpha": 100,
+            "direction": "right",
+            "flash": 0,
+            "text": "Ovulation",
+            "icon": 1,
+            "fill": 0.42,
+            "color": 14704794,
+            "color2": 9054810
+          },
+          {
+            "script": "_Frost_ExposureMeter",
+            "movie": "frostfall/exposure_meter.swf",
+            "skin": { "name": "Exposure", "kind": "meter", "icons": { "0": "frost", "1": "fire" } },
+            "w": 304,
+            "h": 64,
+            "alpha": 100,
+            "fill": 0.7,
+            "color": 9226480,
+            "color2": 3828378,
+            "direction": "left",
+            "flash": 0,
+            "text": "",
+            "icon": 0
+          },
+          { "script": "B612_Announcement", "movie": "B612/announcement.swf", "w": 320, "h": 80, "x": 800, "y": 172 }
+        ],
+        "hud": { "visible": true, "mode": "All" },
+        "phases": [
+          { "text": "Follicular phase", "icon": 0, "fill": 0, "color": 8912964, "color2": 8912964 },
+          { "text": "Ovulation", "icon": 1, "fill": 0.42, "color": 14704794, "color2": 9054810 },
+          { "text": "Luteal phase", "icon": 2, "fill": 0.8, "color": 12611760, "color2": 12611760 },
+          { "text": "Menstruation", "icon": 3, "fill": 1, "color": 11544632, "color2": 6295576 },
+          { "text": "Pregnant: second trimester", "icon": 5, "fill": 0.5, "color": 15775960, "color2": 11036816 },
+          { "text": "Pregnant: third trimester", "icon": 20, "fill": 1, "color": 15775960, "color2": 11036816 },
+          { "text": "Recovery", "icon": 8, "fill": 0.3, "color": 7387336, "color2": 3696760 }
+        ]
+      }
+    },
+    "empty": {
+      "label": "No skinned widget: only a Flash one, which its own movie draws",
+      "data": {
+        "screen": { "w": 1920, "h": 1080 },
+        "zones": [
+          { "name": "Vitals", "x": 56, "y": 953, "w": 465, "h": 71 },
+          { "name": "Prompt", "x": 1488, "y": 767, "w": 368, "h": 177 },
+          { "name": "Target", "x": 600, "y": 112, "w": 720, "h": 55 },
+          { "name": "Crosshair", "x": 931, "y": 511, "w": 58, "h": 58 },
+          { "name": "Active effects", "x": 1436, "y": 56, "w": 428, "h": 287 },
+          { "name": "Quest tracker", "x": 1424, "y": 400, "w": 440, "h": 488 },
+          { "name": "Compass", "x": 580, "y": 18, "w": 760, "h": 36 },
+          { "name": "Notifications", "x": 56, "y": 56, "w": 470, "h": 231 },
+          { "name": "Banners", "x": 260, "y": 236, "w": 1400, "h": 272 },
+          { "name": "Subtitles", "x": 370, "y": 748, "w": 1180, "h": 200 }
+        ],
+        "widgets": [{ "script": "B612_Announcement", "movie": "B612/announcement.swf", "w": 320, "h": 80, "x": 800, "y": 172 }],
+        "hud": { "visible": true, "mode": "All" }
+      }
+    },
+    "stress": {
+      "label": "Six meters: long labels, fills out of range, odd directions, unknown icons, missing fields; placed in the open middle",
+      "data": {
+        "screen": { "w": 1920, "h": 1080 },
+        "zones": [
+          { "name": "Vitals", "x": 56, "y": 953, "w": 465, "h": 71 },
+          { "name": "Prompt", "x": 1488, "y": 767, "w": 368, "h": 177 },
+          { "name": "Target", "x": 600, "y": 112, "w": 720, "h": 55 },
+          { "name": "Crosshair", "x": 931, "y": 511, "w": 58, "h": 58 },
+          { "name": "Active effects", "x": 1436, "y": 56, "w": 428, "h": 287 },
+          { "name": "Quest tracker", "x": 1424, "y": 400, "w": 440, "h": 488 },
+          { "name": "Compass", "x": 580, "y": 18, "w": 760, "h": 36 },
+          { "name": "Notifications", "x": 56, "y": 56, "w": 470, "h": 231 },
+          { "name": "Banners", "x": 260, "y": 236, "w": 1400, "h": 272 },
+          { "name": "Subtitles", "x": 370, "y": 748, "w": 1180, "h": 200 }
+        ],
+        "widgets": [
+          {
+            "script": "_JSW_SUB_WidgetCycle",
+            "movie": "Fertility Mode/BeeingFemaleWid1.swf",
+            "skin": { "name": "Fertility", "kind": "meter", "icons": { "7": "cycle", "8": "other", "20": "pregnant", "0-3": "cycle", "4-6": "pregnant" } },
+            "w": 304,
+            "h": 64,
+            "alpha": 100,
+            "direction": "right",
+            "flash": 0,
+            "text": "Pregnant: third trimester, the birth is near and the child moves often at night",
+            "icon": 20,
+            "fill": 1,
+            "color": 15775960,
+            "color2": 11036816,
+            "place": { "x": 560, "y": 520 }
+          },
+          {
+            "script": "_Frost_ExposureMeter",
+            "movie": "frostfall/exposure_meter.swf",
+            "skin": { "name": "Exposure", "kind": "meter", "icons": { "0": "frost", "1": "fire" } },
+            "w": 304,
+            "h": 64,
+            "alpha": 100,
+            "fill": 1.7,
+            "color": 9226480,
+            "color2": 3828378,
+            "direction": "LEFT",
+            "flash": 0,
+            "text": "",
+            "icon": 0,
+            "place": { "x": 560, "y": 600 }
+          },
+          {
+            "script": "Test_Under",
+            "movie": "frostfall/exposure_meter.swf",
+            "skin": { "name": "Wetness", "kind": "meter", "icons": { "0": "no-such-icon" } },
+            "w": 304,
+            "h": 64,
+            "alpha": 100,
+            "fill": -0.3,
+            "color": 9226480,
+            "color2": 3828378,
+            "direction": "up",
+            "flash": 0,
+            "text": "Soaked to the bone and shivering in the wind off the Sea of Ghosts",
+            "icon": 0,
+            "place": { "x": 560, "y": 680 }
+          },
+          { "script": "Test_Bare", "movie": "test/bare.swf", "skin": { "name": "Bare", "kind": "meter" }, "w": 304, "h": 64, "place": { "x": 1000, "y": 520 } },
+          {
+            "script": "Test_Both",
+            "movie": "frostfall/exposure_meter.swf",
+            "skin": { "name": "Exposure", "kind": "meter", "icons": { "0": "frost", "1": "fire" } },
+            "w": 304,
+            "h": 64,
+            "alpha": 100,
+            "fill": 0.5,
+            "color": 6344832,
+            "color2": 2121776,
+            "direction": "Both",
+            "flash": 0,
+            "text": "Hunger",
+            "icon": 3,
+            "place": { "x": 1000, "y": 600 }
+          },
+          {
+            "script": "Test_Second",
+            "movie": "Fertility Mode/BeeingFemaleWid1.swf",
+            "skin": { "name": "Fertility", "kind": "meter", "icons": { "7": "cycle", "8": "other", "20": "pregnant", "0-3": "cycle", "4-6": "pregnant" } },
+            "w": 304,
+            "h": 64,
+            "alpha": 100,
+            "direction": "right",
+            "flash": 0,
+            "text": "",
+            "icon": 2,
+            "fill": 0.8,
+            "color": 12611760,
+            "color2": 12611760,
+            "place": { "x": 1000, "y": 680 }
+          }
+        ],
+        "hud": { "visible": true, "mode": "All" }
+      }
+    }
+  }
+}

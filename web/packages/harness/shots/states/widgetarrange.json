@@ -1,0 +1,18 @@
+[
+  {"name": "01-typical", "scenario": "typical", "sizes": ["1080", "1440"]},
+  {"name": "02-typical-snow", "scenario": "typical", "backdrop": "snow"},
+  {"name": "03-next", "scenario": "typical", "keys": "Tab"},
+  {"name": "04-flash-chosen", "scenario": "typical", "keys": "Tab,Tab"},
+  {"name": "05-moving-over-banners", "scenario": "typical", "keys": "Tab,Tab,KeyS"},
+  {"name": "06-put-down", "scenario": "typical", "keys": "Tab,Tab,KeyS,KeyE"},
+  {"name": "07-moving-up", "scenario": "typical", "keys": "KeyW,KeyW,KeyW,KeyW,KeyW,KeyW,KeyW,KeyW,KeyW,KeyW,KeyW,KeyW,KeyW,KeyW,KeyW,KeyW,KeyW,KeyW,KeyW,KeyW,KeyW,KeyW,KeyW,KeyW,KeyW,KeyW,KeyW,KeyW,KeyW,KeyW,KeyA,KeyA,KeyA,KeyA,KeyA,KeyA,KeyA,KeyA,KeyA,KeyA"},
+  {"name": "08-pad", "scenario": "typical", "keys": "pad:dpadUp,pad:dpadUp,pad:dpadLeft", "backdrop": "tundra"},
+  {"name": "10-placed", "scenario": "placed"},
+  {"name": "11-placed-reset", "scenario": "placed", "keys": "KeyR"},
+  {"name": "20-ultrawide", "scenario": "ultrawide", "sizes": ["wide"]},
+  {"name": "21-ultrawide-moved", "scenario": "ultrawide", "keys": "KeyA,KeyA,KeyA,KeyA,KeyA,KeyE", "sizes": ["wide"]},
+  {"name": "30-flash-only", "scenario": "flashOnly"},
+  {"name": "40-empty", "scenario": "empty"},
+  {"name": "50-stress", "scenario": "stress", "sizes": ["1080", "1440"]},
+  {"name": "51-stress-big", "scenario": "stress", "keys": "Tab,Tab,Tab,Tab,Tab"}
+]

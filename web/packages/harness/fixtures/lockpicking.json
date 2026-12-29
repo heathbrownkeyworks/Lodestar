@@ -1,0 +1,86 @@
+{
+  "invented": true,
+  "scenarios": {
+    "typical": {
+      "label": "Expert Dwarven Chest",
+      "data": {
+        "state": {
+          "target": "Dwarven Chest",
+          "difficulty": "expert",
+          "difficultyLabel": "Expert",
+          "gem": "expert",
+          "pickAngle": 32,
+          "lockAngle": 0,
+          "stress": 0.0,
+          "straining": false,
+          "stressLabel": "Steady",
+          "picks": 14,
+          "broken": 0,
+          "skeletonKey": false,
+          "unlocked": false,
+          "crime": false,
+          "skill": 64,
+          "xp": 0.72,
+          "perks": ["Novice Locks", "Apprentice Locks", "Golden Touch", "Wax Key"],
+          "gamepad": false,
+          "showDegrees": true,
+          "hide3D": true
+        }
+      }
+    },
+    "master": {
+      "label": "Master Lock (High Strain + Crime)",
+      "data": {
+        "state": {
+          "target": "Strongbox",
+          "difficulty": "master",
+          "difficultyLabel": "Master",
+          "gem": "master",
+          "pickAngle": -41,
+          "lockAngle": 54,
+          "stress": 0.84,
+          "straining": true,
+          "stressLabel": "Critical — Pick Bending!",
+          "picks": 2,
+          "broken": 3,
+          "skeletonKey": false,
+          "unlocked": false,
+          "crime": true,
+          "skill": 82,
+          "xp": 0.38,
+          "perks": ["Expert Locks", "Treasure Hunter", "Quick Hands"],
+          "gamepad": false,
+          "showDegrees": true,
+          "hide3D": true
+        }
+      }
+    },
+    "skeleton": {
+      "label": "Skeleton Key (Gamepad)",
+      "data": {
+        "state": {
+          "target": "Nordic Chest",
+          "difficulty": "adept",
+          "difficultyLabel": "Adept",
+          "gem": "adept",
+          "pickAngle": 14,
+          "lockAngle": 42,
+          "stress": 0.0,
+          "straining": false,
+          "stressLabel": "Skeleton Key — Unbreakable",
+          "picks": 19,
+          "broken": 0,
+          "skeletonKey": true,
+          "unlocked": false,
+          "crime": false,
+          "skill": 55,
+          "xp": 0.61,
+          "perks": ["Adept Locks", "Golden Touch"],
+          "gamepad": true,
+          "showDegrees": true,
+          "hide3D": true
+        }
+      }
+    }
+  }
+}

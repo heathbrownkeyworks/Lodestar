@@ -1,0 +1,14 @@
+{
+  "name": "lodestar-web",
+  "private": true,
+  "workspaces": ["packages/*"],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "harness": "npm run dev --workspace @lodestar/harness",
+    "test": "npm run test --workspace @lodestar/harness",
+    "shots": "npm run shots --workspace @lodestar/harness",
+    "sheet": "npm run sheet --workspace @lodestar/harness",
+    "kit": "npm run build --workspace @lodestar/kit",
+    "test:kit": "npm run test --workspace @lodestar/kit"
+  }
+}

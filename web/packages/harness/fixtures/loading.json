@@ -1,0 +1,153 @@
+{
+  "menu": "loading",
+  "invented": true,
+  "note": "Invented data, not captured from the game. Replace with a capture in phase 2.",
+  "scenarios": {
+    "typical": {
+      "label": "Through a door into Whiterun, mid-game",
+      "data": {
+        "shown": {
+          "kind": "travel",
+          "name": "Ragna",
+          "race": "Nord",
+          "raceId": "NordRace",
+          "level": 27,
+          "progress": 0.62,
+          "skills": [
+            { "id": "TwoHanded", "name": "Two-Handed", "level": 74 },
+            { "id": "HeavyArmor", "name": "Heavy Armor", "level": 68 },
+            { "id": "Smithing", "name": "Smithing", "level": 61 },
+            { "id": "Block", "name": "Block", "level": 47 },
+            { "id": "Restoration", "name": "Restoration", "level": 39 }
+          ],
+          "gold": 12480,
+          "followers": [
+            { "name": "Lydia", "level": 27 },
+            { "name": "Meeko", "level": 8 }
+          ],
+          "day": "Loredas, 9:14 PM",
+          "date": "23rd of Sun's Dusk, 4E 201",
+          "night": true,
+          "location": "Whiterun",
+          "quest": { "name": "Diplomatic Immunity", "objective": "Meet Malborn in Solitude", "art": "quest-main" },
+          "perks": 2,
+          "souls": 3
+        }
+      }
+    },
+    "empty": {
+      "label": "A new character: level 1, no gold, no followers, no quest",
+      "data": {
+        "shown": {
+          "kind": "travel",
+          "name": "Prisoner",
+          "race": "Imperial",
+          "raceId": "ImperialRace",
+          "level": 1,
+          "progress": 0,
+          "skills": [
+            { "id": "Speechcraft", "name": "Speech", "level": 20 },
+            { "id": "Destruction", "name": "Destruction", "level": 20 },
+            { "id": "Restoration", "name": "Restoration", "level": 20 },
+            { "id": "HeavyArmor", "name": "Heavy Armor", "level": 17 },
+            { "id": "Enchanting", "name": "Enchanting", "level": 17 }
+          ],
+          "gold": 0,
+          "followers": [],
+          "day": "Sundas, 8:02 AM",
+          "date": "17th of Last Seed, 4E 201",
+          "night": false,
+          "location": "Helgen Keep"
+        }
+      }
+    },
+    "save": {
+      "label": "A save loading from the Journal: its header only",
+      "data": {
+        "shown": { "kind": "save", "name": "Ragna", "race": "Nord", "raceId": "NordRace", "level": 27, "location": "Breezehome", "played": "061.12.07" }
+      }
+    },
+    "newgame": {
+      "label": "New Game from the main menu: no character yet",
+      "data": {
+        "shown": { "kind": "new" }
+      }
+    },
+    "outlaw": {
+      "label": "A vampire with a bounty, unspent souls and perks, one follower",
+      "data": {
+        "shown": {
+          "kind": "travel",
+          "name": "Vex'tari",
+          "race": "Khajiit",
+          "raceId": "KhajiitRaceVampire",
+          "level": 41,
+          "progress": 0.08,
+          "skills": [
+            { "id": "Sneak", "name": "Sneak", "level": 100 },
+            { "id": "Marksman", "name": "Archery", "level": 92 },
+            { "id": "Lockpicking", "name": "Lockpicking", "level": 88 },
+            { "id": "Pickpocket", "name": "Pickpocket", "level": 75 },
+            { "id": "LightArmor", "name": "Light Armor", "level": 71 }
+          ],
+          "gold": 3150,
+          "followers": [{ "name": "Serana", "level": 41 }],
+          "day": "Tirdas, 2:40 AM",
+          "date": "4th of Evening Star, 4E 202",
+          "night": true,
+          "location": "The Ratway Warrens",
+          "quest": { "name": "The Pursuit", "objective": "Talk to Delvin Mallory", "art": "quest-thieves" },
+          "perks": 1,
+          "souls": 7,
+          "bounty": { "gold": 1240, "hold": "The Rift" }
+        }
+      }
+    },
+    "stress": {
+      "label": "Long names, a crowd of followers, a fortune, a mod's race and skill",
+      "data": {
+        "shown": {
+          "kind": "travel",
+          "name": "Gwendolyn Aurelia Stormcrowned-Valerius of the Western Reach",
+          "race": "Snow Elf of the Forgotten Vale (Custom Race)",
+          "raceId": "SnowElfRace_Custom",
+          "level": 287,
+          "progress": 0.999,
+          "skills": [
+            { "id": "Enchanting", "name": "Enchanting", "level": 100 },
+            { "id": "Conjuration", "name": "Conjuration", "level": 100 },
+            { "id": "CSF_Necromancy", "name": "Necromancy of the Old Ways", "level": 100 },
+            { "id": "OneHanded", "name": "One-Handed", "level": 100 },
+            { "id": "Illusion", "name": "Illusion", "level": 99 },
+            { "id": "Alchemy", "name": "Alchemy", "level": 98 }
+          ],
+          "gold": 9876543,
+          "followers": [
+            { "name": "Lydia", "level": 81 },
+            { "name": "Serana", "level": 81 },
+            { "name": "Inigo, the Blue Khajiit Who Talks Too Much", "level": 79 },
+            { "name": "Vilja", "level": 75 },
+            { "name": "Auri", "level": 70 },
+            { "name": "Lucien Flavius", "level": 66 },
+            { "name": "Kaidan", "level": 64 },
+            { "name": "Sofia", "level": 60 },
+            { "name": "Meeko" },
+            { "name": "" }
+          ],
+          "day": "Middas, 11:59 PM",
+          "date": "31st of Morning Star, 4E 213",
+          "night": true,
+          "location": "Bthardamz Upper Halls, Deep Under the Mountains of the Reach Where the Dwemer Once Ruled",
+          "quest": {
+            "name": "The Unusually Long Name of a Quest Added by a Very Thorough Mod Author",
+            "objective": "Find the seven shards of the Lodestar scattered across Skyrim, Solstheim and the planes of Oblivion, then return them to the Greybeards at High Hrothgar before the next full moon, without letting Paarthurnax hear of it",
+            "art": "quest-daedric"
+          },
+          "perks": 112,
+          "souls": 45,
+          "bounty": { "gold": 1000000, "hold": "Haafingar and Every Hold That Has Ever Heard Your Name" }
+        }
+      }
+    }
+  }
+}

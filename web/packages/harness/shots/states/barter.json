@@ -1,0 +1,13 @@
+[
+  {"name": "01-buy", "scenario": "typical", "keys": "KeyS", "sizes": ["1080", "1440", "wide"]},
+  {"name": "02-sell-weapons", "scenario": "typical", "keys": "KeyQ,KeyD,KeyD,KeyS", "backdrop": "snow"},
+  {"name": "03-buy-how-many", "scenario": "typical", "keys": "KeyS,KeyS,KeyS,KeyS,KeyS,KeyS,KeyS,KeyS,KeyS,KeyE,wait:400"},
+  {"name": "04-sell-for-less", "scenario": "poorMerchant", "keys": "KeyQ,KeyA,KeyS,KeyS,KeyS,KeyE,wait:400", "sizes": ["1080", "1440", "wide"]},
+  {"name": "05-sell-for-less-keep", "scenario": "poorMerchant", "keys": "KeyQ,KeyA,KeyS,KeyS,KeyS,KeyE,wait:400,KeyD"},
+  {"name": "06-pad", "scenario": "typical", "keys": "pad:rightShoulder,pad:dpadDown,pad:dpadRight"},
+  {"name": "10-empty", "scenario": "empty"},
+  {"name": "11-no-gold", "scenario": "noGold", "keys": "KeyS"},
+  {"name": "12-no-prices", "scenario": "noPrices", "keys": "KeyS"},
+  {"name": "30-stress", "scenario": "stress", "keys": "KeyS,KeyS", "sizes": ["1080", "1440", "wide"]},
+  {"name": "31-stress-mine", "scenario": "stress", "keys": "KeyQ,PageDown"}
+]

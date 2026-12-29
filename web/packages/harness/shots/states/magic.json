@@ -1,0 +1,17 @@
+[
+  {"name": "01-all", "scenario": "typical", "keys": "KeyS,KeyS", "sizes": ["1080", "1440", "wide"]},
+  {"name": "02-destruction", "scenario": "typical", "keys": "KeyD,KeyD,KeyD,KeyD,KeyS"},
+  {"name": "03-restoration", "scenario": "typical", "keys": "KeyD,KeyD,KeyD,KeyD,KeyD,KeyD", "backdrop": "snow"},
+  {"name": "04-shouts", "scenario": "typical", "keys": "KeyA,KeyA,KeyA,KeyS,KeyS,KeyS,KeyS"},
+  {"name": "05-shout-locked", "scenario": "typical", "keys": "KeyA,KeyA,KeyA,KeyS,KeyS,KeyS"},
+  {"name": "06-powers", "scenario": "typical", "keys": "KeyA,KeyA"},
+  {"name": "07-effects", "scenario": "typical", "keys": "KeyA,KeyS,KeyS"},
+  {"name": "08-favorites", "scenario": "typical", "keys": "KeyD", "backdrop": "tundra"},
+  {"name": "09-pad", "scenario": "typical", "keys": "pad:dpadRight,pad:dpadRight,pad:dpadDown"},
+  {"name": "10-effect-gained", "scenario": "typical", "keys": "event:effectGained,wait:400"},
+  {"name": "20-empty", "scenario": "empty"},
+  {"name": "21-novice", "scenario": "novice", "keys": "KeyS"},
+  {"name": "30-stress", "scenario": "stress", "keys": "KeyS,KeyS", "sizes": ["1080", "1440", "wide"]},
+  {"name": "31-stress-deep", "scenario": "stress", "keys": "PageDown,PageDown,KeyS"},
+  {"name": "32-stress-shouts", "scenario": "stress", "keys": "KeyA,KeyA,KeyA,KeyS,KeyS"}
+]

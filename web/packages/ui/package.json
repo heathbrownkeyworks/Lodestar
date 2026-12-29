@@ -1,0 +1,13 @@
+{
+  "name": "@lodestar/ui",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js",
+    "./icons": "./src/icons.js", "./unit": "./src/unit.js", "./art": "./src/art.js", "./paths": "./src/paths.js", "./markup": "./src/markup.js", "./places": "./src/places.js", "./races": "./src/races.js", "./layout": "./src/layout.js", "./widget": "./src/widget.js",
+    "./*.svelte": "./src/components/*.svelte"
+  },
+  "peerDependencies": {
+    "@magelight/sdk": "^1.0.0"
+  }
+}

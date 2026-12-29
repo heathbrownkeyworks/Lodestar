@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
+  <moduleName>Lodestar - Photo Mode Patch</moduleName>
+  <installSteps order="Explicit">
+    <installStep name="Choose Lodestar Theme">
+      <optionalFileGroups order="Explicit">
+        <group name="Photo Mode Theme" type="SelectExactlyOne">
+          <plugins order="Explicit">
+            <plugin name="Lodestar (Default)">
+              <description>Frosted midnight slate glass (#080A0ED6), crisp 1.5px ice-silver hairline border, Jost typography, ice-blue slider fills and active tab. Load after Photo Mode (and any other Photo Mode UI patch). Requires ImGui Icons so Jost-Regular.ttf and the 5 FontAwesome tab icons render properly.</description>
+              <files>
+                <file source="00-Lodestar\Interface\PhotoMode\styles.ini" destination="Interface\PhotoMode\styles.ini" priority="0" />
+                <file source="00-Lodestar\Interface\PhotoMode\fonts.ini" destination="Interface\PhotoMode\fonts.ini" priority="0" />
+              </files>
+              <typeDescriptor>
+                <type name="Recommended" />
+              </typeDescriptor>
+            </plugin>
+            <plugin name="Regal">
+              <description>Deep black glass (#060607DC), warm ivory ink (#F3EDE2), cool silver-ivory sliders and 1.5px hairline frame. Load after Photo Mode (and any other Photo Mode UI patch). Requires ImGui Icons so Jost-Regular.ttf and the 5 FontAwesome tab icons render properly.</description>
+              <files>
+                <file source="01-Regal\Interface\PhotoMode\styles.ini" destination="Interface\PhotoMode\styles.ini" priority="0" />
+                <file source="01-Regal\Interface\PhotoMode\fonts.ini" destination="Interface\PhotoMode\fonts.ini" priority="0" />
+              </files>
+              <typeDescriptor>
+                <type name="Optional" />
+              </typeDescriptor>
+            </plugin>
+            <plugin name="Obsidian">
+              <description>Architectural monochrome black glass (#000000BD) with razor 1px white border and pure white/grey controls. Load after Photo Mode (and any other Photo Mode UI patch). Requires ImGui Icons so Jost-Regular.ttf and the 5 FontAwesome tab icons render properly.</description>
+              <files>
+                <file source="02-Obsidian\Interface\PhotoMode\styles.ini" destination="Interface\PhotoMode\styles.ini" priority="0" />
+                <file source="02-Obsidian\Interface\PhotoMode\fonts.ini" destination="Interface\PhotoMode\fonts.ini" priority="0" />
+              </files>
+              <typeDescriptor>
+                <type name="Optional" />
+              </typeDescriptor>
+            </plugin>
+            <plugin name="Frost">
+              <description>Lighter, airier cool-tinted glass (#070A0EB8) with brighter ice border and luminous ice slider fills. Load after Photo Mode (and any other Photo Mode UI patch). Requires ImGui Icons so Jost-Regular.ttf and the 5 FontAwesome tab icons render properly.</description>
+              <files>
+                <file source="03-Frost\Interface\PhotoMode\styles.ini" destination="Interface\PhotoMode\styles.ini" priority="0" />
+                <file source="03-Frost\Interface\PhotoMode\fonts.ini" destination="Interface\PhotoMode\fonts.ini" priority="0" />
+              </files>
+              <typeDescriptor>
+                <type name="Optional" />
+              </typeDescriptor>
+            </plugin>
+            <plugin name="OStim">
+              <description>Midnight velvet-plum glass (#0B0A11DE), twilight-blue border (#779ECB7A), blush-rose active sliders and highlights (#FFB6C1). Load after Photo Mode (and any other Photo Mode UI patch). Requires ImGui Icons so Jost-Regular.ttf and the 5 FontAwesome tab icons render properly.</description>
+              <files>
+                <file source="04-OStim\Interface\PhotoMode\styles.ini" destination="Interface\PhotoMode\styles.ini" priority="0" />
+                <file source="04-OStim\Interface\PhotoMode\fonts.ini" destination="Interface\PhotoMode\fonts.ini" priority="0" />
+              </files>
+              <typeDescriptor>
+                <type name="Optional" />
+              </typeDescriptor>
+            </plugin>
+          </plugins>
+        </group>
+      </optionalFileGroups>
+    </installStep>
+  </installSteps>
+</config>

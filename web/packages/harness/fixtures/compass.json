@@ -1,0 +1,783 @@
+{
+  "menu": "compass",
+  "invented": true,
+  "note": "Invented data, not captured from the game: the frame numbers, the angles and every marker. Each scenario is what the game would tell its own HUD movie. A marker is [heading, alpha, frame, scale]. Replace with a capture in phase 2.",
+  "scenarios": {
+    "typical": {
+      "label": "On the road: a fort, a cave, a town and a dragon lair, a quest ahead, the shout coming back",
+      "data": {
+        "frames": {
+          "quest": 1,
+          "questDoor": 2,
+          "playerSet": 3,
+          "enemy": 4,
+          "locations": 5,
+          "undiscovered": 70
+        },
+        "angle": {
+          "player": 24,
+          "compass": 24,
+          "show": true
+        },
+        "markers": [
+          [320, 100, 11, 100],
+          [350, 100, 9, 100],
+          [40, 100, 1, 100],
+          [72, 100, 7, 100],
+          [104, 100, 17, 100]
+        ],
+        "shout": 62,
+        "arrival": [30, 100, 4, 100],
+        "clock": {
+          "gameTime": "9:42 AM",
+          "date": "Morndas, 17 Evening Star, 4E 201",
+          "season": "winter",
+          "realTime": "9:33 AM",
+          "night": false
+        }
+      }
+    },
+    "fight": {
+      "label": "A fight: three enemies ahead, a quest to the left, a camp to the right",
+      "data": {
+        "frames": {
+          "quest": 1,
+          "questDoor": 2,
+          "playerSet": 3,
+          "enemy": 4,
+          "locations": 5,
+          "undiscovered": 70
+        },
+        "angle": {
+          "player": 200,
+          "compass": 200,
+          "show": true
+        },
+        "markers": [
+          [150, 100, 1, 100],
+          [192, 100, 4, 100],
+          [207, 100, 4, 100],
+          [231, 100, 4, 100],
+          [255, 100, 10, 100]
+        ],
+        "arrival": [214, 100, 4, 100]
+      }
+    },
+    "aside": {
+      "label": "A quest behind and to the left, the door to another to the right, the player's own marker ahead",
+      "data": {
+        "frames": {
+          "quest": 1,
+          "questDoor": 2,
+          "playerSet": 3,
+          "enemy": 4,
+          "locations": 5,
+          "undiscovered": 70
+        },
+        "angle": {
+          "player": 90,
+          "compass": 90,
+          "show": true
+        },
+        "markers": [
+          [300, 100, 1, 100],
+          [215, 100, 2, 100],
+          [120, 100, 3, 100],
+          [60, 80, 20, 100],
+          [100, 60, 77, 100]
+        ],
+        "arrival": [80, 100, 4, 100]
+      }
+    },
+    "north": {
+      "label": "Facing a degree west of north: the strip is about to pass through 0",
+      "data": {
+        "frames": {
+          "quest": 1,
+          "questDoor": 2,
+          "playerSet": 3,
+          "enemy": 4,
+          "locations": 5,
+          "undiscovered": 70
+        },
+        "angle": {
+          "player": 359,
+          "compass": 359,
+          "show": true
+        },
+        "markers": [
+          [5, 100, 9, 100],
+          [355, 100, 7, 100],
+          [20, 100, 1, 100],
+          [300, 90, 76, 100]
+        ],
+        "arrival": [2, 100, 4, 100]
+      }
+    },
+    "places": {
+      "label": "Many kinds of place, found and not, near and far",
+      "data": {
+        "frames": {
+          "quest": 1,
+          "questDoor": 2,
+          "playerSet": 3,
+          "enemy": 4,
+          "locations": 5,
+          "undiscovered": 70
+        },
+        "angle": {
+          "player": 180,
+          "compass": 180,
+          "show": true
+        },
+        "markers": [
+          [104, 100, 6, 100],
+          [116, 55, 78, 80],
+          [128, 100, 23, 100],
+          [140, 35, 99, 70],
+          [152, 100, 45, 100],
+          [164, 70, 74, 90],
+          [176, 100, 18, 100],
+          [188, 100, 34, 100],
+          [200, 45, 82, 75],
+          [212, 100, 39, 100],
+          [224, 85, 32, 95],
+          [236, 25, 85, 65],
+          [248, 100, 38, 100],
+          [260, 60, 77, 85]
+        ],
+        "arrival": [184, 100, 4, 100]
+      }
+    },
+    "shout": {
+      "label": "The shout just used: the line under the strip is empty",
+      "data": {
+        "frames": {
+          "quest": 1,
+          "questDoor": 2,
+          "playerSet": 3,
+          "enemy": 4,
+          "locations": 5,
+          "undiscovered": 70
+        },
+        "angle": {
+          "player": 24,
+          "compass": 24,
+          "show": true
+        },
+        "markers": [
+          [320, 100, 11, 100],
+          [350, 100, 9, 100],
+          [40, 100, 1, 100],
+          [72, 100, 7, 100],
+          [104, 100, 17, 100]
+        ],
+        "shout": 0,
+        "arrival": [30, 100, 4, 100]
+      }
+    },
+    "gauge": {
+      "label": "The shout just used, with the HUD's shout cooldown gauge on: no line under the strip",
+      "data": {
+        "frames": { "quest": 1, "questDoor": 2, "playerSet": 3, "enemy": 4, "locations": 5, "undiscovered": 70 },
+        "angle": { "player": 24, "compass": 24, "show": true },
+        "markers": [
+          [320, 100, 11, 100],
+          [40, 100, 1, 100]
+        ],
+        "shout": 0,
+        "gauge": true
+      }
+    },
+    "voice": {
+      "label": "The game shows no compass (abShowCompass false) while the shout comes back: the line alone",
+      "data": {
+        "frames": {
+          "quest": 1,
+          "questDoor": 2,
+          "playerSet": 3,
+          "enemy": 4,
+          "locations": 5,
+          "undiscovered": 70
+        },
+        "angle": {
+          "player": 24,
+          "compass": 24,
+          "show": false
+        },
+        "markers": [
+          [320, 100, 11, 100],
+          [350, 100, 9, 100],
+          [40, 100, 1, 100],
+          [72, 100, 7, 100],
+          [104, 100, 17, 100]
+        ],
+        "shout": 40
+      }
+    },
+    "dialogue": {
+      "label": "In dialogue: the game keeps its compass up in \"DialogueMode\"",
+      "data": {
+        "frames": {
+          "quest": 1,
+          "questDoor": 2,
+          "playerSet": 3,
+          "enemy": 4,
+          "locations": 5,
+          "undiscovered": 70
+        },
+        "angle": {
+          "player": 24,
+          "compass": 24,
+          "show": true
+        },
+        "markers": [
+          [320, 100, 11, 100],
+          [350, 100, 9, 100],
+          [40, 100, 1, 100],
+          [72, 100, 7, 100],
+          [104, 100, 17, 100]
+        ],
+        "hud": {
+          "mode": "DialogueMode"
+        }
+      }
+    },
+    "menu": {
+      "label": "A menu is open (\"TweenMode\"): no compass until it closes",
+      "data": {
+        "frames": {
+          "quest": 1,
+          "questDoor": 2,
+          "playerSet": 3,
+          "enemy": 4,
+          "locations": 5,
+          "undiscovered": 70
+        },
+        "angle": {
+          "player": 24,
+          "compass": 24,
+          "show": true
+        },
+        "markers": [
+          [320, 100, 11, 100],
+          [350, 100, 9, 100],
+          [40, 100, 1, 100],
+          [72, 100, 7, 100],
+          [104, 100, 17, 100]
+        ],
+        "hud": {
+          "mode": "TweenMode"
+        }
+      }
+    },
+    "silent": {
+      "label": "Another mod draws the compass: the game never calls SetCompassAngle",
+      "data": {
+        "frames": {
+          "quest": 1,
+          "questDoor": 2,
+          "playerSet": 3,
+          "enemy": 4,
+          "locations": 5,
+          "undiscovered": 70
+        },
+        "markers": [
+          [320, 100, 11, 100],
+          [350, 100, 9, 100],
+          [40, 100, 1, 100],
+          [72, 100, 7, 100],
+          [104, 100, 17, 100]
+        ],
+        "shout": 50
+      }
+    },
+    "empty": {
+      "label": "No markers at all, the shout back",
+      "data": {
+        "frames": {
+          "quest": 1,
+          "questDoor": 2,
+          "playerSet": 3,
+          "enemy": 4,
+          "locations": 5,
+          "undiscovered": 70
+        },
+        "angle": {
+          "player": 135,
+          "compass": 135,
+          "show": true
+        },
+        "markers": []
+      }
+    },
+    "stress": {
+      "label": "Fifty markers of every kind all round, values out of range, broken rows, the two angles apart",
+      "data": {
+        "frames": {
+          "quest": 1,
+          "questDoor": 0,
+          "playerSet": 3,
+          "enemy": 4,
+          "locations": 5,
+          "undiscovered": 70
+        },
+        "angle": {
+          "player": 725.31,
+          "compass": 728.31,
+          "show": true
+        },
+        "markers": [
+          [0, 100, 1, 60],
+          [9.37, 88, 4, 75],
+          [18.74, 76, 3, 90],
+          [27, 64, 9, 105],
+          [36.37, 52, 74, 120],
+          [45.74, 40, 11, 60],
+          [54, 28, 76, 75],
+          [63.37, 100, 17, 90],
+          [72.74, 88, 82, 105],
+          [81, 76, 12, 120],
+          [90.37, 64, 77, 60],
+          [99.74, 52, 6, 75],
+          [108, 40, 45, 90],
+          [117.37, 28, 20, 105],
+          [126.74, 100, 85, 120],
+          [135, 88, 34, 60],
+          [144.37, 76, 99, 75],
+          [153.74, 64, 4, 90],
+          [162, 52, 4, 105],
+          [171.37, 40, 1, 120],
+          [180.74, 28, 1, 60],
+          [189, 100, 4, 75],
+          [198.37, 88, 3, 90],
+          [207.74, 76, 9, 105],
+          [216, 64, 74, 120],
+          [225.37, 52, 11, 60],
+          [234.74, 40, 76, 75],
+          [243, 28, 17, 90],
+          [252.37, 100, 82, 105],
+          [261.74, 88, 12, 120],
+          [270, 76, 77, 60],
+          [279.37, 64, 6, 75],
+          [288.74, 52, 45, 90],
+          [297, 40, 20, 105],
+          [306.37, 28, 85, 120],
+          [315.74, 100, 34, 60],
+          [324, 88, 99, 75],
+          [333.37, 76, 4, 90],
+          [342.74, 64, 4, 105],
+          [351, 52, 1, 120],
+          [12, 250, 4, 100],
+          [12, 100, 4, 100],
+          [12.04, 100, 1, 100],
+          [14, -20, 9, 100],
+          [16, 0, 9, 100],
+          [18, 100, 0, 100],
+          [20, 100, 999, 100],
+          [22, 100, 2, 100],
+          [24, 100, 40.7, 100],
+          [-340, 100, 9, 100],
+          [1086, 100, 7, 100],
+          [30, 100, 4],
+          [32, "full", 4, 100],
+          []
+        ],
+        "shout": 12.5,
+        "arrival": [6, 100, 4, 100]
+      }
+    },
+    "facing": {
+      "label": "On the road, a fort two degrees off the middle: its name and distance",
+      "data": {
+        "frames": {
+          "quest": 1,
+          "questDoor": 2,
+          "playerSet": 3,
+          "enemy": 4,
+          "locations": 5,
+          "undiscovered": 70
+        },
+        "angle": {
+          "player": 24,
+          "compass": 24,
+          "show": true
+        },
+        "markers": [
+          [320, 100, 11, 100],
+          [350, 100, 9, 100],
+          [40, 100, 1, 100],
+          [72, 100, 7, 100],
+          [104, 100, 17, 100],
+          [26, 100, 11, 100]
+        ],
+        "details": [
+          {"id": 320, "name": "Fort Hraggstad", "distance": 60000, "rise": 0},
+          {"id": 350, "name": "Embershard Mine", "distance": 9000, "rise": -100},
+          {"id": 40, "name": "Bleak Falls Barrow", "objective": "Retrieve the Dragonstone", "distance": 30000, "rise": 2000},
+          {"id": 72, "name": "Riverwood", "distance": 4000, "rise": 0},
+          {"id": 104, "name": "Bonestrewn Crest", "distance": 50000, "rise": 1500},
+          {"id": 26, "name": "Fort Greymoor", "distance": 26453, "rise": 64}
+        ],
+        "shout": 62,
+        "arrival": [30, 100, 4, 100],
+        "arrivalDetail": {
+          "id": 30,
+          "name": "Bandit Outlaw",
+          "distance": 1500,
+          "rise": 0
+        }
+      }
+    },
+    "quest": {
+      "label": "A quest a degree off the middle: its objective",
+      "data": {
+        "frames": {
+          "quest": 1,
+          "questDoor": 2,
+          "playerSet": 3,
+          "enemy": 4,
+          "locations": 5,
+          "undiscovered": 70
+        },
+        "angle": {
+          "player": 24,
+          "compass": 24,
+          "show": true
+        },
+        "markers": [
+          [25, 100, 1, 100],
+          [300, 100, 9, 100]
+        ],
+        "details": [
+          {"id": 40, "name": "Bleak Falls Barrow", "objective": "Retrieve the Dragonstone", "distance": 30000, "rise": 2000},
+          {"id": 300, "name": "Embershard Mine", "distance": 9000, "rise": 0}
+        ]
+      }
+    },
+    "questTarget": {
+      "label": "The same quest, the setting asking for who or where",
+      "data": {
+        "frames": {
+          "quest": 1,
+          "questDoor": 2,
+          "playerSet": 3,
+          "enemy": 4,
+          "locations": 5,
+          "undiscovered": 70
+        },
+        "angle": {
+          "player": 24,
+          "compass": 24,
+          "show": true
+        },
+        "markers": [
+          [25, 100, 1, 100],
+          [300, 100, 9, 100]
+        ],
+        "details": [
+          {"id": 40, "name": "Bleak Falls Barrow", "objective": "Retrieve the Dragonstone", "distance": 30000, "rise": 2000},
+          {"id": 300, "name": "Embershard Mine", "distance": 9000, "rise": 0}
+        ],
+        "settings": {
+          "questLabel": "target"
+        }
+      }
+    },
+    "rise": {
+      "label": "A cave high above ahead, and one far below to the east",
+      "data": {
+        "frames": {
+          "quest": 1,
+          "questDoor": 2,
+          "playerSet": 3,
+          "enemy": 4,
+          "locations": 5,
+          "undiscovered": 70
+        },
+        "angle": {
+          "player": 24,
+          "compass": 24,
+          "show": true
+        },
+        "markers": [
+          [24, 100, 9, 100],
+          [84, 100, 9, 100]
+        ],
+        "details": [
+          {"id": 1, "name": "Shrine of Talos", "distance": 4000, "rise": 1280},
+          {"id": 2, "name": "Blackreach Entrance", "distance": 6000, "rise": -700}
+        ]
+      }
+    },
+    "undiscovered": {
+      "label": "A place not yet found in the middle: its distance, not its name",
+      "data": {
+        "frames": {
+          "quest": 1,
+          "questDoor": 2,
+          "playerSet": 3,
+          "enemy": 4,
+          "locations": 5,
+          "undiscovered": 70
+        },
+        "angle": {
+          "player": 24,
+          "compass": 24,
+          "show": true
+        },
+        "markers": [
+          [24, 100, 74, 100],
+          [60, 100, 76, 100],
+          [330, 100, 9, 100]
+        ],
+        "details": [
+          {"id": 1, "name": "Hidden Cave", "distance": 8000, "rise": 0},
+          {"id": 2, "name": "Silent Moons Camp", "distance": 20000, "rise": 0},
+          {"id": 3, "name": "Embershard Mine", "distance": 9000, "rise": 0}
+        ]
+      }
+    },
+    "unknown": {
+      "label": "Places not yet found, the setting drawing them as \"?\"",
+      "data": {
+        "frames": {
+          "quest": 1,
+          "questDoor": 2,
+          "playerSet": 3,
+          "enemy": 4,
+          "locations": 5,
+          "undiscovered": 70
+        },
+        "angle": {
+          "player": 24,
+          "compass": 24,
+          "show": true
+        },
+        "markers": [
+          [24, 100, 74, 100],
+          [60, 100, 76, 100],
+          [330, 100, 9, 100]
+        ],
+        "details": [
+          {"id": 1, "name": "Hidden Cave", "distance": 8000, "rise": 0},
+          {"id": 2, "name": "Silent Moons Camp", "distance": 20000, "rise": 0},
+          {"id": 3, "name": "Embershard Mine", "distance": 9000, "rise": 0}
+        ],
+        "settings": {
+          "undiscovered": "unknown"
+        }
+      }
+    },
+    "hiddenPlaces": {
+      "label": "Places not yet found, the setting hiding them",
+      "data": {
+        "frames": {
+          "quest": 1,
+          "questDoor": 2,
+          "playerSet": 3,
+          "enemy": 4,
+          "locations": 5,
+          "undiscovered": 70
+        },
+        "angle": {
+          "player": 24,
+          "compass": 24,
+          "show": true
+        },
+        "markers": [
+          [24, 100, 74, 100],
+          [60, 100, 76, 100],
+          [330, 100, 9, 100]
+        ],
+        "details": [
+          {"id": 1, "name": "Hidden Cave", "distance": 8000, "rise": 0},
+          {"id": 2, "name": "Silent Moons Camp", "distance": 20000, "rise": 0},
+          {"id": 3, "name": "Embershard Mine", "distance": 9000, "rise": 0}
+        ],
+        "settings": {
+          "undiscovered": "hidden"
+        }
+      }
+    },
+    "foes": {
+      "label": "A fight: the bandit chief in the middle",
+      "data": {
+        "frames": {
+          "quest": 1,
+          "questDoor": 2,
+          "playerSet": 3,
+          "enemy": 4,
+          "locations": 5,
+          "undiscovered": 70
+        },
+        "angle": {
+          "player": 200,
+          "compass": 200,
+          "show": true
+        },
+        "markers": [
+          [150, 100, 1, 100],
+          [201, 100, 4, 100],
+          [207, 100, 4, 100],
+          [231, 100, 4, 100],
+          [255, 100, 10, 100]
+        ],
+        "details": [
+          {"id": 1, "name": "Bleak Falls Barrow", "objective": "Retrieve the Dragonstone", "distance": 30000, "rise": 0},
+          {"id": 2, "name": "Bandit Chief", "distance": 900, "rise": 0},
+          {"id": 3, "name": "Bandit Outlaw", "distance": 1400, "rise": 0},
+          {"id": 4, "name": "Bandit Thug", "distance": 2100, "rise": 0},
+          {"id": 5, "name": "Valtheim Towers", "distance": 12000, "rise": 300}
+        ]
+      }
+    },
+    "nofoes": {
+      "label": "A fight, the setting hiding enemy markers",
+      "data": {
+        "frames": {
+          "quest": 1,
+          "questDoor": 2,
+          "playerSet": 3,
+          "enemy": 4,
+          "locations": 5,
+          "undiscovered": 70
+        },
+        "angle": {
+          "player": 200,
+          "compass": 200,
+          "show": true
+        },
+        "markers": [
+          [150, 100, 1, 100],
+          [201, 100, 4, 100],
+          [207, 100, 4, 100],
+          [231, 100, 4, 100],
+          [255, 100, 10, 100]
+        ],
+        "details": [
+          {"id": 1, "name": "Bleak Falls Barrow", "objective": "Retrieve the Dragonstone", "distance": 30000, "rise": 0},
+          {"id": 2, "name": "Bandit Chief", "distance": 900, "rise": 0},
+          {"id": 3, "name": "Bandit Outlaw", "distance": 1400, "rise": 0},
+          {"id": 4, "name": "Bandit Thug", "distance": 2100, "rise": 0},
+          {"id": 5, "name": "Valtheim Towers", "distance": 12000, "rise": 300}
+        ],
+        "settings": {
+          "foes": false
+        }
+      }
+    },
+    "neighbours": {
+      "label": "Two places less than a degree apart near the middle",
+      "data": {
+        "frames": {
+          "quest": 1,
+          "questDoor": 2,
+          "playerSet": 3,
+          "enemy": 4,
+          "locations": 5,
+          "undiscovered": 70
+        },
+        "angle": {
+          "player": 24,
+          "compass": 24,
+          "show": true
+        },
+        "markers": [
+          [24.6, 100, 9, 100],
+          [25.2, 100, 9, 100]
+        ],
+        "details": [
+          {"id": 1, "name": "Lost Echo Cave", "distance": 3000, "rise": 0},
+          {"id": 2, "name": "Shroud Hearth Barrow", "distance": 3500, "rise": 0}
+        ]
+      }
+    },
+    "long": {
+      "label": "A place with a very long name in the middle",
+      "data": {
+        "frames": {
+          "quest": 1,
+          "questDoor": 2,
+          "playerSet": 3,
+          "enemy": 4,
+          "locations": 5,
+          "undiscovered": 70
+        },
+        "angle": {
+          "player": 24,
+          "compass": 24,
+          "show": true
+        },
+        "markers": [
+          [24, 100, 9, 100],
+          [60, 100, 7, 100]
+        ],
+        "details": [
+          {"id": 1, "name": "The Abandoned Shack of the Forsworn Briarheart Witch", "distance": 70000, "rise": -900},
+          {"id": 2, "name": "Riverwood", "distance": 4000, "rise": 0}
+        ]
+      }
+    },
+    "night": {
+      "label": "Autumn night: Split Wings with twin moons icon and Hearthfire date",
+      "data": {
+        "frames": {
+          "quest": 1,
+          "questDoor": 2,
+          "playerSet": 3,
+          "enemy": 4,
+          "locations": 5,
+          "undiscovered": 70
+        },
+        "angle": {
+          "player": 0,
+          "compass": 0,
+          "show": true
+        },
+        "markers": [
+          [16, 100, 1, 100],
+          [340, 100, 11, 100]
+        ],
+        "clock": {
+          "gameTime": "10:15 PM",
+          "date": "Loredas, 9 Frostfall, 4E 201",
+          "season": "autumn",
+          "realTime": "11:04 PM",
+          "night": true
+        }
+      }
+    },
+    "noClock": {
+      "label": "Clock and date hidden by setting",
+      "data": {
+        "frames": {
+          "quest": 1,
+          "questDoor": 2,
+          "playerSet": 3,
+          "enemy": 4,
+          "locations": 5,
+          "undiscovered": 70
+        },
+        "angle": {
+          "player": 24,
+          "compass": 24,
+          "show": true
+        },
+        "markers": [
+          [40, 100, 1, 100]
+        ],
+        "clock": {
+          "gameTime": "9:42 AM",
+          "date": "Morndas, 17 Evening Star, 4E 201",
+          "season": "winter",
+          "realTime": "9:33 AM",
+          "night": false
+        },
+        "settings": {
+          "clock": false
+        }
+      }
+    }
+  }
+}

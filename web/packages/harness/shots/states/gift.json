@@ -1,0 +1,8 @@
+[
+  {"name": "01-give", "scenario": "typical", "keys": "KeyS,KeyS", "sizes": ["1080", "1440", "wide"]},
+  {"name": "02-give-how-many", "scenario": "typical", "keys": "KeyS,KeyS,KeyS,KeyS,KeyS,KeyS,KeyS,KeyS,KeyE,wait:400"},
+  {"name": "03-pad", "scenario": "typical", "keys": "pad:dpadDown,pad:dpadRight"},
+  {"name": "10-empty", "scenario": "empty"},
+  {"name": "11-taking", "scenario": "taking", "keys": "KeyS", "backdrop": "snow"},
+  {"name": "30-stress", "scenario": "stress", "keys": "KeyS,KeyS", "sizes": ["1080", "1440", "wide"]}
+]

@@ -1,0 +1,1956 @@
+{
+  "menu": "hub",
+  "invented": true,
+  "note": "Invented data, not captured from the game. Replace with a capture in phase 2.",
+  "scenarios": {
+    "typical": {
+      "label": "Level 14, partway to the next",
+      "data": {
+        "followers": [
+          {"follower": true, "form": 4098, "file": "Lodestar/portraits/vulkus-ee94684da3be4918.png", "name": "Aela the Huntress", "race": "Nord", "raceId": "NordRace", "sex": "female", "level": 30, "beast": "werewolf", "vitals": [{"id": "health", "value": 398, "max": 415, "base": 415, "rate": 1.47}, {"id": "magicka", "value": 150, "max": 150, "base": 150, "rate": 3}, {"id": "stamina", "value": 512, "max": 578, "base": 540, "rate": 14.23}], "burden": {"carried": 132, "capacity": 684.1}, "movement": {"speed": 120, "noise": 0, "shoutRecovery": 30}, "defence": {"armor": 608.59, "damageResist": {"value": 85.03, "cap": 80}, "resists": [{"id": "fire", "value": 83, "cap": 85}, {"id": "frost", "value": 83, "cap": 85}, {"id": "shock", "value": 83, "cap": 85}, {"id": "poison", "value": 139, "cap": 85}, {"id": "magic", "value": 110, "cap": 85}, {"id": "disease", "value": 89, "cap": 100}]}, "offence": {"hands": [{"hand": "right", "name": "Daedric Bow of the Inferno", "kind": "bow", "damage": 190.37, "speed": 0.81, "reach": 0.7, "stagger": 0.09}], "arrow": {"name": "Daedric Arrow", "damage": 20}, "critChance": 0}, "skills": [{"id": "one-handed", "name": "One-Handed", "group": "warrior", "level": 100, "base": 100, "mod": 35}, {"id": "two-handed", "name": "Two-Handed", "group": "warrior", "level": 74, "base": 74, "mod": 0}, {"id": "archery", "name": "Archery", "group": "warrior", "level": 20, "base": 20, "mod": 70}, {"id": "block", "name": "Block", "group": "warrior", "level": 92, "base": 92, "mod": 0}, {"id": "smithing", "name": "Smithing", "group": "warrior", "level": 100, "base": 100, "mod": 0}, {"id": "heavy-armor", "name": "Heavy Armor", "group": "warrior", "level": 11, "base": 11, "mod": 0}, {"id": "alteration", "name": "Alteration", "group": "mage", "level": 75, "base": 75, "mod": 0}, {"id": "conjuration", "name": "Conjuration", "group": "mage", "level": 61, "base": 61, "mod": 0}, {"id": "destruction", "name": "Destruction", "group": "mage", "level": 19, "base": 19, "mod": 0}, {"id": "enchanting", "name": "Enchanting", "group": "mage", "level": 100, "base": 100, "mod": 0}, {"id": "illusion", "name": "Illusion", "group": "mage", "level": 97, "base": 97, "mod": 48}, {"id": "restoration", "name": "Restoration", "group": "mage", "level": 48, "base": 48, "mod": 0}, {"id": "light-armor", "name": "Light Armor", "group": "thief", "level": 105, "base": 100, "mod": 0}, {"id": "sneak", "name": "Sneak", "group": "thief", "level": 105, "base": 100, "mod": 10}, {"id": "lockpicking", "name": "Lockpicking", "group": "thief", "level": 100, "base": 100, "mod": 0}, {"id": "pickpocket", "name": "Pickpocket", "group": "thief", "level": 100, "base": 100, "mod": 0}, {"id": "speech", "name": "Speech", "group": "thief", "level": 105, "base": 100, "mod": 0}, {"id": "alchemy", "name": "Alchemy", "group": "thief", "level": 100, "base": 100, "mod": 0}], "spells": [{"name": "Healing", "school": "restoration", "tier": "novice", "cost": 13, "perSecond": true}, {"name": "Beast Form", "school": "power", "tier": "", "cost": 0, "perSecond": false}]},
+          {"follower": true, "form": 4097, "file": "Lodestar/portraits/kelsa-389fd227ec349de0.png", "name": "Lydia", "race": "Nord", "raceId": "NordRace", "sex": "female", "level": 14, "beast": "", "vitals": [{"id": "health", "value": 398, "max": 415, "base": 415, "rate": 1.47}, {"id": "magicka", "value": 150, "max": 150, "base": 150, "rate": 3}, {"id": "stamina", "value": 512, "max": 578, "base": 540, "rate": 14.23}], "burden": {"carried": 132, "capacity": 684.1}, "movement": {"speed": 120, "noise": 0, "shoutRecovery": 30}, "defence": {"armor": 608.59, "damageResist": {"value": 85.03, "cap": 80}, "resists": [{"id": "fire", "value": 83, "cap": 85}, {"id": "frost", "value": 83, "cap": 85}, {"id": "shock", "value": 83, "cap": 85}, {"id": "poison", "value": 139, "cap": 85}, {"id": "magic", "value": 110, "cap": 85}, {"id": "disease", "value": 89, "cap": 100}]}, "offence": {"hands": [{"hand": "right", "name": "Steel Sword", "kind": "sword", "damage": 11, "speed": 1, "reach": 1, "stagger": 0.75}], "arrow": null, "critChance": 0}, "skills": [{"id": "one-handed", "name": "One-Handed", "group": "warrior", "level": 60, "base": 60, "mod": 0}, {"id": "two-handed", "name": "Two-Handed", "group": "warrior", "level": 44, "base": 44, "mod": 0}, {"id": "archery", "name": "Archery", "group": "warrior", "level": 15, "base": 15, "mod": 0}, {"id": "block", "name": "Block", "group": "warrior", "level": 55, "base": 55, "mod": 0}, {"id": "smithing", "name": "Smithing", "group": "warrior", "level": 60, "base": 60, "mod": 0}, {"id": "heavy-armor", "name": "Heavy Armor", "group": "warrior", "level": 15, "base": 15, "mod": 0}, {"id": "alteration", "name": "Alteration", "group": "mage", "level": 45, "base": 45, "mod": 0}, {"id": "conjuration", "name": "Conjuration", "group": "mage", "level": 37, "base": 37, "mod": 0}, {"id": "destruction", "name": "Destruction", "group": "mage", "level": 15, "base": 15, "mod": 0}, {"id": "enchanting", "name": "Enchanting", "group": "mage", "level": 60, "base": 60, "mod": 0}, {"id": "illusion", "name": "Illusion", "group": "mage", "level": 58, "base": 58, "mod": 0}, {"id": "restoration", "name": "Restoration", "group": "mage", "level": 29, "base": 29, "mod": 0}, {"id": "light-armor", "name": "Light Armor", "group": "thief", "level": 63, "base": 60, "mod": 0}, {"id": "sneak", "name": "Sneak", "group": "thief", "level": 63, "base": 60, "mod": 0}, {"id": "lockpicking", "name": "Lockpicking", "group": "thief", "level": 60, "base": 60, "mod": 0}, {"id": "pickpocket", "name": "Pickpocket", "group": "thief", "level": 60, "base": 60, "mod": 0}, {"id": "speech", "name": "Speech", "group": "thief", "level": 63, "base": 60, "mod": 0}, {"id": "alchemy", "name": "Alchemy", "group": "thief", "level": 60, "base": 60, "mod": 0}], "spells": []},
+          {"follower": true, "form": 4099, "file": "", "name": "Serana", "race": "Nord", "raceId": "NordRaceVampire", "sex": "female", "level": 46, "beast": "vampire", "vitals": [{"id": "health", "value": 398, "max": 415, "base": 415, "rate": 1.47}, {"id": "magicka", "value": 150, "max": 150, "base": 150, "rate": 3}, {"id": "stamina", "value": 512, "max": 578, "base": 540, "rate": 14.23}], "burden": {"carried": 132, "capacity": 684.1}, "movement": {"speed": 120, "noise": 0, "shoutRecovery": 30}, "defence": {"armor": 608.59, "damageResist": {"value": 85.03, "cap": 80}, "resists": [{"id": "fire", "value": 83, "cap": 85}, {"id": "frost", "value": 83, "cap": 85}, {"id": "shock", "value": 83, "cap": 85}, {"id": "poison", "value": 139, "cap": 85}, {"id": "magic", "value": 110, "cap": 85}, {"id": "disease", "value": 89, "cap": 100}]}, "offence": {"hands": [{"hand": "right", "name": "Unarmed", "kind": "unarmed", "damage": 4, "speed": 1, "reach": 1, "stagger": 0}], "arrow": null, "critChance": 0}, "skills": [{"id": "one-handed", "name": "One-Handed", "group": "warrior", "level": 100, "base": 100, "mod": 35}, {"id": "two-handed", "name": "Two-Handed", "group": "warrior", "level": 74, "base": 74, "mod": 0}, {"id": "archery", "name": "Archery", "group": "warrior", "level": 20, "base": 20, "mod": 70}, {"id": "block", "name": "Block", "group": "warrior", "level": 92, "base": 92, "mod": 0}, {"id": "smithing", "name": "Smithing", "group": "warrior", "level": 100, "base": 100, "mod": 0}, {"id": "heavy-armor", "name": "Heavy Armor", "group": "warrior", "level": 11, "base": 11, "mod": 0}, {"id": "alteration", "name": "Alteration", "group": "mage", "level": 75, "base": 75, "mod": 0}, {"id": "conjuration", "name": "Conjuration", "group": "mage", "level": 61, "base": 61, "mod": 0}, {"id": "destruction", "name": "Destruction", "group": "mage", "level": 19, "base": 19, "mod": 0}, {"id": "enchanting", "name": "Enchanting", "group": "mage", "level": 100, "base": 100, "mod": 0}, {"id": "illusion", "name": "Illusion", "group": "mage", "level": 97, "base": 97, "mod": 48}, {"id": "restoration", "name": "Restoration", "group": "mage", "level": 48, "base": 48, "mod": 0}, {"id": "light-armor", "name": "Light Armor", "group": "thief", "level": 105, "base": 100, "mod": 0}, {"id": "sneak", "name": "Sneak", "group": "thief", "level": 105, "base": 100, "mod": 10}, {"id": "lockpicking", "name": "Lockpicking", "group": "thief", "level": 100, "base": 100, "mod": 0}, {"id": "pickpocket", "name": "Pickpocket", "group": "thief", "level": 100, "base": 100, "mod": 0}, {"id": "speech", "name": "Speech", "group": "thief", "level": 105, "base": 100, "mod": 0}, {"id": "alchemy", "name": "Alchemy", "group": "thief", "level": 100, "base": 100, "mod": 0}], "spells": [{"name": "Flames", "school": "destruction", "tier": "novice", "cost": 14, "perSecond": true}, {"name": "Frostbite", "school": "destruction", "tier": "novice", "cost": 16, "perSecond": true}, {"name": "Sparks", "school": "destruction", "tier": "novice", "cost": 17, "perSecond": true}, {"name": "Firebolt", "school": "destruction", "tier": "apprentice", "cost": 41, "perSecond": false}, {"name": "Ice Spike", "school": "destruction", "tier": "apprentice", "cost": 48, "perSecond": false}, {"name": "Lightning Bolt", "school": "destruction", "tier": "apprentice", "cost": 50, "perSecond": false}, {"name": "Fireball", "school": "destruction", "tier": "adept", "cost": 133, "perSecond": false}, {"name": "Ice Storm", "school": "destruction", "tier": "adept", "cost": 156, "perSecond": false}, {"name": "Chain Lightning", "school": "destruction", "tier": "adept", "cost": 158, "perSecond": false}, {"name": "Incinerate", "school": "destruction", "tier": "expert", "cost": 236, "perSecond": false}, {"name": "Icy Spear", "school": "destruction", "tier": "expert", "cost": 241, "perSecond": false}, {"name": "Thunderbolt", "school": "destruction", "tier": "expert", "cost": 255, "perSecond": false}, {"name": "Wall of Flames", "school": "destruction", "tier": "expert", "cost": 69, "perSecond": true}, {"name": "Fire Storm", "school": "destruction", "tier": "master", "cost": 1426, "perSecond": false}, {"name": "Raise Zombie", "school": "conjuration", "tier": "novice", "cost": 90, "perSecond": false}, {"name": "Bound Sword", "school": "conjuration", "tier": "novice", "cost": 75, "perSecond": false}, {"name": "Conjure Familiar", "school": "conjuration", "tier": "novice", "cost": 89, "perSecond": false}, {"name": "Reanimate Corpse", "school": "conjuration", "tier": "apprentice", "cost": 117, "perSecond": false}, {"name": "Conjure Frost Atronach", "school": "conjuration", "tier": "apprentice", "cost": 174, "perSecond": false}, {"name": "Revenant", "school": "conjuration", "tier": "adept", "cost": 151, "perSecond": false}, {"name": "Conjure Storm Atronach", "school": "conjuration", "tier": "adept", "cost": 236, "perSecond": false}, {"name": "Dread Zombie", "school": "conjuration", "tier": "expert", "cost": 213, "perSecond": false}, {"name": "Conjure Dremora Lord", "school": "conjuration", "tier": "expert", "cost": 282, "perSecond": false}, {"name": "Summon Arniel’s Shade", "school": "conjuration", "tier": "adept", "cost": 110, "perSecond": false}, {"name": "Oakflesh", "school": "alteration", "tier": "novice", "cost": 72, "perSecond": false}, {"name": "Stoneflesh", "school": "alteration", "tier": "apprentice", "cost": 120, "perSecond": false}, {"name": "Ironflesh", "school": "alteration", "tier": "adept", "cost": 163, "perSecond": false}, {"name": "Healing", "school": "restoration", "tier": "novice", "cost": 13, "perSecond": true}, {"name": "Lesser Ward", "school": "restoration", "tier": "novice", "cost": 19, "perSecond": true}, {"name": "Fast Healing", "school": "restoration", "tier": "apprentice", "cost": 64, "perSecond": false}, {"name": "Vampiric Drain", "school": "destruction", "tier": "novice", "cost": 13, "perSecond": true}, {"name": "Vampire’s Seduction", "school": "power", "tier": "", "cost": 0, "perSecond": false}, {"name": "Vampire’s Servant", "school": "power", "tier": "", "cost": 0, "perSecond": false}]}
+        ],
+        "character": {
+          "file": "Lodestar/portraits/kelsa-389fd227ec349de0.png",
+          "name": "Lana",
+          "race": "Wood Elf",
+          "raceId": "WoodElfRace",
+          "sex": "female",
+          "level": 63,
+          "xp": 258.4,
+          "xpNeeded": 1650,
+          "perks": 12,
+          "dragonSouls": 37,
+          "beast": "",
+          "trainings": {
+            "used": 2,
+            "max": 5
+          },
+          "vitals": [
+            {
+              "id": "health",
+              "value": 398,
+              "max": 415,
+              "base": 415,
+              "rate": 1.47
+            },
+            {
+              "id": "magicka",
+              "value": 150,
+              "max": 150,
+              "base": 150,
+              "rate": 3
+            },
+            {
+              "id": "stamina",
+              "value": 512,
+              "max": 578,
+              "base": 540,
+              "rate": 14.23
+            }
+          ],
+          "burden": {
+            "carried": 132,
+            "capacity": 684.1
+          },
+          "movement": {
+            "speed": 120,
+            "noise": 0,
+            "shoutRecovery": 30
+          },
+          "defence": {
+            "armor": 608.59,
+            "damageResist": {
+              "value": 85.03,
+              "cap": 80
+            },
+            "resists": [
+              {
+                "id": "fire",
+                "value": 83,
+                "cap": 85
+              },
+              {
+                "id": "frost",
+                "value": 83,
+                "cap": 85
+              },
+              {
+                "id": "shock",
+                "value": 83,
+                "cap": 85
+              },
+              {
+                "id": "poison",
+                "value": 139,
+                "cap": 85
+              },
+              {
+                "id": "magic",
+                "value": 110,
+                "cap": 85
+              },
+              {
+                "id": "disease",
+                "value": 89,
+                "cap": 100
+              }
+            ]
+          },
+          "offence": {
+            "hands": [
+              {
+                "hand": "right",
+                "name": "Daedric Bow of the Inferno",
+                "kind": "bow",
+                "damage": 190.37,
+                "speed": 0.81,
+                "reach": 0.7,
+                "stagger": 0.09
+              }
+            ],
+            "arrow": {
+              "name": "Daedric Arrow",
+              "damage": 20
+            },
+            "critChance": 0
+          },
+          "skills": [
+            {
+              "id": "one-handed",
+              "name": "One-Handed",
+              "group": "warrior",
+              "level": 100,
+              "base": 100,
+              "progress": 0.0,
+              "legendary": 0,
+              "mod": 35
+            },
+            {
+              "id": "two-handed",
+              "name": "Two-Handed",
+              "group": "warrior",
+              "level": 74,
+              "base": 74,
+              "progress": 0.37,
+              "legendary": 0,
+              "mod": 0
+            },
+            {
+              "id": "archery",
+              "name": "Archery",
+              "group": "warrior",
+              "level": 20,
+              "base": 20,
+              "progress": 0.74,
+              "legendary": 2,
+              "mod": 70
+            },
+            {
+              "id": "block",
+              "name": "Block",
+              "group": "warrior",
+              "level": 92,
+              "base": 92,
+              "progress": 0.11,
+              "legendary": 0,
+              "mod": 0
+            },
+            {
+              "id": "smithing",
+              "name": "Smithing",
+              "group": "warrior",
+              "level": 100,
+              "base": 100,
+              "progress": 0.48,
+              "legendary": 1,
+              "mod": 0
+            },
+            {
+              "id": "heavy-armor",
+              "name": "Heavy Armor",
+              "group": "warrior",
+              "level": 11,
+              "base": 11,
+              "progress": 0.85,
+              "legendary": 0,
+              "mod": 0
+            },
+            {
+              "id": "alteration",
+              "name": "Alteration",
+              "group": "mage",
+              "level": 75,
+              "base": 75,
+              "progress": 0.22,
+              "legendary": 0,
+              "mod": 0
+            },
+            {
+              "id": "conjuration",
+              "name": "Conjuration",
+              "group": "mage",
+              "level": 61,
+              "base": 61,
+              "progress": 0.59,
+              "legendary": 0,
+              "mod": 0
+            },
+            {
+              "id": "destruction",
+              "name": "Destruction",
+              "group": "mage",
+              "level": 19,
+              "base": 19,
+              "progress": 0.96,
+              "legendary": 0,
+              "mod": 0
+            },
+            {
+              "id": "enchanting",
+              "name": "Enchanting",
+              "group": "mage",
+              "level": 100,
+              "base": 100,
+              "progress": 0.33,
+              "legendary": 0,
+              "mod": 0
+            },
+            {
+              "id": "illusion",
+              "name": "Illusion",
+              "group": "mage",
+              "level": 97,
+              "base": 97,
+              "progress": 0.7,
+              "legendary": 0,
+              "mod": 48
+            },
+            {
+              "id": "restoration",
+              "name": "Restoration",
+              "group": "mage",
+              "level": 48,
+              "base": 48,
+              "progress": 0.07,
+              "legendary": 0,
+              "mod": 0
+            },
+            {
+              "id": "light-armor",
+              "name": "Light Armor",
+              "group": "thief",
+              "level": 105,
+              "base": 100,
+              "progress": 0.44,
+              "legendary": 0,
+              "mod": 0
+            },
+            {
+              "id": "sneak",
+              "name": "Sneak",
+              "group": "thief",
+              "level": 105,
+              "base": 100,
+              "progress": 0.81,
+              "legendary": 0,
+              "mod": 10
+            },
+            {
+              "id": "lockpicking",
+              "name": "Lockpicking",
+              "group": "thief",
+              "level": 100,
+              "base": 100,
+              "progress": 0.18,
+              "legendary": 0,
+              "mod": 0
+            },
+            {
+              "id": "pickpocket",
+              "name": "Pickpocket",
+              "group": "thief",
+              "level": 100,
+              "base": 100,
+              "progress": 0.55,
+              "legendary": 0,
+              "mod": 0
+            },
+            {
+              "id": "speech",
+              "name": "Speech",
+              "group": "thief",
+              "level": 105,
+              "base": 100,
+              "progress": 0.92,
+              "legendary": 0,
+              "mod": 0
+            },
+            {
+              "id": "alchemy",
+              "name": "Alchemy",
+              "group": "thief",
+              "level": 100,
+              "base": 100,
+              "progress": 0.29,
+              "legendary": 0,
+              "mod": 0
+            }
+          ],
+          "factions": {
+            "guilds": [
+              {
+                "id": "dark-brotherhood",
+                "name": "The Dark Brotherhood",
+                "rank": "Listener"
+              },
+              {
+                "id": "thieves-guild",
+                "name": "Thieves Guild",
+                "rank": "Guild Master"
+              },
+              {
+                "id": "orc-friend",
+                "name": "Blood-Kin of the Orcs",
+                "rank": "Blood-Sister"
+              },
+              {
+                "id": "college",
+                "name": "College of Winterhold",
+                "rank": "Arch-Mage"
+              },
+              {
+                "id": "companions",
+                "name": "The Companions",
+                "rank": "Harbinger"
+              },
+              {
+                "id": "imperial-legion",
+                "name": "Imperial Legion",
+                "rank": "Legate"
+              },
+              {
+                "id": "greybeards",
+                "name": "The Greybeards",
+                "rank": "Ysmir"
+              },
+              {
+                "id": "bards-college",
+                "name": "Bards College",
+                "rank": "Bard"
+              },
+              {
+                "id": "dawnguard",
+                "name": "Dawnguard",
+                "rank": "Vampire Hunter"
+              },
+              {
+                "id": "telvanni",
+                "name": "House Telvanni",
+                "rank": "Honorary Member"
+              }
+            ],
+            "thanes": [
+              {
+                "id": "eastmarch",
+                "hold": "Eastmarch",
+                "city": "Windhelm",
+                "earned": true
+              },
+              {
+                "id": "falkreath",
+                "hold": "Falkreath Hold",
+                "city": "Falkreath",
+                "earned": true
+              },
+              {
+                "id": "haafingar",
+                "hold": "Haafingar",
+                "city": "Solitude",
+                "earned": true
+              },
+              {
+                "id": "hjaalmarch",
+                "hold": "Hjaalmarch",
+                "city": "Morthal",
+                "earned": true
+              },
+              {
+                "id": "pale",
+                "hold": "The Pale",
+                "city": "Dawnstar",
+                "earned": true
+              },
+              {
+                "id": "reach",
+                "hold": "The Reach",
+                "city": "Markarth",
+                "earned": true
+              },
+              {
+                "id": "rift",
+                "hold": "The Rift",
+                "city": "Riften",
+                "earned": true
+              },
+              {
+                "id": "whiterun",
+                "hold": "Whiterun Hold",
+                "city": "Whiterun",
+                "earned": true
+              },
+              {
+                "id": "winterhold",
+                "hold": "Winterhold",
+                "city": "Winterhold",
+                "earned": false
+              }
+            ],
+            "champions": [
+              {
+                "id": "azura",
+                "name": "Azura",
+                "earned": true
+              },
+              {
+                "id": "boethiah",
+                "name": "Boethiah",
+                "earned": false
+              },
+              {
+                "id": "clavicus-vile",
+                "name": "Clavicus Vile",
+                "earned": true
+              },
+              {
+                "id": "hermaeus-mora",
+                "name": "Hermaeus Mora",
+                "earned": true
+              },
+              {
+                "id": "hircine",
+                "name": "Hircine",
+                "earned": false
+              },
+              {
+                "id": "malacath",
+                "name": "Malacath",
+                "earned": true
+              },
+              {
+                "id": "mehrunes-dagon",
+                "name": "Mehrunes Dagon",
+                "earned": true
+              },
+              {
+                "id": "mephala",
+                "name": "Mephala",
+                "earned": true
+              },
+              {
+                "id": "meridia",
+                "name": "Meridia",
+                "earned": true
+              },
+              {
+                "id": "molag-bal",
+                "name": "Molag Bal",
+                "earned": true
+              },
+              {
+                "id": "namira",
+                "name": "Namira",
+                "earned": true
+              },
+              {
+                "id": "nocturnal",
+                "name": "Nocturnal",
+                "earned": true
+              },
+              {
+                "id": "peryite",
+                "name": "Peryite",
+                "earned": true
+              },
+              {
+                "id": "sanguine",
+                "name": "Sanguine",
+                "earned": false
+              },
+              {
+                "id": "sheogorath",
+                "name": "Sheogorath",
+                "earned": true
+              },
+              {
+                "id": "vaermina",
+                "name": "Vaermina",
+                "earned": true
+              }
+            ]
+          }
+        },
+        "player": { "level": 14, "xp": 263, "levelThreshold": 425 },
+        "date": "Morndas, 9:42 AM, 17th of Last Seed, 4E 201",
+        "history": [
+          { "text": "Autosaving...", "when": "Morndas, 8:02 AM, 17th of Last Seed" },
+          { "text": "Iron Dagger Added", "when": "Morndas, 8:14 AM, 17th of Last Seed" },
+          { "text": "Lockpick (3) Added", "when": "Morndas, 8:14 AM, 17th of Last Seed" },
+          { "text": "Gold (57) Added", "when": "Morndas, 8:15 AM, 17th of Last Seed" },
+          { "text": "You cannot fast travel when enemies are nearby.", "when": "Morndas, 8:31 AM, 17th of Last Seed" },
+          { "text": "Lydia is carrying too much to take that.", "when": "Morndas, 8:40 AM, 17th of Last Seed" },
+          { "text": "Potion of Minor Healing Removed", "when": "Morndas, 8:47 AM, 17th of Last Seed" },
+          { "text": "Your Iron Sword has been sharpened.", "when": "Morndas, 9:20 AM, 17th of Last Seed" },
+          { "text": "Quicksaving...", "when": "Morndas, 9:41 AM, 17th of Last Seed" }
+        ],
+        "arriving": [
+          { "text": "Quicksaving...", "when": "Morndas, 9:42 AM, 17th of Last Seed" },
+          { "text": "Steel Arrow (12) Added", "when": "Morndas, 9:42 AM, 17th of Last Seed" }
+        ]
+      }
+    },
+    "levelUp": {
+      "label": "A level waits to be taken",
+      "data": {
+        "followers": [
+          {"follower": true, "form": 4097, "file": "Lodestar/portraits/kelsa-389fd227ec349de0.png", "name": "Lydia", "race": "Nord", "raceId": "NordRace", "sex": "female", "level": 14, "beast": "", "vitals": [{"id": "health", "value": 398, "max": 415, "base": 415, "rate": 1.47}, {"id": "magicka", "value": 150, "max": 150, "base": 150, "rate": 3}, {"id": "stamina", "value": 512, "max": 578, "base": 540, "rate": 14.23}], "burden": {"carried": 132, "capacity": 684.1}, "movement": {"speed": 120, "noise": 0, "shoutRecovery": 30}, "defence": {"armor": 608.59, "damageResist": {"value": 85.03, "cap": 80}, "resists": [{"id": "fire", "value": 83, "cap": 85}, {"id": "frost", "value": 83, "cap": 85}, {"id": "shock", "value": 83, "cap": 85}, {"id": "poison", "value": 139, "cap": 85}, {"id": "magic", "value": 110, "cap": 85}, {"id": "disease", "value": 89, "cap": 100}]}, "offence": {"hands": [{"hand": "right", "name": "Steel Sword", "kind": "sword", "damage": 11, "speed": 1, "reach": 1, "stagger": 0.75}], "arrow": null, "critChance": 0}, "skills": [{"id": "one-handed", "name": "One-Handed", "group": "warrior", "level": 60, "base": 60, "mod": 0}, {"id": "two-handed", "name": "Two-Handed", "group": "warrior", "level": 44, "base": 44, "mod": 0}, {"id": "archery", "name": "Archery", "group": "warrior", "level": 15, "base": 15, "mod": 0}, {"id": "block", "name": "Block", "group": "warrior", "level": 55, "base": 55, "mod": 0}, {"id": "smithing", "name": "Smithing", "group": "warrior", "level": 60, "base": 60, "mod": 0}, {"id": "heavy-armor", "name": "Heavy Armor", "group": "warrior", "level": 15, "base": 15, "mod": 0}, {"id": "alteration", "name": "Alteration", "group": "mage", "level": 45, "base": 45, "mod": 0}, {"id": "conjuration", "name": "Conjuration", "group": "mage", "level": 37, "base": 37, "mod": 0}, {"id": "destruction", "name": "Destruction", "group": "mage", "level": 15, "base": 15, "mod": 0}, {"id": "enchanting", "name": "Enchanting", "group": "mage", "level": 60, "base": 60, "mod": 0}, {"id": "illusion", "name": "Illusion", "group": "mage", "level": 58, "base": 58, "mod": 0}, {"id": "restoration", "name": "Restoration", "group": "mage", "level": 29, "base": 29, "mod": 0}, {"id": "light-armor", "name": "Light Armor", "group": "thief", "level": 63, "base": 60, "mod": 0}, {"id": "sneak", "name": "Sneak", "group": "thief", "level": 63, "base": 60, "mod": 0}, {"id": "lockpicking", "name": "Lockpicking", "group": "thief", "level": 60, "base": 60, "mod": 0}, {"id": "pickpocket", "name": "Pickpocket", "group": "thief", "level": 60, "base": 60, "mod": 0}, {"id": "speech", "name": "Speech", "group": "thief", "level": 63, "base": 60, "mod": 0}, {"id": "alchemy", "name": "Alchemy", "group": "thief", "level": 60, "base": 60, "mod": 0}], "spells": []}
+        ],
+        "character": {
+          "name": "Brynja",
+          "race": "Nord",
+          "raceId": "NordRaceVampire",
+          "sex": "female",
+          "level": 27,
+          "xp": 771.5,
+          "xpNeeded": 750,
+          "perks": 1,
+          "dragonSouls": 3,
+          "beast": "vampire",
+          "trainings": {
+            "used": 5,
+            "max": 5
+          },
+          "vitals": [
+            {
+              "id": "health",
+              "value": 120,
+              "max": 280,
+              "base": 280,
+              "rate": 0.7
+            },
+            {
+              "id": "magicka",
+              "value": 95,
+              "max": 240,
+              "base": 200,
+              "rate": 3
+            },
+            {
+              "id": "stamina",
+              "value": 210,
+              "max": 210,
+              "base": 210,
+              "rate": 5
+            }
+          ],
+          "burden": {
+            "carried": 298.5,
+            "capacity": 290
+          },
+          "movement": {
+            "speed": 100,
+            "noise": 100,
+            "shoutRecovery": 100
+          },
+          "defence": {
+            "armor": 212,
+            "damageResist": {
+              "value": 37.44,
+              "cap": 80
+            },
+            "resists": [
+              {
+                "id": "fire",
+                "value": -50,
+                "cap": 85
+              },
+              {
+                "id": "frost",
+                "value": 100,
+                "cap": 85
+              },
+              {
+                "id": "shock",
+                "value": 0,
+                "cap": 85
+              },
+              {
+                "id": "poison",
+                "value": 100,
+                "cap": 85
+              },
+              {
+                "id": "magic",
+                "value": 15,
+                "cap": 85
+              },
+              {
+                "id": "disease",
+                "value": 100,
+                "cap": 100
+              }
+            ]
+          },
+          "offence": {
+            "hands": [
+              {
+                "hand": "right",
+                "name": "Steel Sword",
+                "kind": "sword",
+                "damage": 24,
+                "speed": 1,
+                "reach": 1,
+                "stagger": 0.75
+              },
+              {
+                "hand": "left",
+                "name": "Elven Dagger",
+                "kind": "dagger",
+                "damage": 14,
+                "speed": 1.3,
+                "reach": 0.7,
+                "stagger": 0
+              }
+            ],
+            "arrow": null,
+            "critChance": 5
+          },
+          "skills": [
+            {
+              "id": "one-handed",
+              "name": "One-Handed",
+              "group": "warrior",
+              "level": 54,
+              "base": 54,
+              "progress": 0.0,
+              "legendary": 0,
+              "mod": 0
+            },
+            {
+              "id": "two-handed",
+              "name": "Two-Handed",
+              "group": "warrior",
+              "level": 15,
+              "base": 15,
+              "progress": 0.37,
+              "legendary": 0,
+              "mod": 0
+            },
+            {
+              "id": "archery",
+              "name": "Archery",
+              "group": "warrior",
+              "level": 22,
+              "base": 22,
+              "progress": 0.74,
+              "legendary": 0,
+              "mod": 0
+            },
+            {
+              "id": "block",
+              "name": "Block",
+              "group": "warrior",
+              "level": 18,
+              "base": 18,
+              "progress": 0.11,
+              "legendary": 0,
+              "mod": 0
+            },
+            {
+              "id": "smithing",
+              "name": "Smithing",
+              "group": "warrior",
+              "level": 31,
+              "base": 31,
+              "progress": 0.48,
+              "legendary": 0,
+              "mod": 0
+            },
+            {
+              "id": "heavy-armor",
+              "name": "Heavy Armor",
+              "group": "warrior",
+              "level": 15,
+              "base": 15,
+              "progress": 0.85,
+              "legendary": 0,
+              "mod": 0
+            },
+            {
+              "id": "alteration",
+              "name": "Alteration",
+              "group": "mage",
+              "level": 20,
+              "base": 20,
+              "progress": 0.22,
+              "legendary": 0,
+              "mod": 0
+            },
+            {
+              "id": "conjuration",
+              "name": "Conjuration",
+              "group": "mage",
+              "level": 28,
+              "base": 28,
+              "progress": 0.59,
+              "legendary": 0,
+              "mod": 0
+            },
+            {
+              "id": "destruction",
+              "name": "Destruction",
+              "group": "mage",
+              "level": 45,
+              "base": 45,
+              "progress": 0.96,
+              "legendary": 0,
+              "mod": 25
+            },
+            {
+              "id": "enchanting",
+              "name": "Enchanting",
+              "group": "mage",
+              "level": 17,
+              "base": 17,
+              "progress": 0.33,
+              "legendary": 0,
+              "mod": 0
+            },
+            {
+              "id": "illusion",
+              "name": "Illusion",
+              "group": "mage",
+              "level": 36,
+              "base": 36,
+              "progress": 0.7,
+              "legendary": 0,
+              "mod": 0
+            },
+            {
+              "id": "restoration",
+              "name": "Restoration",
+              "group": "mage",
+              "level": 15,
+              "base": 15,
+              "progress": 0.07,
+              "legendary": 0,
+              "mod": 0
+            },
+            {
+              "id": "light-armor",
+              "name": "Light Armor",
+              "group": "thief",
+              "level": 41,
+              "base": 41,
+              "progress": 0.44,
+              "legendary": 0,
+              "mod": 0
+            },
+            {
+              "id": "sneak",
+              "name": "Sneak",
+              "group": "thief",
+              "level": 52,
+              "base": 52,
+              "progress": 0.81,
+              "legendary": 0,
+              "mod": 0
+            },
+            {
+              "id": "lockpicking",
+              "name": "Lockpicking",
+              "group": "thief",
+              "level": 33,
+              "base": 33,
+              "progress": 0.18,
+              "legendary": 0,
+              "mod": 0
+            },
+            {
+              "id": "pickpocket",
+              "name": "Pickpocket",
+              "group": "thief",
+              "level": 19,
+              "base": 19,
+              "progress": 0.55,
+              "legendary": 0,
+              "mod": 0
+            },
+            {
+              "id": "speech",
+              "name": "Speech",
+              "group": "thief",
+              "level": 26,
+              "base": 26,
+              "progress": 0.92,
+              "legendary": 0,
+              "mod": 0
+            },
+            {
+              "id": "alchemy",
+              "name": "Alchemy",
+              "group": "thief",
+              "level": 38,
+              "base": 38,
+              "progress": 0.29,
+              "legendary": 0,
+              "mod": 0
+            }
+          ],
+          "factions": {
+            "guilds": [
+              {
+                "id": "volkihar",
+                "name": "Volkihar Vampire Clan",
+                "rank": ""
+              },
+              {
+                "id": "companions",
+                "name": "The Companions",
+                "rank": ""
+              }
+            ],
+            "thanes": [
+              {
+                "id": "eastmarch",
+                "hold": "Eastmarch",
+                "city": "Windhelm",
+                "earned": false
+              },
+              {
+                "id": "falkreath",
+                "hold": "Falkreath Hold",
+                "city": "Falkreath",
+                "earned": false
+              },
+              {
+                "id": "haafingar",
+                "hold": "Haafingar",
+                "city": "Solitude",
+                "earned": false
+              },
+              {
+                "id": "hjaalmarch",
+                "hold": "Hjaalmarch",
+                "city": "Morthal",
+                "earned": false
+              },
+              {
+                "id": "pale",
+                "hold": "The Pale",
+                "city": "Dawnstar",
+                "earned": false
+              },
+              {
+                "id": "reach",
+                "hold": "The Reach",
+                "city": "Markarth",
+                "earned": false
+              },
+              {
+                "id": "rift",
+                "hold": "The Rift",
+                "city": "Riften",
+                "earned": false
+              },
+              {
+                "id": "whiterun",
+                "hold": "Whiterun Hold",
+                "city": "Whiterun",
+                "earned": true
+              },
+              {
+                "id": "winterhold",
+                "hold": "Winterhold",
+                "city": "Winterhold",
+                "earned": false
+              }
+            ],
+            "champions": [
+              {
+                "id": "azura",
+                "name": "Azura",
+                "earned": true
+              },
+              {
+                "id": "boethiah",
+                "name": "Boethiah",
+                "earned": false
+              },
+              {
+                "id": "clavicus-vile",
+                "name": "Clavicus Vile",
+                "earned": false
+              },
+              {
+                "id": "hermaeus-mora",
+                "name": "Hermaeus Mora",
+                "earned": false
+              },
+              {
+                "id": "hircine",
+                "name": "Hircine",
+                "earned": false
+              },
+              {
+                "id": "malacath",
+                "name": "Malacath",
+                "earned": false
+              },
+              {
+                "id": "mehrunes-dagon",
+                "name": "Mehrunes Dagon",
+                "earned": false
+              },
+              {
+                "id": "mephala",
+                "name": "Mephala",
+                "earned": false
+              },
+              {
+                "id": "meridia",
+                "name": "Meridia",
+                "earned": false
+              },
+              {
+                "id": "molag-bal",
+                "name": "Molag Bal",
+                "earned": false
+              },
+              {
+                "id": "namira",
+                "name": "Namira",
+                "earned": false
+              },
+              {
+                "id": "nocturnal",
+                "name": "Nocturnal",
+                "earned": false
+              },
+              {
+                "id": "peryite",
+                "name": "Peryite",
+                "earned": false
+              },
+              {
+                "id": "sanguine",
+                "name": "Sanguine",
+                "earned": false
+              },
+              {
+                "id": "sheogorath",
+                "name": "Sheogorath",
+                "earned": false
+              },
+              {
+                "id": "vaermina",
+                "name": "Vaermina",
+                "earned": false
+              }
+            ]
+          }
+        },
+        "player": { "level": 27, "xp": 771.5, "levelThreshold": 750 },
+        "date": "Fredas, 11:08 PM, 3rd of Frostfall, 4E 201",
+        "history": [
+          { "text": "Autosaving...", "when": "Morndas, 8:02 AM, 17th of Last Seed" },
+          { "text": "Iron Dagger Added", "when": "Morndas, 8:14 AM, 17th of Last Seed" },
+          { "text": "Lockpick (3) Added", "when": "Morndas, 8:14 AM, 17th of Last Seed" },
+          { "text": "Gold (57) Added", "when": "Morndas, 8:15 AM, 17th of Last Seed" },
+          { "text": "You cannot fast travel when enemies are nearby.", "when": "Morndas, 8:31 AM, 17th of Last Seed" },
+          { "text": "Lydia is carrying too much to take that.", "when": "Morndas, 8:40 AM, 17th of Last Seed" },
+          { "text": "Potion of Minor Healing Removed", "when": "Morndas, 8:47 AM, 17th of Last Seed" },
+          { "text": "Your Iron Sword has been sharpened.", "when": "Morndas, 9:20 AM, 17th of Last Seed" },
+          { "text": "Quicksaving...", "when": "Morndas, 9:41 AM, 17th of Last Seed" }
+        ],
+        "arriving": [
+          { "text": "Quicksaving...", "when": "Morndas, 9:42 AM, 17th of Last Seed" },
+          { "text": "Steel Arrow (12) Added", "when": "Morndas, 9:42 AM, 17th of Last Seed" }
+        ]
+      }
+    },
+    "cheatsOff": { "label": "Enable Cheats is off: the star's list has no Cheat Menu rows", "data": { "cheats": false, "player": { "level": 14, "xp": 263, "levelThreshold": 425 }, "date": "Morndas, 9:42 AM, 17th of Last Seed, 4E 201" } },
+    "empty": { "label": "The level alone: no skill data, no date, no notifications", "data": { "followers": [], "character": {"name": "Prisoner", "race": "Breton", "raceId": "BretonRace", "sex": "male", "level": 1, "xp": 0, "xpNeeded": 0, "perks": 0, "dragonSouls": 0, "beast": "", "trainings": {"used": 0, "max": 5}, "vitals": [{"id": "health", "value": 100, "max": 100, "base": 100, "rate": 0.7}, {"id": "magicka", "value": 100, "max": 100, "base": 100, "rate": 3}, {"id": "stamina", "value": 100, "max": 100, "base": 100, "rate": 5}], "burden": {"carried": 0, "capacity": 300}, "movement": {"speed": 100, "noise": 100, "shoutRecovery": 100}, "defence": {"armor": 0, "damageResist": {"value": 0, "cap": 80}, "resists": [{"id": "fire", "value": 0, "cap": 85}, {"id": "frost", "value": 0, "cap": 85}, {"id": "shock", "value": 0, "cap": 85}, {"id": "poison", "value": 0, "cap": 85}, {"id": "magic", "value": 25, "cap": 85}, {"id": "disease", "value": 0, "cap": 100}]}, "offence": {"hands": [{"hand": "right", "name": "Unarmed", "kind": "unarmed", "damage": 4, "speed": 1, "reach": 0, "stagger": 0}], "arrow": null, "critChance": 0}, "skills": [{"id": "one-handed", "name": "One-Handed", "group": "warrior", "level": 15, "base": 15, "progress": 0, "legendary": 0, "mod": 0}, {"id": "two-handed", "name": "Two-Handed", "group": "warrior", "level": 15, "base": 15, "progress": 0, "legendary": 0, "mod": 0}, {"id": "archery", "name": "Archery", "group": "warrior", "level": 15, "base": 15, "progress": 0, "legendary": 0, "mod": 0}, {"id": "block", "name": "Block", "group": "warrior", "level": 15, "base": 15, "progress": 0, "legendary": 0, "mod": 0}, {"id": "smithing", "name": "Smithing", "group": "warrior", "level": 15, "base": 15, "progress": 0, "legendary": 0, "mod": 0}, {"id": "heavy-armor", "name": "Heavy Armor", "group": "warrior", "level": 15, "base": 15, "progress": 0, "legendary": 0, "mod": 0}, {"id": "alteration", "name": "Alteration", "group": "mage", "level": 15, "base": 15, "progress": 0, "legendary": 0, "mod": 0}, {"id": "conjuration", "name": "Conjuration", "group": "mage", "level": 15, "base": 15, "progress": 0, "legendary": 0, "mod": 0}, {"id": "destruction", "name": "Destruction", "group": "mage", "level": 15, "base": 15, "progress": 0, "legendary": 0, "mod": 0}, {"id": "enchanting", "name": "Enchanting", "group": "mage", "level": 15, "base": 15, "progress": 0, "legendary": 0, "mod": 0}, {"id": "illusion", "name": "Illusion", "group": "mage", "level": 15, "base": 15, "progress": 0, "legendary": 0, "mod": 0}, {"id": "restoration", "name": "Restoration", "group": "mage", "level": 15, "base": 15, "progress": 0, "legendary": 0, "mod": 0}, {"id": "light-armor", "name": "Light Armor", "group": "thief", "level": 15, "base": 15, "progress": 0, "legendary": 0, "mod": 0}, {"id": "sneak", "name": "Sneak", "group": "thief", "level": 15, "base": 15, "progress": 0, "legendary": 0, "mod": 0}, {"id": "lockpicking", "name": "Lockpicking", "group": "thief", "level": 15, "base": 15, "progress": 0, "legendary": 0, "mod": 0}, {"id": "pickpocket", "name": "Pickpocket", "group": "thief", "level": 15, "base": 15, "progress": 0, "legendary": 0, "mod": 0}, {"id": "speech", "name": "Speech", "group": "thief", "level": 15, "base": 15, "progress": 0, "legendary": 0, "mod": 0}, {"id": "alchemy", "name": "Alchemy", "group": "thief", "level": 15, "base": 15, "progress": 0, "legendary": 0, "mod": 0}], "factions": {"guilds": [], "thanes": [{"id": "eastmarch", "hold": "Eastmarch", "city": "Windhelm", "earned": false}, {"id": "falkreath", "hold": "Falkreath Hold", "city": "Falkreath", "earned": false}, {"id": "haafingar", "hold": "Haafingar", "city": "Solitude", "earned": false}, {"id": "hjaalmarch", "hold": "Hjaalmarch", "city": "Morthal", "earned": false}, {"id": "pale", "hold": "The Pale", "city": "Dawnstar", "earned": false}, {"id": "reach", "hold": "The Reach", "city": "Markarth", "earned": false}, {"id": "rift", "hold": "The Rift", "city": "Riften", "earned": false}, {"id": "whiterun", "hold": "Whiterun Hold", "city": "Whiterun", "earned": false}, {"id": "winterhold", "hold": "Winterhold", "city": "Winterhold", "earned": false}], "champions": [{"id": "azura", "name": "Azura", "earned": false}, {"id": "boethiah", "name": "Boethiah", "earned": false}, {"id": "clavicus-vile", "name": "Clavicus Vile", "earned": false}, {"id": "hermaeus-mora", "name": "Hermaeus Mora", "earned": false}, {"id": "hircine", "name": "Hircine", "earned": false}, {"id": "malacath", "name": "Malacath", "earned": false}, {"id": "mehrunes-dagon", "name": "Mehrunes Dagon", "earned": false}, {"id": "mephala", "name": "Mephala", "earned": false}, {"id": "meridia", "name": "Meridia", "earned": false}, {"id": "molag-bal", "name": "Molag Bal", "earned": false}, {"id": "namira", "name": "Namira", "earned": false}, {"id": "nocturnal", "name": "Nocturnal", "earned": false}, {"id": "peryite", "name": "Peryite", "earned": false}, {"id": "sanguine", "name": "Sanguine", "earned": false}, {"id": "sheogorath", "name": "Sheogorath", "earned": false}, {"id": "vaermina", "name": "Vaermina", "earned": false}]}}, "player": { "level": 1 } } },
+    "stress": {
+      "label": "Huge numbers, a long date, 200 odd notifications",
+      "data": {
+        "followers": [
+          {"follower": true, "form": 4098, "file": "Lodestar/portraits/vulkus-ee94684da3be4918.png", "name": "Aela the Huntress", "race": "Nord", "raceId": "NordRace", "sex": "female", "level": 30, "beast": "werewolf", "vitals": [{"id": "health", "value": 398, "max": 415, "base": 415, "rate": 1.47}, {"id": "magicka", "value": 150, "max": 150, "base": 150, "rate": 3}, {"id": "stamina", "value": 512, "max": 578, "base": 540, "rate": 14.23}], "burden": {"carried": 132, "capacity": 684.1}, "movement": {"speed": 120, "noise": 0, "shoutRecovery": 30}, "defence": {"armor": 608.59, "damageResist": {"value": 85.03, "cap": 80}, "resists": [{"id": "fire", "value": 83, "cap": 85}, {"id": "frost", "value": 83, "cap": 85}, {"id": "shock", "value": 83, "cap": 85}, {"id": "poison", "value": 139, "cap": 85}, {"id": "magic", "value": 110, "cap": 85}, {"id": "disease", "value": 89, "cap": 100}]}, "offence": {"hands": [{"hand": "right", "name": "Daedric Bow of the Inferno", "kind": "bow", "damage": 190.37, "speed": 0.81, "reach": 0.7, "stagger": 0.09}], "arrow": {"name": "Daedric Arrow", "damage": 20}, "critChance": 0}, "skills": [{"id": "one-handed", "name": "One-Handed", "group": "warrior", "level": 100, "base": 100, "mod": 35}, {"id": "two-handed", "name": "Two-Handed", "group": "warrior", "level": 74, "base": 74, "mod": 0}, {"id": "archery", "name": "Archery", "group": "warrior", "level": 20, "base": 20, "mod": 70}, {"id": "block", "name": "Block", "group": "warrior", "level": 92, "base": 92, "mod": 0}, {"id": "smithing", "name": "Smithing", "group": "warrior", "level": 100, "base": 100, "mod": 0}, {"id": "heavy-armor", "name": "Heavy Armor", "group": "warrior", "level": 11, "base": 11, "mod": 0}, {"id": "alteration", "name": "Alteration", "group": "mage", "level": 75, "base": 75, "mod": 0}, {"id": "conjuration", "name": "Conjuration", "group": "mage", "level": 61, "base": 61, "mod": 0}, {"id": "destruction", "name": "Destruction", "group": "mage", "level": 19, "base": 19, "mod": 0}, {"id": "enchanting", "name": "Enchanting", "group": "mage", "level": 100, "base": 100, "mod": 0}, {"id": "illusion", "name": "Illusion", "group": "mage", "level": 97, "base": 97, "mod": 48}, {"id": "restoration", "name": "Restoration", "group": "mage", "level": 48, "base": 48, "mod": 0}, {"id": "light-armor", "name": "Light Armor", "group": "thief", "level": 105, "base": 100, "mod": 0}, {"id": "sneak", "name": "Sneak", "group": "thief", "level": 105, "base": 100, "mod": 10}, {"id": "lockpicking", "name": "Lockpicking", "group": "thief", "level": 100, "base": 100, "mod": 0}, {"id": "pickpocket", "name": "Pickpocket", "group": "thief", "level": 100, "base": 100, "mod": 0}, {"id": "speech", "name": "Speech", "group": "thief", "level": 105, "base": 100, "mod": 0}, {"id": "alchemy", "name": "Alchemy", "group": "thief", "level": 100, "base": 100, "mod": 0}], "spells": [{"name": "Healing", "school": "restoration", "tier": "novice", "cost": 13, "perSecond": true}, {"name": "Beast Form", "school": "power", "tier": "", "cost": 0, "perSecond": false}]},
+          {"follower": true, "form": 4097, "file": "Lodestar/portraits/kelsa-389fd227ec349de0.png", "name": "Lydia", "race": "Nord", "raceId": "NordRace", "sex": "female", "level": 14, "beast": "", "vitals": [{"id": "health", "value": 398, "max": 415, "base": 415, "rate": 1.47}, {"id": "magicka", "value": 150, "max": 150, "base": 150, "rate": 3}, {"id": "stamina", "value": 512, "max": 578, "base": 540, "rate": 14.23}], "burden": {"carried": 132, "capacity": 684.1}, "movement": {"speed": 120, "noise": 0, "shoutRecovery": 30}, "defence": {"armor": 608.59, "damageResist": {"value": 85.03, "cap": 80}, "resists": [{"id": "fire", "value": 83, "cap": 85}, {"id": "frost", "value": 83, "cap": 85}, {"id": "shock", "value": 83, "cap": 85}, {"id": "poison", "value": 139, "cap": 85}, {"id": "magic", "value": 110, "cap": 85}, {"id": "disease", "value": 89, "cap": 100}]}, "offence": {"hands": [{"hand": "right", "name": "Steel Sword", "kind": "sword", "damage": 11, "speed": 1, "reach": 1, "stagger": 0.75}], "arrow": null, "critChance": 0}, "skills": [{"id": "one-handed", "name": "One-Handed", "group": "warrior", "level": 60, "base": 60, "mod": 0}, {"id": "two-handed", "name": "Two-Handed", "group": "warrior", "level": 44, "base": 44, "mod": 0}, {"id": "archery", "name": "Archery", "group": "warrior", "level": 15, "base": 15, "mod": 0}, {"id": "block", "name": "Block", "group": "warrior", "level": 55, "base": 55, "mod": 0}, {"id": "smithing", "name": "Smithing", "group": "warrior", "level": 60, "base": 60, "mod": 0}, {"id": "heavy-armor", "name": "Heavy Armor", "group": "warrior", "level": 15, "base": 15, "mod": 0}, {"id": "alteration", "name": "Alteration", "group": "mage", "level": 45, "base": 45, "mod": 0}, {"id": "conjuration", "name": "Conjuration", "group": "mage", "level": 37, "base": 37, "mod": 0}, {"id": "destruction", "name": "Destruction", "group": "mage", "level": 15, "base": 15, "mod": 0}, {"id": "enchanting", "name": "Enchanting", "group": "mage", "level": 60, "base": 60, "mod": 0}, {"id": "illusion", "name": "Illusion", "group": "mage", "level": 58, "base": 58, "mod": 0}, {"id": "restoration", "name": "Restoration", "group": "mage", "level": 29, "base": 29, "mod": 0}, {"id": "light-armor", "name": "Light Armor", "group": "thief", "level": 63, "base": 60, "mod": 0}, {"id": "sneak", "name": "Sneak", "group": "thief", "level": 63, "base": 60, "mod": 0}, {"id": "lockpicking", "name": "Lockpicking", "group": "thief", "level": 60, "base": 60, "mod": 0}, {"id": "pickpocket", "name": "Pickpocket", "group": "thief", "level": 60, "base": 60, "mod": 0}, {"id": "speech", "name": "Speech", "group": "thief", "level": 63, "base": 60, "mod": 0}, {"id": "alchemy", "name": "Alchemy", "group": "thief", "level": 60, "base": 60, "mod": 0}], "spells": []},
+          {"follower": true, "form": 4099, "file": "", "name": "Serana", "race": "Nord", "raceId": "NordRaceVampire", "sex": "female", "level": 46, "beast": "vampire", "vitals": [{"id": "health", "value": 398, "max": 415, "base": 415, "rate": 1.47}, {"id": "magicka", "value": 150, "max": 150, "base": 150, "rate": 3}, {"id": "stamina", "value": 512, "max": 578, "base": 540, "rate": 14.23}], "burden": {"carried": 132, "capacity": 684.1}, "movement": {"speed": 120, "noise": 0, "shoutRecovery": 30}, "defence": {"armor": 608.59, "damageResist": {"value": 85.03, "cap": 80}, "resists": [{"id": "fire", "value": 83, "cap": 85}, {"id": "frost", "value": 83, "cap": 85}, {"id": "shock", "value": 83, "cap": 85}, {"id": "poison", "value": 139, "cap": 85}, {"id": "magic", "value": 110, "cap": 85}, {"id": "disease", "value": 89, "cap": 100}]}, "offence": {"hands": [{"hand": "right", "name": "Unarmed", "kind": "unarmed", "damage": 4, "speed": 1, "reach": 1, "stagger": 0}], "arrow": null, "critChance": 0}, "skills": [{"id": "one-handed", "name": "One-Handed", "group": "warrior", "level": 100, "base": 100, "mod": 35}, {"id": "two-handed", "name": "Two-Handed", "group": "warrior", "level": 74, "base": 74, "mod": 0}, {"id": "archery", "name": "Archery", "group": "warrior", "level": 20, "base": 20, "mod": 70}, {"id": "block", "name": "Block", "group": "warrior", "level": 92, "base": 92, "mod": 0}, {"id": "smithing", "name": "Smithing", "group": "warrior", "level": 100, "base": 100, "mod": 0}, {"id": "heavy-armor", "name": "Heavy Armor", "group": "warrior", "level": 11, "base": 11, "mod": 0}, {"id": "alteration", "name": "Alteration", "group": "mage", "level": 75, "base": 75, "mod": 0}, {"id": "conjuration", "name": "Conjuration", "group": "mage", "level": 61, "base": 61, "mod": 0}, {"id": "destruction", "name": "Destruction", "group": "mage", "level": 19, "base": 19, "mod": 0}, {"id": "enchanting", "name": "Enchanting", "group": "mage", "level": 100, "base": 100, "mod": 0}, {"id": "illusion", "name": "Illusion", "group": "mage", "level": 97, "base": 97, "mod": 48}, {"id": "restoration", "name": "Restoration", "group": "mage", "level": 48, "base": 48, "mod": 0}, {"id": "light-armor", "name": "Light Armor", "group": "thief", "level": 105, "base": 100, "mod": 0}, {"id": "sneak", "name": "Sneak", "group": "thief", "level": 105, "base": 100, "mod": 10}, {"id": "lockpicking", "name": "Lockpicking", "group": "thief", "level": 100, "base": 100, "mod": 0}, {"id": "pickpocket", "name": "Pickpocket", "group": "thief", "level": 100, "base": 100, "mod": 0}, {"id": "speech", "name": "Speech", "group": "thief", "level": 105, "base": 100, "mod": 0}, {"id": "alchemy", "name": "Alchemy", "group": "thief", "level": 100, "base": 100, "mod": 0}], "spells": [{"name": "Flames", "school": "destruction", "tier": "novice", "cost": 14, "perSecond": true}, {"name": "Frostbite", "school": "destruction", "tier": "novice", "cost": 16, "perSecond": true}, {"name": "Sparks", "school": "destruction", "tier": "novice", "cost": 17, "perSecond": true}, {"name": "Firebolt", "school": "destruction", "tier": "apprentice", "cost": 41, "perSecond": false}, {"name": "Ice Spike", "school": "destruction", "tier": "apprentice", "cost": 48, "perSecond": false}, {"name": "Lightning Bolt", "school": "destruction", "tier": "apprentice", "cost": 50, "perSecond": false}, {"name": "Fireball", "school": "destruction", "tier": "adept", "cost": 133, "perSecond": false}, {"name": "Ice Storm", "school": "destruction", "tier": "adept", "cost": 156, "perSecond": false}, {"name": "Chain Lightning", "school": "destruction", "tier": "adept", "cost": 158, "perSecond": false}, {"name": "Incinerate", "school": "destruction", "tier": "expert", "cost": 236, "perSecond": false}, {"name": "Icy Spear", "school": "destruction", "tier": "expert", "cost": 241, "perSecond": false}, {"name": "Thunderbolt", "school": "destruction", "tier": "expert", "cost": 255, "perSecond": false}, {"name": "Wall of Flames", "school": "destruction", "tier": "expert", "cost": 69, "perSecond": true}, {"name": "Fire Storm", "school": "destruction", "tier": "master", "cost": 1426, "perSecond": false}, {"name": "Raise Zombie", "school": "conjuration", "tier": "novice", "cost": 90, "perSecond": false}, {"name": "Bound Sword", "school": "conjuration", "tier": "novice", "cost": 75, "perSecond": false}, {"name": "Conjure Familiar", "school": "conjuration", "tier": "novice", "cost": 89, "perSecond": false}, {"name": "Reanimate Corpse", "school": "conjuration", "tier": "apprentice", "cost": 117, "perSecond": false}, {"name": "Conjure Frost Atronach", "school": "conjuration", "tier": "apprentice", "cost": 174, "perSecond": false}, {"name": "Revenant", "school": "conjuration", "tier": "adept", "cost": 151, "perSecond": false}, {"name": "Conjure Storm Atronach", "school": "conjuration", "tier": "adept", "cost": 236, "perSecond": false}, {"name": "Dread Zombie", "school": "conjuration", "tier": "expert", "cost": 213, "perSecond": false}, {"name": "Conjure Dremora Lord", "school": "conjuration", "tier": "expert", "cost": 282, "perSecond": false}, {"name": "Summon Arniel’s Shade", "school": "conjuration", "tier": "adept", "cost": 110, "perSecond": false}, {"name": "Oakflesh", "school": "alteration", "tier": "novice", "cost": 72, "perSecond": false}, {"name": "Stoneflesh", "school": "alteration", "tier": "apprentice", "cost": 120, "perSecond": false}, {"name": "Ironflesh", "school": "alteration", "tier": "adept", "cost": 163, "perSecond": false}, {"name": "Healing", "school": "restoration", "tier": "novice", "cost": 13, "perSecond": true}, {"name": "Lesser Ward", "school": "restoration", "tier": "novice", "cost": 19, "perSecond": true}, {"name": "Fast Healing", "school": "restoration", "tier": "apprentice", "cost": 64, "perSecond": false}, {"name": "Vampiric Drain", "school": "destruction", "tier": "novice", "cost": 13, "perSecond": true}, {"name": "Vampire’s Seduction", "school": "power", "tier": "", "cost": 0, "perSecond": false}, {"name": "Vampire’s Servant", "school": "power", "tier": "", "cost": 0, "perSecond": false}]},
+          {"follower": true, "form": 4100, "file": "Lodestar/portraits/kelsa-389fd227ec349de0.png", "name": "Serana, Daughter of Coldharbour’s Lord", "race": "Nord", "raceId": "NordRaceVampire", "sex": "female", "level": 46, "beast": "vampire", "vitals": [{"id": "health", "value": 398, "max": 415, "base": 415, "rate": 1.47}, {"id": "magicka", "value": 150, "max": 150, "base": 150, "rate": 3}, {"id": "stamina", "value": 512, "max": 578, "base": 540, "rate": 14.23}], "burden": {"carried": 132, "capacity": 684.1}, "movement": {"speed": 120, "noise": 0, "shoutRecovery": 30}, "defence": {"armor": 608.59, "damageResist": {"value": 85.03, "cap": 80}, "resists": [{"id": "fire", "value": 83, "cap": 85}, {"id": "frost", "value": 83, "cap": 85}, {"id": "shock", "value": 83, "cap": 85}, {"id": "poison", "value": 139, "cap": 85}, {"id": "magic", "value": 110, "cap": 85}, {"id": "disease", "value": 89, "cap": 100}]}, "offence": {"hands": [{"hand": "right", "name": "Unarmed", "kind": "unarmed", "damage": 4, "speed": 1, "reach": 1, "stagger": 0}], "arrow": null, "critChance": 0}, "skills": [{"id": "one-handed", "name": "One-Handed", "group": "warrior", "level": 100, "base": 100, "mod": 35}, {"id": "two-handed", "name": "Two-Handed", "group": "warrior", "level": 74, "base": 74, "mod": 0}, {"id": "archery", "name": "Archery", "group": "warrior", "level": 20, "base": 20, "mod": 70}, {"id": "block", "name": "Block", "group": "warrior", "level": 92, "base": 92, "mod": 0}, {"id": "smithing", "name": "Smithing", "group": "warrior", "level": 100, "base": 100, "mod": 0}, {"id": "heavy-armor", "name": "Heavy Armor", "group": "warrior", "level": 11, "base": 11, "mod": 0}, {"id": "alteration", "name": "Alteration", "group": "mage", "level": 75, "base": 75, "mod": 0}, {"id": "conjuration", "name": "Conjuration", "group": "mage", "level": 61, "base": 61, "mod": 0}, {"id": "destruction", "name": "Destruction", "group": "mage", "level": 19, "base": 19, "mod": 0}, {"id": "enchanting", "name": "Enchanting", "group": "mage", "level": 100, "base": 100, "mod": 0}, {"id": "illusion", "name": "Illusion", "group": "mage", "level": 97, "base": 97, "mod": 48}, {"id": "restoration", "name": "Restoration", "group": "mage", "level": 48, "base": 48, "mod": 0}, {"id": "light-armor", "name": "Light Armor", "group": "thief", "level": 105, "base": 100, "mod": 0}, {"id": "sneak", "name": "Sneak", "group": "thief", "level": 105, "base": 100, "mod": 10}, {"id": "lockpicking", "name": "Lockpicking", "group": "thief", "level": 100, "base": 100, "mod": 0}, {"id": "pickpocket", "name": "Pickpocket", "group": "thief", "level": 100, "base": 100, "mod": 0}, {"id": "speech", "name": "Speech", "group": "thief", "level": 105, "base": 100, "mod": 0}, {"id": "alchemy", "name": "Alchemy", "group": "thief", "level": 100, "base": 100, "mod": 0}], "spells": [{"name": "Flames", "school": "destruction", "tier": "novice", "cost": 14, "perSecond": true}, {"name": "Frostbite", "school": "destruction", "tier": "novice", "cost": 16, "perSecond": true}, {"name": "Sparks", "school": "destruction", "tier": "novice", "cost": 17, "perSecond": true}, {"name": "Firebolt", "school": "destruction", "tier": "apprentice", "cost": 41, "perSecond": false}, {"name": "Ice Spike", "school": "destruction", "tier": "apprentice", "cost": 48, "perSecond": false}, {"name": "Lightning Bolt", "school": "destruction", "tier": "apprentice", "cost": 50, "perSecond": false}, {"name": "Fireball", "school": "destruction", "tier": "adept", "cost": 133, "perSecond": false}, {"name": "Ice Storm", "school": "destruction", "tier": "adept", "cost": 156, "perSecond": false}, {"name": "Chain Lightning", "school": "destruction", "tier": "adept", "cost": 158, "perSecond": false}, {"name": "Incinerate", "school": "destruction", "tier": "expert", "cost": 236, "perSecond": false}, {"name": "Icy Spear", "school": "destruction", "tier": "expert", "cost": 241, "perSecond": false}, {"name": "Thunderbolt", "school": "destruction", "tier": "expert", "cost": 255, "perSecond": false}, {"name": "Wall of Flames", "school": "destruction", "tier": "expert", "cost": 69, "perSecond": true}, {"name": "Fire Storm", "school": "destruction", "tier": "master", "cost": 1426, "perSecond": false}, {"name": "Raise Zombie", "school": "conjuration", "tier": "novice", "cost": 90, "perSecond": false}, {"name": "Bound Sword", "school": "conjuration", "tier": "novice", "cost": 75, "perSecond": false}, {"name": "Conjure Familiar", "school": "conjuration", "tier": "novice", "cost": 89, "perSecond": false}, {"name": "Reanimate Corpse", "school": "conjuration", "tier": "apprentice", "cost": 117, "perSecond": false}, {"name": "Conjure Frost Atronach", "school": "conjuration", "tier": "apprentice", "cost": 174, "perSecond": false}, {"name": "Revenant", "school": "conjuration", "tier": "adept", "cost": 151, "perSecond": false}, {"name": "Conjure Storm Atronach", "school": "conjuration", "tier": "adept", "cost": 236, "perSecond": false}, {"name": "Dread Zombie", "school": "conjuration", "tier": "expert", "cost": 213, "perSecond": false}, {"name": "Conjure Dremora Lord", "school": "conjuration", "tier": "expert", "cost": 282, "perSecond": false}, {"name": "Summon Arniel’s Shade", "school": "conjuration", "tier": "adept", "cost": 110, "perSecond": false}, {"name": "Oakflesh", "school": "alteration", "tier": "novice", "cost": 72, "perSecond": false}, {"name": "Stoneflesh", "school": "alteration", "tier": "apprentice", "cost": 120, "perSecond": false}, {"name": "Ironflesh", "school": "alteration", "tier": "adept", "cost": 163, "perSecond": false}, {"name": "Healing", "school": "restoration", "tier": "novice", "cost": 13, "perSecond": true}, {"name": "Lesser Ward", "school": "restoration", "tier": "novice", "cost": 19, "perSecond": true}, {"name": "Fast Healing", "school": "restoration", "tier": "apprentice", "cost": 64, "perSecond": false}, {"name": "Vampiric Drain", "school": "destruction", "tier": "novice", "cost": 13, "perSecond": true}, {"name": "Vampire’s Seduction", "school": "power", "tier": "", "cost": 0, "perSecond": false}, {"name": "Vampire’s Servant", "school": "power", "tier": "", "cost": 0, "perSecond": false}]},
+          {"follower": true, "form": 4101, "file": "Lodestar/portraits/kelsa-389fd227ec349de0.png", "name": "Mjoll the Lioness", "race": "Nord", "raceId": "NordRace", "sex": "female", "level": 14, "beast": "", "vitals": [{"id": "health", "value": 398, "max": 415, "base": 415, "rate": 1.47}, {"id": "magicka", "value": 150, "max": 150, "base": 150, "rate": 3}, {"id": "stamina", "value": 512, "max": 578, "base": 540, "rate": 14.23}], "burden": {"carried": 132, "capacity": 684.1}, "movement": {"speed": 120, "noise": 0, "shoutRecovery": 30}, "defence": {"armor": 608.59, "damageResist": {"value": 85.03, "cap": 80}, "resists": [{"id": "fire", "value": 83, "cap": 85}, {"id": "frost", "value": 83, "cap": 85}, {"id": "shock", "value": 83, "cap": 85}, {"id": "poison", "value": 139, "cap": 85}, {"id": "magic", "value": 110, "cap": 85}, {"id": "disease", "value": 89, "cap": 100}]}, "offence": {"hands": [{"hand": "right", "name": "Steel Sword", "kind": "sword", "damage": 11, "speed": 1, "reach": 1, "stagger": 0.75}], "arrow": null, "critChance": 0}, "skills": [{"id": "one-handed", "name": "One-Handed", "group": "warrior", "level": 60, "base": 60, "mod": 0}, {"id": "two-handed", "name": "Two-Handed", "group": "warrior", "level": 44, "base": 44, "mod": 0}, {"id": "archery", "name": "Archery", "group": "warrior", "level": 15, "base": 15, "mod": 0}, {"id": "block", "name": "Block", "group": "warrior", "level": 55, "base": 55, "mod": 0}, {"id": "smithing", "name": "Smithing", "group": "warrior", "level": 60, "base": 60, "mod": 0}, {"id": "heavy-armor", "name": "Heavy Armor", "group": "warrior", "level": 15, "base": 15, "mod": 0}, {"id": "alteration", "name": "Alteration", "group": "mage", "level": 45, "base": 45, "mod": 0}, {"id": "conjuration", "name": "Conjuration", "group": "mage", "level": 37, "base": 37, "mod": 0}, {"id": "destruction", "name": "Destruction", "group": "mage", "level": 15, "base": 15, "mod": 0}, {"id": "enchanting", "name": "Enchanting", "group": "mage", "level": 60, "base": 60, "mod": 0}, {"id": "illusion", "name": "Illusion", "group": "mage", "level": 58, "base": 58, "mod": 0}, {"id": "restoration", "name": "Restoration", "group": "mage", "level": 29, "base": 29, "mod": 0}, {"id": "light-armor", "name": "Light Armor", "group": "thief", "level": 63, "base": 60, "mod": 0}, {"id": "sneak", "name": "Sneak", "group": "thief", "level": 63, "base": 60, "mod": 0}, {"id": "lockpicking", "name": "Lockpicking", "group": "thief", "level": 60, "base": 60, "mod": 0}, {"id": "pickpocket", "name": "Pickpocket", "group": "thief", "level": 60, "base": 60, "mod": 0}, {"id": "speech", "name": "Speech", "group": "thief", "level": 63, "base": 60, "mod": 0}, {"id": "alchemy", "name": "Alchemy", "group": "thief", "level": 60, "base": 60, "mod": 0}], "spells": [{"name": "Battle Cry", "school": "power", "tier": "", "cost": 0, "perSecond": false}]},
+          {"follower": true, "form": 4102, "file": "Lodestar/portraits/vulkus-ee94684da3be4918.png", "name": "Uthgerd the Unbroken", "race": "Nord", "raceId": "NordRace", "sex": "female", "level": 30, "beast": "werewolf", "vitals": [{"id": "health", "value": 398, "max": 415, "base": 415, "rate": 1.47}, {"id": "magicka", "value": 150, "max": 150, "base": 150, "rate": 3}, {"id": "stamina", "value": 512, "max": 578, "base": 540, "rate": 14.23}], "burden": {"carried": 132, "capacity": 684.1}, "movement": {"speed": 120, "noise": 0, "shoutRecovery": 30}, "defence": {"armor": 608.59, "damageResist": {"value": 85.03, "cap": 80}, "resists": [{"id": "fire", "value": 83, "cap": 85}, {"id": "frost", "value": 83, "cap": 85}, {"id": "shock", "value": 83, "cap": 85}, {"id": "poison", "value": 139, "cap": 85}, {"id": "magic", "value": 110, "cap": 85}, {"id": "disease", "value": 89, "cap": 100}]}, "offence": {"hands": [{"hand": "right", "name": "Daedric Bow of the Inferno", "kind": "bow", "damage": 190.37, "speed": 0.81, "reach": 0.7, "stagger": 0.09}], "arrow": {"name": "Daedric Arrow", "damage": 20}, "critChance": 0}, "skills": [{"id": "one-handed", "name": "One-Handed", "group": "warrior", "level": 100, "base": 100, "mod": 35}, {"id": "two-handed", "name": "Two-Handed", "group": "warrior", "level": 74, "base": 74, "mod": 0}, {"id": "archery", "name": "Archery", "group": "warrior", "level": 20, "base": 20, "mod": 70}, {"id": "block", "name": "Block", "group": "warrior", "level": 92, "base": 92, "mod": 0}, {"id": "smithing", "name": "Smithing", "group": "warrior", "level": 100, "base": 100, "mod": 0}, {"id": "heavy-armor", "name": "Heavy Armor", "group": "warrior", "level": 11, "base": 11, "mod": 0}, {"id": "alteration", "name": "Alteration", "group": "mage", "level": 75, "base": 75, "mod": 0}, {"id": "conjuration", "name": "Conjuration", "group": "mage", "level": 61, "base": 61, "mod": 0}, {"id": "destruction", "name": "Destruction", "group": "mage", "level": 19, "base": 19, "mod": 0}, {"id": "enchanting", "name": "Enchanting", "group": "mage", "level": 100, "base": 100, "mod": 0}, {"id": "illusion", "name": "Illusion", "group": "mage", "level": 97, "base": 97, "mod": 48}, {"id": "restoration", "name": "Restoration", "group": "mage", "level": 48, "base": 48, "mod": 0}, {"id": "light-armor", "name": "Light Armor", "group": "thief", "level": 105, "base": 100, "mod": 0}, {"id": "sneak", "name": "Sneak", "group": "thief", "level": 105, "base": 100, "mod": 10}, {"id": "lockpicking", "name": "Lockpicking", "group": "thief", "level": 100, "base": 100, "mod": 0}, {"id": "pickpocket", "name": "Pickpocket", "group": "thief", "level": 100, "base": 100, "mod": 0}, {"id": "speech", "name": "Speech", "group": "thief", "level": 105, "base": 100, "mod": 0}, {"id": "alchemy", "name": "Alchemy", "group": "thief", "level": 100, "base": 100, "mod": 0}], "spells": [{"name": "Healing", "school": "restoration", "tier": "novice", "cost": 13, "perSecond": true}, {"name": "Beast Form", "school": "power", "tier": "", "cost": 0, "perSecond": false}]},
+          {"follower": true, "form": 5000, "file": "Lodestar/portraits/kelsa-389fd227ec349de0.png", "name": "Jenassa", "race": "Nord", "raceId": "NordRace", "sex": "female", "level": 5, "beast": "werewolf", "vitals": [{"id": "health", "value": 398, "max": 415, "base": 415, "rate": 1.47}, {"id": "magicka", "value": 150, "max": 150, "base": 150, "rate": 3}, {"id": "stamina", "value": 512, "max": 578, "base": 540, "rate": 14.23}], "burden": {"carried": 132, "capacity": 684.1}, "movement": {"speed": 120, "noise": 0, "shoutRecovery": 30}, "defence": {"armor": 608.59, "damageResist": {"value": 85.03, "cap": 80}, "resists": [{"id": "fire", "value": 83, "cap": 85}, {"id": "frost", "value": 83, "cap": 85}, {"id": "shock", "value": 83, "cap": 85}, {"id": "poison", "value": 139, "cap": 85}, {"id": "magic", "value": 110, "cap": 85}, {"id": "disease", "value": 89, "cap": 100}]}, "offence": {"hands": [{"hand": "right", "name": "Daedric Bow of the Inferno", "kind": "bow", "damage": 190.37, "speed": 0.81, "reach": 0.7, "stagger": 0.09}], "arrow": {"name": "Daedric Arrow", "damage": 20}, "critChance": 0}, "skills": [{"id": "one-handed", "name": "One-Handed", "group": "warrior", "level": 100, "base": 100, "mod": 35}, {"id": "two-handed", "name": "Two-Handed", "group": "warrior", "level": 74, "base": 74, "mod": 0}, {"id": "archery", "name": "Archery", "group": "warrior", "level": 20, "base": 20, "mod": 70}, {"id": "block", "name": "Block", "group": "warrior", "level": 92, "base": 92, "mod": 0}, {"id": "smithing", "name": "Smithing", "group": "warrior", "level": 100, "base": 100, "mod": 0}, {"id": "heavy-armor", "name": "Heavy Armor", "group": "warrior", "level": 11, "base": 11, "mod": 0}, {"id": "alteration", "name": "Alteration", "group": "mage", "level": 75, "base": 75, "mod": 0}, {"id": "conjuration", "name": "Conjuration", "group": "mage", "level": 61, "base": 61, "mod": 0}, {"id": "destruction", "name": "Destruction", "group": "mage", "level": 19, "base": 19, "mod": 0}, {"id": "enchanting", "name": "Enchanting", "group": "mage", "level": 100, "base": 100, "mod": 0}, {"id": "illusion", "name": "Illusion", "group": "mage", "level": 97, "base": 97, "mod": 48}, {"id": "restoration", "name": "Restoration", "group": "mage", "level": 48, "base": 48, "mod": 0}, {"id": "light-armor", "name": "Light Armor", "group": "thief", "level": 105, "base": 100, "mod": 0}, {"id": "sneak", "name": "Sneak", "group": "thief", "level": 105, "base": 100, "mod": 10}, {"id": "lockpicking", "name": "Lockpicking", "group": "thief", "level": 100, "base": 100, "mod": 0}, {"id": "pickpocket", "name": "Pickpocket", "group": "thief", "level": 100, "base": 100, "mod": 0}, {"id": "speech", "name": "Speech", "group": "thief", "level": 105, "base": 100, "mod": 0}, {"id": "alchemy", "name": "Alchemy", "group": "thief", "level": 100, "base": 100, "mod": 0}], "spells": [{"name": "Healing", "school": "restoration", "tier": "novice", "cost": 13, "perSecond": true}, {"name": "Beast Form", "school": "power", "tier": "", "cost": 0, "perSecond": false}]},
+          {"follower": true, "form": 5001, "file": "Lodestar/portraits/vulkus-ee94684da3be4918.png", "name": "Marcurio", "race": "Nord", "raceId": "NordRace", "sex": "female", "level": 8, "beast": "", "vitals": [{"id": "health", "value": 398, "max": 415, "base": 415, "rate": 1.47}, {"id": "magicka", "value": 150, "max": 150, "base": 150, "rate": 3}, {"id": "stamina", "value": 512, "max": 578, "base": 540, "rate": 14.23}], "burden": {"carried": 132, "capacity": 684.1}, "movement": {"speed": 120, "noise": 0, "shoutRecovery": 30}, "defence": {"armor": 608.59, "damageResist": {"value": 85.03, "cap": 80}, "resists": [{"id": "fire", "value": 83, "cap": 85}, {"id": "frost", "value": 83, "cap": 85}, {"id": "shock", "value": 83, "cap": 85}, {"id": "poison", "value": 139, "cap": 85}, {"id": "magic", "value": 110, "cap": 85}, {"id": "disease", "value": 89, "cap": 100}]}, "offence": {"hands": [{"hand": "right", "name": "Steel Sword", "kind": "sword", "damage": 11, "speed": 1, "reach": 1, "stagger": 0.75}], "arrow": null, "critChance": 0}, "skills": [{"id": "one-handed", "name": "One-Handed", "group": "warrior", "level": 60, "base": 60, "mod": 0}, {"id": "two-handed", "name": "Two-Handed", "group": "warrior", "level": 44, "base": 44, "mod": 0}, {"id": "archery", "name": "Archery", "group": "warrior", "level": 15, "base": 15, "mod": 0}, {"id": "block", "name": "Block", "group": "warrior", "level": 55, "base": 55, "mod": 0}, {"id": "smithing", "name": "Smithing", "group": "warrior", "level": 60, "base": 60, "mod": 0}, {"id": "heavy-armor", "name": "Heavy Armor", "group": "warrior", "level": 15, "base": 15, "mod": 0}, {"id": "alteration", "name": "Alteration", "group": "mage", "level": 45, "base": 45, "mod": 0}, {"id": "conjuration", "name": "Conjuration", "group": "mage", "level": 37, "base": 37, "mod": 0}, {"id": "destruction", "name": "Destruction", "group": "mage", "level": 15, "base": 15, "mod": 0}, {"id": "enchanting", "name": "Enchanting", "group": "mage", "level": 60, "base": 60, "mod": 0}, {"id": "illusion", "name": "Illusion", "group": "mage", "level": 58, "base": 58, "mod": 0}, {"id": "restoration", "name": "Restoration", "group": "mage", "level": 29, "base": 29, "mod": 0}, {"id": "light-armor", "name": "Light Armor", "group": "thief", "level": 63, "base": 60, "mod": 0}, {"id": "sneak", "name": "Sneak", "group": "thief", "level": 63, "base": 60, "mod": 0}, {"id": "lockpicking", "name": "Lockpicking", "group": "thief", "level": 60, "base": 60, "mod": 0}, {"id": "pickpocket", "name": "Pickpocket", "group": "thief", "level": 60, "base": 60, "mod": 0}, {"id": "speech", "name": "Speech", "group": "thief", "level": 63, "base": 60, "mod": 0}, {"id": "alchemy", "name": "Alchemy", "group": "thief", "level": 60, "base": 60, "mod": 0}], "spells": []},
+          {"follower": true, "form": 5002, "file": "", "name": "Borgakh the Steel Heart", "race": "Nord", "raceId": "NordRaceVampire", "sex": "female", "level": 11, "beast": "vampire", "vitals": [{"id": "health", "value": 398, "max": 415, "base": 415, "rate": 1.47}, {"id": "magicka", "value": 150, "max": 150, "base": 150, "rate": 3}, {"id": "stamina", "value": 512, "max": 578, "base": 540, "rate": 14.23}], "burden": {"carried": 132, "capacity": 684.1}, "movement": {"speed": 120, "noise": 0, "shoutRecovery": 30}, "defence": {"armor": 608.59, "damageResist": {"value": 85.03, "cap": 80}, "resists": [{"id": "fire", "value": 83, "cap": 85}, {"id": "frost", "value": 83, "cap": 85}, {"id": "shock", "value": 83, "cap": 85}, {"id": "poison", "value": 139, "cap": 85}, {"id": "magic", "value": 110, "cap": 85}, {"id": "disease", "value": 89, "cap": 100}]}, "offence": {"hands": [{"hand": "right", "name": "Unarmed", "kind": "unarmed", "damage": 4, "speed": 1, "reach": 1, "stagger": 0}], "arrow": null, "critChance": 0}, "skills": [{"id": "one-handed", "name": "One-Handed", "group": "warrior", "level": 100, "base": 100, "mod": 35}, {"id": "two-handed", "name": "Two-Handed", "group": "warrior", "level": 74, "base": 74, "mod": 0}, {"id": "archery", "name": "Archery", "group": "warrior", "level": 20, "base": 20, "mod": 70}, {"id": "block", "name": "Block", "group": "warrior", "level": 92, "base": 92, "mod": 0}, {"id": "smithing", "name": "Smithing", "group": "warrior", "level": 100, "base": 100, "mod": 0}, {"id": "heavy-armor", "name": "Heavy Armor", "group": "warrior", "level": 11, "base": 11, "mod": 0}, {"id": "alteration", "name": "Alteration", "group": "mage", "level": 75, "base": 75, "mod": 0}, {"id": "conjuration", "name": "Conjuration", "group": "mage", "level": 61, "base": 61, "mod": 0}, {"id": "destruction", "name": "Destruction", "group": "mage", "level": 19, "base": 19, "mod": 0}, {"id": "enchanting", "name": "Enchanting", "group": "mage", "level": 100, "base": 100, "mod": 0}, {"id": "illusion", "name": "Illusion", "group": "mage", "level": 97, "base": 97, "mod": 48}, {"id": "restoration", "name": "Restoration", "group": "mage", "level": 48, "base": 48, "mod": 0}, {"id": "light-armor", "name": "Light Armor", "group": "thief", "level": 105, "base": 100, "mod": 0}, {"id": "sneak", "name": "Sneak", "group": "thief", "level": 105, "base": 100, "mod": 10}, {"id": "lockpicking", "name": "Lockpicking", "group": "thief", "level": 100, "base": 100, "mod": 0}, {"id": "pickpocket", "name": "Pickpocket", "group": "thief", "level": 100, "base": 100, "mod": 0}, {"id": "speech", "name": "Speech", "group": "thief", "level": 105, "base": 100, "mod": 0}, {"id": "alchemy", "name": "Alchemy", "group": "thief", "level": 100, "base": 100, "mod": 0}], "spells": [{"name": "Flames", "school": "destruction", "tier": "novice", "cost": 14, "perSecond": true}, {"name": "Frostbite", "school": "destruction", "tier": "novice", "cost": 16, "perSecond": true}, {"name": "Sparks", "school": "destruction", "tier": "novice", "cost": 17, "perSecond": true}, {"name": "Firebolt", "school": "destruction", "tier": "apprentice", "cost": 41, "perSecond": false}, {"name": "Ice Spike", "school": "destruction", "tier": "apprentice", "cost": 48, "perSecond": false}, {"name": "Lightning Bolt", "school": "destruction", "tier": "apprentice", "cost": 50, "perSecond": false}, {"name": "Fireball", "school": "destruction", "tier": "adept", "cost": 133, "perSecond": false}, {"name": "Ice Storm", "school": "destruction", "tier": "adept", "cost": 156, "perSecond": false}, {"name": "Chain Lightning", "school": "destruction", "tier": "adept", "cost": 158, "perSecond": false}, {"name": "Incinerate", "school": "destruction", "tier": "expert", "cost": 236, "perSecond": false}, {"name": "Icy Spear", "school": "destruction", "tier": "expert", "cost": 241, "perSecond": false}, {"name": "Thunderbolt", "school": "destruction", "tier": "expert", "cost": 255, "perSecond": false}, {"name": "Wall of Flames", "school": "destruction", "tier": "expert", "cost": 69, "perSecond": true}, {"name": "Fire Storm", "school": "destruction", "tier": "master", "cost": 1426, "perSecond": false}, {"name": "Raise Zombie", "school": "conjuration", "tier": "novice", "cost": 90, "perSecond": false}, {"name": "Bound Sword", "school": "conjuration", "tier": "novice", "cost": 75, "perSecond": false}, {"name": "Conjure Familiar", "school": "conjuration", "tier": "novice", "cost": 89, "perSecond": false}, {"name": "Reanimate Corpse", "school": "conjuration", "tier": "apprentice", "cost": 117, "perSecond": false}, {"name": "Conjure Frost Atronach", "school": "conjuration", "tier": "apprentice", "cost": 174, "perSecond": false}, {"name": "Revenant", "school": "conjuration", "tier": "adept", "cost": 151, "perSecond": false}, {"name": "Conjure Storm Atronach", "school": "conjuration", "tier": "adept", "cost": 236, "perSecond": false}, {"name": "Dread Zombie", "school": "conjuration", "tier": "expert", "cost": 213, "perSecond": false}, {"name": "Conjure Dremora Lord", "school": "conjuration", "tier": "expert", "cost": 282, "perSecond": false}, {"name": "Summon Arniel’s Shade", "school": "conjuration", "tier": "adept", "cost": 110, "perSecond": false}, {"name": "Oakflesh", "school": "alteration", "tier": "novice", "cost": 72, "perSecond": false}, {"name": "Stoneflesh", "school": "alteration", "tier": "apprentice", "cost": 120, "perSecond": false}, {"name": "Ironflesh", "school": "alteration", "tier": "adept", "cost": 163, "perSecond": false}, {"name": "Healing", "school": "restoration", "tier": "novice", "cost": 13, "perSecond": true}, {"name": "Lesser Ward", "school": "restoration", "tier": "novice", "cost": 19, "perSecond": true}, {"name": "Fast Healing", "school": "restoration", "tier": "apprentice", "cost": 64, "perSecond": false}, {"name": "Vampiric Drain", "school": "destruction", "tier": "novice", "cost": 13, "perSecond": true}, {"name": "Vampire’s Seduction", "school": "power", "tier": "", "cost": 0, "perSecond": false}, {"name": "Vampire’s Servant", "school": "power", "tier": "", "cost": 0, "perSecond": false}]},
+          {"follower": true, "form": 5003, "file": "Lodestar/portraits/kelsa-389fd227ec349de0.png", "name": "Erik the Slayer", "race": "Nord", "raceId": "NordRaceVampire", "sex": "female", "level": 14, "beast": "vampire", "vitals": [{"id": "health", "value": 398, "max": 415, "base": 415, "rate": 1.47}, {"id": "magicka", "value": 150, "max": 150, "base": 150, "rate": 3}, {"id": "stamina", "value": 512, "max": 578, "base": 540, "rate": 14.23}], "burden": {"carried": 132, "capacity": 684.1}, "movement": {"speed": 120, "noise": 0, "shoutRecovery": 30}, "defence": {"armor": 608.59, "damageResist": {"value": 85.03, "cap": 80}, "resists": [{"id": "fire", "value": 83, "cap": 85}, {"id": "frost", "value": 83, "cap": 85}, {"id": "shock", "value": 83, "cap": 85}, {"id": "poison", "value": 139, "cap": 85}, {"id": "magic", "value": 110, "cap": 85}, {"id": "disease", "value": 89, "cap": 100}]}, "offence": {"hands": [{"hand": "right", "name": "Unarmed", "kind": "unarmed", "damage": 4, "speed": 1, "reach": 1, "stagger": 0}], "arrow": null, "critChance": 0}, "skills": [{"id": "one-handed", "name": "One-Handed", "group": "warrior", "level": 100, "base": 100, "mod": 35}, {"id": "two-handed", "name": "Two-Handed", "group": "warrior", "level": 74, "base": 74, "mod": 0}, {"id": "archery", "name": "Archery", "group": "warrior", "level": 20, "base": 20, "mod": 70}, {"id": "block", "name": "Block", "group": "warrior", "level": 92, "base": 92, "mod": 0}, {"id": "smithing", "name": "Smithing", "group": "warrior", "level": 100, "base": 100, "mod": 0}, {"id": "heavy-armor", "name": "Heavy Armor", "group": "warrior", "level": 11, "base": 11, "mod": 0}, {"id": "alteration", "name": "Alteration", "group": "mage", "level": 75, "base": 75, "mod": 0}, {"id": "conjuration", "name": "Conjuration", "group": "mage", "level": 61, "base": 61, "mod": 0}, {"id": "destruction", "name": "Destruction", "group": "mage", "level": 19, "base": 19, "mod": 0}, {"id": "enchanting", "name": "Enchanting", "group": "mage", "level": 100, "base": 100, "mod": 0}, {"id": "illusion", "name": "Illusion", "group": "mage", "level": 97, "base": 97, "mod": 48}, {"id": "restoration", "name": "Restoration", "group": "mage", "level": 48, "base": 48, "mod": 0}, {"id": "light-armor", "name": "Light Armor", "group": "thief", "level": 105, "base": 100, "mod": 0}, {"id": "sneak", "name": "Sneak", "group": "thief", "level": 105, "base": 100, "mod": 10}, {"id": "lockpicking", "name": "Lockpicking", "group": "thief", "level": 100, "base": 100, "mod": 0}, {"id": "pickpocket", "name": "Pickpocket", "group": "thief", "level": 100, "base": 100, "mod": 0}, {"id": "speech", "name": "Speech", "group": "thief", "level": 105, "base": 100, "mod": 0}, {"id": "alchemy", "name": "Alchemy", "group": "thief", "level": 100, "base": 100, "mod": 0}], "spells": [{"name": "Flames", "school": "destruction", "tier": "novice", "cost": 14, "perSecond": true}, {"name": "Frostbite", "school": "destruction", "tier": "novice", "cost": 16, "perSecond": true}, {"name": "Sparks", "school": "destruction", "tier": "novice", "cost": 17, "perSecond": true}, {"name": "Firebolt", "school": "destruction", "tier": "apprentice", "cost": 41, "perSecond": false}, {"name": "Ice Spike", "school": "destruction", "tier": "apprentice", "cost": 48, "perSecond": false}, {"name": "Lightning Bolt", "school": "destruction", "tier": "apprentice", "cost": 50, "perSecond": false}, {"name": "Fireball", "school": "destruction", "tier": "adept", "cost": 133, "perSecond": false}, {"name": "Ice Storm", "school": "destruction", "tier": "adept", "cost": 156, "perSecond": false}, {"name": "Chain Lightning", "school": "destruction", "tier": "adept", "cost": 158, "perSecond": false}, {"name": "Incinerate", "school": "destruction", "tier": "expert", "cost": 236, "perSecond": false}, {"name": "Icy Spear", "school": "destruction", "tier": "expert", "cost": 241, "perSecond": false}, {"name": "Thunderbolt", "school": "destruction", "tier": "expert", "cost": 255, "perSecond": false}, {"name": "Wall of Flames", "school": "destruction", "tier": "expert", "cost": 69, "perSecond": true}, {"name": "Fire Storm", "school": "destruction", "tier": "master", "cost": 1426, "perSecond": false}, {"name": "Raise Zombie", "school": "conjuration", "tier": "novice", "cost": 90, "perSecond": false}, {"name": "Bound Sword", "school": "conjuration", "tier": "novice", "cost": 75, "perSecond": false}, {"name": "Conjure Familiar", "school": "conjuration", "tier": "novice", "cost": 89, "perSecond": false}, {"name": "Reanimate Corpse", "school": "conjuration", "tier": "apprentice", "cost": 117, "perSecond": false}, {"name": "Conjure Frost Atronach", "school": "conjuration", "tier": "apprentice", "cost": 174, "perSecond": false}, {"name": "Revenant", "school": "conjuration", "tier": "adept", "cost": 151, "perSecond": false}, {"name": "Conjure Storm Atronach", "school": "conjuration", "tier": "adept", "cost": 236, "perSecond": false}, {"name": "Dread Zombie", "school": "conjuration", "tier": "expert", "cost": 213, "perSecond": false}, {"name": "Conjure Dremora Lord", "school": "conjuration", "tier": "expert", "cost": 282, "perSecond": false}, {"name": "Summon Arniel’s Shade", "school": "conjuration", "tier": "adept", "cost": 110, "perSecond": false}, {"name": "Oakflesh", "school": "alteration", "tier": "novice", "cost": 72, "perSecond": false}, {"name": "Stoneflesh", "school": "alteration", "tier": "apprentice", "cost": 120, "perSecond": false}, {"name": "Ironflesh", "school": "alteration", "tier": "adept", "cost": 163, "perSecond": false}, {"name": "Healing", "school": "restoration", "tier": "novice", "cost": 13, "perSecond": true}, {"name": "Lesser Ward", "school": "restoration", "tier": "novice", "cost": 19, "perSecond": true}, {"name": "Fast Healing", "school": "restoration", "tier": "apprentice", "cost": 64, "perSecond": false}, {"name": "Vampiric Drain", "school": "destruction", "tier": "novice", "cost": 13, "perSecond": true}, {"name": "Vampire’s Seduction", "school": "power", "tier": "", "cost": 0, "perSecond": false}, {"name": "Vampire’s Servant", "school": "power", "tier": "", "cost": 0, "perSecond": false}]},
+          {"follower": true, "form": 5004, "file": "Lodestar/portraits/vulkus-ee94684da3be4918.png", "name": "Faendal", "race": "Nord", "raceId": "NordRace", "sex": "female", "level": 17, "beast": "", "vitals": [{"id": "health", "value": 398, "max": 415, "base": 415, "rate": 1.47}, {"id": "magicka", "value": 150, "max": 150, "base": 150, "rate": 3}, {"id": "stamina", "value": 512, "max": 578, "base": 540, "rate": 14.23}], "burden": {"carried": 132, "capacity": 684.1}, "movement": {"speed": 120, "noise": 0, "shoutRecovery": 30}, "defence": {"armor": 608.59, "damageResist": {"value": 85.03, "cap": 80}, "resists": [{"id": "fire", "value": 83, "cap": 85}, {"id": "frost", "value": 83, "cap": 85}, {"id": "shock", "value": 83, "cap": 85}, {"id": "poison", "value": 139, "cap": 85}, {"id": "magic", "value": 110, "cap": 85}, {"id": "disease", "value": 89, "cap": 100}]}, "offence": {"hands": [{"hand": "right", "name": "Steel Sword", "kind": "sword", "damage": 11, "speed": 1, "reach": 1, "stagger": 0.75}], "arrow": null, "critChance": 0}, "skills": [{"id": "one-handed", "name": "One-Handed", "group": "warrior", "level": 60, "base": 60, "mod": 0}, {"id": "two-handed", "name": "Two-Handed", "group": "warrior", "level": 44, "base": 44, "mod": 0}, {"id": "archery", "name": "Archery", "group": "warrior", "level": 15, "base": 15, "mod": 0}, {"id": "block", "name": "Block", "group": "warrior", "level": 55, "base": 55, "mod": 0}, {"id": "smithing", "name": "Smithing", "group": "warrior", "level": 60, "base": 60, "mod": 0}, {"id": "heavy-armor", "name": "Heavy Armor", "group": "warrior", "level": 15, "base": 15, "mod": 0}, {"id": "alteration", "name": "Alteration", "group": "mage", "level": 45, "base": 45, "mod": 0}, {"id": "conjuration", "name": "Conjuration", "group": "mage", "level": 37, "base": 37, "mod": 0}, {"id": "destruction", "name": "Destruction", "group": "mage", "level": 15, "base": 15, "mod": 0}, {"id": "enchanting", "name": "Enchanting", "group": "mage", "level": 60, "base": 60, "mod": 0}, {"id": "illusion", "name": "Illusion", "group": "mage", "level": 58, "base": 58, "mod": 0}, {"id": "restoration", "name": "Restoration", "group": "mage", "level": 29, "base": 29, "mod": 0}, {"id": "light-armor", "name": "Light Armor", "group": "thief", "level": 63, "base": 60, "mod": 0}, {"id": "sneak", "name": "Sneak", "group": "thief", "level": 63, "base": 60, "mod": 0}, {"id": "lockpicking", "name": "Lockpicking", "group": "thief", "level": 60, "base": 60, "mod": 0}, {"id": "pickpocket", "name": "Pickpocket", "group": "thief", "level": 60, "base": 60, "mod": 0}, {"id": "speech", "name": "Speech", "group": "thief", "level": 63, "base": 60, "mod": 0}, {"id": "alchemy", "name": "Alchemy", "group": "thief", "level": 60, "base": 60, "mod": 0}], "spells": [{"name": "Battle Cry", "school": "power", "tier": "", "cost": 0, "perSecond": false}]},
+          {"follower": true, "form": 5005, "file": "", "name": "Cicero", "race": "Nord", "raceId": "NordRace", "sex": "female", "level": 20, "beast": "werewolf", "vitals": [{"id": "health", "value": 398, "max": 415, "base": 415, "rate": 1.47}, {"id": "magicka", "value": 150, "max": 150, "base": 150, "rate": 3}, {"id": "stamina", "value": 512, "max": 578, "base": 540, "rate": 14.23}], "burden": {"carried": 132, "capacity": 684.1}, "movement": {"speed": 120, "noise": 0, "shoutRecovery": 30}, "defence": {"armor": 608.59, "damageResist": {"value": 85.03, "cap": 80}, "resists": [{"id": "fire", "value": 83, "cap": 85}, {"id": "frost", "value": 83, "cap": 85}, {"id": "shock", "value": 83, "cap": 85}, {"id": "poison", "value": 139, "cap": 85}, {"id": "magic", "value": 110, "cap": 85}, {"id": "disease", "value": 89, "cap": 100}]}, "offence": {"hands": [{"hand": "right", "name": "Daedric Bow of the Inferno", "kind": "bow", "damage": 190.37, "speed": 0.81, "reach": 0.7, "stagger": 0.09}], "arrow": {"name": "Daedric Arrow", "damage": 20}, "critChance": 0}, "skills": [{"id": "one-handed", "name": "One-Handed", "group": "warrior", "level": 100, "base": 100, "mod": 35}, {"id": "two-handed", "name": "Two-Handed", "group": "warrior", "level": 74, "base": 74, "mod": 0}, {"id": "archery", "name": "Archery", "group": "warrior", "level": 20, "base": 20, "mod": 70}, {"id": "block", "name": "Block", "group": "warrior", "level": 92, "base": 92, "mod": 0}, {"id": "smithing", "name": "Smithing", "group": "warrior", "level": 100, "base": 100, "mod": 0}, {"id": "heavy-armor", "name": "Heavy Armor", "group": "warrior", "level": 11, "base": 11, "mod": 0}, {"id": "alteration", "name": "Alteration", "group": "mage", "level": 75, "base": 75, "mod": 0}, {"id": "conjuration", "name": "Conjuration", "group": "mage", "level": 61, "base": 61, "mod": 0}, {"id": "destruction", "name": "Destruction", "group": "mage", "level": 19, "base": 19, "mod": 0}, {"id": "enchanting", "name": "Enchanting", "group": "mage", "level": 100, "base": 100, "mod": 0}, {"id": "illusion", "name": "Illusion", "group": "mage", "level": 97, "base": 97, "mod": 48}, {"id": "restoration", "name": "Restoration", "group": "mage", "level": 48, "base": 48, "mod": 0}, {"id": "light-armor", "name": "Light Armor", "group": "thief", "level": 105, "base": 100, "mod": 0}, {"id": "sneak", "name": "Sneak", "group": "thief", "level": 105, "base": 100, "mod": 10}, {"id": "lockpicking", "name": "Lockpicking", "group": "thief", "level": 100, "base": 100, "mod": 0}, {"id": "pickpocket", "name": "Pickpocket", "group": "thief", "level": 100, "base": 100, "mod": 0}, {"id": "speech", "name": "Speech", "group": "thief", "level": 105, "base": 100, "mod": 0}, {"id": "alchemy", "name": "Alchemy", "group": "thief", "level": 100, "base": 100, "mod": 0}], "spells": [{"name": "Healing", "school": "restoration", "tier": "novice", "cost": 13, "perSecond": true}, {"name": "Beast Form", "school": "power", "tier": "", "cost": 0, "perSecond": false}]},
+          {"follower": true, "form": 5006, "file": "Lodestar/portraits/kelsa-389fd227ec349de0.png", "name": "J’zargo", "race": "Nord", "raceId": "NordRace", "sex": "female", "level": 23, "beast": "werewolf", "vitals": [{"id": "health", "value": 398, "max": 415, "base": 415, "rate": 1.47}, {"id": "magicka", "value": 150, "max": 150, "base": 150, "rate": 3}, {"id": "stamina", "value": 512, "max": 578, "base": 540, "rate": 14.23}], "burden": {"carried": 132, "capacity": 684.1}, "movement": {"speed": 120, "noise": 0, "shoutRecovery": 30}, "defence": {"armor": 608.59, "damageResist": {"value": 85.03, "cap": 80}, "resists": [{"id": "fire", "value": 83, "cap": 85}, {"id": "frost", "value": 83, "cap": 85}, {"id": "shock", "value": 83, "cap": 85}, {"id": "poison", "value": 139, "cap": 85}, {"id": "magic", "value": 110, "cap": 85}, {"id": "disease", "value": 89, "cap": 100}]}, "offence": {"hands": [{"hand": "right", "name": "Daedric Bow of the Inferno", "kind": "bow", "damage": 190.37, "speed": 0.81, "reach": 0.7, "stagger": 0.09}], "arrow": {"name": "Daedric Arrow", "damage": 20}, "critChance": 0}, "skills": [{"id": "one-handed", "name": "One-Handed", "group": "warrior", "level": 100, "base": 100, "mod": 35}, {"id": "two-handed", "name": "Two-Handed", "group": "warrior", "level": 74, "base": 74, "mod": 0}, {"id": "archery", "name": "Archery", "group": "warrior", "level": 20, "base": 20, "mod": 70}, {"id": "block", "name": "Block", "group": "warrior", "level": 92, "base": 92, "mod": 0}, {"id": "smithing", "name": "Smithing", "group": "warrior", "level": 100, "base": 100, "mod": 0}, {"id": "heavy-armor", "name": "Heavy Armor", "group": "warrior", "level": 11, "base": 11, "mod": 0}, {"id": "alteration", "name": "Alteration", "group": "mage", "level": 75, "base": 75, "mod": 0}, {"id": "conjuration", "name": "Conjuration", "group": "mage", "level": 61, "base": 61, "mod": 0}, {"id": "destruction", "name": "Destruction", "group": "mage", "level": 19, "base": 19, "mod": 0}, {"id": "enchanting", "name": "Enchanting", "group": "mage", "level": 100, "base": 100, "mod": 0}, {"id": "illusion", "name": "Illusion", "group": "mage", "level": 97, "base": 97, "mod": 48}, {"id": "restoration", "name": "Restoration", "group": "mage", "level": 48, "base": 48, "mod": 0}, {"id": "light-armor", "name": "Light Armor", "group": "thief", "level": 105, "base": 100, "mod": 0}, {"id": "sneak", "name": "Sneak", "group": "thief", "level": 105, "base": 100, "mod": 10}, {"id": "lockpicking", "name": "Lockpicking", "group": "thief", "level": 100, "base": 100, "mod": 0}, {"id": "pickpocket", "name": "Pickpocket", "group": "thief", "level": 100, "base": 100, "mod": 0}, {"id": "speech", "name": "Speech", "group": "thief", "level": 105, "base": 100, "mod": 0}, {"id": "alchemy", "name": "Alchemy", "group": "thief", "level": 100, "base": 100, "mod": 0}], "spells": [{"name": "Healing", "school": "restoration", "tier": "novice", "cost": 13, "perSecond": true}, {"name": "Beast Form", "school": "power", "tier": "", "cost": 0, "perSecond": false}]},
+          {"follower": true, "form": 5007, "file": "Lodestar/portraits/vulkus-ee94684da3be4918.png", "name": "Brelyna Maryon", "race": "Nord", "raceId": "NordRace", "sex": "female", "level": 26, "beast": "", "vitals": [{"id": "health", "value": 398, "max": 415, "base": 415, "rate": 1.47}, {"id": "magicka", "value": 150, "max": 150, "base": 150, "rate": 3}, {"id": "stamina", "value": 512, "max": 578, "base": 540, "rate": 14.23}], "burden": {"carried": 132, "capacity": 684.1}, "movement": {"speed": 120, "noise": 0, "shoutRecovery": 30}, "defence": {"armor": 608.59, "damageResist": {"value": 85.03, "cap": 80}, "resists": [{"id": "fire", "value": 83, "cap": 85}, {"id": "frost", "value": 83, "cap": 85}, {"id": "shock", "value": 83, "cap": 85}, {"id": "poison", "value": 139, "cap": 85}, {"id": "magic", "value": 110, "cap": 85}, {"id": "disease", "value": 89, "cap": 100}]}, "offence": {"hands": [{"hand": "right", "name": "Steel Sword", "kind": "sword", "damage": 11, "speed": 1, "reach": 1, "stagger": 0.75}], "arrow": null, "critChance": 0}, "skills": [{"id": "one-handed", "name": "One-Handed", "group": "warrior", "level": 60, "base": 60, "mod": 0}, {"id": "two-handed", "name": "Two-Handed", "group": "warrior", "level": 44, "base": 44, "mod": 0}, {"id": "archery", "name": "Archery", "group": "warrior", "level": 15, "base": 15, "mod": 0}, {"id": "block", "name": "Block", "group": "warrior", "level": 55, "base": 55, "mod": 0}, {"id": "smithing", "name": "Smithing", "group": "warrior", "level": 60, "base": 60, "mod": 0}, {"id": "heavy-armor", "name": "Heavy Armor", "group": "warrior", "level": 15, "base": 15, "mod": 0}, {"id": "alteration", "name": "Alteration", "group": "mage", "level": 45, "base": 45, "mod": 0}, {"id": "conjuration", "name": "Conjuration", "group": "mage", "level": 37, "base": 37, "mod": 0}, {"id": "destruction", "name": "Destruction", "group": "mage", "level": 15, "base": 15, "mod": 0}, {"id": "enchanting", "name": "Enchanting", "group": "mage", "level": 60, "base": 60, "mod": 0}, {"id": "illusion", "name": "Illusion", "group": "mage", "level": 58, "base": 58, "mod": 0}, {"id": "restoration", "name": "Restoration", "group": "mage", "level": 29, "base": 29, "mod": 0}, {"id": "light-armor", "name": "Light Armor", "group": "thief", "level": 63, "base": 60, "mod": 0}, {"id": "sneak", "name": "Sneak", "group": "thief", "level": 63, "base": 60, "mod": 0}, {"id": "lockpicking", "name": "Lockpicking", "group": "thief", "level": 60, "base": 60, "mod": 0}, {"id": "pickpocket", "name": "Pickpocket", "group": "thief", "level": 60, "base": 60, "mod": 0}, {"id": "speech", "name": "Speech", "group": "thief", "level": 63, "base": 60, "mod": 0}, {"id": "alchemy", "name": "Alchemy", "group": "thief", "level": 60, "base": 60, "mod": 0}], "spells": []},
+          {"follower": true, "form": 5008, "file": "", "name": "Onmund", "race": "Nord", "raceId": "NordRaceVampire", "sex": "female", "level": 29, "beast": "vampire", "vitals": [{"id": "health", "value": 398, "max": 415, "base": 415, "rate": 1.47}, {"id": "magicka", "value": 150, "max": 150, "base": 150, "rate": 3}, {"id": "stamina", "value": 512, "max": 578, "base": 540, "rate": 14.23}], "burden": {"carried": 132, "capacity": 684.1}, "movement": {"speed": 120, "noise": 0, "shoutRecovery": 30}, "defence": {"armor": 608.59, "damageResist": {"value": 85.03, "cap": 80}, "resists": [{"id": "fire", "value": 83, "cap": 85}, {"id": "frost", "value": 83, "cap": 85}, {"id": "shock", "value": 83, "cap": 85}, {"id": "poison", "value": 139, "cap": 85}, {"id": "magic", "value": 110, "cap": 85}, {"id": "disease", "value": 89, "cap": 100}]}, "offence": {"hands": [{"hand": "right", "name": "Unarmed", "kind": "unarmed", "damage": 4, "speed": 1, "reach": 1, "stagger": 0}], "arrow": null, "critChance": 0}, "skills": [{"id": "one-handed", "name": "One-Handed", "group": "warrior", "level": 100, "base": 100, "mod": 35}, {"id": "two-handed", "name": "Two-Handed", "group": "warrior", "level": 74, "base": 74, "mod": 0}, {"id": "archery", "name": "Archery", "group": "warrior", "level": 20, "base": 20, "mod": 70}, {"id": "block", "name": "Block", "group": "warrior", "level": 92, "base": 92, "mod": 0}, {"id": "smithing", "name": "Smithing", "group": "warrior", "level": 100, "base": 100, "mod": 0}, {"id": "heavy-armor", "name": "Heavy Armor", "group": "warrior", "level": 11, "base": 11, "mod": 0}, {"id": "alteration", "name": "Alteration", "group": "mage", "level": 75, "base": 75, "mod": 0}, {"id": "conjuration", "name": "Conjuration", "group": "mage", "level": 61, "base": 61, "mod": 0}, {"id": "destruction", "name": "Destruction", "group": "mage", "level": 19, "base": 19, "mod": 0}, {"id": "enchanting", "name": "Enchanting", "group": "mage", "level": 100, "base": 100, "mod": 0}, {"id": "illusion", "name": "Illusion", "group": "mage", "level": 97, "base": 97, "mod": 48}, {"id": "restoration", "name": "Restoration", "group": "mage", "level": 48, "base": 48, "mod": 0}, {"id": "light-armor", "name": "Light Armor", "group": "thief", "level": 105, "base": 100, "mod": 0}, {"id": "sneak", "name": "Sneak", "group": "thief", "level": 105, "base": 100, "mod": 10}, {"id": "lockpicking", "name": "Lockpicking", "group": "thief", "level": 100, "base": 100, "mod": 0}, {"id": "pickpocket", "name": "Pickpocket", "group": "thief", "level": 100, "base": 100, "mod": 0}, {"id": "speech", "name": "Speech", "group": "thief", "level": 105, "base": 100, "mod": 0}, {"id": "alchemy", "name": "Alchemy", "group": "thief", "level": 100, "base": 100, "mod": 0}], "spells": [{"name": "Flames", "school": "destruction", "tier": "novice", "cost": 14, "perSecond": true}, {"name": "Frostbite", "school": "destruction", "tier": "novice", "cost": 16, "perSecond": true}, {"name": "Sparks", "school": "destruction", "tier": "novice", "cost": 17, "perSecond": true}, {"name": "Firebolt", "school": "destruction", "tier": "apprentice", "cost": 41, "perSecond": false}, {"name": "Ice Spike", "school": "destruction", "tier": "apprentice", "cost": 48, "perSecond": false}, {"name": "Lightning Bolt", "school": "destruction", "tier": "apprentice", "cost": 50, "perSecond": false}, {"name": "Fireball", "school": "destruction", "tier": "adept", "cost": 133, "perSecond": false}, {"name": "Ice Storm", "school": "destruction", "tier": "adept", "cost": 156, "perSecond": false}, {"name": "Chain Lightning", "school": "destruction", "tier": "adept", "cost": 158, "perSecond": false}, {"name": "Incinerate", "school": "destruction", "tier": "expert", "cost": 236, "perSecond": false}, {"name": "Icy Spear", "school": "destruction", "tier": "expert", "cost": 241, "perSecond": false}, {"name": "Thunderbolt", "school": "destruction", "tier": "expert", "cost": 255, "perSecond": false}, {"name": "Wall of Flames", "school": "destruction", "tier": "expert", "cost": 69, "perSecond": true}, {"name": "Fire Storm", "school": "destruction", "tier": "master", "cost": 1426, "perSecond": false}, {"name": "Raise Zombie", "school": "conjuration", "tier": "novice", "cost": 90, "perSecond": false}, {"name": "Bound Sword", "school": "conjuration", "tier": "novice", "cost": 75, "perSecond": false}, {"name": "Conjure Familiar", "school": "conjuration", "tier": "novice", "cost": 89, "perSecond": false}, {"name": "Reanimate Corpse", "school": "conjuration", "tier": "apprentice", "cost": 117, "perSecond": false}, {"name": "Conjure Frost Atronach", "school": "conjuration", "tier": "apprentice", "cost": 174, "perSecond": false}, {"name": "Revenant", "school": "conjuration", "tier": "adept", "cost": 151, "perSecond": false}, {"name": "Conjure Storm Atronach", "school": "conjuration", "tier": "adept", "cost": 236, "perSecond": false}, {"name": "Dread Zombie", "school": "conjuration", "tier": "expert", "cost": 213, "perSecond": false}, {"name": "Conjure Dremora Lord", "school": "conjuration", "tier": "expert", "cost": 282, "perSecond": false}, {"name": "Summon Arniel’s Shade", "school": "conjuration", "tier": "adept", "cost": 110, "perSecond": false}, {"name": "Oakflesh", "school": "alteration", "tier": "novice", "cost": 72, "perSecond": false}, {"name": "Stoneflesh", "school": "alteration", "tier": "apprentice", "cost": 120, "perSecond": false}, {"name": "Ironflesh", "school": "alteration", "tier": "adept", "cost": 163, "perSecond": false}, {"name": "Healing", "school": "restoration", "tier": "novice", "cost": 13, "perSecond": true}, {"name": "Lesser Ward", "school": "restoration", "tier": "novice", "cost": 19, "perSecond": true}, {"name": "Fast Healing", "school": "restoration", "tier": "apprentice", "cost": 64, "perSecond": false}, {"name": "Vampiric Drain", "school": "destruction", "tier": "novice", "cost": 13, "perSecond": true}, {"name": "Vampire’s Seduction", "school": "power", "tier": "", "cost": 0, "perSecond": false}, {"name": "Vampire’s Servant", "school": "power", "tier": "", "cost": 0, "perSecond": false}]},
+          {"follower": true, "form": 5009, "file": "Lodestar/portraits/kelsa-389fd227ec349de0.png", "name": "Vilkas", "race": "Nord", "raceId": "NordRaceVampire", "sex": "female", "level": 32, "beast": "vampire", "vitals": [{"id": "health", "value": 398, "max": 415, "base": 415, "rate": 1.47}, {"id": "magicka", "value": 150, "max": 150, "base": 150, "rate": 3}, {"id": "stamina", "value": 512, "max": 578, "base": 540, "rate": 14.23}], "burden": {"carried": 132, "capacity": 684.1}, "movement": {"speed": 120, "noise": 0, "shoutRecovery": 30}, "defence": {"armor": 608.59, "damageResist": {"value": 85.03, "cap": 80}, "resists": [{"id": "fire", "value": 83, "cap": 85}, {"id": "frost", "value": 83, "cap": 85}, {"id": "shock", "value": 83, "cap": 85}, {"id": "poison", "value": 139, "cap": 85}, {"id": "magic", "value": 110, "cap": 85}, {"id": "disease", "value": 89, "cap": 100}]}, "offence": {"hands": [{"hand": "right", "name": "Unarmed", "kind": "unarmed", "damage": 4, "speed": 1, "reach": 1, "stagger": 0}], "arrow": null, "critChance": 0}, "skills": [{"id": "one-handed", "name": "One-Handed", "group": "warrior", "level": 100, "base": 100, "mod": 35}, {"id": "two-handed", "name": "Two-Handed", "group": "warrior", "level": 74, "base": 74, "mod": 0}, {"id": "archery", "name": "Archery", "group": "warrior", "level": 20, "base": 20, "mod": 70}, {"id": "block", "name": "Block", "group": "warrior", "level": 92, "base": 92, "mod": 0}, {"id": "smithing", "name": "Smithing", "group": "warrior", "level": 100, "base": 100, "mod": 0}, {"id": "heavy-armor", "name": "Heavy Armor", "group": "warrior", "level": 11, "base": 11, "mod": 0}, {"id": "alteration", "name": "Alteration", "group": "mage", "level": 75, "base": 75, "mod": 0}, {"id": "conjuration", "name": "Conjuration", "group": "mage", "level": 61, "base": 61, "mod": 0}, {"id": "destruction", "name": "Destruction", "group": "mage", "level": 19, "base": 19, "mod": 0}, {"id": "enchanting", "name": "Enchanting", "group": "mage", "level": 100, "base": 100, "mod": 0}, {"id": "illusion", "name": "Illusion", "group": "mage", "level": 97, "base": 97, "mod": 48}, {"id": "restoration", "name": "Restoration", "group": "mage", "level": 48, "base": 48, "mod": 0}, {"id": "light-armor", "name": "Light Armor", "group": "thief", "level": 105, "base": 100, "mod": 0}, {"id": "sneak", "name": "Sneak", "group": "thief", "level": 105, "base": 100, "mod": 10}, {"id": "lockpicking", "name": "Lockpicking", "group": "thief", "level": 100, "base": 100, "mod": 0}, {"id": "pickpocket", "name": "Pickpocket", "group": "thief", "level": 100, "base": 100, "mod": 0}, {"id": "speech", "name": "Speech", "group": "thief", "level": 105, "base": 100, "mod": 0}, {"id": "alchemy", "name": "Alchemy", "group": "thief", "level": 100, "base": 100, "mod": 0}], "spells": [{"name": "Flames", "school": "destruction", "tier": "novice", "cost": 14, "perSecond": true}, {"name": "Frostbite", "school": "destruction", "tier": "novice", "cost": 16, "perSecond": true}, {"name": "Sparks", "school": "destruction", "tier": "novice", "cost": 17, "perSecond": true}, {"name": "Firebolt", "school": "destruction", "tier": "apprentice", "cost": 41, "perSecond": false}, {"name": "Ice Spike", "school": "destruction", "tier": "apprentice", "cost": 48, "perSecond": false}, {"name": "Lightning Bolt", "school": "destruction", "tier": "apprentice", "cost": 50, "perSecond": false}, {"name": "Fireball", "school": "destruction", "tier": "adept", "cost": 133, "perSecond": false}, {"name": "Ice Storm", "school": "destruction", "tier": "adept", "cost": 156, "perSecond": false}, {"name": "Chain Lightning", "school": "destruction", "tier": "adept", "cost": 158, "perSecond": false}, {"name": "Incinerate", "school": "destruction", "tier": "expert", "cost": 236, "perSecond": false}, {"name": "Icy Spear", "school": "destruction", "tier": "expert", "cost": 241, "perSecond": false}, {"name": "Thunderbolt", "school": "destruction", "tier": "expert", "cost": 255, "perSecond": false}, {"name": "Wall of Flames", "school": "destruction", "tier": "expert", "cost": 69, "perSecond": true}, {"name": "Fire Storm", "school": "destruction", "tier": "master", "cost": 1426, "perSecond": false}, {"name": "Raise Zombie", "school": "conjuration", "tier": "novice", "cost": 90, "perSecond": false}, {"name": "Bound Sword", "school": "conjuration", "tier": "novice", "cost": 75, "perSecond": false}, {"name": "Conjure Familiar", "school": "conjuration", "tier": "novice", "cost": 89, "perSecond": false}, {"name": "Reanimate Corpse", "school": "conjuration", "tier": "apprentice", "cost": 117, "perSecond": false}, {"name": "Conjure Frost Atronach", "school": "conjuration", "tier": "apprentice", "cost": 174, "perSecond": false}, {"name": "Revenant", "school": "conjuration", "tier": "adept", "cost": 151, "perSecond": false}, {"name": "Conjure Storm Atronach", "school": "conjuration", "tier": "adept", "cost": 236, "perSecond": false}, {"name": "Dread Zombie", "school": "conjuration", "tier": "expert", "cost": 213, "perSecond": false}, {"name": "Conjure Dremora Lord", "school": "conjuration", "tier": "expert", "cost": 282, "perSecond": false}, {"name": "Summon Arniel’s Shade", "school": "conjuration", "tier": "adept", "cost": 110, "perSecond": false}, {"name": "Oakflesh", "school": "alteration", "tier": "novice", "cost": 72, "perSecond": false}, {"name": "Stoneflesh", "school": "alteration", "tier": "apprentice", "cost": 120, "perSecond": false}, {"name": "Ironflesh", "school": "alteration", "tier": "adept", "cost": 163, "perSecond": false}, {"name": "Healing", "school": "restoration", "tier": "novice", "cost": 13, "perSecond": true}, {"name": "Lesser Ward", "school": "restoration", "tier": "novice", "cost": 19, "perSecond": true}, {"name": "Fast Healing", "school": "restoration", "tier": "apprentice", "cost": 64, "perSecond": false}, {"name": "Vampiric Drain", "school": "destruction", "tier": "novice", "cost": 13, "perSecond": true}, {"name": "Vampire’s Seduction", "school": "power", "tier": "", "cost": 0, "perSecond": false}, {"name": "Vampire’s Servant", "school": "power", "tier": "", "cost": 0, "perSecond": false}]},
+          {"follower": true, "form": 5010, "file": "Lodestar/portraits/vulkus-ee94684da3be4918.png", "name": "Farkas", "race": "Nord", "raceId": "NordRace", "sex": "female", "level": 35, "beast": "", "vitals": [{"id": "health", "value": 398, "max": 415, "base": 415, "rate": 1.47}, {"id": "magicka", "value": 150, "max": 150, "base": 150, "rate": 3}, {"id": "stamina", "value": 512, "max": 578, "base": 540, "rate": 14.23}], "burden": {"carried": 132, "capacity": 684.1}, "movement": {"speed": 120, "noise": 0, "shoutRecovery": 30}, "defence": {"armor": 608.59, "damageResist": {"value": 85.03, "cap": 80}, "resists": [{"id": "fire", "value": 83, "cap": 85}, {"id": "frost", "value": 83, "cap": 85}, {"id": "shock", "value": 83, "cap": 85}, {"id": "poison", "value": 139, "cap": 85}, {"id": "magic", "value": 110, "cap": 85}, {"id": "disease", "value": 89, "cap": 100}]}, "offence": {"hands": [{"hand": "right", "name": "Steel Sword", "kind": "sword", "damage": 11, "speed": 1, "reach": 1, "stagger": 0.75}], "arrow": null, "critChance": 0}, "skills": [{"id": "one-handed", "name": "One-Handed", "group": "warrior", "level": 60, "base": 60, "mod": 0}, {"id": "two-handed", "name": "Two-Handed", "group": "warrior", "level": 44, "base": 44, "mod": 0}, {"id": "archery", "name": "Archery", "group": "warrior", "level": 15, "base": 15, "mod": 0}, {"id": "block", "name": "Block", "group": "warrior", "level": 55, "base": 55, "mod": 0}, {"id": "smithing", "name": "Smithing", "group": "warrior", "level": 60, "base": 60, "mod": 0}, {"id": "heavy-armor", "name": "Heavy Armor", "group": "warrior", "level": 15, "base": 15, "mod": 0}, {"id": "alteration", "name": "Alteration", "group": "mage", "level": 45, "base": 45, "mod": 0}, {"id": "conjuration", "name": "Conjuration", "group": "mage", "level": 37, "base": 37, "mod": 0}, {"id": "destruction", "name": "Destruction", "group": "mage", "level": 15, "base": 15, "mod": 0}, {"id": "enchanting", "name": "Enchanting", "group": "mage", "level": 60, "base": 60, "mod": 0}, {"id": "illusion", "name": "Illusion", "group": "mage", "level": 58, "base": 58, "mod": 0}, {"id": "restoration", "name": "Restoration", "group": "mage", "level": 29, "base": 29, "mod": 0}, {"id": "light-armor", "name": "Light Armor", "group": "thief", "level": 63, "base": 60, "mod": 0}, {"id": "sneak", "name": "Sneak", "group": "thief", "level": 63, "base": 60, "mod": 0}, {"id": "lockpicking", "name": "Lockpicking", "group": "thief", "level": 60, "base": 60, "mod": 0}, {"id": "pickpocket", "name": "Pickpocket", "group": "thief", "level": 60, "base": 60, "mod": 0}, {"id": "speech", "name": "Speech", "group": "thief", "level": 63, "base": 60, "mod": 0}, {"id": "alchemy", "name": "Alchemy", "group": "thief", "level": 60, "base": 60, "mod": 0}], "spells": [{"name": "Battle Cry", "school": "power", "tier": "", "cost": 0, "perSecond": false}]},
+          {"follower": true, "form": 5011, "file": "", "name": "Ria", "race": "Nord", "raceId": "NordRace", "sex": "female", "level": 38, "beast": "werewolf", "vitals": [{"id": "health", "value": 398, "max": 415, "base": 415, "rate": 1.47}, {"id": "magicka", "value": 150, "max": 150, "base": 150, "rate": 3}, {"id": "stamina", "value": 512, "max": 578, "base": 540, "rate": 14.23}], "burden": {"carried": 132, "capacity": 684.1}, "movement": {"speed": 120, "noise": 0, "shoutRecovery": 30}, "defence": {"armor": 608.59, "damageResist": {"value": 85.03, "cap": 80}, "resists": [{"id": "fire", "value": 83, "cap": 85}, {"id": "frost", "value": 83, "cap": 85}, {"id": "shock", "value": 83, "cap": 85}, {"id": "poison", "value": 139, "cap": 85}, {"id": "magic", "value": 110, "cap": 85}, {"id": "disease", "value": 89, "cap": 100}]}, "offence": {"hands": [{"hand": "right", "name": "Daedric Bow of the Inferno", "kind": "bow", "damage": 190.37, "speed": 0.81, "reach": 0.7, "stagger": 0.09}], "arrow": {"name": "Daedric Arrow", "damage": 20}, "critChance": 0}, "skills": [{"id": "one-handed", "name": "One-Handed", "group": "warrior", "level": 100, "base": 100, "mod": 35}, {"id": "two-handed", "name": "Two-Handed", "group": "warrior", "level": 74, "base": 74, "mod": 0}, {"id": "archery", "name": "Archery", "group": "warrior", "level": 20, "base": 20, "mod": 70}, {"id": "block", "name": "Block", "group": "warrior", "level": 92, "base": 92, "mod": 0}, {"id": "smithing", "name": "Smithing", "group": "warrior", "level": 100, "base": 100, "mod": 0}, {"id": "heavy-armor", "name": "Heavy Armor", "group": "warrior", "level": 11, "base": 11, "mod": 0}, {"id": "alteration", "name": "Alteration", "group": "mage", "level": 75, "base": 75, "mod": 0}, {"id": "conjuration", "name": "Conjuration", "group": "mage", "level": 61, "base": 61, "mod": 0}, {"id": "destruction", "name": "Destruction", "group": "mage", "level": 19, "base": 19, "mod": 0}, {"id": "enchanting", "name": "Enchanting", "group": "mage", "level": 100, "base": 100, "mod": 0}, {"id": "illusion", "name": "Illusion", "group": "mage", "level": 97, "base": 97, "mod": 48}, {"id": "restoration", "name": "Restoration", "group": "mage", "level": 48, "base": 48, "mod": 0}, {"id": "light-armor", "name": "Light Armor", "group": "thief", "level": 105, "base": 100, "mod": 0}, {"id": "sneak", "name": "Sneak", "group": "thief", "level": 105, "base": 100, "mod": 10}, {"id": "lockpicking", "name": "Lockpicking", "group": "thief", "level": 100, "base": 100, "mod": 0}, {"id": "pickpocket", "name": "Pickpocket", "group": "thief", "level": 100, "base": 100, "mod": 0}, {"id": "speech", "name": "Speech", "group": "thief", "level": 105, "base": 100, "mod": 0}, {"id": "alchemy", "name": "Alchemy", "group": "thief", "level": 100, "base": 100, "mod": 0}], "spells": [{"name": "Healing", "school": "restoration", "tier": "novice", "cost": 13, "perSecond": true}, {"name": "Beast Form", "school": "power", "tier": "", "cost": 0, "perSecond": false}]},
+          {"follower": true, "form": 5012, "file": "Lodestar/portraits/kelsa-389fd227ec349de0.png", "name": "Athis", "race": "Nord", "raceId": "NordRace", "sex": "female", "level": 41, "beast": "werewolf", "vitals": [{"id": "health", "value": 398, "max": 415, "base": 415, "rate": 1.47}, {"id": "magicka", "value": 150, "max": 150, "base": 150, "rate": 3}, {"id": "stamina", "value": 512, "max": 578, "base": 540, "rate": 14.23}], "burden": {"carried": 132, "capacity": 684.1}, "movement": {"speed": 120, "noise": 0, "shoutRecovery": 30}, "defence": {"armor": 608.59, "damageResist": {"value": 85.03, "cap": 80}, "resists": [{"id": "fire", "value": 83, "cap": 85}, {"id": "frost", "value": 83, "cap": 85}, {"id": "shock", "value": 83, "cap": 85}, {"id": "poison", "value": 139, "cap": 85}, {"id": "magic", "value": 110, "cap": 85}, {"id": "disease", "value": 89, "cap": 100}]}, "offence": {"hands": [{"hand": "right", "name": "Daedric Bow of the Inferno", "kind": "bow", "damage": 190.37, "speed": 0.81, "reach": 0.7, "stagger": 0.09}], "arrow": {"name": "Daedric Arrow", "damage": 20}, "critChance": 0}, "skills": [{"id": "one-handed", "name": "One-Handed", "group": "warrior", "level": 100, "base": 100, "mod": 35}, {"id": "two-handed", "name": "Two-Handed", "group": "warrior", "level": 74, "base": 74, "mod": 0}, {"id": "archery", "name": "Archery", "group": "warrior", "level": 20, "base": 20, "mod": 70}, {"id": "block", "name": "Block", "group": "warrior", "level": 92, "base": 92, "mod": 0}, {"id": "smithing", "name": "Smithing", "group": "warrior", "level": 100, "base": 100, "mod": 0}, {"id": "heavy-armor", "name": "Heavy Armor", "group": "warrior", "level": 11, "base": 11, "mod": 0}, {"id": "alteration", "name": "Alteration", "group": "mage", "level": 75, "base": 75, "mod": 0}, {"id": "conjuration", "name": "Conjuration", "group": "mage", "level": 61, "base": 61, "mod": 0}, {"id": "destruction", "name": "Destruction", "group": "mage", "level": 19, "base": 19, "mod": 0}, {"id": "enchanting", "name": "Enchanting", "group": "mage", "level": 100, "base": 100, "mod": 0}, {"id": "illusion", "name": "Illusion", "group": "mage", "level": 97, "base": 97, "mod": 48}, {"id": "restoration", "name": "Restoration", "group": "mage", "level": 48, "base": 48, "mod": 0}, {"id": "light-armor", "name": "Light Armor", "group": "thief", "level": 105, "base": 100, "mod": 0}, {"id": "sneak", "name": "Sneak", "group": "thief", "level": 105, "base": 100, "mod": 10}, {"id": "lockpicking", "name": "Lockpicking", "group": "thief", "level": 100, "base": 100, "mod": 0}, {"id": "pickpocket", "name": "Pickpocket", "group": "thief", "level": 100, "base": 100, "mod": 0}, {"id": "speech", "name": "Speech", "group": "thief", "level": 105, "base": 100, "mod": 0}, {"id": "alchemy", "name": "Alchemy", "group": "thief", "level": 100, "base": 100, "mod": 0}], "spells": [{"name": "Healing", "school": "restoration", "tier": "novice", "cost": 13, "perSecond": true}, {"name": "Beast Form", "school": "power", "tier": "", "cost": 0, "perSecond": false}]},
+          {"follower": true, "form": 5013, "file": "Lodestar/portraits/vulkus-ee94684da3be4918.png", "name": "Njada Stonearm", "race": "Nord", "raceId": "NordRace", "sex": "female", "level": 44, "beast": "", "vitals": [{"id": "health", "value": 398, "max": 415, "base": 415, "rate": 1.47}, {"id": "magicka", "value": 150, "max": 150, "base": 150, "rate": 3}, {"id": "stamina", "value": 512, "max": 578, "base": 540, "rate": 14.23}], "burden": {"carried": 132, "capacity": 684.1}, "movement": {"speed": 120, "noise": 0, "shoutRecovery": 30}, "defence": {"armor": 608.59, "damageResist": {"value": 85.03, "cap": 80}, "resists": [{"id": "fire", "value": 83, "cap": 85}, {"id": "frost", "value": 83, "cap": 85}, {"id": "shock", "value": 83, "cap": 85}, {"id": "poison", "value": 139, "cap": 85}, {"id": "magic", "value": 110, "cap": 85}, {"id": "disease", "value": 89, "cap": 100}]}, "offence": {"hands": [{"hand": "right", "name": "Steel Sword", "kind": "sword", "damage": 11, "speed": 1, "reach": 1, "stagger": 0.75}], "arrow": null, "critChance": 0}, "skills": [{"id": "one-handed", "name": "One-Handed", "group": "warrior", "level": 60, "base": 60, "mod": 0}, {"id": "two-handed", "name": "Two-Handed", "group": "warrior", "level": 44, "base": 44, "mod": 0}, {"id": "archery", "name": "Archery", "group": "warrior", "level": 15, "base": 15, "mod": 0}, {"id": "block", "name": "Block", "group": "warrior", "level": 55, "base": 55, "mod": 0}, {"id": "smithing", "name": "Smithing", "group": "warrior", "level": 60, "base": 60, "mod": 0}, {"id": "heavy-armor", "name": "Heavy Armor", "group": "warrior", "level": 15, "base": 15, "mod": 0}, {"id": "alteration", "name": "Alteration", "group": "mage", "level": 45, "base": 45, "mod": 0}, {"id": "conjuration", "name": "Conjuration", "group": "mage", "level": 37, "base": 37, "mod": 0}, {"id": "destruction", "name": "Destruction", "group": "mage", "level": 15, "base": 15, "mod": 0}, {"id": "enchanting", "name": "Enchanting", "group": "mage", "level": 60, "base": 60, "mod": 0}, {"id": "illusion", "name": "Illusion", "group": "mage", "level": 58, "base": 58, "mod": 0}, {"id": "restoration", "name": "Restoration", "group": "mage", "level": 29, "base": 29, "mod": 0}, {"id": "light-armor", "name": "Light Armor", "group": "thief", "level": 63, "base": 60, "mod": 0}, {"id": "sneak", "name": "Sneak", "group": "thief", "level": 63, "base": 60, "mod": 0}, {"id": "lockpicking", "name": "Lockpicking", "group": "thief", "level": 60, "base": 60, "mod": 0}, {"id": "pickpocket", "name": "Pickpocket", "group": "thief", "level": 60, "base": 60, "mod": 0}, {"id": "speech", "name": "Speech", "group": "thief", "level": 63, "base": 60, "mod": 0}, {"id": "alchemy", "name": "Alchemy", "group": "thief", "level": 60, "base": 60, "mod": 0}], "spells": []}
+        ],
+        "character": {
+          "name": "Ysolda Morningstar-Silverblood the Unbroken, Hero of a Thousand Mods",
+          "race": "Snow Elf of the Forgotten Vale (Custom Race)",
+          "raceId": "SnowElfCustomRace",
+          "sex": "female",
+          "level": 65535,
+          "xp": 987654321.5,
+          "xpNeeded": 1638450,
+          "perks": 1234,
+          "dragonSouls": 99999,
+          "beast": "werewolf",
+          "trainings": {
+            "used": 12,
+            "max": 5
+          },
+          "vitals": [
+            {
+              "id": "health",
+              "value": 123456.78,
+              "max": 123456.78,
+              "base": 9000,
+              "rate": 1234.5
+            },
+            {
+              "id": "magicka",
+              "value": 0,
+              "max": 0,
+              "base": 0,
+              "rate": 0
+            },
+            {
+              "id": "stamina",
+              "value": -20,
+              "max": 99999,
+              "base": 99999,
+              "rate": -3
+            }
+          ],
+          "burden": {
+            "carried": 99999.9,
+            "capacity": 300
+          },
+          "movement": {
+            "speed": 999,
+            "noise": 250,
+            "shoutRecovery": 0
+          },
+          "defence": {
+            "armor": 99999.99,
+            "damageResist": {
+              "value": 11999,
+              "cap": 80
+            },
+            "resists": [
+              {
+                "id": "fire",
+                "value": -300,
+                "cap": 85
+              },
+              {
+                "id": "frost",
+                "value": 1000,
+                "cap": 85
+              },
+              {
+                "id": "shock",
+                "value": 85,
+                "cap": 85
+              },
+              {
+                "id": "poison",
+                "value": 84.99,
+                "cap": 85
+              },
+              {
+                "id": "magic",
+                "value": -100,
+                "cap": 85
+              },
+              {
+                "id": "disease",
+                "value": 250,
+                "cap": 100
+              }
+            ]
+          },
+          "offence": {
+            "hands": [
+              {
+                "hand": "right",
+                "name": "Ancient Nord Greatsword of the Blessed and Thrice-Tempered Northern Winds",
+                "kind": "greatsword",
+                "damage": 99999.99,
+                "speed": 0.004,
+                "reach": 12.5,
+                "stagger": 9.999
+              },
+              {
+                "hand": "left",
+                "name": "Staff of Magnus",
+                "kind": "staff",
+                "damage": 0,
+                "speed": 1,
+                "reach": 1,
+                "stagger": 0
+              }
+            ],
+            "arrow": {
+              "name": "Ancient Nord Arrow of Extraordinarily Long Naming",
+              "damage": 12345
+            },
+            "critChance": 100
+          },
+          "skills": [
+            {
+              "id": "one-handed",
+              "name": "One-Handed",
+              "group": "warrior",
+              "level": 0,
+              "base": 0,
+              "progress": 0.0,
+              "legendary": 0,
+              "mod": 500
+            },
+            {
+              "id": "two-handed",
+              "name": "Two-Handed",
+              "group": "warrior",
+              "level": 1,
+              "base": 1,
+              "progress": 0.37,
+              "legendary": 0,
+              "mod": 0
+            },
+            {
+              "id": "archery",
+              "name": "Archery",
+              "group": "warrior",
+              "level": 100,
+              "base": 100,
+              "progress": 0.74,
+              "legendary": 99,
+              "mod": 0
+            },
+            {
+              "id": "block",
+              "name": "Block",
+              "group": "warrior",
+              "level": 250,
+              "base": 250,
+              "progress": 0.11,
+              "legendary": 0,
+              "mod": 0
+            },
+            {
+              "id": "smithing",
+              "name": "Smithing",
+              "group": "warrior",
+              "level": 9999,
+              "base": 9999,
+              "progress": 0.48,
+              "legendary": 0,
+              "mod": 0
+            },
+            {
+              "id": "heavy-armor",
+              "name": "Heavy Armor",
+              "group": "warrior",
+              "level": 99,
+              "base": 99,
+              "progress": 0.85,
+              "legendary": 0,
+              "mod": 0
+            },
+            {
+              "id": "alteration",
+              "name": "Alteration",
+              "group": "mage",
+              "level": 15,
+              "base": 15,
+              "progress": 0.22,
+              "legendary": 0,
+              "mod": -25
+            },
+            {
+              "id": "conjuration",
+              "name": "Conjuration",
+              "group": "mage",
+              "level": 16,
+              "base": 16,
+              "progress": 0.59,
+              "legendary": 0,
+              "mod": 0
+            },
+            {
+              "id": "destruction",
+              "name": "Destruction",
+              "group": "mage",
+              "level": 17,
+              "base": 17,
+              "progress": 0.96,
+              "legendary": 0,
+              "mod": 0
+            },
+            {
+              "id": "enchanting",
+              "name": "Enchanting",
+              "group": "mage",
+              "level": 18,
+              "base": 18,
+              "progress": 0.33,
+              "legendary": 0,
+              "mod": 0
+            },
+            {
+              "id": "illusion",
+              "name": "Illusion",
+              "group": "mage",
+              "level": 19,
+              "base": 19,
+              "progress": 0.7,
+              "legendary": 0,
+              "mod": 0
+            },
+            {
+              "id": "restoration",
+              "name": "Restoration",
+              "group": "mage",
+              "level": 20,
+              "base": 20,
+              "progress": 0.07,
+              "legendary": 0,
+              "mod": 0
+            },
+            {
+              "id": "light-armor",
+              "name": "Light Armor",
+              "group": "thief",
+              "level": 21,
+              "base": 21,
+              "progress": 0.44,
+              "legendary": 0,
+              "mod": 0
+            },
+            {
+              "id": "sneak",
+              "name": "Sneak",
+              "group": "thief",
+              "level": 22,
+              "base": 22,
+              "progress": 0.81,
+              "legendary": 0,
+              "mod": 99999
+            },
+            {
+              "id": "lockpicking",
+              "name": "Hand to Hand",
+              "group": "thief",
+              "level": 23,
+              "base": 23,
+              "progress": 0.18,
+              "legendary": 0,
+              "mod": 0
+            },
+            {
+              "id": "pickpocket",
+              "name": "Security",
+              "group": "thief",
+              "level": 24,
+              "base": 24,
+              "progress": 0.55,
+              "legendary": 0,
+              "mod": 0
+            },
+            {
+              "id": "speech",
+              "name": "Speech",
+              "group": "thief",
+              "level": 25,
+              "base": 25,
+              "progress": 0.92,
+              "legendary": 12,
+              "mod": 0
+            },
+            {
+              "id": "alchemy",
+              "name": "Alchemy and Herbal Lore of the Northern Reaches",
+              "group": "thief",
+              "level": 26,
+              "base": 26,
+              "progress": 0.29,
+              "legendary": 0,
+              "mod": 0
+            }
+          ],
+          "factions": {
+            "guilds": [
+              {
+                "id": "dark-brotherhood",
+                "name": "The Dark Brotherhood",
+                "rank": "Listener"
+              },
+              {
+                "id": "thieves-guild",
+                "name": "Thieves Guild",
+                "rank": "Guild Master"
+              },
+              {
+                "id": "orc-friend",
+                "name": "Blood-Kin of the Orcs",
+                "rank": "Blood-Sister"
+              },
+              {
+                "id": "college",
+                "name": "College of Winterhold",
+                "rank": "Arch-Mage"
+              },
+              {
+                "id": "companions",
+                "name": "The Companions",
+                "rank": "Harbinger"
+              },
+              {
+                "id": "imperial-legion",
+                "name": "Imperial Legion",
+                "rank": "Legate"
+              },
+              {
+                "id": "greybeards",
+                "name": "The Greybeards",
+                "rank": "Ysmir"
+              },
+              {
+                "id": "bards-college",
+                "name": "Bards College",
+                "rank": "Bard"
+              },
+              {
+                "id": "dawnguard",
+                "name": "Dawnguard",
+                "rank": "Vampire Hunter"
+              },
+              {
+                "id": "telvanni",
+                "name": "House Telvanni",
+                "rank": "Honorary Member"
+              },
+              {
+                "id": "stormcloaks",
+                "name": "Stormcloaks",
+                "rank": "Stormblade"
+              },
+              {
+                "id": "volkihar",
+                "name": "Volkihar Vampire Clan of the Eternal Night and the Soul Cairn",
+                "rank": "Vampire Lord Ascendant of the Hidden Court"
+              }
+            ],
+            "thanes": [
+              {
+                "id": "eastmarch",
+                "hold": "Eastmarch",
+                "city": "Windhelm",
+                "earned": true
+              },
+              {
+                "id": "falkreath",
+                "hold": "Falkreath Hold",
+                "city": "Falkreath",
+                "earned": true
+              },
+              {
+                "id": "haafingar",
+                "hold": "Haafingar",
+                "city": "Solitude",
+                "earned": true
+              },
+              {
+                "id": "hjaalmarch",
+                "hold": "Hjaalmarch",
+                "city": "Morthal",
+                "earned": true
+              },
+              {
+                "id": "pale",
+                "hold": "The Pale",
+                "city": "Dawnstar",
+                "earned": true
+              },
+              {
+                "id": "reach",
+                "hold": "The Reach",
+                "city": "Markarth",
+                "earned": true
+              },
+              {
+                "id": "rift",
+                "hold": "The Rift",
+                "city": "Riften",
+                "earned": true
+              },
+              {
+                "id": "whiterun",
+                "hold": "Whiterun Hold",
+                "city": "Whiterun",
+                "earned": true
+              },
+              {
+                "id": "winterhold",
+                "hold": "Winterhold",
+                "city": "Winterhold",
+                "earned": true
+              }
+            ],
+            "champions": [
+              {
+                "id": "azura",
+                "name": "Azura",
+                "earned": true
+              },
+              {
+                "id": "boethiah",
+                "name": "Boethiah",
+                "earned": true
+              },
+              {
+                "id": "clavicus-vile",
+                "name": "Clavicus Vile",
+                "earned": true
+              },
+              {
+                "id": "hermaeus-mora",
+                "name": "Hermaeus Mora",
+                "earned": true
+              },
+              {
+                "id": "hircine",
+                "name": "Hircine",
+                "earned": true
+              },
+              {
+                "id": "malacath",
+                "name": "Malacath",
+                "earned": true
+              },
+              {
+                "id": "mehrunes-dagon",
+                "name": "Mehrunes Dagon",
+                "earned": true
+              },
+              {
+                "id": "mephala",
+                "name": "Mephala",
+                "earned": true
+              },
+              {
+                "id": "meridia",
+                "name": "Meridia",
+                "earned": true
+              },
+              {
+                "id": "molag-bal",
+                "name": "Molag Bal",
+                "earned": true
+              },
+              {
+                "id": "namira",
+                "name": "Namira",
+                "earned": true
+              },
+              {
+                "id": "nocturnal",
+                "name": "Nocturnal",
+                "earned": true
+              },
+              {
+                "id": "peryite",
+                "name": "Peryite",
+                "earned": true
+              },
+              {
+                "id": "sanguine",
+                "name": "Sanguine",
+                "earned": true
+              },
+              {
+                "id": "sheogorath",
+                "name": "Sheogorath",
+                "earned": true
+              },
+              {
+                "id": "vaermina",
+                "name": "Vaermina",
+                "earned": true
+              }
+            ]
+          }
+        },
+        "player": { "level": 65535, "xp": 987654321098.5, "levelThreshold": 1638450 },
+        "date": "Middas, 12:59 AM, 28th of Evening Star (The Old Life Festival, by the reckoning of the Imperial Geographic Society), 4E 1201",
+        "history": [
+          { "text": "Quicksaving...", "when": "Loredas, 1:00 AM, 30th of Evening Star" },
+          {
+            "text": "Ancient Nord Greatsword of the Blessed and Thrice-Tempered Northern Winds <font color='#C0392B'>(Stolen)</font> Added [2]",
+            "when": "Loredas, 1:07 AM, 30th of Evening Star"
+          },
+          { "text": "$Lodestar_ItemAdded{Ebony Ingot}{24} [3]", "when": "Loredas, 1:14 AM, 30th of Evening Star" },
+          { "text": "You&nbsp;cannot&nbsp;wait&nbsp;while&nbsp;enemies&nbsp;are&nbsp;nearby. [4]", "when": "Loredas, 1:21 AM, 30th of Evening Star" },
+          { "text": "Þórr’s Hǫrgr — “Æsir-blessed” amulet ✦ 龍の骨 ✦ Довакин Added [5]", "when": "Loredas, 1:28 AM, 30th of Evening Star" },
+          {
+            "text": "<font face='$EverywhereBoldFont' size='20'>Skyrim Script Extender</font> has finished loading every one of the plugins it found. [6]",
+            "when": ""
+          },
+          { "text": "Gold (2147483647) Removed [7]", "when": "Loredas, 1:42 AM, 30th of Evening Star" },
+          {
+            "text": "A very long line that a quest mod wrote without thinking how wide a notification can be: you have found the fourth of the seventeen fragments of the Shattered Aetherium Lexicon of Arkngthamz-Phng, and the remaining thirteen are marked on your map. [8]",
+            "when": "Loredas, 1:49 AM, 30th of Evening Star"
+          },
+          {
+            "text": "Supercalifragilisticexpialidocious_NoSpacesAtAll_ModdedItemEditorID_0x05FE01A2_ThatCannotBreakAnywhereOnTheLine_Added [9]",
+            "when": "Loredas, 1:56 AM, 30th of Evening Star"
+          },
+          { "text": "$SKILL_INCREASED [10]", "when": "Loredas, 1:03 AM, 30th of Evening Star" },
+          { "text": "Quicksaving...", "when": "Loredas, 1:10 AM, 30th of Evening Star" },
+          {
+            "text": "Ancient Nord Greatsword of the Blessed and Thrice-Tempered Northern Winds <font color='#C0392B'>(Stolen)</font> Added [12]",
+            "when": "Loredas, 1:17 AM, 30th of Evening Star"
+          },
+          { "text": "$Lodestar_ItemAdded{Ebony Ingot}{24} [13]", "when": "Loredas, 1:24 AM, 30th of Evening Star" },
+          { "text": "You&nbsp;cannot&nbsp;wait&nbsp;while&nbsp;enemies&nbsp;are&nbsp;nearby. [14]", "when": "Loredas, 1:31 AM, 30th of Evening Star" },
+          { "text": "Þórr’s Hǫrgr — “Æsir-blessed” amulet ✦ 龍の骨 ✦ Довакин Added [15]", "when": "Loredas, 1:38 AM, 30th of Evening Star" },
+          {
+            "text": "<font face='$EverywhereBoldFont' size='20'>Skyrim Script Extender</font> has finished loading every one of the plugins it found. [16]",
+            "when": "Loredas, 1:45 AM, 30th of Evening Star"
+          },
+          { "text": "Gold (2147483647) Removed [17]", "when": "Loredas, 1:52 AM, 30th of Evening Star" },
+          {
+            "text": "A very long line that a quest mod wrote without thinking how wide a notification can be: you have found the fourth of the seventeen fragments of the Shattered Aetherium Lexicon of Arkngthamz-Phng, and the remaining thirteen are marked on your map. [18]",
+            "when": "Loredas, 2:59 AM, 30th of Evening Star"
+          },
+          {
+            "text": "Supercalifragilisticexpialidocious_NoSpacesAtAll_ModdedItemEditorID_0x05FE01A2_ThatCannotBreakAnywhereOnTheLine_Added [19]",
+            "when": "Loredas, 2:06 AM, 30th of Evening Star"
+          },
+          { "text": "$SKILL_INCREASED [20]", "when": "Loredas, 2:13 AM, 30th of Evening Star" },
+          { "text": "Quicksaving...", "when": "Loredas, 2:20 AM, 30th of Evening Star" },
+          {
+            "text": "Ancient Nord Greatsword of the Blessed and Thrice-Tempered Northern Winds <font color='#C0392B'>(Stolen)</font> Added [22]",
+            "when": "Loredas, 2:27 AM, 30th of Evening Star"
+          },
+          { "text": "$Lodestar_ItemAdded{Ebony Ingot}{24} [23]", "when": "Loredas, 2:34 AM, 30th of Evening Star" },
+          { "text": "You&nbsp;cannot&nbsp;wait&nbsp;while&nbsp;enemies&nbsp;are&nbsp;nearby. [24]", "when": "Loredas, 2:41 AM, 30th of Evening Star" },
+          { "text": "Þórr’s Hǫrgr — “Æsir-blessed” amulet ✦ 龍の骨 ✦ Довакин Added [25]", "when": "Loredas, 2:48 AM, 30th of Evening Star" },
+          {
+            "text": "<font face='$EverywhereBoldFont' size='20'>Skyrim Script Extender</font> has finished loading every one of the plugins it found. [26]",
+            "when": "Loredas, 2:55 AM, 30th of Evening Star"
+          },
+          { "text": "Gold (2147483647) Removed [27]", "when": "Loredas, 2:02 AM, 30th of Evening Star" },
+          {
+            "text": "A very long line that a quest mod wrote without thinking how wide a notification can be: you have found the fourth of the seventeen fragments of the Shattered Aetherium Lexicon of Arkngthamz-Phng, and the remaining thirteen are marked on your map. [28]",
+            "when": "Loredas, 2:09 AM, 30th of Evening Star"
+          },
+          {
+            "text": "Supercalifragilisticexpialidocious_NoSpacesAtAll_ModdedItemEditorID_0x05FE01A2_ThatCannotBreakAnywhereOnTheLine_Added [29]",
+            "when": ""
+          },
+          { "text": "$SKILL_INCREASED [30]", "when": "Loredas, 2:23 AM, 30th of Evening Star" },
+          { "text": "Quicksaving...", "when": "Loredas, 2:30 AM, 30th of Evening Star" },
+          {
+            "text": "Ancient Nord Greatsword of the Blessed and Thrice-Tempered Northern Winds <font color='#C0392B'>(Stolen)</font> Added [32]",
+            "when": "Loredas, 2:37 AM, 30th of Evening Star"
+          },
+          { "text": "$Lodestar_ItemAdded{Ebony Ingot}{24} [33]", "when": "Loredas, 2:44 AM, 30th of Evening Star" },
+          { "text": "You&nbsp;cannot&nbsp;wait&nbsp;while&nbsp;enemies&nbsp;are&nbsp;nearby. [34]", "when": "Loredas, 2:51 AM, 30th of Evening Star" },
+          { "text": "Þórr’s Hǫrgr — “Æsir-blessed” amulet ✦ 龍の骨 ✦ Довакин Added [35]", "when": "Loredas, 3:58 AM, 30th of Evening Star" },
+          {
+            "text": "<font face='$EverywhereBoldFont' size='20'>Skyrim Script Extender</font> has finished loading every one of the plugins it found. [36]",
+            "when": "Loredas, 3:05 AM, 30th of Evening Star"
+          },
+          { "text": "Gold (2147483647) Removed [37]", "when": "Loredas, 3:12 AM, 30th of Evening Star" },
+          {
+            "text": "A very long line that a quest mod wrote without thinking how wide a notification can be: you have found the fourth of the seventeen fragments of the Shattered Aetherium Lexicon of Arkngthamz-Phng, and the remaining thirteen are marked on your map. [38]",
+            "when": "Loredas, 3:19 AM, 30th of Evening Star"
+          },
+          {
+            "text": "Supercalifragilisticexpialidocious_NoSpacesAtAll_ModdedItemEditorID_0x05FE01A2_ThatCannotBreakAnywhereOnTheLine_Added [39]",
+            "when": "Loredas, 3:26 AM, 30th of Evening Star"
+          },
+          { "text": "$SKILL_INCREASED [40]", "when": "Loredas, 3:33 AM, 30th of Evening Star" },
+          { "text": "Quicksaving...", "when": "Loredas, 3:40 AM, 30th of Evening Star" },
+          {
+            "text": "Ancient Nord Greatsword of the Blessed and Thrice-Tempered Northern Winds <font color='#C0392B'>(Stolen)</font> Added [42]",
+            "when": "Loredas, 3:47 AM, 30th of Evening Star"
+          },
+          { "text": "$Lodestar_ItemAdded{Ebony Ingot}{24} [43]", "when": "Loredas, 3:54 AM, 30th of Evening Star" },
+          { "text": "You&nbsp;cannot&nbsp;wait&nbsp;while&nbsp;enemies&nbsp;are&nbsp;nearby. [44]", "when": "Loredas, 3:01 AM, 30th of Evening Star" },
+          { "text": "Þórr’s Hǫrgr — “Æsir-blessed” amulet ✦ 龍の骨 ✦ Довакин Added [45]", "when": "Loredas, 3:08 AM, 30th of Evening Star" },
+          {
+            "text": "<font face='$EverywhereBoldFont' size='20'>Skyrim Script Extender</font> has finished loading every one of the plugins it found. [46]",
+            "when": "Loredas, 3:15 AM, 30th of Evening Star"
+          },
+          { "text": "Gold (2147483647) Removed [47]", "when": "Loredas, 3:22 AM, 30th of Evening Star" },
+          {
+            "text": "A very long line that a quest mod wrote without thinking how wide a notification can be: you have found the fourth of the seventeen fragments of the Shattered Aetherium Lexicon of Arkngthamz-Phng, and the remaining thirteen are marked on your map. [48]",
+            "when": "Loredas, 3:29 AM, 30th of Evening Star"
+          },
+          {
+            "text": "Supercalifragilisticexpialidocious_NoSpacesAtAll_ModdedItemEditorID_0x05FE01A2_ThatCannotBreakAnywhereOnTheLine_Added [49]",
+            "when": "Loredas, 3:36 AM, 30th of Evening Star"
+          },
+          { "text": "$SKILL_INCREASED [50]", "when": "Loredas, 3:43 AM, 30th of Evening Star" },
+          { "text": "Quicksaving...", "when": "Loredas, 3:50 AM, 30th of Evening Star" },
+          {
+            "text": "Ancient Nord Greatsword of the Blessed and Thrice-Tempered Northern Winds <font color='#C0392B'>(Stolen)</font> Added [52]",
+            "when": ""
+          },
+          { "text": "$Lodestar_ItemAdded{Ebony Ingot}{24} [53]", "when": "Loredas, 4:04 AM, 30th of Evening Star" },
+          { "text": "You&nbsp;cannot&nbsp;wait&nbsp;while&nbsp;enemies&nbsp;are&nbsp;nearby. [54]", "when": "Loredas, 4:11 AM, 30th of Evening Star" },
+          { "text": "Þórr’s Hǫrgr — “Æsir-blessed” amulet ✦ 龍の骨 ✦ Довакин Added [55]", "when": "Loredas, 4:18 AM, 30th of Evening Star" },
+          {
+            "text": "<font face='$EverywhereBoldFont' size='20'>Skyrim Script Extender</font> has finished loading every one of the plugins it found. [56]",
+            "when": "Loredas, 4:25 AM, 30th of Evening Star"
+          },
+          { "text": "Gold (2147483647) Removed [57]", "when": "Loredas, 4:32 AM, 30th of Evening Star" },
+          {
+            "text": "A very long line that a quest mod wrote without thinking how wide a notification can be: you have found the fourth of the seventeen fragments of the Shattered Aetherium Lexicon of Arkngthamz-Phng, and the remaining thirteen are marked on your map. [58]",
+            "when": "Loredas, 4:39 AM, 30th of Evening Star"
+          },
+          {
+            "text": "Supercalifragilisticexpialidocious_NoSpacesAtAll_ModdedItemEditorID_0x05FE01A2_ThatCannotBreakAnywhereOnTheLine_Added [59]",
+            "when": "Loredas, 4:46 AM, 30th of Evening Star"
+          },
+          { "text": "$SKILL_INCREASED [60]", "when": "Loredas, 4:53 AM, 30th of Evening Star" },
+          { "text": "Quicksaving...", "when": "Loredas, 4:00 AM, 30th of Evening Star" },
+          {
+            "text": "Ancient Nord Greatsword of the Blessed and Thrice-Tempered Northern Winds <font color='#C0392B'>(Stolen)</font> Added [62]",
+            "when": "Loredas, 4:07 AM, 30th of Evening Star"
+          },
+          { "text": "$Lodestar_ItemAdded{Ebony Ingot}{24} [63]", "when": "Loredas, 4:14 AM, 30th of Evening Star" },
+          { "text": "You&nbsp;cannot&nbsp;wait&nbsp;while&nbsp;enemies&nbsp;are&nbsp;nearby. [64]", "when": "Loredas, 4:21 AM, 30th of Evening Star" },
+          { "text": "Þórr’s Hǫrgr — “Æsir-blessed” amulet ✦ 龍の骨 ✦ Довакин Added [65]", "when": "Loredas, 4:28 AM, 30th of Evening Star" },
+          {
+            "text": "<font face='$EverywhereBoldFont' size='20'>Skyrim Script Extender</font> has finished loading every one of the plugins it found. [66]",
+            "when": "Loredas, 4:35 AM, 30th of Evening Star"
+          },
+          { "text": "Gold (2147483647) Removed [67]", "when": "Loredas, 4:42 AM, 30th of Evening Star" },
+          {
+            "text": "A very long line that a quest mod wrote without thinking how wide a notification can be: you have found the fourth of the seventeen fragments of the Shattered Aetherium Lexicon of Arkngthamz-Phng, and the remaining thirteen are marked on your map. [68]",
+            "when": "Loredas, 4:49 AM, 30th of Evening Star"
+          },
+          {
+            "text": "Supercalifragilisticexpialidocious_NoSpacesAtAll_ModdedItemEditorID_0x05FE01A2_ThatCannotBreakAnywhereOnTheLine_Added [69]",
+            "when": "Loredas, 5:56 AM, 30th of Evening Star"
+          },
+          { "text": "$SKILL_INCREASED [70]", "when": "Loredas, 5:03 AM, 30th of Evening Star" },
+          { "text": "Quicksaving...", "when": "Loredas, 5:10 AM, 30th of Evening Star" },
+          {
+            "text": "Ancient Nord Greatsword of the Blessed and Thrice-Tempered Northern Winds <font color='#C0392B'>(Stolen)</font> Added [72]",
+            "when": "Loredas, 5:17 AM, 30th of Evening Star"
+          },
+          { "text": "$Lodestar_ItemAdded{Ebony Ingot}{24} [73]", "when": "Loredas, 5:24 AM, 30th of Evening Star" },
+          { "text": "You&nbsp;cannot&nbsp;wait&nbsp;while&nbsp;enemies&nbsp;are&nbsp;nearby. [74]", "when": "Loredas, 5:31 AM, 30th of Evening Star" },
+          { "text": "Þórr’s Hǫrgr — “Æsir-blessed” amulet ✦ 龍の骨 ✦ Довакин Added [75]", "when": "" },
+          {
+            "text": "<font face='$EverywhereBoldFont' size='20'>Skyrim Script Extender</font> has finished loading every one of the plugins it found. [76]",
+            "when": "Loredas, 5:45 AM, 30th of Evening Star"
+          },
+          { "text": "Gold (2147483647) Removed [77]", "when": "Loredas, 5:52 AM, 30th of Evening Star" },
+          {
+            "text": "A very long line that a quest mod wrote without thinking how wide a notification can be: you have found the fourth of the seventeen fragments of the Shattered Aetherium Lexicon of Arkngthamz-Phng, and the remaining thirteen are marked on your map. [78]",
+            "when": "Loredas, 5:59 AM, 30th of Evening Star"
+          },
+          {
+            "text": "Supercalifragilisticexpialidocious_NoSpacesAtAll_ModdedItemEditorID_0x05FE01A2_ThatCannotBreakAnywhereOnTheLine_Added [79]",
+            "when": "Loredas, 5:06 AM, 30th of Evening Star"
+          },
+          { "text": "$SKILL_INCREASED [80]", "when": "Loredas, 5:13 AM, 30th of Evening Star" },
+          { "text": "Quicksaving...", "when": "Loredas, 5:20 AM, 30th of Evening Star" },
+          {
+            "text": "Ancient Nord Greatsword of the Blessed and Thrice-Tempered Northern Winds <font color='#C0392B'>(Stolen)</font> Added [82]",
+            "when": "Loredas, 5:27 AM, 30th of Evening Star"
+          },
+          { "text": "$Lodestar_ItemAdded{Ebony Ingot}{24} [83]", "when": "Loredas, 5:34 AM, 30th of Evening Star" },
+          { "text": "You&nbsp;cannot&nbsp;wait&nbsp;while&nbsp;enemies&nbsp;are&nbsp;nearby. [84]", "when": "Loredas, 5:41 AM, 30th of Evening Star" },
+          { "text": "Þórr’s Hǫrgr — “Æsir-blessed” amulet ✦ 龍の骨 ✦ Довакин Added [85]", "when": "Loredas, 5:48 AM, 30th of Evening Star" },
+          {
+            "text": "<font face='$EverywhereBoldFont' size='20'>Skyrim Script Extender</font> has finished loading every one of the plugins it found. [86]",
+            "when": "Loredas, 6:55 AM, 30th of Evening Star"
+          },
+          { "text": "Gold (2147483647) Removed [87]", "when": "Loredas, 6:02 AM, 30th of Evening Star" },
+          {
+            "text": "A very long line that a quest mod wrote without thinking how wide a notification can be: you have found the fourth of the seventeen fragments of the Shattered Aetherium Lexicon of Arkngthamz-Phng, and the remaining thirteen are marked on your map. [88]",
+            "when": "Loredas, 6:09 AM, 30th of Evening Star"
+          },
+          {
+            "text": "Supercalifragilisticexpialidocious_NoSpacesAtAll_ModdedItemEditorID_0x05FE01A2_ThatCannotBreakAnywhereOnTheLine_Added [89]",
+            "when": "Loredas, 6:16 AM, 30th of Evening Star"
+          },
+          { "text": "$SKILL_INCREASED [90]", "when": "Loredas, 6:23 AM, 30th of Evening Star" },
+          { "text": "Quicksaving...", "when": "Loredas, 6:30 AM, 30th of Evening Star" },
+          {
+            "text": "Ancient Nord Greatsword of the Blessed and Thrice-Tempered Northern Winds <font color='#C0392B'>(Stolen)</font> Added [92]",
+            "when": "Loredas, 6:37 AM, 30th of Evening Star"
+          },
+          { "text": "$Lodestar_ItemAdded{Ebony Ingot}{24} [93]", "when": "Loredas, 6:44 AM, 30th of Evening Star" },
+          { "text": "You&nbsp;cannot&nbsp;wait&nbsp;while&nbsp;enemies&nbsp;are&nbsp;nearby. [94]", "when": "Loredas, 6:51 AM, 30th of Evening Star" },
+          { "text": "Þórr’s Hǫrgr — “Æsir-blessed” amulet ✦ 龍の骨 ✦ Довакин Added [95]", "when": "Loredas, 6:58 AM, 30th of Evening Star" },
+          {
+            "text": "<font face='$EverywhereBoldFont' size='20'>Skyrim Script Extender</font> has finished loading every one of the plugins it found. [96]",
+            "when": "Loredas, 6:05 AM, 30th of Evening Star"
+          },
+          { "text": "Gold (2147483647) Removed [97]", "when": "Loredas, 6:12 AM, 30th of Evening Star" },
+          {
+            "text": "A very long line that a quest mod wrote without thinking how wide a notification can be: you have found the fourth of the seventeen fragments of the Shattered Aetherium Lexicon of Arkngthamz-Phng, and the remaining thirteen are marked on your map. [98]",
+            "when": ""
+          },
+          {
+            "text": "Supercalifragilisticexpialidocious_NoSpacesAtAll_ModdedItemEditorID_0x05FE01A2_ThatCannotBreakAnywhereOnTheLine_Added [99]",
+            "when": "Loredas, 6:26 AM, 30th of Evening Star"
+          },
+          { "text": "$SKILL_INCREASED [100]", "when": "Loredas, 6:33 AM, 30th of Evening Star" },
+          { "text": "Quicksaving...", "when": "Loredas, 6:40 PM, 30th of Evening Star" },
+          {
+            "text": "Ancient Nord Greatsword of the Blessed and Thrice-Tempered Northern Winds <font color='#C0392B'>(Stolen)</font> Added [102]",
+            "when": "Loredas, 6:47 PM, 30th of Evening Star"
+          },
+          { "text": "$Lodestar_ItemAdded{Ebony Ingot}{24} [103]", "when": "Loredas, 7:54 PM, 30th of Evening Star" },
+          { "text": "You&nbsp;cannot&nbsp;wait&nbsp;while&nbsp;enemies&nbsp;are&nbsp;nearby. [104]", "when": "Loredas, 7:01 PM, 30th of Evening Star" },
+          { "text": "Þórr’s Hǫrgr — “Æsir-blessed” amulet ✦ 龍の骨 ✦ Довакин Added [105]", "when": "Loredas, 7:08 PM, 30th of Evening Star" },
+          {
+            "text": "<font face='$EverywhereBoldFont' size='20'>Skyrim Script Extender</font> has finished loading every one of the plugins it found. [106]",
+            "when": "Loredas, 7:15 PM, 30th of Evening Star"
+          },
+          { "text": "Gold (2147483647) Removed [107]", "when": "Loredas, 7:22 PM, 30th of Evening Star" },
+          {
+            "text": "A very long line that a quest mod wrote without thinking how wide a notification can be: you have found the fourth of the seventeen fragments of the Shattered Aetherium Lexicon of Arkngthamz-Phng, and the remaining thirteen are marked on your map. [108]",
+            "when": "Loredas, 7:29 PM, 30th of Evening Star"
+          },
+          {
+            "text": "Supercalifragilisticexpialidocious_NoSpacesAtAll_ModdedItemEditorID_0x05FE01A2_ThatCannotBreakAnywhereOnTheLine_Added [109]",
+            "when": "Loredas, 7:36 PM, 30th of Evening Star"
+          },
+          { "text": "$SKILL_INCREASED [110]", "when": "Loredas, 7:43 PM, 30th of Evening Star" },
+          { "text": "Quicksaving...", "when": "Loredas, 7:50 PM, 30th of Evening Star" },
+          {
+            "text": "Ancient Nord Greatsword of the Blessed and Thrice-Tempered Northern Winds <font color='#C0392B'>(Stolen)</font> Added [112]",
+            "when": "Loredas, 7:57 PM, 30th of Evening Star"
+          },
+          { "text": "$Lodestar_ItemAdded{Ebony Ingot}{24} [113]", "when": "Loredas, 7:04 PM, 30th of Evening Star" },
+          { "text": "You&nbsp;cannot&nbsp;wait&nbsp;while&nbsp;enemies&nbsp;are&nbsp;nearby. [114]", "when": "Loredas, 7:11 PM, 30th of Evening Star" },
+          { "text": "Þórr’s Hǫrgr — “Æsir-blessed” amulet ✦ 龍の骨 ✦ Довакин Added [115]", "when": "Loredas, 7:18 PM, 30th of Evening Star" },
+          {
+            "text": "<font face='$EverywhereBoldFont' size='20'>Skyrim Script Extender</font> has finished loading every one of the plugins it found. [116]",
+            "when": "Loredas, 7:25 PM, 30th of Evening Star"
+          },
+          { "text": "Gold (2147483647) Removed [117]", "when": "Loredas, 7:32 PM, 30th of Evening Star" },
+          {
+            "text": "A very long line that a quest mod wrote without thinking how wide a notification can be: you have found the fourth of the seventeen fragments of the Shattered Aetherium Lexicon of Arkngthamz-Phng, and the remaining thirteen are marked on your map. [118]",
+            "when": "Loredas, 7:39 PM, 30th of Evening Star"
+          },
+          {
+            "text": "Supercalifragilisticexpialidocious_NoSpacesAtAll_ModdedItemEditorID_0x05FE01A2_ThatCannotBreakAnywhereOnTheLine_Added [119]",
+            "when": "Loredas, 7:46 PM, 30th of Evening Star"
+          },
+          { "text": "$SKILL_INCREASED [120]", "when": "Loredas, 8:53 PM, 30th of Evening Star" },
+          { "text": "Quicksaving...", "when": "" },
+          {
+            "text": "Ancient Nord Greatsword of the Blessed and Thrice-Tempered Northern Winds <font color='#C0392B'>(Stolen)</font> Added [122]",
+            "when": "Loredas, 8:07 PM, 30th of Evening Star"
+          },
+          { "text": "$Lodestar_ItemAdded{Ebony Ingot}{24} [123]", "when": "Loredas, 8:14 PM, 30th of Evening Star" },
+          { "text": "You&nbsp;cannot&nbsp;wait&nbsp;while&nbsp;enemies&nbsp;are&nbsp;nearby. [124]", "when": "Loredas, 8:21 PM, 30th of Evening Star" },
+          { "text": "Þórr’s Hǫrgr — “Æsir-blessed” amulet ✦ 龍の骨 ✦ Довакин Added [125]", "when": "Loredas, 8:28 PM, 30th of Evening Star" },
+          {
+            "text": "<font face='$EverywhereBoldFont' size='20'>Skyrim Script Extender</font> has finished loading every one of the plugins it found. [126]",
+            "when": "Loredas, 8:35 PM, 30th of Evening Star"
+          },
+          { "text": "Gold (2147483647) Removed [127]", "when": "Loredas, 8:42 PM, 30th of Evening Star" },
+          {
+            "text": "A very long line that a quest mod wrote without thinking how wide a notification can be: you have found the fourth of the seventeen fragments of the Shattered Aetherium Lexicon of Arkngthamz-Phng, and the remaining thirteen are marked on your map. [128]",
+            "when": "Loredas, 8:49 PM, 30th of Evening Star"
+          },
+          {
+            "text": "Supercalifragilisticexpialidocious_NoSpacesAtAll_ModdedItemEditorID_0x05FE01A2_ThatCannotBreakAnywhereOnTheLine_Added [129]",
+            "when": "Loredas, 8:56 PM, 30th of Evening Star"
+          },
+          { "text": "$SKILL_INCREASED [130]", "when": "Loredas, 8:03 PM, 30th of Evening Star" },
+          { "text": "Quicksaving...", "when": "Loredas, 8:10 PM, 30th of Evening Star" },
+          {
+            "text": "Ancient Nord Greatsword of the Blessed and Thrice-Tempered Northern Winds <font color='#C0392B'>(Stolen)</font> Added [132]",
+            "when": "Loredas, 8:17 PM, 30th of Evening Star"
+          },
+          { "text": "$Lodestar_ItemAdded{Ebony Ingot}{24} [133]", "when": "Loredas, 8:24 PM, 30th of Evening Star" },
+          { "text": "You&nbsp;cannot&nbsp;wait&nbsp;while&nbsp;enemies&nbsp;are&nbsp;nearby. [134]", "when": "Loredas, 8:31 PM, 30th of Evening Star" },
+          { "text": "Þórr’s Hǫrgr — “Æsir-blessed” amulet ✦ 龍の骨 ✦ Довакин Added [135]", "when": "Loredas, 8:38 PM, 30th of Evening Star" },
+          {
+            "text": "<font face='$EverywhereBoldFont' size='20'>Skyrim Script Extender</font> has finished loading every one of the plugins it found. [136]",
+            "when": "Loredas, 8:45 PM, 30th of Evening Star"
+          },
+          { "text": "Gold (2147483647) Removed [137]", "when": "Loredas, 9:52 PM, 30th of Evening Star" },
+          {
+            "text": "A very long line that a quest mod wrote without thinking how wide a notification can be: you have found the fourth of the seventeen fragments of the Shattered Aetherium Lexicon of Arkngthamz-Phng, and the remaining thirteen are marked on your map. [138]",
+            "when": "Loredas, 9:59 PM, 30th of Evening Star"
+          },
+          {
+            "text": "Supercalifragilisticexpialidocious_NoSpacesAtAll_ModdedItemEditorID_0x05FE01A2_ThatCannotBreakAnywhereOnTheLine_Added [139]",
+            "when": "Loredas, 9:06 PM, 30th of Evening Star"
+          },
+          { "text": "$SKILL_INCREASED [140]", "when": "Loredas, 9:13 PM, 30th of Evening Star" },
+          { "text": "Quicksaving...", "when": "Loredas, 9:20 PM, 30th of Evening Star" },
+          {
+            "text": "Ancient Nord Greatsword of the Blessed and Thrice-Tempered Northern Winds <font color='#C0392B'>(Stolen)</font> Added [142]",
+            "when": "Loredas, 9:27 PM, 30th of Evening Star"
+          },
+          { "text": "$Lodestar_ItemAdded{Ebony Ingot}{24} [143]", "when": "Loredas, 9:34 PM, 30th of Evening Star" },
+          { "text": "You&nbsp;cannot&nbsp;wait&nbsp;while&nbsp;enemies&nbsp;are&nbsp;nearby. [144]", "when": "" },
+          { "text": "Þórr’s Hǫrgr — “Æsir-blessed” amulet ✦ 龍の骨 ✦ Довакин Added [145]", "when": "Loredas, 9:48 PM, 30th of Evening Star" },
+          {
+            "text": "<font face='$EverywhereBoldFont' size='20'>Skyrim Script Extender</font> has finished loading every one of the plugins it found. [146]",
+            "when": "Loredas, 9:55 PM, 30th of Evening Star"
+          },
+          { "text": "Gold (2147483647) Removed [147]", "when": "Loredas, 9:02 PM, 30th of Evening Star" },
+          {
+            "text": "A very long line that a quest mod wrote without thinking how wide a notification can be: you have found the fourth of the seventeen fragments of the Shattered Aetherium Lexicon of Arkngthamz-Phng, and the remaining thirteen are marked on your map. [148]",
+            "when": "Loredas, 9:09 PM, 30th of Evening Star"
+          },
+          {
+            "text": "Supercalifragilisticexpialidocious_NoSpacesAtAll_ModdedItemEditorID_0x05FE01A2_ThatCannotBreakAnywhereOnTheLine_Added [149]",
+            "when": "Loredas, 9:16 PM, 30th of Evening Star"
+          },
+          { "text": "$SKILL_INCREASED [150]", "when": "Loredas, 9:23 PM, 30th of Evening Star" },
+          { "text": "Quicksaving...", "when": "Loredas, 9:30 PM, 30th of Evening Star" },
+          {
+            "text": "Ancient Nord Greatsword of the Blessed and Thrice-Tempered Northern Winds <font color='#C0392B'>(Stolen)</font> Added [152]",
+            "when": "Loredas, 9:37 PM, 30th of Evening Star"
+          },
+          { "text": "$Lodestar_ItemAdded{Ebony Ingot}{24} [153]", "when": "Loredas, 9:44 PM, 30th of Evening Star" },
+          { "text": "You&nbsp;cannot&nbsp;wait&nbsp;while&nbsp;enemies&nbsp;are&nbsp;nearby. [154]", "when": "Loredas, 10:51 PM, 30th of Evening Star" },
+          { "text": "Þórr’s Hǫrgr — “Æsir-blessed” amulet ✦ 龍の骨 ✦ Довакин Added [155]", "when": "Loredas, 10:58 PM, 30th of Evening Star" },
+          {
+            "text": "<font face='$EverywhereBoldFont' size='20'>Skyrim Script Extender</font> has finished loading every one of the plugins it found. [156]",
+            "when": "Loredas, 10:05 PM, 30th of Evening Star"
+          },
+          { "text": "Gold (2147483647) Removed [157]", "when": "Loredas, 10:12 PM, 30th of Evening Star" },
+          {
+            "text": "A very long line that a quest mod wrote without thinking how wide a notification can be: you have found the fourth of the seventeen fragments of the Shattered Aetherium Lexicon of Arkngthamz-Phng, and the remaining thirteen are marked on your map. [158]",
+            "when": "Loredas, 10:19 PM, 30th of Evening Star"
+          },
+          {
+            "text": "Supercalifragilisticexpialidocious_NoSpacesAtAll_ModdedItemEditorID_0x05FE01A2_ThatCannotBreakAnywhereOnTheLine_Added [159]",
+            "when": "Loredas, 10:26 PM, 30th of Evening Star"
+          },
+          { "text": "$SKILL_INCREASED [160]", "when": "Loredas, 10:33 PM, 30th of Evening Star" },
+          { "text": "Quicksaving...", "when": "Loredas, 10:40 PM, 30th of Evening Star" },
+          {
+            "text": "Ancient Nord Greatsword of the Blessed and Thrice-Tempered Northern Winds <font color='#C0392B'>(Stolen)</font> Added [162]",
+            "when": "Loredas, 10:47 PM, 30th of Evening Star"
+          },
+          { "text": "$Lodestar_ItemAdded{Ebony Ingot}{24} [163]", "when": "Loredas, 10:54 PM, 30th of Evening Star" },
+          { "text": "You&nbsp;cannot&nbsp;wait&nbsp;while&nbsp;enemies&nbsp;are&nbsp;nearby. [164]", "when": "Loredas, 10:01 PM, 30th of Evening Star" },
+          { "text": "Þórr’s Hǫrgr — “Æsir-blessed” amulet ✦ 龍の骨 ✦ Довакин Added [165]", "when": "Loredas, 10:08 PM, 30th of Evening Star" },
+          {
+            "text": "<font face='$EverywhereBoldFont' size='20'>Skyrim Script Extender</font> has finished loading every one of the plugins it found. [166]",
+            "when": "Loredas, 10:15 PM, 30th of Evening Star"
+          },
+          { "text": "Gold (2147483647) Removed [167]", "when": "" },
+          {
+            "text": "A very long line that a quest mod wrote without thinking how wide a notification can be: you have found the fourth of the seventeen fragments of the Shattered Aetherium Lexicon of Arkngthamz-Phng, and the remaining thirteen are marked on your map. [168]",
+            "when": "Loredas, 10:29 PM, 30th of Evening Star"
+          },
+          {
+            "text": "Supercalifragilisticexpialidocious_NoSpacesAtAll_ModdedItemEditorID_0x05FE01A2_ThatCannotBreakAnywhereOnTheLine_Added [169]",
+            "when": "Loredas, 10:36 PM, 30th of Evening Star"
+          },
+          { "text": "$SKILL_INCREASED [170]", "when": "Loredas, 10:43 PM, 30th of Evening Star" },
+          { "text": "Quicksaving...", "when": "Loredas, 11:50 PM, 30th of Evening Star" },
+          {
+            "text": "Ancient Nord Greatsword of the Blessed and Thrice-Tempered Northern Winds <font color='#C0392B'>(Stolen)</font> Added [172]",
+            "when": "Loredas, 11:57 PM, 30th of Evening Star"
+          },
+          { "text": "$Lodestar_ItemAdded{Ebony Ingot}{24} [173]", "when": "Loredas, 11:04 PM, 30th of Evening Star" },
+          { "text": "You&nbsp;cannot&nbsp;wait&nbsp;while&nbsp;enemies&nbsp;are&nbsp;nearby. [174]", "when": "Loredas, 11:11 PM, 30th of Evening Star" },
+          { "text": "Þórr’s Hǫrgr — “Æsir-blessed” amulet ✦ 龍の骨 ✦ Довакин Added [175]", "when": "Loredas, 11:18 PM, 30th of Evening Star" },
+          {
+            "text": "<font face='$EverywhereBoldFont' size='20'>Skyrim Script Extender</font> has finished loading every one of the plugins it found. [176]",
+            "when": "Loredas, 11:25 PM, 30th of Evening Star"
+          },
+          { "text": "Gold (2147483647) Removed [177]", "when": "Loredas, 11:32 PM, 30th of Evening Star" },
+          {
+            "text": "A very long line that a quest mod wrote without thinking how wide a notification can be: you have found the fourth of the seventeen fragments of the Shattered Aetherium Lexicon of Arkngthamz-Phng, and the remaining thirteen are marked on your map. [178]",
+            "when": "Loredas, 11:39 PM, 30th of Evening Star"
+          },
+          {
+            "text": "Supercalifragilisticexpialidocious_NoSpacesAtAll_ModdedItemEditorID_0x05FE01A2_ThatCannotBreakAnywhereOnTheLine_Added [179]",
+            "when": "Loredas, 11:46 PM, 30th of Evening Star"
+          },
+          { "text": "$SKILL_INCREASED [180]", "when": "Loredas, 11:53 PM, 30th of Evening Star" },
+          { "text": "Quicksaving...", "when": "Loredas, 11:00 PM, 30th of Evening Star" },
+          {
+            "text": "Ancient Nord Greatsword of the Blessed and Thrice-Tempered Northern Winds <font color='#C0392B'>(Stolen)</font> Added [182]",
+            "when": "Loredas, 11:07 PM, 30th of Evening Star"
+          },
+          { "text": "$Lodestar_ItemAdded{Ebony Ingot}{24} [183]", "when": "Loredas, 11:14 PM, 30th of Evening Star" },
+          { "text": "You&nbsp;cannot&nbsp;wait&nbsp;while&nbsp;enemies&nbsp;are&nbsp;nearby. [184]", "when": "Loredas, 11:21 PM, 30th of Evening Star" },
+          { "text": "Þórr’s Hǫrgr — “Æsir-blessed” amulet ✦ 龍の骨 ✦ Довакин Added [185]", "when": "Loredas, 11:28 PM, 30th of Evening Star" },
+          {
+            "text": "<font face='$EverywhereBoldFont' size='20'>Skyrim Script Extender</font> has finished loading every one of the plugins it found. [186]",
+            "when": "Loredas, 11:35 PM, 30th of Evening Star"
+          },
+          { "text": "Gold (2147483647) Removed [187]", "when": "Loredas, 11:42 PM, 30th of Evening Star" },
+          {
+            "text": "A very long line that a quest mod wrote without thinking how wide a notification can be: you have found the fourth of the seventeen fragments of the Shattered Aetherium Lexicon of Arkngthamz-Phng, and the remaining thirteen are marked on your map. [188]",
+            "when": "Loredas, 12:49 PM, 30th of Evening Star"
+          },
+          {
+            "text": "Supercalifragilisticexpialidocious_NoSpacesAtAll_ModdedItemEditorID_0x05FE01A2_ThatCannotBreakAnywhereOnTheLine_Added [189]",
+            "when": "Loredas, 12:56 PM, 30th of Evening Star"
+          },
+          { "text": "$SKILL_INCREASED [190]", "when": "" },
+          { "text": "Quicksaving...", "when": "Loredas, 12:10 PM, 30th of Evening Star" },
+          {
+            "text": "Ancient Nord Greatsword of the Blessed and Thrice-Tempered Northern Winds <font color='#C0392B'>(Stolen)</font> Added [192]",
+            "when": "Loredas, 12:17 PM, 30th of Evening Star"
+          },
+          { "text": "$Lodestar_ItemAdded{Ebony Ingot}{24} [193]", "when": "Loredas, 12:24 PM, 30th of Evening Star" },
+          { "text": "You&nbsp;cannot&nbsp;wait&nbsp;while&nbsp;enemies&nbsp;are&nbsp;nearby. [194]", "when": "Loredas, 12:31 PM, 30th of Evening Star" },
+          { "text": "Þórr’s Hǫrgr — “Æsir-blessed” amulet ✦ 龍の骨 ✦ Довакин Added [195]", "when": "Loredas, 12:38 PM, 30th of Evening Star" },
+          {
+            "text": "<font face='$EverywhereBoldFont' size='20'>Skyrim Script Extender</font> has finished loading every one of the plugins it found. [196]",
+            "when": "Loredas, 12:45 PM, 30th of Evening Star"
+          },
+          { "text": "Gold (2147483647) Removed [197]", "when": "Loredas, 12:52 PM, 30th of Evening Star" },
+          {
+            "text": "A very long line that a quest mod wrote without thinking how wide a notification can be: you have found the fourth of the seventeen fragments of the Shattered Aetherium Lexicon of Arkngthamz-Phng, and the remaining thirteen are marked on your map. [198]",
+            "when": "Loredas, 12:59 PM, 30th of Evening Star"
+          },
+          {
+            "text": "Supercalifragilisticexpialidocious_NoSpacesAtAll_ModdedItemEditorID_0x05FE01A2_ThatCannotBreakAnywhereOnTheLine_Added [199]",
+            "when": "Loredas, 12:06 PM, 30th of Evening Star"
+          },
+          { "text": "$SKILL_INCREASED [200]", "when": "Loredas, 12:13 PM, 30th of Evening Star" }
+        ],
+        "arriving": [{ "text": "", "when": "never kept: a line without text" }, { "text": "$Lodestar_NewestLine", "when": "" }]
+      }
+    }
+  }
+}

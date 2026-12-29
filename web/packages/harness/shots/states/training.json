@@ -1,0 +1,18 @@
+[
+  {"name": "01-typical", "scenario": "typical", "sizes": ["1080", "1440", "wide"], "backdrop": "dungeon"},
+  {"name": "02-typical-pad", "scenario": "typical", "keys": "pad:dpadDown", "backdrop": "snow"},
+  {"name": "03-lesson-landed", "scenario": "typical", "keys": "KeyE", "sizes": ["1080", "1440"], "backdrop": "dungeon"},
+  {"name": "04-three-lessons", "scenario": "typical", "keys": "KeyE,wait:700,KeyE,wait:700,KeyE", "backdrop": "tundra"},
+  {"name": "10-broke", "scenario": "broke", "sizes": ["1080", "1440", "wide"], "backdrop": "dungeon"},
+  {"name": "11-broke-snow", "scenario": "broke", "backdrop": "snow"},
+  {"name": "20-last", "scenario": "last", "sizes": ["1080", "1440"], "backdrop": "dungeon"},
+  {"name": "21-last-taken", "scenario": "last", "keys": "KeyE", "sizes": ["1080", "1440"], "backdrop": "dungeon"},
+  {"name": "22-spent", "scenario": "spent", "backdrop": "tundra"},
+  {"name": "23-taught", "scenario": "taught", "backdrop": "dungeon"},
+  {"name": "30-told", "scenario": "told", "sizes": ["1080", "1440", "wide"], "backdrop": "dungeon"},
+  {"name": "31-told-fully-taught", "scenario": "told", "keys": "KeyE", "backdrop": "snow"},
+  {"name": "40-empty", "scenario": "empty", "sizes": ["1080", "1440", "wide"], "backdrop": "dungeon"},
+  {"name": "41-garbled", "scenario": "garbled", "sizes": ["1080", "1440", "wide"], "backdrop": "dungeon"},
+  {"name": "50-stress", "scenario": "stress", "sizes": ["1080", "1440", "wide"], "backdrop": "dungeon"},
+  {"name": "51-stress-snow", "scenario": "stress", "backdrop": "snow"}
+]

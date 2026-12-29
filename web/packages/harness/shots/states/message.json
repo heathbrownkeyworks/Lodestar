@@ -1,0 +1,21 @@
+[
+  {"name": "01-question", "scenario": "typical", "sizes": ["1080", "1440", "wide"]},
+  {"name": "02-question-no", "scenario": "typical", "keys": "KeyD", "backdrop": "snow"},
+  {"name": "03-question-pad", "scenario": "typical", "keys": "pad:dpadRight", "backdrop": "tundra"},
+  {"name": "10-one", "scenario": "one", "sizes": ["1080", "1440"]},
+  {"name": "11-one-snow", "scenario": "one", "backdrop": "snow"},
+  {"name": "20-two", "scenario": "two"},
+  {"name": "21-two-sure", "scenario": "two", "keys": "KeyD,KeyE,wait:500"},
+  {"name": "30-many", "scenario": "many", "sizes": ["1080", "1440", "wide"]},
+  {"name": "31-many-last", "scenario": "many", "keys": "KeyW", "backdrop": "snow"},
+  {"name": "40-long", "scenario": "long", "sizes": ["1080", "1440", "wide"]},
+  {"name": "50-queued", "scenario": "queued"},
+  {"name": "51-queued-next", "scenario": "queued", "keys": "KeyE,wait:500"},
+  {"name": "52-another", "scenario": "typical", "keys": "event:another,wait:500"},
+  {"name": "60-empty", "scenario": "empty", "sizes": ["1080", "wide"]},
+  {"name": "70-stress", "scenario": "stress", "sizes": ["1080", "1440", "wide"]},
+  {"name": "71-stress-read", "scenario": "stress", "keys": "KeyS,KeyS,KeyS,KeyS"},
+  {"name": "72-stress-read-end", "scenario": "stress", "keys": "PageDown,PageDown,PageDown,PageDown,PageDown,PageDown"},
+  {"name": "73-stress-last", "scenario": "stress", "keys": "KeyA", "backdrop": "snow"},
+  {"name": "74-stress-another", "scenario": "stress", "keys": "event:another,wait:500"}
+]

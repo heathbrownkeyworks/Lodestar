@@ -1,0 +1,96 @@
+{
+  "menu": "tutorial",
+  "invented": true,
+  "scenarios": {
+    "enchanting": {
+      "label": "Enchanting & Soul Gems (keyboard, multi-paragraph + controls)",
+      "data": {
+        "title": "Arcane Enchanter",
+        "button": "OK",
+        "lines": [
+          [
+            "At an Arcane Enchanter you can bind magical effects to weapons and armor, or destroy an enchanted item to learn its effect permanently."
+          ],
+          [
+            "Choose an Item, an Enchantment, and a filled Soul Gem with ",
+            { "key": "E", "action": "Select" },
+            ". Press ",
+            { "key": "R", "action": "Craft" },
+            " to complete the enchantment, or ",
+            { "key": "F", "action": "Rename" },
+            " to give your finished piece a custom name."
+          ],
+          [
+            "Larger soul gems yield stronger enchantments on armor and more charges on weapons."
+          ]
+        ]
+      }
+    },
+    "shouts": {
+      "label": "Dragon Shouts (gamepad face buttons & shoulder bumpers)",
+      "data": {
+        "title": "Dragon Shouts",
+        "button": "Continue",
+        "lines": [
+          [
+            "Words of Power carved on ancient Word Walls grant new Dragon Shouts. Spend a captured Dragon Soul from the Magic menu to unlock a word."
+          ],
+          [
+            "Tap ",
+            { "key": "360_RB", "action": "Shout" },
+            " to speak a single word, or hold ",
+            { "key": "360_RB", "action": "Shout" },
+            " longer to unleash all three words at full power. Open Magic with ",
+            { "key": "360_B", "action": "Tween Menu" },
+            " to switch Shouts at any time."
+          ]
+        ]
+      }
+    },
+    "survival": {
+      "label": "Survival Mode (long scrollable guide, no inline keys)",
+      "data": {
+        "title": "Survival Mode",
+        "button": "Understood",
+        "lines": [
+          [
+            "Skyrim's harsh wilderness now tests your endurance. Cold, Hunger, and Fatigue all reduce your maximum attributes if left untended."
+          ],
+          [
+            "Cold lowers your maximum Health and slows your movement in freezing regions and icy waters. Wear warm fur armor, carry a torch, or stand near a roaring fire to recover your warmth."
+          ],
+          [
+            "Hunger reduces your maximum Stamina and slows your weapon swings. Eat cooked meats, stews, and hot soups rather than raw ingredients, which carry a risk of food poisoning."
+          ],
+          [
+            "Fatigue drains your maximum Magicka and weakens potions. Rest in a proper bed indoors to become Well Rested—sleeping outside under open sky will never fully restore you."
+          ],
+          [
+            "Fast travel is disabled, carry weight is reduced, and you must sleep in a bed to level up. Shrines now require a modest gold offering to grant their blessings, and arrows have weight."
+          ],
+          [
+            "Plan your journeys carefully: pack warm cloaks, fire salts for hot soups, and torches before venturing into Winterhold, Dawnstar, or the Pale."
+          ]
+        ]
+      }
+    },
+    "favorites": {
+      "label": "Favorites & Equipment Groups (brief tip)",
+      "data": {
+        "title": "Favorites",
+        "button": "OK",
+        "lines": [
+          [
+            "Press ",
+            { "key": "Q", "action": "Favorites" },
+            " during gameplay to open your Favorites menu. Assign items to hotkeys ",
+            { "key": "1-8", "action": "Quick Equip" },
+            " or press ",
+            { "key": "F", "action": "Group" },
+            " to build instant gear sets."
+          ]
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "menu": "place",
+  "invented": true,
+  "note": "Invented data, not captured from the game. Each name is one call of the HUD movie's SetLocationName. Replace with a capture in phase 2.",
+  "scenarios": {
+    "typical": {
+      "label": "Arriving in Riverwood",
+      "data": {
+        "names": ["Riverwood", "Sleeping Giant Inn", "Whiterun", "Dragonsreach", "Bleak Falls Barrow"],
+        "discovered": "Embershard Mine"
+      }
+    },
+    "empty": {
+      "label": "No name up, and a name the game clears",
+      "data": {
+        "first": false,
+        "names": ["", "?"]
+      }
+    },
+    "stress": {
+      "label": "A very long name, markup, odd characters",
+      "data": {
+        "names": [
+          "The Midden Dark, Beneath the Hall of the Elements of the College of Winterhold, by Way of the Arcanaeum's Lower Stair and the Flooded Cistern",
+          "<font color='#BDBDBD'>Bards&nbsp;College</font> &amp; <b>Blue Palace</b> Courtyard",
+          "Dovahzulaanvahlokdovahkiinmulaagfenlosonikaanzulkoraavvahruktdovahhevnoraak",
+          "Апокриф · アポクリファ · Sovngarde | Hall of Valor <interior> 100%",
+          "?"
+        ],
+        "discovered": "Forgotten Vale Overlook and the Glacial Crevice Beyond the Paragon Platform, Above the Inner Sanctum of Auri-El's Chantry"
+      }
+    }
+  }
+}

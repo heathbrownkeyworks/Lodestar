@@ -1,0 +1,2872 @@
+{
+  "model": "gpt-image-2.6-sunburst",
+  "template": "A single game UI icon on a 100% transparent background: {subject}. Style: Lodestar forged metalwork emblem \u2014 luminous frosted silver-ivory sculpted steel with crisp faceted bevels, refined brushed antique-gold accents, one polished glowing {gem} stone ({glow} glow, {palette} accents), and a clean bold dark charcoal-iron outer outline so it pops crisply on dark UI plates. Bold clean iconic silhouette readable at small UI sizes. Strictly NO circular badge, NO background plate, NO frame, NO drop shadow, NO text, NO watermark. Centered, square composition, filling ~82% of the frame.",
+  "smallHint": "Reads clearly at 24 pixels: bold simple silhouette, few details, thick shapes, strong contrast between bright planes and dark gaps.",
+  "styles": {
+    "glyph": {
+      "groups": [
+        "map"
+      ],
+      "keys": [
+        "quest-marker"
+      ],
+      "smallHint": "",
+      "template": "A single game UI icon: {subject}. A flat pictogram: one solid silhouette in a single colour, pale frosted silver-white (#e6edf4), with a few clean negative-space cuts for the inner details, like a glyph stamped in silver on the menu of a northern fantasy game. Bold geometric shapes, even thick strokes, crisp edges. One colour only, whatever colours the subject names: no shading, no gradient, no texture, no 3D, no glow, no outline. Centered, square composition, filling about 80% of the frame, isolated on a transparent background. Reads clearly at 24 pixels: bold simple silhouette, few details, thick shapes. No text, no letters, no frame, no border, no watermark."
+    }
+  },
+  "gems": {
+    "turquoise": {
+      "gem": "pale ice-blue",
+      "glow": "pale ice blue",
+      "palette": "a touch of cyan"
+    },
+    "ruby": {
+      "gem": "deep red ruby",
+      "glow": "crimson",
+      "palette": "ruby red"
+    },
+    "sapphire": {
+      "gem": "deep blue sapphire",
+      "glow": "blue",
+      "palette": "sapphire blue"
+    },
+    "emerald": {
+      "gem": "green emerald",
+      "glow": "green",
+      "palette": "emerald green"
+    },
+    "amethyst": {
+      "gem": "violet amethyst",
+      "glow": "violet",
+      "palette": "amethyst purple"
+    },
+    "amber": {
+      "gem": "honey amber",
+      "glow": "warm orange",
+      "palette": "honey amber orange"
+    },
+    "moonstone": {
+      "gem": "pale moonstone",
+      "glow": "cool white",
+      "palette": "moonstone white and pale ice blue"
+    },
+    "onyx": {
+      "gem": "black onyx",
+      "glow": "dim crimson",
+      "palette": "black onyx and dark crimson"
+    }
+  },
+  "icons": [
+    {
+      "key": "lodestar",
+      "group": "nav",
+      "sizes": [
+        96
+      ],
+      "subject": "an eight-pointed guiding north star with four long points and four short, an ice-blue stone at its centre with light blooming inside it"
+    },
+    {
+      "key": "hub-skills",
+      "group": "nav",
+      "gem": "sapphire",
+      "sizes": [
+        96
+      ],
+      "subject": "a constellation of seven small silver stars joined by fine silver lines inside a round ring, a sapphire at the brightest star"
+    },
+    {
+      "key": "hub-magic",
+      "group": "nav",
+      "gem": "amethyst",
+      "sizes": [
+        96
+      ],
+      "subject": "an open gauntleted hand, palm up, with a swirling orb of magic hovering above it"
+    },
+    {
+      "key": "hub-items",
+      "group": "nav",
+      "sizes": [
+        96
+      ],
+      "subject": "a traveller's leather backpack with a bedroll strapped on top, steel buckles and an ice-blue stud on its flap"
+    },
+    {
+      "key": "hub-map",
+      "group": "nav",
+      "gem": "amber",
+      "sizes": [
+        96
+      ],
+      "subject": "a parchment map half unrolled, a silver compass rose lying on it"
+    },
+    {
+      "key": "journal",
+      "group": "nav",
+      "sizes": [
+        48
+      ],
+      "subject": "a thick leather-bound journal closed with a steel clasp, a ribbon bookmark hanging from its pages"
+    },
+    {
+      "key": "quests",
+      "group": "nav",
+      "sizes": [
+        40
+      ],
+      "subject": "an unrolled quest scroll with a round wax seal and a short ribbon"
+    },
+    {
+      "key": "stats",
+      "group": "nav",
+      "sizes": [
+        40
+      ],
+      "subject": "a hero's laurel wreath around a small round shield"
+    },
+    {
+      "key": "system",
+      "group": "nav",
+      "sizes": [
+        40
+      ],
+      "subject": "a heavy Dwarven gear wheel with a round ice-blue stone at its hub"
+    },
+    {
+      "key": "save",
+      "group": "system",
+      "sizes": [
+        32
+      ],
+      "subject": "a feather quill writing in an open leather book"
+    },
+    {
+      "key": "load",
+      "group": "system",
+      "sizes": [
+        32
+      ],
+      "subject": "an open leather book with a ribbon bookmark, light rising from its pages"
+    },
+    {
+      "key": "settings",
+      "group": "system",
+      "sizes": [
+        32
+      ],
+      "subject": "two Dwarven gear wheels meshed together, one large and one small"
+    },
+    {
+      "key": "mods",
+      "group": "system",
+      "sizes": [
+        32
+      ],
+      "subject": "a jeweller's small hammer and chisel crossed over a cut gemstone"
+    },
+    {
+      "key": "controls",
+      "group": "system",
+      "sizes": [
+        32
+      ],
+      "subject": "a pair of armoured gauntlets, fingers spread"
+    },
+    {
+      "key": "help",
+      "group": "system",
+      "gem": "amber",
+      "sizes": [
+        32
+      ],
+      "subject": "a lit candle standing on a stack of two closed books"
+    },
+    {
+      "key": "quit",
+      "group": "system",
+      "sizes": [
+        32
+      ],
+      "subject": "a heavy arched wooden door standing ajar, light spilling through the gap"
+    },
+    {
+      "key": "character",
+      "group": "system",
+      "sizes": [
+        40
+      ],
+      "subject": "the head and shoulders of a hooded adventurer seen from the front, the face in shadow"
+    },
+    {
+      "key": "save-broken",
+      "group": "system",
+      "gem": "ruby",
+      "sizes": [
+        32
+      ],
+      "subject": "a stone tablet cracked in two, one piece fallen aside"
+    },
+    {
+      "key": "gameplay",
+      "group": "system",
+      "sizes": [
+        32
+      ],
+      "subject": "a carved king piece from a Nordic board game, crowned, standing on a round base"
+    },
+    {
+      "key": "display",
+      "group": "system",
+      "gem": "moonstone",
+      "sizes": [
+        32
+      ],
+      "subject": "a round polished hand mirror in a plain silver frame"
+    },
+    {
+      "key": "audio",
+      "group": "system",
+      "sizes": [
+        32
+      ],
+      "subject": "a curved Nordic war horn banded in steel"
+    },
+    {
+      "key": "keyboard",
+      "group": "system",
+      "sizes": [
+        40
+      ],
+      "subject": "three square carved key blocks in a row with a fourth above the middle one, like the arrow keys of a keyboard, each with a blank face"
+    },
+    {
+      "key": "mouse",
+      "group": "system",
+      "sizes": [
+        40
+      ],
+      "subject": "a computer mouse cast in steel with two buttons and an ice-blue scroll wheel"
+    },
+    {
+      "key": "gamepad",
+      "group": "system",
+      "sizes": [
+        40
+      ],
+      "subject": "a game controller cast in steel with two thumbsticks and four round ice-blue buttons"
+    },
+    {
+      "key": "quest-main",
+      "group": "quest",
+      "gem": "amber",
+      "sizes": [
+        32
+      ],
+      "subject": "a horned dragon's head in profile, jaws closed"
+    },
+    {
+      "key": "quest-college",
+      "group": "quest",
+      "gem": "sapphire",
+      "sizes": [
+        32
+      ],
+      "subject": "the head of a mage's staff, an orb held in three claws, with a short length of the shaft below it"
+    },
+    {
+      "key": "quest-thieves",
+      "group": "quest",
+      "gem": "emerald",
+      "sizes": [
+        32
+      ],
+      "subject": "a drawstring coin purse with a lockpick laid across it and one coin beside it"
+    },
+    {
+      "key": "quest-brotherhood",
+      "group": "quest",
+      "gem": "onyx",
+      "sizes": [
+        32
+      ],
+      "subject": "a curved assassin's dagger pointing down in front of a round disc marked with a single dark hand print"
+    },
+    {
+      "key": "quest-companions",
+      "group": "quest",
+      "sizes": [
+        32
+      ],
+      "subject": "a howling wolf's head above two crossed war axes"
+    },
+    {
+      "key": "quest-misc",
+      "group": "quest",
+      "sizes": [
+        32
+      ],
+      "subject": "a small leather satchel with a rolled note tucked under its flap"
+    },
+    {
+      "key": "quest-daedric",
+      "group": "quest",
+      "gem": "onyx",
+      "sizes": [
+        32
+      ],
+      "subject": "a horned demon's mask with empty glowing eye holes"
+    },
+    {
+      "key": "quest-side",
+      "group": "quest",
+      "sizes": [
+        32
+      ],
+      "subject": "a wooden roadside signpost with two blank arrow boards pointing opposite ways"
+    },
+    {
+      "key": "quest-civil-war",
+      "group": "quest",
+      "gem": "ruby",
+      "sizes": [
+        32
+      ],
+      "subject": "two swords crossed behind a kite shield that is split down the middle"
+    },
+    {
+      "key": "quest-dawnguard",
+      "group": "quest",
+      "gem": "amber",
+      "sizes": [
+        32
+      ],
+      "subject": "a rising sun with sharp rays behind a round shield"
+    },
+    {
+      "key": "quest-dragonborn",
+      "group": "quest",
+      "sizes": [
+        32
+      ],
+      "subject": "a horned war helm with a small dragon coiled on its crest"
+    },
+    {
+      "key": "quest-marker",
+      "group": "quest",
+      "sizes": [
+        28
+      ],
+      "subject": "a waypoint marker shaped like a diamond with a point drawn down to a tip, an ice-blue stone in it"
+    },
+    {
+      "key": "objective-done",
+      "group": "quest",
+      "gem": "emerald",
+      "sizes": [
+        24
+      ],
+      "subject": "a round steel seal with a bold check mark raised on it"
+    },
+    {
+      "key": "objective-failed",
+      "group": "quest",
+      "gem": "ruby",
+      "sizes": [
+        24
+      ],
+      "subject": "a round steel seal broken across by a jagged crack"
+    },
+    {
+      "key": "stat-general",
+      "group": "stat",
+      "sizes": [
+        32
+      ],
+      "subject": "a round steel compass with its lid open and a needle pointing north"
+    },
+    {
+      "key": "stat-quest",
+      "group": "stat",
+      "sizes": [
+        32
+      ],
+      "subject": "a tattered war banner hanging from a spear"
+    },
+    {
+      "key": "stat-combat",
+      "group": "stat",
+      "gem": "ruby",
+      "sizes": [
+        32
+      ],
+      "subject": "two swords crossed, points up"
+    },
+    {
+      "key": "stat-magic",
+      "group": "stat",
+      "gem": "sapphire",
+      "sizes": [
+        32
+      ],
+      "subject": "a closed spell tome with a glowing rune on its cover"
+    },
+    {
+      "key": "stat-crafting",
+      "group": "stat",
+      "gem": "amber",
+      "sizes": [
+        32
+      ],
+      "subject": "a smith's hammer resting on an anvil"
+    },
+    {
+      "key": "stat-crime",
+      "group": "stat",
+      "gem": "onyx",
+      "sizes": [
+        32
+      ],
+      "subject": "a pair of iron shackles joined by a short chain"
+    },
+    {
+      "key": "cat-all",
+      "group": "category",
+      "sizes": [
+        32
+      ],
+      "subject": "an open treasure chest heaped with coins and gems"
+    },
+    {
+      "key": "cat-favorites",
+      "group": "category",
+      "gem": "amber",
+      "sizes": [
+        32
+      ],
+      "subject": "a five-pointed star medallion with a stone at its centre"
+    },
+    {
+      "key": "cat-weapons",
+      "group": "category",
+      "gem": "ruby",
+      "sizes": [
+        32
+      ],
+      "subject": "a sword and a war axe crossed"
+    },
+    {
+      "key": "cat-apparel",
+      "group": "category",
+      "sizes": [
+        32
+      ],
+      "subject": "a cuirass with pauldrons seen from the front"
+    },
+    {
+      "key": "cat-potions",
+      "group": "category",
+      "gem": "ruby",
+      "sizes": [
+        32
+      ],
+      "subject": "a round-bellied glass potion flask with a cork, full of glowing red liquid"
+    },
+    {
+      "key": "cat-scrolls",
+      "group": "category",
+      "gem": "sapphire",
+      "sizes": [
+        32
+      ],
+      "subject": "a rolled magic scroll tied with a cord, a glowing rune on its seal"
+    },
+    {
+      "key": "cat-food",
+      "group": "category",
+      "gem": "amber",
+      "sizes": [
+        32
+      ],
+      "subject": "a round loaf of bread, a wedge of cheese and a red apple grouped together"
+    },
+    {
+      "key": "cat-ingredients",
+      "group": "category",
+      "gem": "emerald",
+      "sizes": [
+        32
+      ],
+      "subject": "a sprig of mountain flowers and a spotted mushroom tied together with twine"
+    },
+    {
+      "key": "cat-books",
+      "group": "category",
+      "sizes": [
+        32
+      ],
+      "subject": "three leather-bound books stacked, the top one askew"
+    },
+    {
+      "key": "cat-keys",
+      "group": "category",
+      "sizes": [
+        32
+      ],
+      "subject": "an iron ring holding two ornate keys"
+    },
+    {
+      "key": "cat-misc",
+      "group": "category",
+      "sizes": [
+        32
+      ],
+      "subject": "a clay jug, a goblet and a candlestick grouped together"
+    },
+    {
+      "key": "cat-magic",
+      "group": "category",
+      "gem": "amethyst",
+      "sizes": [
+        32
+      ],
+      "subject": "a spinning orb of magic ringed by three small sparks"
+    },
+    {
+      "key": "cat-shouts",
+      "group": "category",
+      "gem": "sapphire",
+      "sizes": [
+        32
+      ],
+      "subject": "a roaring dragon's head in profile, a wave of force rolling from its open jaws"
+    },
+    {
+      "key": "cat-powers",
+      "group": "category",
+      "gem": "amber",
+      "sizes": [
+        32
+      ],
+      "subject": "a radiant sun disc with eight wavy rays"
+    },
+    {
+      "key": "cat-effects",
+      "group": "category",
+      "sizes": [
+        32
+      ],
+      "subject": "an hourglass wrapped in a rising swirl of light"
+    },
+    {
+      "key": "gold",
+      "group": "item",
+      "gem": "amber",
+      "sizes": [
+        28
+      ],
+      "subject": "a short stack of three coins of bright yellow gold with one more leaning against it, the coins themselves gold and not steel"
+    },
+    {
+      "key": "soul-gem",
+      "group": "item",
+      "gem": "amethyst",
+      "sizes": [
+        32
+      ],
+      "subject": "a tall faceted crystal with a wisp of light trapped inside it"
+    },
+    {
+      "key": "ore",
+      "group": "item",
+      "sizes": [
+        32
+      ],
+      "subject": "a rough lump of rock veined with bright gold ore"
+    },
+    {
+      "key": "ingot",
+      "group": "item",
+      "sizes": [
+        32
+      ],
+      "subject": "two metal ingots stacked crosswise"
+    },
+    {
+      "key": "gem",
+      "group": "item",
+      "gem": "ruby",
+      "sizes": [
+        32
+      ],
+      "subject": "one large loose brilliant-cut gemstone lying on its own with two small ones beside it, not set in any ring or jewellery, only a thin silver claw clasp under the large one"
+    },
+    {
+      "key": "lockpick",
+      "group": "item",
+      "sizes": [
+        32
+      ],
+      "subject": "a thin lockpick and a tension wrench crossed"
+    },
+    {
+      "key": "torch",
+      "group": "item",
+      "gem": "amber",
+      "sizes": [
+        32
+      ],
+      "subject": "a burning wooden torch wrapped in cloth, held at a diagonal, flame to the upper right"
+    },
+    {
+      "key": "note",
+      "group": "item",
+      "gem": "ruby",
+      "sizes": [
+        32
+      ],
+      "subject": "a folded letter closed with a round wax seal"
+    },
+    {
+      "key": "spell-tome",
+      "group": "item",
+      "gem": "sapphire",
+      "sizes": [
+        32
+      ],
+      "subject": "an open spell tome with light and small sparks rising from its pages"
+    },
+    {
+      "key": "poison",
+      "group": "item",
+      "gem": "emerald",
+      "sizes": [
+        32
+      ],
+      "subject": "a slender glass vial of green poison with a small skull for a stopper"
+    },
+    {
+      "key": "potion-health",
+      "group": "item",
+      "gem": "ruby",
+      "sizes": [
+        32
+      ],
+      "subject": "a heart-shaped glass flask of glowing red potion with a cork"
+    },
+    {
+      "key": "potion-magicka",
+      "group": "item",
+      "gem": "sapphire",
+      "sizes": [
+        32
+      ],
+      "subject": "a tall star-stoppered glass flask of glowing blue potion"
+    },
+    {
+      "key": "potion-stamina",
+      "group": "item",
+      "gem": "emerald",
+      "sizes": [
+        32
+      ],
+      "subject": "a squat square glass flask of glowing green potion with a cork"
+    },
+    {
+      "key": "hide",
+      "group": "item",
+      "sizes": [
+        32
+      ],
+      "subject": "a rolled animal pelt tied with a leather strap"
+    },
+    {
+      "key": "food-meat",
+      "group": "item",
+      "gem": "amber",
+      "sizes": [
+        32
+      ],
+      "subject": "a roasted leg of meat on the bone"
+    },
+    {
+      "key": "drink",
+      "group": "item",
+      "gem": "amber",
+      "sizes": [
+        32
+      ],
+      "subject": "a wooden tankard of mead with foam at its rim"
+    },
+    {
+      "key": "ring",
+      "group": "item",
+      "sizes": [
+        32
+      ],
+      "subject": "a single finger ring set with one stone"
+    },
+    {
+      "key": "amulet",
+      "group": "item",
+      "sizes": [
+        32
+      ],
+      "subject": "a round amulet on a short loop of chain, one stone at its centre"
+    },
+    {
+      "key": "circlet",
+      "group": "item",
+      "sizes": [
+        32
+      ],
+      "subject": "a slim circlet for the brow with one stone at its front"
+    },
+    {
+      "key": "clutter",
+      "group": "item",
+      "sizes": [
+        32
+      ],
+      "subject": "a dented metal bucket holding a broom head and a ladle"
+    },
+    {
+      "key": "dragon-bone",
+      "group": "item",
+      "gem": "moonstone",
+      "sizes": [
+        32
+      ],
+      "subject": "a great curved dragon bone crossed with a dragon scale"
+    },
+    {
+      "key": "sword",
+      "group": "weapon",
+      "sizes": [
+        32
+      ],
+      "subject": "a single straight arming sword laid diagonally across the frame, point to the upper right"
+    },
+    {
+      "key": "greatsword",
+      "group": "weapon",
+      "sizes": [
+        32
+      ],
+      "subject": "a long two-handed greatsword with a wide crossguard laid diagonally across the frame, point to the upper right"
+    },
+    {
+      "key": "war-axe",
+      "group": "weapon",
+      "sizes": [
+        32
+      ],
+      "subject": "a one-handed bearded war axe laid diagonally across the frame, head to the upper right"
+    },
+    {
+      "key": "battleaxe",
+      "group": "weapon",
+      "sizes": [
+        32
+      ],
+      "subject": "a great double-bladed battleaxe on a long haft laid diagonally across the frame, head to the upper right"
+    },
+    {
+      "key": "mace",
+      "group": "weapon",
+      "sizes": [
+        32
+      ],
+      "subject": "a flanged mace with a heavy head laid diagonally across the frame, head to the upper right"
+    },
+    {
+      "key": "warhammer",
+      "group": "weapon",
+      "sizes": [
+        32
+      ],
+      "subject": "a two-handed warhammer with a blocky head and a spike behind it, laid diagonally across the frame, head to the upper right"
+    },
+    {
+      "key": "dagger",
+      "group": "weapon",
+      "sizes": [
+        32
+      ],
+      "subject": "a short dagger with a leaf-shaped blade laid diagonally across the frame, point to the lower left"
+    },
+    {
+      "key": "bow",
+      "group": "weapon",
+      "sizes": [
+        32
+      ],
+      "subject": "a recurved longbow, strung, standing at a slight diagonal"
+    },
+    {
+      "key": "crossbow",
+      "group": "weapon",
+      "sizes": [
+        32
+      ],
+      "subject": "a heavy crossbow seen from above, loaded with a bolt"
+    },
+    {
+      "key": "staff",
+      "group": "weapon",
+      "gem": "sapphire",
+      "sizes": [
+        32
+      ],
+      "subject": "a wizard's staff with a twisted head gripping a glowing stone, laid diagonally across the frame, head to the upper right"
+    },
+    {
+      "key": "arrow",
+      "group": "weapon",
+      "sizes": [
+        32
+      ],
+      "subject": "three arrows fanned out, fletched with feathers"
+    },
+    {
+      "key": "quiver",
+      "group": "weapon",
+      "sizes": [
+        32
+      ],
+      "subject": "a leather quiver full of arrows"
+    },
+    {
+      "key": "helmet",
+      "group": "armor",
+      "sizes": [
+        32
+      ],
+      "subject": "a Nordic war helm with a nose guard and cheek plates, seen from the front"
+    },
+    {
+      "key": "cuirass",
+      "group": "armor",
+      "sizes": [
+        32
+      ],
+      "subject": "a plate cuirass with layered shoulder guards, seen from the front"
+    },
+    {
+      "key": "gauntlets",
+      "group": "armor",
+      "sizes": [
+        32
+      ],
+      "subject": "a single armoured gauntlet, fingers up"
+    },
+    {
+      "key": "boots",
+      "group": "armor",
+      "sizes": [
+        32
+      ],
+      "subject": "a pair of fur-topped armoured boots"
+    },
+    {
+      "key": "shield",
+      "group": "armor",
+      "sizes": [
+        32
+      ],
+      "subject": "a round Nordic shield with a steel rim and a stone boss"
+    },
+    {
+      "key": "robe",
+      "group": "armor",
+      "gem": "sapphire",
+      "sizes": [
+        32
+      ],
+      "subject": "a hooded mage's robe hanging open, trimmed with silver"
+    },
+    {
+      "key": "clothes",
+      "group": "armor",
+      "sizes": [
+        32
+      ],
+      "subject": "a folded tunic with a leather belt laid on top"
+    },
+    {
+      "key": "light-armor-piece",
+      "group": "armor",
+      "gem": "emerald",
+      "sizes": [
+        32
+      ],
+      "subject": "a fitted leather jerkin with straps and a high collar"
+    },
+    {
+      "key": "health",
+      "group": "attribute",
+      "gem": "ruby",
+      "sizes": [
+        48
+      ],
+      "subject": "a large heart-shaped ruby held in a plain silver setting, light glowing inside it"
+    },
+    {
+      "key": "magicka",
+      "group": "attribute",
+      "gem": "sapphire",
+      "sizes": [
+        48
+      ],
+      "subject": "a large star-cut sapphire held in a plain silver setting, light glowing inside it"
+    },
+    {
+      "key": "stamina",
+      "group": "attribute",
+      "gem": "emerald",
+      "sizes": [
+        48
+      ],
+      "subject": "a large round emerald held between two outspread silver wings, light glowing inside it"
+    },
+    {
+      "key": "weight",
+      "group": "attribute",
+      "sizes": [
+        28
+      ],
+      "subject": "a round iron scale weight with a ring handle on top"
+    },
+    {
+      "key": "value",
+      "group": "attribute",
+      "gem": "amber",
+      "sizes": [
+        28
+      ],
+      "subject": "one thick coin of bright yellow gold seen at a slight angle, a dragon's head stamped on it, the coin itself gold and not steel"
+    },
+    {
+      "key": "armor-rating",
+      "group": "attribute",
+      "sizes": [
+        28
+      ],
+      "subject": "a small kite shield with a plain face"
+    },
+    {
+      "key": "damage",
+      "group": "attribute",
+      "gem": "ruby",
+      "sizes": [
+        28
+      ],
+      "subject": "a sword blade striking down with a burst of sparks at its tip"
+    },
+    {
+      "key": "level",
+      "group": "attribute",
+      "gem": "amber",
+      "sizes": [
+        28
+      ],
+      "subject": "three chevrons stacked pointing up beneath a small star"
+    },
+    {
+      "key": "carry",
+      "group": "attribute",
+      "sizes": [
+        28
+      ],
+      "subject": "a bulging sack tied at the neck with rope"
+    },
+    {
+      "key": "skill-one-handed",
+      "group": "skill",
+      "gem": "ruby",
+      "sizes": [
+        48
+      ],
+      "subject": "a hand gripping a single arming sword, raised"
+    },
+    {
+      "key": "skill-two-handed",
+      "group": "skill",
+      "gem": "ruby",
+      "sizes": [
+        48
+      ],
+      "subject": "two fists gripping the long haft of a great battleaxe"
+    },
+    {
+      "key": "skill-archery",
+      "group": "skill",
+      "gem": "ruby",
+      "sizes": [
+        48
+      ],
+      "subject": "a longbow fully drawn with an arrow on the string"
+    },
+    {
+      "key": "skill-block",
+      "group": "skill",
+      "gem": "ruby",
+      "sizes": [
+        48
+      ],
+      "subject": "a round shield turning a sword blade aside, sparks at the meeting point"
+    },
+    {
+      "key": "skill-smithing",
+      "group": "skill",
+      "gem": "ruby",
+      "sizes": [
+        48
+      ],
+      "subject": "a smith's hammer striking a glowing blade on an anvil"
+    },
+    {
+      "key": "skill-heavy-armor",
+      "group": "skill",
+      "gem": "ruby",
+      "sizes": [
+        48
+      ],
+      "subject": "a massive plate pauldron and breastplate with thick riveted edges"
+    },
+    {
+      "key": "skill-light-armor",
+      "group": "skill",
+      "gem": "emerald",
+      "sizes": [
+        48
+      ],
+      "subject": "a supple leather cuirass with a fur collar"
+    },
+    {
+      "key": "skill-sneak",
+      "group": "skill",
+      "gem": "emerald",
+      "sizes": [
+        48
+      ],
+      "subject": "a single half-closed eye beneath the edge of a thief's hood"
+    },
+    {
+      "key": "skill-lockpicking",
+      "group": "skill",
+      "gem": "emerald",
+      "sizes": [
+        48
+      ],
+      "subject": "a heavy padlock with a lockpick in its keyhole"
+    },
+    {
+      "key": "skill-pickpocket",
+      "group": "skill",
+      "gem": "emerald",
+      "sizes": [
+        48
+      ],
+      "subject": "a gloved hand lifting a coin purse by its strings"
+    },
+    {
+      "key": "skill-speech",
+      "group": "skill",
+      "gem": "emerald",
+      "sizes": [
+        48
+      ],
+      "subject": "a bard's lute with a ribbon tied to its neck"
+    },
+    {
+      "key": "skill-alchemy",
+      "group": "skill",
+      "gem": "emerald",
+      "sizes": [
+        48
+      ],
+      "subject": "a mortar and pestle with a leaf and a round flask beside it"
+    },
+    {
+      "key": "skill-alteration",
+      "group": "skill",
+      "sizes": [
+        48
+      ],
+      "subject": "an open hand with three smooth stones orbiting above the palm"
+    },
+    {
+      "key": "skill-conjuration",
+      "group": "skill",
+      "gem": "amethyst",
+      "sizes": [
+        48
+      ],
+      "subject": "a round summoning ring of runes with a spectral wolf's head rising from it"
+    },
+    {
+      "key": "skill-destruction",
+      "group": "skill",
+      "gem": "ruby",
+      "sizes": [
+        48
+      ],
+      "subject": "a ball of fire wreathed in forks of lightning"
+    },
+    {
+      "key": "skill-illusion",
+      "group": "skill",
+      "gem": "moonstone",
+      "sizes": [
+        48
+      ],
+      "subject": "a smooth blank-faced mask with wisps of mist curling from its eye holes"
+    },
+    {
+      "key": "skill-restoration",
+      "group": "skill",
+      "gem": "amber",
+      "sizes": [
+        48
+      ],
+      "subject": "two cupped hands holding a small radiant sun"
+    },
+    {
+      "key": "skill-enchanting",
+      "group": "skill",
+      "gem": "sapphire",
+      "sizes": [
+        48
+      ],
+      "subject": "a sword standing upright with glowing runes spiralling around its blade"
+    },
+    {
+      "key": "stone-warrior",
+      "group": "skill",
+      "gem": "ruby",
+      "sizes": [
+        96
+      ],
+      "subject": "a tall standing stone with a round hole near its top, carved with a warrior holding sword and shield as a constellation of stars"
+    },
+    {
+      "key": "stone-mage",
+      "group": "skill",
+      "gem": "sapphire",
+      "sizes": [
+        96
+      ],
+      "subject": "a tall standing stone with a round hole near its top, carved with a robed mage holding a staff as a constellation of stars"
+    },
+    {
+      "key": "stone-thief",
+      "group": "skill",
+      "gem": "emerald",
+      "sizes": [
+        96
+      ],
+      "subject": "a tall standing stone with a round hole near its top, carved with a hooded thief holding a dagger as a constellation of stars"
+    },
+    {
+      "key": "perk",
+      "group": "skill",
+      "gem": "amber",
+      "sizes": [
+        32
+      ],
+      "subject": "a single four-pointed star with a stone at its centre, shining"
+    },
+    {
+      "key": "fire",
+      "group": "magic",
+      "gem": "ruby",
+      "sizes": [
+        32
+      ],
+      "subject": "a single tall tongue of flame"
+    },
+    {
+      "key": "frost",
+      "group": "magic",
+      "gem": "moonstone",
+      "sizes": [
+        32
+      ],
+      "subject": "a six-armed ice crystal with sharp shards"
+    },
+    {
+      "key": "shock",
+      "group": "magic",
+      "gem": "amethyst",
+      "sizes": [
+        32
+      ],
+      "subject": "a forked bolt of lightning"
+    },
+    {
+      "key": "disease",
+      "group": "magic",
+      "gem": "emerald",
+      "sizes": [
+        32
+      ],
+      "subject": "a rat's skull with a sickly mist rising from it"
+    },
+    {
+      "key": "blessing",
+      "group": "magic",
+      "gem": "amber",
+      "sizes": [
+        32
+      ],
+      "subject": "a small shrine altar with rays of light rising from it"
+    },
+    {
+      "key": "buff",
+      "group": "magic",
+      "gem": "emerald",
+      "sizes": [
+        32
+      ],
+      "subject": "a round shield with two chevrons above it pointing up"
+    },
+    {
+      "key": "debuff",
+      "group": "magic",
+      "gem": "ruby",
+      "sizes": [
+        32
+      ],
+      "subject": "a cracked round shield with two chevrons beneath it pointing down"
+    },
+    {
+      "key": "vampire",
+      "group": "magic",
+      "gem": "ruby",
+      "sizes": [
+        32
+      ],
+      "subject": "a fanged skull between two bat wings"
+    },
+    {
+      "key": "werewolf",
+      "group": "magic",
+      "gem": "moonstone",
+      "sizes": [
+        32
+      ],
+      "subject": "a wolf's head howling in front of a full moon"
+    },
+    {
+      "key": "well-rested",
+      "group": "magic",
+      "gem": "moonstone",
+      "sizes": [
+        32
+      ],
+      "subject": "a crescent moon resting on a plump pillow"
+    },
+    {
+      "key": "ward",
+      "group": "magic",
+      "gem": "sapphire",
+      "sizes": [
+        32
+      ],
+      "subject": "a translucent round barrier of light held in front of an open hand"
+    },
+    {
+      "key": "summon",
+      "group": "magic",
+      "gem": "amethyst",
+      "sizes": [
+        32
+      ],
+      "subject": "a swirling round portal with a clawed hand reaching out of it"
+    },
+    {
+      "key": "heal",
+      "group": "magic",
+      "gem": "amber",
+      "sizes": [
+        32
+      ],
+      "subject": "an open hand with a small radiant sun rising from the palm"
+    },
+    {
+      "key": "forge",
+      "group": "crafting",
+      "gem": "ruby",
+      "sizes": [
+        40
+      ],
+      "subject": "a stone blacksmith's forge with glowing coals and a bellows"
+    },
+    {
+      "key": "grindstone",
+      "group": "crafting",
+      "sizes": [
+        40
+      ],
+      "subject": "a round sharpening wheel on a wooden frame with a foot pedal, a blade held to it throwing sparks"
+    },
+    {
+      "key": "workbench",
+      "group": "crafting",
+      "sizes": [
+        40
+      ],
+      "subject": "a sturdy workbench with a helmet, tongs and a hammer on it"
+    },
+    {
+      "key": "smelter",
+      "group": "crafting",
+      "gem": "amber",
+      "sizes": [
+        40
+      ],
+      "subject": "a squat stone smelter with molten metal pouring from its spout into a mould"
+    },
+    {
+      "key": "tanning-rack",
+      "group": "crafting",
+      "sizes": [
+        40
+      ],
+      "subject": "an animal hide stretched on a square wooden frame"
+    },
+    {
+      "key": "cooking-pot",
+      "group": "crafting",
+      "gem": "amber",
+      "sizes": [
+        40
+      ],
+      "subject": "an iron cooking pot hanging over a small fire, steam rising"
+    },
+    {
+      "key": "alchemy-lab",
+      "group": "crafting",
+      "gem": "emerald",
+      "sizes": [
+        40
+      ],
+      "subject": "an alchemist's table with a bubbling retort, a glass coil and a round flask"
+    },
+    {
+      "key": "enchanter",
+      "group": "crafting",
+      "gem": "sapphire",
+      "sizes": [
+        40
+      ],
+      "subject": "an arcane enchanting table with a skull, a glowing rune circle and two candles"
+    },
+    {
+      "key": "disenchant",
+      "group": "crafting",
+      "gem": "sapphire",
+      "sizes": [
+        32
+      ],
+      "subject": "a dagger breaking apart into drifting motes of light"
+    },
+    {
+      "key": "enchantment",
+      "group": "crafting",
+      "gem": "sapphire",
+      "sizes": [
+        32
+      ],
+      "subject": "a flat round rune stone with one glowing carved knot on it"
+    },
+    {
+      "key": "map-city",
+      "group": "map",
+      "sizes": [
+        36
+      ],
+      "subject": "a walled city with a tall keep and two towers behind its gate"
+    },
+    {
+      "key": "map-town",
+      "group": "map",
+      "sizes": [
+        36
+      ],
+      "subject": "three timber houses with steep thatched roofs clustered together"
+    },
+    {
+      "key": "map-settlement",
+      "group": "map",
+      "sizes": [
+        36
+      ],
+      "subject": "a single timber longhouse with a smoking chimney"
+    },
+    {
+      "key": "map-farm",
+      "group": "map",
+      "gem": "amber",
+      "sizes": [
+        36
+      ],
+      "subject": "a sheaf of wheat tied with twine and a scythe leaning on it"
+    },
+    {
+      "key": "map-inn",
+      "group": "map",
+      "gem": "amber",
+      "sizes": [
+        36
+      ],
+      "subject": "a hanging tavern sign shaped like a foaming tankard"
+    },
+    {
+      "key": "map-camp",
+      "group": "map",
+      "sizes": [
+        36
+      ],
+      "subject": "a hide tent beside a small campfire"
+    },
+    {
+      "key": "map-cave",
+      "group": "map",
+      "sizes": [
+        36
+      ],
+      "subject": "a dark cave mouth in a rocky outcrop with stalactites like teeth"
+    },
+    {
+      "key": "map-fort",
+      "group": "map",
+      "sizes": [
+        36
+      ],
+      "subject": "a square stone fort tower with battlements and an arched gate"
+    },
+    {
+      "key": "map-ruin",
+      "group": "map",
+      "sizes": [
+        36
+      ],
+      "subject": "an ancient Nordic barrow doorway of carved stone arches set into a mound"
+    },
+    {
+      "key": "map-dwarven",
+      "group": "map",
+      "gem": "amber",
+      "sizes": [
+        36
+      ],
+      "subject": "a brass Dwarven tower with domed top, pipes and a large gear"
+    },
+    {
+      "key": "map-mine",
+      "group": "map",
+      "sizes": [
+        36
+      ],
+      "subject": "two pickaxes crossed in front of a timber-framed mine entrance"
+    },
+    {
+      "key": "map-shrine",
+      "group": "map",
+      "gem": "amber",
+      "sizes": [
+        36
+      ],
+      "subject": "a small roadside stone shrine with a bowl and a flame"
+    },
+    {
+      "key": "map-standing-stone",
+      "group": "map",
+      "sizes": [
+        36
+      ],
+      "subject": "a tall weathered standing stone with a round hole through its top"
+    },
+    {
+      "key": "map-dragon-lair",
+      "group": "map",
+      "gem": "ruby",
+      "sizes": [
+        36
+      ],
+      "subject": "a dragon perched on a curved stone wall, wings half spread"
+    },
+    {
+      "key": "map-tower",
+      "group": "map",
+      "sizes": [
+        36
+      ],
+      "subject": "a lone round watchtower with a pointed roof"
+    },
+    {
+      "key": "map-giant-camp",
+      "group": "map",
+      "sizes": [
+        36
+      ],
+      "subject": "a giant's stone club leaning on a curved mammoth tusk"
+    },
+    {
+      "key": "map-dock",
+      "group": "map",
+      "sizes": [
+        36
+      ],
+      "subject": "a heavy ship's anchor with a coil of rope"
+    },
+    {
+      "key": "map-ship",
+      "group": "map",
+      "sizes": [
+        36
+      ],
+      "subject": "a Nordic longship with a square sail and a dragon prow"
+    },
+    {
+      "key": "map-pass",
+      "group": "map",
+      "gem": "moonstone",
+      "sizes": [
+        36
+      ],
+      "subject": "two snow-capped mountain peaks with a narrow path between them"
+    },
+    {
+      "key": "map-grove",
+      "group": "map",
+      "gem": "emerald",
+      "sizes": [
+        36
+      ],
+      "subject": "a great old tree with a wide crown and twisting roots"
+    },
+    {
+      "key": "map-lighthouse",
+      "group": "map",
+      "gem": "amber",
+      "sizes": [
+        36
+      ],
+      "subject": "a stone lighthouse with a fire burning in its lantern room"
+    },
+    {
+      "key": "map-stronghold",
+      "group": "map",
+      "sizes": [
+        36
+      ],
+      "subject": "a longhouse behind a palisade of sharpened logs with tusks over the gate"
+    },
+    {
+      "key": "map-daedric-shrine",
+      "group": "map",
+      "gem": "amber",
+      "sizes": [
+        36
+      ],
+      "subject": "a pointed Nordic-Imperial sacred sanctuary arch with carved knotwork, a golden sunburst crest, and an altar flame"
+    },
+    {
+      "key": "map-temple",
+      "group": "map",
+      "gem": "amber",
+      "sizes": [
+        36
+      ],
+      "subject": "a columned sacred temple portico with fluted pillars, golden sanctuary doors, and a sunburst pediment"
+    },
+    {
+      "key": "map-high-hrothgar",
+      "group": "map",
+      "gem": "moonstone",
+      "sizes": [
+        36
+      ],
+      "subject": "High Hrothgar, twin-buttressed Nordic stone monastery gate with golden dragon doors framed against the jagged snow peak of the Throat of the World"
+    },
+    {
+      "key": "map-military-camp",
+      "group": "map",
+      "gem": "ruby",
+      "sizes": [
+        36
+      ],
+      "subject": "a war tent with a pennant flying from its pole and a rack of spears"
+    },
+    {
+      "key": "map-home",
+      "group": "map",
+      "sizes": [
+        36
+      ],
+      "subject": "a small timber house with a key hanging over its door"
+    },
+    {
+      "key": "map-door",
+      "group": "map",
+      "sizes": [
+        36
+      ],
+      "subject": "a closed arched wooden door with iron bands"
+    },
+    {
+      "key": "map-landmark",
+      "group": "map",
+      "sizes": [
+        36
+      ],
+      "subject": "a cairn of five stacked stones"
+    },
+    {
+      "key": "map-player",
+      "group": "map",
+      "sizes": [
+        36
+      ],
+      "subject": "a broad arrowhead pointing up, like a map pointer"
+    },
+    {
+      "key": "map-custom",
+      "group": "map",
+      "gem": "ruby",
+      "sizes": [
+        36
+      ],
+      "subject": "a map pin with a round stone head and a sharp point"
+    },
+    {
+      "key": "map-shipwreck",
+      "group": "map",
+      "sizes": [
+        36
+      ],
+      "subject": "a broken longship hull lying on its side on rocks, its mast snapped in two"
+    },
+    {
+      "key": "map-wood-mill",
+      "group": "map",
+      "sizes": [
+        36
+      ],
+      "subject": "a timber sawmill with a large wooden water wheel and a stack of logs beside it"
+    },
+    {
+      "key": "map-wheat-mill",
+      "group": "map",
+      "gem": "amber",
+      "sizes": [
+        36
+      ],
+      "subject": "a round millstone leaning against a full sack of flour, a sheaf of wheat behind"
+    },
+    {
+      "key": "map-smelter",
+      "group": "map",
+      "gem": "amber",
+      "sizes": [
+        36
+      ],
+      "subject": "a squat stone smelting furnace with molten metal pouring from its spout into a mould"
+    },
+    {
+      "key": "map-stable",
+      "group": "map",
+      "sizes": [
+        36
+      ],
+      "subject": "a horse's head and neck in profile with a short mane, nothing else"
+    },
+    {
+      "key": "map-imperial-camp",
+      "group": "map",
+      "gem": "ruby",
+      "sizes": [
+        36
+      ],
+      "subject": "a square red Imperial legion tent with a dragon standard planted beside it"
+    },
+    {
+      "key": "map-stormcloak-camp",
+      "group": "map",
+      "gem": "sapphire",
+      "sizes": [
+        36
+      ],
+      "subject": "a blue war tent with a bear's head banner flying from its pole"
+    },
+    {
+      "key": "map-imperial-tower",
+      "group": "map",
+      "gem": "ruby",
+      "sizes": [
+        36
+      ],
+      "subject": "a square stone Imperial watchtower with battlements and a red banner hanging from its top"
+    },
+    {
+      "key": "map-nordic-tower",
+      "group": "map",
+      "sizes": [
+        36
+      ],
+      "subject": "a tall ancient Nordic stone tower with a crumbling top and carved bands"
+    },
+    {
+      "key": "map-nordic-dwelling",
+      "group": "map",
+      "sizes": [
+        36
+      ],
+      "subject": "a small ancient Nordic stone hut sunk into a hillside, its doorway framed by a carved stone arch"
+    },
+    {
+      "key": "map-clearing",
+      "group": "map",
+      "gem": "emerald",
+      "sizes": [
+        36
+      ],
+      "subject": "a ring of pine trees around an open patch of grass with a single flat stone at its centre"
+    },
+    {
+      "key": "map-altar",
+      "group": "map",
+      "gem": "amber",
+      "sizes": [
+        36
+      ],
+      "subject": "a flat stone altar slab with two candles and an offering bowl on it"
+    },
+    {
+      "key": "map-rock",
+      "group": "map",
+      "sizes": [
+        36
+      ],
+      "subject": "a huge lone boulder split down the middle"
+    },
+    {
+      "key": "map-shack",
+      "group": "map",
+      "sizes": [
+        36
+      ],
+      "subject": "a ramshackle lean-to shack of rough planks with a patched roof"
+    },
+    {
+      "key": "map-miraak-temple",
+      "group": "map",
+      "gem": "onyx",
+      "sizes": [
+        36
+      ],
+      "subject": "a stepped stone temple on a hill, dark tentacles rising behind it"
+    },
+    {
+      "key": "map-raven-rock",
+      "group": "map",
+      "sizes": [
+        36
+      ],
+      "subject": "a Dunmer town of rounded, shell-like ash-grey buildings, a raven perched on a rock in front"
+    },
+    {
+      "key": "map-all-maker-stone",
+      "group": "map",
+      "sizes": [
+        36
+      ],
+      "subject": "a tall carved standing stone at the centre of a ring of short stone pillars"
+    },
+    {
+      "key": "map-telvanni-tower",
+      "group": "map",
+      "gem": "amethyst",
+      "sizes": [
+        36
+      ],
+      "subject": "a Telvanni wizard's tower grown from a giant mushroom, tall curved stalks with round caps"
+    },
+    {
+      "key": "map-sea-route",
+      "group": "map",
+      "gem": "sapphire",
+      "sizes": [
+        36
+      ],
+      "subject": "a single-masted sailing ship on curling waves"
+    },
+    {
+      "key": "map-castle-karstaag",
+      "group": "map",
+      "gem": "moonstone",
+      "sizes": [
+        36
+      ],
+      "subject": "a frozen castle ruin of ice and stone with a giant's horned skull over its gate"
+    },
+    {
+      "key": "map-city-whiterun",
+      "group": "map",
+      "gem": "amber",
+      "sizes": [
+        36
+      ],
+      "subject": "the walled hill city of Whiterun, timber houses climbing to a great hall with a tall curved roof at the top"
+    },
+    {
+      "key": "map-city-windhelm",
+      "group": "map",
+      "gem": "moonstone",
+      "sizes": [
+        36
+      ],
+      "subject": "the ancient grey stone city of Windhelm, a long stone bridge leading to its tall gate, snow on its walls"
+    },
+    {
+      "key": "map-city-solitude",
+      "group": "map",
+      "gem": "sapphire",
+      "sizes": [
+        36
+      ],
+      "subject": "the city of Solitude built high on a natural stone arch over the sea, towers on top of the arch"
+    },
+    {
+      "key": "map-city-markarth",
+      "group": "map",
+      "gem": "amber",
+      "sizes": [
+        36
+      ],
+      "subject": "the city of Markarth, Dwarven stone buildings carved into a cliff face with waterfalls between them"
+    },
+    {
+      "key": "map-city-riften",
+      "group": "map",
+      "gem": "amber",
+      "sizes": [
+        36
+      ],
+      "subject": "the city of Riften, timber houses on a canal with wooden walkways over the water and autumn-gold trees"
+    },
+    {
+      "key": "map-city-winterhold",
+      "group": "map",
+      "gem": "sapphire",
+      "sizes": [
+        36
+      ],
+      "subject": "the town of Winterhold, a few snowy houses before a tall grey stone college on a cliff edge across a broken bridge"
+    },
+    {
+      "key": "map-city-morthal",
+      "group": "map",
+      "gem": "emerald",
+      "sizes": [
+        36
+      ],
+      "subject": "the town of Morthal, timber houses on stilts in a misty marsh with reeds"
+    },
+    {
+      "key": "map-city-falkreath",
+      "group": "map",
+      "gem": "emerald",
+      "sizes": [
+        36
+      ],
+      "subject": "the town of Falkreath, timber houses among tall pine trees with a gravestone in front"
+    },
+    {
+      "key": "map-city-dawnstar",
+      "group": "map",
+      "gem": "moonstone",
+      "sizes": [
+        36
+      ],
+      "subject": "the town of Dawnstar, a small snowy harbour of timber houses by a frozen sea, a ship at its pier"
+    },
+    {
+      "key": "map-palace-whiterun",
+      "group": "map",
+      "gem": "amber",
+      "sizes": [
+        36
+      ],
+      "subject": "the great hall Dragonsreach, a timber hall on a stone base with a tall arched roof like an upturned keel, dragon heads on its ridge"
+    },
+    {
+      "key": "map-palace-windhelm",
+      "group": "map",
+      "gem": "moonstone",
+      "sizes": [
+        36
+      ],
+      "subject": "the Palace of the Kings, a massive grey stone palace with a steep slate roof and two squat towers, snow on its battlements"
+    },
+    {
+      "key": "map-palace-solitude",
+      "group": "map",
+      "gem": "sapphire",
+      "sizes": [
+        36
+      ],
+      "subject": "the Blue Palace, an elegant palace with tall slender spires and bright blue domed roofs"
+    },
+    {
+      "key": "map-palace-markarth",
+      "group": "map",
+      "gem": "amber",
+      "sizes": [
+        36
+      ],
+      "subject": "Understone Keep, a massive carved Dwarven stone gate set deep in a cliff, with bronze geometric ornaments"
+    },
+    {
+      "key": "map-palace-riften",
+      "group": "map",
+      "gem": "amber",
+      "sizes": [
+        36
+      ],
+      "subject": "Mistveil Keep, a stone keep with a square tower rising above a wooden city wall"
+    },
+    {
+      "key": "map-palace-winterhold",
+      "group": "map",
+      "gem": "moonstone",
+      "sizes": [
+        36
+      ],
+      "subject": "the jarl's longhouse of Winterhold, a weathered timber longhouse half buried in snow on a cliff above the sea"
+    },
+    {
+      "key": "map-palace-morthal",
+      "group": "map",
+      "gem": "moonstone",
+      "sizes": [
+        36
+      ],
+      "subject": "Highmoon Hall, a timber hall with a high pitched roof standing over marsh water, a crescent moon above it"
+    },
+    {
+      "key": "map-palace-falkreath",
+      "group": "map",
+      "gem": "emerald",
+      "sizes": [
+        36
+      ],
+      "subject": "the jarl's longhouse of Falkreath, a sturdy timber longhouse with antlers mounted over its door, pines behind"
+    },
+    {
+      "key": "map-palace-dawnstar",
+      "group": "map",
+      "gem": "moonstone",
+      "sizes": [
+        36
+      ],
+      "subject": "the White Hall, a pale stone and timber hall with a white roof standing in the snow"
+    },
+    {
+      "key": "equipped",
+      "group": "mark",
+      "sizes": [
+        24
+      ],
+      "subject": "a clenched armoured fist"
+    },
+    {
+      "key": "favorite",
+      "group": "mark",
+      "gem": "amber",
+      "sizes": [
+        24
+      ],
+      "subject": "a plain five-pointed star, thick and rounded"
+    },
+    {
+      "key": "stolen",
+      "group": "mark",
+      "gem": "ruby",
+      "sizes": [
+        24
+      ],
+      "subject": "a grasping gloved hand, fingers curled like claws"
+    },
+    {
+      "key": "enchanted",
+      "group": "mark",
+      "gem": "sapphire",
+      "sizes": [
+        24
+      ],
+      "subject": "a four-pointed spark of magic with two tiny sparks beside it"
+    },
+    {
+      "key": "poisoned",
+      "group": "mark",
+      "gem": "emerald",
+      "sizes": [
+        24
+      ],
+      "subject": "a single fat drop of green poison"
+    },
+    {
+      "key": "new",
+      "group": "mark",
+      "gem": "amber",
+      "sizes": [
+        24
+      ],
+      "subject": "a small sunburst with eight short rays"
+    },
+    {
+      "key": "read",
+      "group": "mark",
+      "sizes": [
+        24
+      ],
+      "subject": "a small open book"
+    },
+    {
+      "key": "locked",
+      "group": "mark",
+      "sizes": [
+        24
+      ],
+      "subject": "a heavy Nordic padlock with a closed shackle and a small keyhole"
+    },
+    {
+      "key": "unlocked",
+      "group": "mark",
+      "sizes": [
+        24
+      ],
+      "subject": "a heavy Nordic padlock with its shackle swung open"
+    },
+    {
+      "key": "best",
+      "group": "mark",
+      "gem": "amber",
+      "sizes": [
+        24
+      ],
+      "subject": "a small laurel wreath, closed into a ring"
+    },
+    {
+      "key": "search",
+      "group": "mark",
+      "sizes": [
+        24
+      ],
+      "subject": "a round magnifying lens in a steel rim with a short handle"
+    },
+    {
+      "key": "sort",
+      "group": "mark",
+      "sizes": [
+        24
+      ],
+      "subject": "three steel bars stacked one above another, long, medium and short"
+    },
+    {
+      "key": "filter",
+      "group": "mark",
+      "sizes": [
+        24
+      ],
+      "subject": "a metal funnel with a wide mouth"
+    },
+    {
+      "key": "eye",
+      "group": "mark",
+      "sizes": [
+        24
+      ],
+      "subject": "an open almond-shaped eye carved in steel, a round stone for its iris"
+    },
+    {
+      "key": "persuade",
+      "group": "dialogue",
+      "gem": "emerald",
+      "sizes": [
+        32
+      ],
+      "subject": "two hands clasped in a handshake"
+    },
+    {
+      "key": "intimidate",
+      "group": "dialogue",
+      "gem": "ruby",
+      "sizes": [
+        32
+      ],
+      "subject": "a clenched iron gauntlet fist, knuckles forward"
+    },
+    {
+      "key": "bribe",
+      "group": "dialogue",
+      "gem": "amber",
+      "sizes": [
+        32
+      ],
+      "subject": "an open hand holding a small heap of coins"
+    },
+    {
+      "key": "barter",
+      "group": "dialogue",
+      "gem": "amber",
+      "sizes": [
+        32
+      ],
+      "subject": "a set of merchant's balance scales with coins in one pan"
+    },
+    {
+      "key": "train",
+      "group": "dialogue",
+      "sizes": [
+        32
+      ],
+      "subject": "a straw training dummy on a post with a wooden sword stuck in it"
+    },
+    {
+      "key": "rumor",
+      "group": "dialogue",
+      "sizes": [
+        32
+      ],
+      "subject": "a raven perched on a rolled scroll"
+    },
+    {
+      "key": "follow",
+      "group": "dialogue",
+      "sizes": [
+        32
+      ],
+      "subject": "two pairs of boot prints side by side on a path"
+    },
+    {
+      "key": "chest",
+      "group": "container",
+      "sizes": [
+        40
+      ],
+      "subject": "a closed iron-bound wooden chest with a heavy lock"
+    },
+    {
+      "key": "corpse",
+      "group": "container",
+      "gem": "moonstone",
+      "sizes": [
+        40
+      ],
+      "subject": "a human skull resting on two crossed bones"
+    },
+    {
+      "key": "barrel",
+      "group": "container",
+      "sizes": [
+        40
+      ],
+      "subject": "a wooden barrel with iron hoops"
+    },
+    {
+      "key": "sack",
+      "group": "container",
+      "sizes": [
+        40
+      ],
+      "subject": "a burlap sack slumped open with grain spilling out"
+    },
+    {
+      "key": "merchant",
+      "group": "container",
+      "gem": "amber",
+      "sizes": [
+        40
+      ],
+      "subject": "a market stall with a striped awning and a pair of scales on its counter"
+    },
+    {
+      "key": "pocket",
+      "group": "container",
+      "gem": "emerald",
+      "sizes": [
+        40
+      ],
+      "subject": "a belt pouch with its flap lifted by the two fingers of a steel gauntlet"
+    },
+    {
+      "key": "urn",
+      "group": "container",
+      "sizes": [
+        40
+      ],
+      "subject": "a tall burial urn with a lid and two small handles"
+    },
+    {
+      "key": "sleep",
+      "group": "time",
+      "gem": "moonstone",
+      "sizes": [
+        48
+      ],
+      "subject": "a fur bedroll laid out with a pillow, a crescent moon above it"
+    },
+    {
+      "key": "wait",
+      "group": "time",
+      "gem": "amber",
+      "sizes": [
+        48
+      ],
+      "subject": "an hourglass in a carved frame with sand falling"
+    },
+    {
+      "key": "sun",
+      "group": "time",
+      "gem": "amber",
+      "sizes": [
+        32
+      ],
+      "subject": "a sun disc with twelve straight rays"
+    },
+    {
+      "key": "moons",
+      "group": "time",
+      "gem": "moonstone",
+      "sizes": [
+        32
+      ],
+      "subject": "a large moon with a smaller moon overlapping it"
+    },
+    {
+      "key": "info",
+      "group": "message",
+      "gem": "amber",
+      "sizes": [
+        48
+      ],
+      "subject": "a wayfarer's lantern with a ring handle, a small warm flame glowing behind its panes"
+    },
+    {
+      "key": "warning",
+      "group": "message",
+      "gem": "ruby",
+      "sizes": [
+        48
+      ],
+      "subject": "a triangular shield standing on its point with a single red stone at its centre, cracked at one edge"
+    },
+    {
+      "key": "question",
+      "group": "message",
+      "sizes": [
+        48
+      ],
+      "subject": "a sealed scroll and a feather quill crossed over a wax seal"
+    },
+    {
+      "key": "quest-started",
+      "group": "banner",
+      "sizes": [
+        64
+      ],
+      "subject": "a war banner unfurling from a spear beside a sounding horn"
+    },
+    {
+      "key": "quest-completed",
+      "group": "banner",
+      "gem": "emerald",
+      "sizes": [
+        64
+      ],
+      "subject": "a sword standing point down inside a laurel wreath"
+    },
+    {
+      "key": "quest-failed",
+      "group": "banner",
+      "gem": "ruby",
+      "sizes": [
+        64
+      ],
+      "subject": "a sword snapped in two, the pieces lying crossed"
+    },
+    {
+      "key": "location-discovered",
+      "group": "banner",
+      "sizes": [
+        64
+      ],
+      "subject": "a cairn of stacked stones on a hilltop with a guiding star shining above it"
+    },
+    {
+      "key": "skill-up",
+      "group": "banner",
+      "gem": "amber",
+      "sizes": [
+        64
+      ],
+      "subject": "a star rising above an open laurel wreath, short rays around it"
+    },
+    {
+      "key": "level-up",
+      "group": "banner",
+      "gem": "amber",
+      "sizes": [
+        160
+      ],
+      "subject": "a dragon's claw of steel clutching a radiant eight-pointed star, light blooming from the star"
+    },
+    {
+      "key": "word-of-power",
+      "group": "banner",
+      "gem": "sapphire",
+      "sizes": [
+        64
+      ],
+      "subject": "a curved ancient stone wall carved with rows of glowing claw scratches"
+    },
+    {
+      "key": "dragon-soul",
+      "group": "banner",
+      "gem": "amber",
+      "sizes": [
+        64
+      ],
+      "subject": "a horned dragon skull with streams of light spiralling up out of it"
+    },
+    {
+      "key": "bounty",
+      "group": "banner",
+      "gem": "ruby",
+      "sizes": [
+        64
+      ],
+      "subject": "a rolled warrant pinned to a wooden board by a dagger, a coin purse hanging beside it"
+    },
+    {
+      "key": "item-added",
+      "group": "banner",
+      "sizes": [
+        32
+      ],
+      "subject": "a small open pouch with a gemstone dropping into it"
+    },
+    {
+      "key": "person",
+      "group": "people",
+      "sizes": [
+        40
+      ],
+      "subject": "the head and shoulders of a traveller in a fur collar, seen from the front as a simple bust"
+    },
+    {
+      "key": "follower",
+      "group": "people",
+      "sizes": [
+        40
+      ],
+      "subject": "a round shield with a sword behind it and a small pack hanging from the shield's strap"
+    },
+    {
+      "key": "horse",
+      "group": "people",
+      "sizes": [
+        40
+      ],
+      "subject": "a horse's head in profile with a braided mane and a bridle"
+    },
+    {
+      "key": "guard",
+      "group": "people",
+      "gem": "ruby",
+      "sizes": [
+        40
+      ],
+      "subject": "a full-face guard's helmet with a narrow eye slit and a mail collar"
+    },
+    {
+      "key": "trainer",
+      "group": "people",
+      "sizes": [
+        40
+      ],
+      "subject": "an open book with a wooden practice sword laid across it"
+    },
+    {
+      "key": "child",
+      "group": "people",
+      "gem": "amber",
+      "sizes": [
+        40
+      ],
+      "subject": "a child's wooden toy sword and a rag doll side by side"
+    },
+    {
+      "key": "race-nord",
+      "group": "race",
+      "sizes": [
+        48
+      ],
+      "subject": "a portrait bust of a bearded northern warrior with braided hair, seen from the front"
+    },
+    {
+      "key": "race-imperial",
+      "group": "race",
+      "gem": "ruby",
+      "sizes": [
+        48
+      ],
+      "subject": "a portrait bust of a clean-shaven soldier in a crested legion helmet, seen from the front"
+    },
+    {
+      "key": "race-breton",
+      "group": "race",
+      "gem": "sapphire",
+      "sizes": [
+        48
+      ],
+      "subject": "a portrait bust of a slight hooded mage with a short pointed beard, seen from the front"
+    },
+    {
+      "key": "race-redguard",
+      "group": "race",
+      "gem": "amber",
+      "sizes": [
+        48
+      ],
+      "subject": "a portrait bust of a desert swordsman in a wrapped head scarf, seen from the front"
+    },
+    {
+      "key": "race-high-elf",
+      "group": "race",
+      "gem": "amber",
+      "sizes": [
+        48
+      ],
+      "subject": "a portrait bust of a tall proud elf with long pointed ears and a high winged helm, seen from the front"
+    },
+    {
+      "key": "race-wood-elf",
+      "group": "race",
+      "gem": "emerald",
+      "sizes": [
+        48
+      ],
+      "subject": "a portrait bust of a small forest elf with pointed ears and antlers woven into the hair, seen from the front"
+    },
+    {
+      "key": "race-dark-elf",
+      "group": "race",
+      "gem": "ruby",
+      "sizes": [
+        48
+      ],
+      "subject": "a portrait bust of a sharp-featured ash-skinned elf with pointed ears and a high collar, seen from the front"
+    },
+    {
+      "key": "race-orc",
+      "group": "race",
+      "gem": "emerald",
+      "sizes": [
+        48
+      ],
+      "subject": "a portrait bust of a heavy-browed orc with two tusks rising from the lower jaw, seen from the front"
+    },
+    {
+      "key": "race-khajiit",
+      "group": "race",
+      "gem": "amber",
+      "sizes": [
+        48
+      ],
+      "subject": "a portrait bust of a cat-folk traveller with tufted ears and an earring, seen from the front"
+    },
+    {
+      "key": "race-argonian",
+      "group": "race",
+      "gem": "emerald",
+      "sizes": [
+        48
+      ],
+      "subject": "a portrait bust of a lizard-folk traveller with horns and feathered crests, seen from the front"
+    },
+    {
+      "key": "race-nord-f",
+      "group": "race",
+      "sizes": [
+        48
+      ],
+      "subject": "a portrait bust of a fierce northern shieldmaiden with braided blonde hair and fur-trimmed steel pauldrons, seen from the front"
+    },
+    {
+      "key": "race-imperial-f",
+      "group": "race",
+      "gem": "ruby",
+      "sizes": [
+        48
+      ],
+      "subject": "a portrait bust of a poised female legion officer in a crested imperial helm, seen from the front"
+    },
+    {
+      "key": "race-breton-f",
+      "group": "race",
+      "gem": "sapphire",
+      "sizes": [
+        48
+      ],
+      "subject": "a portrait bust of a hooded female mage with flowing hair and silver-trimmed robes, seen from the front"
+    },
+    {
+      "key": "race-redguard-f",
+      "group": "race",
+      "gem": "amber",
+      "sizes": [
+        48
+      ],
+      "subject": "a portrait bust of a female desert swordswoman in a wrapped head scarf and gold earrings, seen from the front"
+    },
+    {
+      "key": "race-high-elf-f",
+      "group": "race",
+      "gem": "amber",
+      "sizes": [
+        48
+      ],
+      "subject": "a portrait bust of a tall regal female high elf with long pointed ears and a high gilded circlet, seen from the front"
+    },
+    {
+      "key": "race-wood-elf-f",
+      "group": "race",
+      "gem": "emerald",
+      "sizes": [
+        48
+      ],
+      "subject": "a portrait bust of a nimble female forest elf with pointed ears and small antlers woven into her hair, seen from the front"
+    },
+    {
+      "key": "race-dark-elf-f",
+      "group": "race",
+      "gem": "ruby",
+      "sizes": [
+        48
+      ],
+      "subject": "a portrait bust of a sharp-featured ash-skinned female dark elf with pointed ears, crimson eyes and a high collar, seen from the front"
+    },
+    {
+      "key": "race-orc-f",
+      "group": "race",
+      "gem": "emerald",
+      "sizes": [
+        48
+      ],
+      "subject": "a portrait bust of a strong female orc warrior with braided dark hair and two tusks rising from the lower jaw, seen from the front"
+    },
+    {
+      "key": "race-khajiit-f",
+      "group": "race",
+      "gem": "amber",
+      "sizes": [
+        48
+      ],
+      "subject": "a portrait bust of a graceful female cat-folk traveller with tufted ears, slender features and gold jewelry, seen from the front"
+    },
+    {
+      "key": "race-argonian-f",
+      "group": "race",
+      "gem": "emerald",
+      "sizes": [
+        48
+      ],
+      "subject": "a portrait bust of a graceful female lizard-folk traveller with slender horns and vibrant feathered crests, seen from the front"
+    },
+    {
+      "key": "empty-quests",
+      "group": "empty",
+      "sizes": [
+        260
+      ],
+      "subject": "an open leather-bound journal with blank pages, a ribbon bookmark and a feather quill laid across it, an unlit candle standing beside it"
+    },
+    {
+      "key": "empty-items",
+      "group": "empty",
+      "sizes": [
+        260
+      ],
+      "subject": "an open, empty leather backpack lying on its side with its straps undone, a single moth resting on the flap"
+    },
+    {
+      "key": "empty-magic",
+      "group": "empty",
+      "gem": "sapphire",
+      "sizes": [
+        260
+      ],
+      "subject": "a closed spell tome bound shut with a strap, a burnt-out candle stub on top of it and a cobweb at one corner"
+    },
+    {
+      "key": "empty-saves",
+      "group": "empty",
+      "sizes": [
+        260
+      ],
+      "subject": "an empty stone pedestal with a round hollow on top where something once sat, a little dust around its base"
+    },
+    {
+      "key": "empty-favorites",
+      "group": "empty",
+      "gem": "amber",
+      "sizes": [
+        260
+      ],
+      "subject": "a star-shaped silver setting with its stone missing, lying on a small velvet cushion"
+    },
+    {
+      "key": "empty-container",
+      "group": "empty",
+      "sizes": [
+        260
+      ],
+      "subject": "an open wooden chest with nothing inside but a cobweb and one forgotten coin"
+    },
+    {
+      "key": "corner",
+      "group": "ornament",
+      "sizes": [
+        96
+      ],
+      "subject": "a corner ornament for the top left corner of a frame: an L-shaped bracket of plain silver, its two slender straight arms of equal length running along the top edge and down the left edge of the square and tapering to points, meeting at the top left in a small plain boss set with one round stone; the rest of the square is left empty"
+    },
+    {
+      "key": "compass-n",
+      "group": "compass",
+      "gem": "amber",
+      "sizes": [
+        32
+      ],
+      "subject": "an ornate chiseled Nordic-Imperial gold capital letter N crowned with a tiny four-pointed Lodestar star"
+    },
+    {
+      "key": "compass-s",
+      "group": "compass",
+      "sizes": [
+        28
+      ],
+      "subject": "an ornate chiseled Nordic-Imperial forged silver capital letter S with beveled metallic planes"
+    },
+    {
+      "key": "compass-e",
+      "group": "compass",
+      "sizes": [
+        28
+      ],
+      "subject": "an ornate chiseled Nordic-Imperial forged silver capital letter E with beveled metallic planes"
+    },
+    {
+      "key": "compass-w",
+      "group": "compass",
+      "sizes": [
+        28
+      ],
+      "subject": "an ornate chiseled Nordic-Imperial forged silver capital letter W with beveled metallic planes"
+    },
+    {
+      "key": "armor-heavy",
+      "group": "armor",
+      "gem": "ruby",
+      "sizes": [
+        32
+      ],
+      "subject": "a heavy forged-steel Nordic war helm resting before a beveled steel plate cuirass with antique-gold trim and one glowing ruby gemstone"
+    },
+    {
+      "key": "armor-light",
+      "group": "armor",
+      "gem": "emerald",
+      "sizes": [
+        32
+      ],
+      "subject": "a fitted ranger's stitched warm chestnut-brown leather armor vest with sunlit tan leather highlights, brushed silver buckles, fur trim, and one glowing emerald gem clasp"
+    },
+    {
+      "key": "armor-clothing",
+      "group": "armor",
+      "gem": "turquoise",
+      "sizes": [
+        32
+      ],
+      "subject": "a fine tailored deep slate-indigo and cream woven cloth noble tunic with antique-gold embroidery and a frosted-silver and turquoise brooch clasp"
+    },
+    {
+      "key": "armor-heavy-head",
+      "group": "armor",
+      "gem": "ruby",
+      "sizes": [
+        32
+      ],
+      "subject": "a heavy Nordic forged-steel plate war helmet seen from the front with angular cheek guards, nose guard, antique-gold brow trim, and a glowing ruby diamond set at the brow"
+    },
+    {
+      "key": "armor-heavy-hands",
+      "group": "armor",
+      "gem": "ruby",
+      "sizes": [
+        32
+      ],
+      "subject": "a pair of articulated heavy forged-steel plate gauntlets with beveled knuckle ridges, antique-gold cuff trim, and small ruby studs"
+    },
+    {
+      "key": "armor-heavy-body",
+      "group": "armor",
+      "gem": "ruby",
+      "sizes": [
+        32
+      ],
+      "subject": "a heavy Nordic forged-steel plate cuirass torso armor seen cleanly from the front with beveled antique-gold trim and a glowing ruby set at the sternum"
+    },
+    {
+      "key": "armor-heavy-feet",
+      "group": "armor",
+      "gem": "ruby",
+      "sizes": [
+        32
+      ],
+      "subject": "a sturdy pair of heavy forged-steel plate armor boots and greaves with layered ankle plates, antique-gold knee trim, and small ruby accents"
+    },
+    {
+      "key": "armor-heavy-shoulders",
+      "group": "armor",
+      "gem": "ruby",
+      "sizes": [
+        32
+      ],
+      "subject": "a pair of heavy layered Nordic forged-steel armor pauldrons arched symmetrically with antique-gold rim trim and a central ruby gorget clasp"
+    },
+    {
+      "key": "armor-heavy-misc",
+      "group": "armor",
+      "gem": "ruby",
+      "sizes": [
+        32
+      ],
+      "subject": "a beveled heavy forged-steel armor plate buckle and clasp piece trimmed in antique gold and set with one glowing ruby stone"
+    },
+    {
+      "key": "armor-light-head",
+      "group": "armor",
+      "gem": "emerald",
+      "sizes": [
+        32
+      ],
+      "subject": "a fitted Skyrim ranger's light leather hood and brow cap in warm sunlit chestnut-brown stitched leather with tan bevel highlights, silver rivets, and a small emerald clasp"
+    },
+    {
+      "key": "armor-light-hands",
+      "group": "armor",
+      "gem": "emerald",
+      "sizes": [
+        32
+      ],
+      "subject": "a pair of light armor gloves and forearm bracers in warm sunlit chestnut-brown stitched leather with tan leather edge highlights, brushed silver buckles, and small emerald studs"
+    },
+    {
+      "key": "armor-light-body",
+      "group": "armor",
+      "gem": "emerald",
+      "sizes": [
+        32
+      ],
+      "subject": "a fitted Skyrim ranger's light leather armor jerkin torso in rich warm chestnut-brown stitched leather with buckled cross-straps, brushed silver hardware, and an emerald gem clasp"
+    },
+    {
+      "key": "armor-light-feet",
+      "group": "armor",
+      "gem": "emerald",
+      "sizes": [
+        32
+      ],
+      "subject": "a sturdy pair of Skyrim ranger's light leather boots in rich warm chestnut-brown tanned leather with fur cuffs, leather straps, frosted silver buckles, and a tiny emerald stud"
+    },
+    {
+      "key": "armor-light-shoulders",
+      "group": "armor",
+      "gem": "emerald",
+      "sizes": [
+        32
+      ],
+      "subject": "a pair of layered light armor shoulder guards crafted in warm sunlit chestnut-brown stitched and riveted leather with fur edging, silver strap buckles, and an emerald center clasp"
+    },
+    {
+      "key": "armor-light-misc",
+      "group": "armor",
+      "gem": "emerald",
+      "sizes": [
+        32
+      ],
+      "subject": "a stitched warm sunlit chestnut-brown leather utility armor belt strap and buckle piece with brushed silver hardware and a glowing emerald stud"
+    },
+    {
+      "key": "armor-clothing-head",
+      "group": "armor",
+      "gem": "turquoise",
+      "sizes": [
+        32
+      ],
+      "subject": "a tailored Nordic noble cloth hood and embroidered cap in rich deep slate-indigo and warm cream woven fabric with antique-gold trim and a silver turquoise pin"
+    },
+    {
+      "key": "armor-clothing-hands",
+      "group": "armor",
+      "gem": "turquoise",
+      "sizes": [
+        32
+      ],
+      "subject": "a pair of fine tailored noble cloth gloves in deep slate-indigo and cream fabric with folded cuffs, antique-gold embroidery, and tiny turquoise buttons"
+    },
+    {
+      "key": "armor-clothing-body",
+      "group": "armor",
+      "gem": "turquoise",
+      "sizes": [
+        32
+      ],
+      "subject": "a fine tailored Nordic noble cloth tunic and belted garment in rich deep slate-indigo and warm cream linen with antique-gold embroidered trim and a silver turquoise brooch"
+    },
+    {
+      "key": "armor-clothing-feet",
+      "group": "armor",
+      "gem": "turquoise",
+      "sizes": [
+        32
+      ],
+      "subject": "a pair of fine tailored noble cloth and soft cuffed shoes in deep slate-indigo and warm cream fabric trimmed with antique-gold embroidery and tiny silver clasps"
+    },
+    {
+      "key": "armor-clothing-shoulders",
+      "group": "armor",
+      "gem": "turquoise",
+      "sizes": [
+        32
+      ],
+      "subject": "a draped tailored noble cloth shoulder mantle and capelet in rich deep slate-indigo and warm cream fabric with antique-gold border embroidery and a frosted-silver turquoise clasp"
+    },
+    {
+      "key": "armor-clothing-misc",
+      "group": "armor",
+      "gem": "turquoise",
+      "sizes": [
+        32
+      ],
+      "subject": "a neatly folded fine noble cloth sash and ribbon accessory in deep slate-indigo and cream fabric with antique-gold embroidery and a silver turquoise brooch"
+    }
+  ]
+}

@@ -1,0 +1,401 @@
+{
+  "paperHeight": 180000,
+  "worlds": [
+    {
+      "world": "Tamriel",
+      "folder": "tamriel",
+      "chunk": [
+        0,
+        0
+      ],
+      "paper": {
+        "x": 0,
+        "y": 0,
+        "half": 262000.0,
+        "style": "paper"
+      },
+      "back": {
+        "x": 0,
+        "y": 0,
+        "half": 670000.0,
+        "z": 162000
+      },
+      "under": {
+        "x": 0,
+        "y": 0,
+        "z": 40000,
+        "half": 264129.44
+      },
+      "pack": "Skyrim Paper Map by Caro Tuts for FWMF",
+      "packPicture": "textures\\terrain\\tamriel\\skyrim.dds"
+    },
+    {
+      "world": "Blackreach",
+      "folder": "blackreach",
+      "chunk": [
+        -23,
+        -9
+      ],
+      "paper": {
+        "x": 102036,
+        "y": 44036,
+        "half": 20800.0,
+        "style": "plain"
+      },
+      "back": {
+        "x": 102036,
+        "y": 44036,
+        "half": 146000.0,
+        "z": 162000
+      },
+      "under": null,
+      "pack": "Blackreach Paper Map for FWMF",
+      "packPicture": "textures\\terrain\\Blackreach\\blackreach.dds"
+    },
+    {
+      "world": "BSHeartland",
+      "folder": "bsheartland",
+      "chunk": [
+        0,
+        0
+      ],
+      "paper": {
+        "x": 101000,
+        "y": 212000,
+        "half": 232000.0,
+        "style": "paper"
+      },
+      "back": {
+        "x": 101000,
+        "y": 212000,
+        "half": 344000.0,
+        "z": 162000
+      },
+      "under": null,
+      "pack": "Beyond Skyrim Bruma Paper Map by Mirhayasu for FWMF",
+      "packPicture": "textures\\terrain\\bsheartland\\bsheartland.dds"
+    },
+    {
+      "world": "BSKHyorkerIsle",
+      "folder": "bskhyorkerisle",
+      "chunk": [
+        0,
+        0
+      ],
+      "paper": {
+        "x": 16400,
+        "y": -500,
+        "half": 48780.0,
+        "style": "plain"
+      },
+      "back": {
+        "x": 16400,
+        "y": -500,
+        "half": 252000.0,
+        "z": 178000
+      },
+      "under": null,
+      "pack": "Siege at Icemoth Paper Map for FWMF",
+      "packPicture": "textures\\terrain\\BSKHyorkerIsle\\BSKHyorkerIsle.dds"
+    },
+    {
+      "world": "DeepwoodRedoubtWorld",
+      "folder": "deepwoodredoubtworld",
+      "chunk": [
+        -39,
+        -1
+      ],
+      "paper": {
+        "x": 31668,
+        "y": 83836,
+        "half": 10280.0,
+        "style": "plain"
+      },
+      "back": {
+        "x": 32768,
+        "y": 84536,
+        "half": 48000.0,
+        "z": 162000
+      },
+      "under": null,
+      "pack": "Deepwood Vale Paper Map for FWMF",
+      "packPicture": "textures\\terrain\\DeepwoodRedoubtWorld\\DeepwoodRedoubtWorld.dds"
+    },
+    {
+      "world": "DLC01FalmerValley",
+      "folder": "dlc01falmervalley",
+      "chunk": [
+        -16,
+        -13
+      ],
+      "paper": {
+        "x": 54636,
+        "y": 55736,
+        "half": 47200.0,
+        "style": "plain"
+      },
+      "back": {
+        "x": 54536,
+        "y": 55536,
+        "half": 204000.0,
+        "z": 162000
+      },
+      "under": null,
+      "pack": "Forgotten Vale Paper Map for FWMF",
+      "packPicture": "textures\\terrain\\dlc01falmervalley\\forgottenvale.dds"
+    },
+    {
+      "world": "DLC01SoulCairn",
+      "folder": "dlc01soulcairn",
+      "chunk": [
+        12,
+        13
+      ],
+      "paper": {
+        "x": -46136,
+        "y": -55036,
+        "half": 50920.0,
+        "style": "plain"
+      },
+      "back": {
+        "x": -46136,
+        "y": -55036,
+        "half": 196000.0,
+        "z": 162000
+      },
+      "under": null,
+      "pack": "Soul Cairn Paper Map for FWMF",
+      "packPicture": "textures\\terrain\\dlc01soulcairn\\soulcairn.dds"
+    },
+    {
+      "world": "DLC1HunterHQWorld",
+      "folder": "dlc1hunterhqworld",
+      "chunk": [
+        -1,
+        -9
+      ],
+      "paper": {
+        "x": 2850,
+        "y": 27500,
+        "half": 23200.0,
+        "style": "plain"
+      },
+      "back": {
+        "x": -5000,
+        "y": 27000,
+        "half": 88000.0,
+        "z": 162000
+      },
+      "under": null,
+      "pack": "Dayspring Canyon Paper Map for FWMF",
+      "packPicture": "textures\\terrain\\DLC1HunterHQWorld\\DLC1HunterHQWorld.dds"
+    },
+    {
+      "world": "DLC2ApocryphaWorld",
+      "folder": "dlc2apocryphaworld",
+      "chunk": [
+        14,
+        14
+      ],
+      "paper": {
+        "x": -51636,
+        "y": -31736,
+        "half": 77200.0,
+        "style": "plain"
+      },
+      "back": {
+        "x": -51636,
+        "y": -31736,
+        "half": 288000.0,
+        "z": 178000
+      },
+      "under": null,
+      "pack": "Apocrypha Paper Map for FWMF",
+      "packPicture": "textures\\terrain\\DLC2apocryphaworld\\DLC2apocryphaworld.dds"
+    },
+    {
+      "world": "DLC2SolstheimWorld",
+      "folder": "dlc2solstheimworld",
+      "chunk": [
+        0,
+        0
+      ],
+      "paper": {
+        "x": 51200,
+        "y": 50856,
+        "half": 76000.0,
+        "style": "paper"
+      },
+      "back": {
+        "x": 51556,
+        "y": 51556,
+        "half": 268000.0,
+        "z": 162000
+      },
+      "under": null,
+      "pack": "Duncan's Paper Solstheim Map for FWMF",
+      "packPicture": "textures\\terrain\\dlc2solstheimworld\\solstheim.dds"
+    },
+    {
+      "world": "ECSSShiveringIsles",
+      "folder": "ecssshiveringisles",
+      "chunk": [
+        0,
+        0
+      ],
+      "paper": {
+        "x": -48500,
+        "y": -9100,
+        "half": 30000.0,
+        "style": "paper"
+      },
+      "back": {
+        "x": -48500,
+        "y": -9100,
+        "half": 188000.0,
+        "z": 162000
+      },
+      "under": null,
+      "pack": "Extended Cut - Saints and Seducers Paper Map for FWMF",
+      "packPicture": "textures\\terrain\\ecssshiveringisles\\ecssshiveringisles.dds"
+    },
+    {
+      "world": "ksws07World",
+      "folder": "ksws07world",
+      "chunk": [
+        -16,
+        -3
+      ],
+      "paper": {
+        "x": 39936,
+        "y": 13936,
+        "half": 35200.0,
+        "style": "paper"
+      },
+      "back": {
+        "x": 39936,
+        "y": 13936,
+        "half": 328000.0,
+        "z": 178000
+      },
+      "under": null,
+      "pack": "The Frozen Heart Paper Map for FWMF by Limon",
+      "packPicture": "textures\\terrain\\ksws07World\\ksws07World.dds"
+    },
+    {
+      "world": "OlenveldWS",
+      "folder": "olenveldws",
+      "chunk": [
+        0,
+        0
+      ],
+      "paper": {
+        "x": 40736,
+        "y": -19800,
+        "half": 121400.0,
+        "style": "paper"
+      },
+      "back": {
+        "x": 65536,
+        "y": 0,
+        "half": 478000.0,
+        "z": 162000
+      },
+      "under": null,
+      "pack": "Olenveld Paper Map for FWMF by Limon",
+      "packPicture": "textures\\terrain\\olenveldws\\olenveld.dds"
+    },
+    {
+      "world": "SkuldafnWorld",
+      "folder": "skuldafnworld",
+      "chunk": [
+        32,
+        -21
+      ],
+      "paper": {
+        "x": 70036,
+        "y": 42036,
+        "half": 20800.0,
+        "style": "plain"
+      },
+      "back": {
+        "x": 70000,
+        "y": 42000,
+        "half": 130000.0,
+        "z": 162000
+      },
+      "under": null,
+      "pack": "Updates to various maps for FWMF",
+      "packPicture": "textures\\Terrain\\SkuldafnWorld\\Skuldafn.dds"
+    },
+    {
+      "world": "Sovngarde",
+      "folder": "sovngarde",
+      "chunk": [
+        8,
+        0
+      ],
+      "paper": {
+        "x": 32068,
+        "y": 76536,
+        "half": 24800.0,
+        "style": "plain"
+      },
+      "back": {
+        "x": 31368,
+        "y": 68036,
+        "half": 144000.0,
+        "z": 162000
+      },
+      "under": null,
+      "pack": "Sovngarde Paper Map for FWMF",
+      "packPicture": "textures\\terrain\\sovngarde\\sovngarde.dds"
+    },
+    {
+      "world": "WyrmstoothWorld",
+      "folder": "wyrmstoothworld",
+      "chunk": [
+        0,
+        0
+      ],
+      "paper": {
+        "x": 24000,
+        "y": 17600,
+        "half": 98400.0,
+        "style": "plain"
+      },
+      "back": {
+        "x": 0,
+        "y": 0,
+        "half": 400000,
+        "z": 178000
+      },
+      "under": null,
+      "pack": "Wyrmstooth Paper Map for FWMF by Limon",
+      "packPicture": "textures\\terrain\\wyrmstoothworld\\wyrmstoothworld.dds"
+    },
+    {
+      "world": "zCHMolagWorld",
+      "folder": "zchmolagworld",
+      "chunk": [
+        0,
+        0
+      ],
+      "paper": {
+        "x": 2700,
+        "y": -4750,
+        "half": 62760.0,
+        "style": "paper"
+      },
+      "back": {
+        "x": 0,
+        "y": 0,
+        "half": 300000.0,
+        "z": 178000
+      },
+      "under": null,
+      "pack": "Vigilant Paper Map for FWMF by Limon",
+      "packPicture": "textures\\terrain\\zchmolagworld\\coldharbour.dds"
+    }
+  ]
+}

@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Lodestar kit</title>
+    <!-- Loaded as another mod's page loads the kit: one stylesheet and one script, from the kit's folder. -->
+    <link rel="stylesheet" href="../dist/lodestar-kit/lodestar-ui.css">
+    <script>
+      // ?hostile adds a page's broad rules, to see the controls keep their shape under them.
+      if (location.search.includes('hostile')) {
+        const link = document.createElement('link');
+        link.rel = 'stylesheet';
+        link.href = 'hostile.css';
+        document.head.append(link);
+      }
+    </script>
+    <style>
+      body {
+        margin: 0;
+        padding: 40px 56px 80px;
+        background: #07080a;
+        /* The page's own text, and the line icons, which take its colour. */
+        color: var(--ls-ink-2);
+        font-family: var(--ls-font);
+        font-size: var(--ls-text-body);
+      }
+
+      h1 {
+        margin: 0 0 4px;
+        font-size: var(--ls-text-title);
+        font-weight: 500;
+        color: var(--ls-ink);
+      }
+
+      header p {
+        margin: 0 0 32px;
+        color: var(--ls-mute);
+        font-size: var(--ls-text-small);
+      }
+
+      /* A group of the design's section 8: its heading over a rule, its pieces in columns beneath. */
+      .group {
+        margin-bottom: 40px;
+      }
+
+      h2 {
+        margin: 0 0 6px;
+        font-size: var(--ls-text-heading);
+        font-weight: 500;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--ls-ink);
+      }
+
+      .pieces {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(560px, 1fr));
+        gap: 28px 48px;
+        margin-top: 20px;
+      }
+
+      .pieces > section {
+        min-width: 0;
+      }
+
+      /* What a piece is, over it. */
+      .pieces > section > h3 {
+        margin: 0 0 8px;
+        font-size: var(--ls-text-caption);
+        font-weight: 400;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--ls-faint);
+      }
+
+      .line {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 16px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Lodestar kit</h1>
+      <p>Every element, in its main states. Up and Down move the selected ring through the controls.</p>
+    </header>
+
+    <div class="group" id="controls">
+      <h2>Controls</h2>
+      <ls-rule mark></ls-rule>
+      <div class="pieces">
+        <section>
+          <h3>Toggle</h3>
+          <ls-toggle id="toggle" label="Show the compass" data-nav></ls-toggle>
+          <ls-toggle id="on" label="Show quest markers" checked data-nav></ls-toggle>
+          <ls-toggle id="early" label="Set before the kit loads" data-nav></ls-toggle>
+          <ls-toggle id="early-over" label="Set off before the kit loads" checked data-nav></ls-toggle>
+        </section>
+        <section>
+          <h3>Slider</h3>
+          <ls-slider id="slider" label="Volume" value="40" min="0" max="100" step="1" ticks="4" data-nav></ls-slider>
+          <ls-slider id="plain-slider" label="Brightness" value="70" min="0" max="100" step="5" data-nav></ls-slider>
+        </section>
+        <section>
+          <h3>Button</h3>
+          <div class="line">
+            <ls-button id="button" label="Wait here" data-nav></ls-button>
+            <ls-button label="Dismiss" kind="danger" data-nav></ls-button>
+            <ls-button label="Search" icon="search" data-nav></ls-button>
+            <ls-button label="Not now" disabled></ls-button>
+          </div>
+        </section>
+        <section>
+          <h3>Choice</h3>
+          <ls-choice id="choice" label="Quality" options='["Low","High"]' data-nav></ls-choice>
+        </section>
+        <section>
+          <h3>Segmented</h3>
+          <ls-segmented id="segmented" label="Distance" value="normal" options='[{"value":"close","label":"Close"},{"value":"normal","label":"Normal"},{"value":"far","label":"Far"}]' data-nav></ls-segmented>
+        </section>
+        <section>
+          <h3>Text entry</h3>
+          <!-- A text entry takes the keys as it is added to the page, so the button adds one when it is asked for. -->
+          <ls-button id="ask-name" label="Ask for a name"></ls-button>
+          <div id="name-slot"></div>
+        </section>
+        <section>
+          <h3>Field</h3>
+          <ls-field id="field" label="Compass" note="At the top of the screen" data-nav>
+            <ls-toggle label="Show"></ls-toggle>
+          </ls-field>
+        </section>
+      </div>
+    </div>
+
+    <div class="group" id="structure">
+      <h2>Structure</h2>
+      <ls-rule mark></ls-rule>
+      <div class="pieces">
+        <section>
+          <h3>Panel</h3>
+          <ls-panel id="panel" heading="Orders" kicker="Horde">
+            <p id="kid">Hold</p>
+          </ls-panel>
+        </section>
+        <section>
+          <h3>Title and tab bar</h3>
+          <ls-title id="title" name="Inventory"></ls-title>
+          <ls-tab-bar id="tabs" selected="weapons" tabs='[{"id":"weapons","label":"Weapons","icon":"weapon"},{"id":"magic","label":"Magic"},{"id":"items","label":"Items"}]'></ls-tab-bar>
+        </section>
+        <section>
+          <h3>Row</h3>
+          <ls-row id="row" label="Iron Sword" sub="One-handed" value="25 gold" data-nav></ls-row>
+          <ls-row label="Hide Shield" sub="Shield" value="20 gold" data-nav></ls-row>
+        </section>
+        <section>
+          <h3>Scroll area</h3>
+          <!-- A scroll area has no height of its own either. -->
+          <ls-scroll-area id="scroll" style="height: 120px">
+            <p>The Companions are an ancient guild of warriors and mercenaries, who take on jobs for pay.</p>
+            <p>Their home is Jorrvaskr, the mead hall beside the Skyforge in Whiterun.</p>
+            <p>Any who would join must first prove their worth to the Harbinger and the Circle.</p>
+            <p>Those who prove themselves may learn the Circle's secret, if they are thought worthy of it.</p>
+          </ls-scroll-area>
+        </section>
+        <section>
+          <h3>List</h3>
+          <!-- A list has no height of its own: the page gives it one, or puts it in a column it fills. -->
+          <ls-list id="list" label="Items" style="height: 360px"></ls-list>
+        </section>
+        <section>
+          <h3>Empty and rule</h3>
+          <ls-empty id="empty" icon="search" heading="Nothing carried." note="What you pick up is kept here."></ls-empty>
+          <ls-rule></ls-rule>
+        </section>
+      </div>
+    </div>
+
+    <div class="group" id="values">
+      <h2>Values</h2>
+      <ls-rule mark></ls-rule>
+      <div class="pieces">
+        <section>
+          <h3>Meter</h3>
+          <ls-meter id="meter" label="Health" text="40 / 100" value="40" max="100" tone="health"></ls-meter>
+          <ls-meter label="Magicka" text="75 / 100" value="75" max="100" tone="ice"></ls-meter>
+        </section>
+        <section>
+          <h3>Ring gauge</h3>
+          <div class="line">
+            <ls-ring-gauge id="ring" value="25" max="100" label="Health" text="25" tone="health"></ls-ring-gauge>
+            <ls-ring-gauge value="80" max="100" label="Magicka" text="80" tone="ice"></ls-ring-gauge>
+          </div>
+        </section>
+        <section>
+          <h3>Tag</h3>
+          <div class="line">
+            <ls-tag id="tag" label="Stolen" tone="loss"></ls-tag>
+            <ls-tag label="Enchanted" tone="ice"></ls-tag>
+            <ls-tag label="Plain"></ls-tag>
+          </div>
+        </section>
+        <section>
+          <h3>Chip</h3>
+          <div class="line">
+            <ls-chip id="chip" label="Augmented Flames" icon="magic" data-nav></ls-chip>
+            <ls-chip label="Armsman" tone="ice" selected></ls-chip>
+            <ls-chip label="Plain" data-nav></ls-chip>
+          </div>
+        </section>
+        <section>
+          <h3>Pips</h3>
+          <ls-pips id="pips" value="2" max="5"></ls-pips>
+        </section>
+      </div>
+    </div>
+
+    <div class="group" id="overlays">
+      <h2>Overlays and hints</h2>
+      <ls-rule mark></ls-rule>
+      <div class="pieces">
+        <section>
+          <h3>Dialog</h3>
+          <!-- inline: drawn where it stands, not over the whole page. -->
+          <ls-dialog id="dialog" inline heading="Leave the camp?" buttons='["Yes","No"]'>
+            <p id="question">Your followers will wait here.</p>
+          </ls-dialog>
+        </section>
+        <section>
+          <h3>Tooltip</h3>
+          <ls-tooltip id="tooltip" heading="Burdened" text="Carried weight over the limit slows you." place="bottom">
+            <span id="tip-anchor">Weight 312 / 300</span>
+          </ls-tooltip>
+        </section>
+        <section>
+          <h3>Toast</h3>
+          <!-- A toast goes by itself after its time, so the button raises one again. -->
+          <ls-button id="show-toast" label="Show a toast"></ls-button>
+        </section>
+        <section>
+          <h3>Hint bar, hint and key cap</h3>
+          <ls-hint-bar id="hint-bar" hints='[{"action":"accept","label":"Choose"},{"action":"cancel","label":"Back","live":true}]'></ls-hint-bar>
+          <div class="line">
+            <ls-hint id="hint" action="accept" label="Choose"></ls-hint>
+            <ls-key-cap id="key-cap" label="E"></ls-key-cap>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <div class="group" id="art">
+      <h2>Art</h2>
+      <ls-rule mark></ls-rule>
+      <div class="pieces">
+        <section>
+          <h3>Icon</h3>
+          <div class="line">
+            <ls-icon id="icon" name="search" size="24"></ls-icon>
+            <ls-icon name="weapon" size="24"></ls-icon>
+            <ls-icon name="magic" size="24"></ls-icon>
+          </div>
+        </section>
+        <section>
+          <h3>Theme</h3>
+          <!-- Hides itself while there is one theme. -->
+          <ls-theme-select id="theme-select" label="Theme"></ls-theme-select>
+        </section>
+      </div>
+    </div>
+
+    <script>
+      // Properties set before the kit has defined the tags, as a page that fills its controls early does.
+      document.getElementById('early').checked = true;
+      document.getElementById('early-over').checked = false;
+      const names = [
+        ['Amulet of Mara', 'Apparel'], ['Iron Sword', 'One-handed'], ['Steel Dagger', 'One-handed'],
+        ['Hammer of Ysgramor', 'Two-handed'], ['Leather Boots', 'Apparel'], ['Hide Shield', 'Shield'],
+        ['Iron Helmet', 'Apparel'], ['Elven Bow', 'Bow'], ['Glass Arrow', 'Arrow'], ['Torch', 'Misc'],
+        ['Amber', 'Ingredient'], ['Lockpick', 'Misc'], ['Sweetroll', 'Food'], ['Ram horn', 'Ingredient'],
+        ['Wolf Pelt', 'Misc'], ['Salt Pile', 'Ingredient'], ['Garlic', 'Ingredient'], ['Flame atronach', 'Spell tome'],
+        ['Silver Ring', 'Apparel'], ['Gold Ring', 'Apparel'], ['Linen Wrap', 'Apparel'], ['Ruby', 'Gem'],
+        ['Garnet', 'Gem'], ['Sapphire', 'Gem'], ['Iron Ore', 'Ore'], ['Corundum Ore', 'Ore'], ['Moonstone', 'Ore'],
+        ['Quicksilver', 'Ore'], ['Ebony Ingot', 'Ingot'], ['Emerald', 'Gem'],
+      ];
+      document.getElementById('list').items = names.map(([label, sub]) => ({ label, sub }));
+
+      // A toast goes by itself, so the button adds a new one each time.
+      document.getElementById('show-toast').addEventListener('pick', () => {
+        const toast = document.createElement('ls-toast');
+        toast.text = 'Lydia will wait here.';
+        toast.tone = 'gain';
+        toast.duration = 2500;
+        toast.addEventListener('close', () => toast.remove());
+        document.body.append(toast);
+      });
+
+      // The entry is added where the button is and goes when the player is done with Enter, as a name asked for is.
+      document.getElementById('ask-name').addEventListener('pick', () => {
+        const slot = document.getElementById('name-slot');
+        if (slot.firstChild) return;
+        const entry = document.createElement('ls-text-entry');
+        entry.label = 'Name';
+        entry.value = 'Lydia';
+        entry.most = 24;
+        entry.addEventListener('keydown', (event) => event.key === 'Enter' && entry.remove());
+        slot.append(entry);
+      });
+
+      // Up and Down move a selected ring through the controls, as Lodestar's own pages do. A list and a text
+      // entry have those keys themselves, so they are left to them.
+      const stops = [...document.querySelectorAll('[data-nav]')];
+      let at = -1;
+      document.addEventListener('keydown', (event) => {
+        if (event.key !== 'ArrowDown' && event.key !== 'ArrowUp') return;
+        if (event.target.closest?.('ls-list, ls-text-entry')) return;
+        const to = Math.max(0, Math.min(stops.length - 1, at + (event.key === 'ArrowDown' ? 1 : -1)));
+        if (to === at) return;
+        if (stops[at]) {
+          stops[at].selected = false;
+          stops[at].removeAttribute('data-gallery-selected');
+        }
+        at = to;
+        stops[at].selected = true;
+        stops[at].setAttribute('data-gallery-selected', '');
+      });
+    </script>
+    <script type="module" src="../dist/lodestar-kit/lodestar-ui.js"></script>
+  </body>
+</html>

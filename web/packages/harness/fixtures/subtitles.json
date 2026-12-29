@@ -1,0 +1,49 @@
+{
+  "menu": "subtitles",
+  "invented": true,
+  "note": "Invented data, not captured from the game. The markup follows what the game gives its own movie. Replace with a capture in phase 2.",
+  "scenarios": {
+    "typical": {
+      "label": "A named speaker",
+      "data": {
+        "lines": [
+          "<font color='#BDBDBD'>Lydia</font>: I am sworn to carry your burdens.",
+          "<font color='#BDBDBD'>Lydia</font>: Honored to see you again, my Thane.",
+          "<font color='#BDBDBD'>Whiterun Guard</font>: Let me guess... someone stole your sweetroll.",
+          "<font color='#CCCCCC'>Kelsa</font>: Anja can whistle like a lark, but she'll not sing a note while her mother can hear.",
+          "<font color='#BDBDBD'>Lydia</font>: The road north is watched by bandits from the old watchtower, my Thane. If we go by night we can pass them on the river side, though the ford is deep there, and cold, and the current strong."
+        ]
+      }
+    },
+    "empty": {
+      "label": "No line up, then lines with no speaker",
+      "data": {
+        "first": false,
+        "lines": ["You hear a distant roar.", "", "&lt;The door is barred from the other side&gt;"]
+      }
+    },
+    "quick": {
+      "label": "Lines cut short by the next, the speaker changing",
+      "data": {
+        "quickMs": 300,
+        "lines": [
+          "<font color='#BDBDBD'>Hulda</font>: What'll it be?",
+          "<font color='#BDBDBD'>Hulda</font>: Need a room? Or something to eat?",
+          "<font color='#BDBDBD'>Mikael</font>: Ah, a fine audience for a song!",
+          "You hear a distant roar.",
+          "<font color='#BDBDBD'>Hulda</font>: Mikael, hush."
+        ]
+      }
+    },
+    "stress": {
+      "label": "Very long name and line, markup, entities",
+      "data": {
+        "lines": [
+          "<font color='#BDBDBD'>Jarl Balgruuf the Greater, Lord of Whiterun Hold and Keeper of Dragonsreach</font>: I'll not stand idly by while a dragon burns my hold and slaughters my people! Irileth, send a detachment to Riverwood at once. And you, come with me to see Farengar, my court wizard: he's been looking into a matter related to these dragons and... rumors of dragons, and I mean to have every answer he can give before the sun is down on this city.",
+          "<font color='#BDBDBD'>Ma'dran</font>: Khajiit has wares, if you have coin &amp; patience&nbsp;&nbsp;&nbsp;for <b>bold</b> <i>words</i>.",
+          "<font color='#BDBDBD'>Paarthurnax</font>: Drem. Yol. Lok. Su'um ahrk morah. Dovahzulaanvahlokdovahkiinmulaagfenlosonikaanzulkoraavvahrukt."
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Measures and builds paper map meshes (tools/paper-map/layout.py and build.py run it). Build it with NiflySharp's own SDK:
+       E:\Modding\Tools\NiflySharp\.dotnet\dotnet.exe build -c Release -o C:\b\papermesh tools\paper-map\mesh -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <RestoreSources>E:\Modding\Tools\NiflySharp\packages;https://api.nuget.org/v3/index.json</RestoreSources>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Nifly" Version="1.0.0-local.df1f608" />
+  </ItemGroup>
+</Project>

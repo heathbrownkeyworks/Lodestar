@@ -1,0 +1,26 @@
+// Lodestar default settings. Changes made in the game are saved to Lodestar.User.json beside this file
+// (which overrides Lodestar.json and is not included in releases, so your settings survive mod updates).
+// A value Lodestar cannot use is ignored and reported in Lodestar.log; delete a line to get its default back.
+{
+  "core": {
+    "theme": "skyrim",
+    // How large the menus' contents are drawn inside their frames, from 0.5 to 1.1 in steps of 0.05.
+    // Also in the game: Journal, System, Lodestar Settings, General.
+    "scale": 0.8,
+    // false switches the Cheat Menu off.
+    // Also in the game: Journal, System, Lodestar Settings, General.
+    "cheats": true
+  },
+
+  // The notification window in the upper right. Times are in milliseconds.
+  "notifications": {
+    "enabled": true,   // false hands plain notifications back to the game's own corner list
+    "holdMs": 5000,    // how long a line stays
+    "openMs": 620,     // the window opening
+    "closeMs": 560,    // the window closing
+    "rowInMs": 240,    // a line arriving in an open window
+    "rowOutMs": 200,   // a line leaving while others stay
+    "moveMs": 240,     // lines closing up after one leaves
+    "maxRows": 3       // the most lines shown at once
+  }
+}

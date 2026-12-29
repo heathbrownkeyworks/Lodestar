@@ -1,0 +1,1299 @@
+/* Obsidian, one of Lodestar's themes: html[data-theme="obsidian"].
+   Strict monochrome and architectural: black glass plates that let the world through, a 1px hairline round
+   each, and short bright L-ticks set just inside the four corners that draw themselves out as a plate comes
+   (the Panel's and the Dialog's crown and foot). A short dash is the mark wherever the default theme sets a
+   diamond: a part's own diamond pressed flat by a transform, or the icon's second form stretched into a dash.
+   White and greys only; the meaning colours (health, magicka, stamina, loss, gain) and the painted icons and
+   their stones are kept. Jost throughout: headings and small labels light, upper case, widely tracked.
+
+   Every rule starts html[data-theme="obsidian"] and a class, which outweighs a component's scoped rule; where
+   the component's rule names more of the part's classes, the theme's names them too. Ultralight's limits hold:
+   no backdrop-filter, no color-mix(), no inset shadows, no masks, lines are 1px borders or background layers,
+   keyframes move transform and opacity only. */
+
+/* ---------------------------------------------------------------- Tokens */
+
+html[data-theme="obsidian"] {
+    --ls-canvas-rgb: 0, 0, 0;
+    /* Ice and aurora are white and grey here. */
+    --ls-ice-rgb: 236, 237, 239;
+    --ls-aurora-a-rgb: 200, 200, 200;
+    --ls-aurora-b-rgb: 140, 140, 140;
+    --ls-ice: #ecedef;
+    --ls-ice-deep: #a3a5a9;
+    --ls-ice-glow: rgba(255, 255, 255, .24);
+    --ls-ice-veil: rgba(255, 255, 255, .08);
+    --ls-ice-0: rgba(255, 255, 255, 0);
+    --ls-aurora-a: #c8c8c8;
+    --ls-aurora-b: #8c8c8c;
+
+    /* Metal, steel and gold all become plain light. */
+    --ls-gold-rgb: 226, 226, 228;
+    --ls-gold-lit: #f4f4f4;
+    --ls-gold-ink: #f6f6f6;
+    --ls-gold-foot: #1c1c1c;
+    --ls-gold: linear-gradient(180deg, rgba(255, 255, 255, .62), rgba(255, 255, 255, .26));
+
+    /* Glass: black, quite clear, a faint light from the top. */
+    --ls-canvas: #000000;
+    --ls-surface: #0a0a0a;
+    --ls-raised: #131313;
+    --ls-plate: rgba(0, 0, 0, .56);
+    --ls-plate-deep: rgba(0, 0, 0, .72);
+    --ls-scrim: rgba(0, 0, 0, .5);
+    --ls-plate-fall: linear-gradient(180deg, rgba(22, 22, 22, .62), rgba(4, 4, 4, .54) 38%, rgba(0, 0, 0, .6));
+
+    --ls-ink: #ffffff;
+    --ls-ink-2: #d4d4d4;
+    --ls-mute: #a6a6a6;
+    --ls-faint: #7a7a7a;
+
+    --ls-hairline: rgba(255, 255, 255, .13);
+    --ls-bracket: rgba(255, 255, 255, .8);
+    --ls-metal: rgba(255, 255, 255, .5);
+    --ls-metal-soft: rgba(255, 255, 255, .24);
+
+    --ls-heading-weight: 300;
+    --ls-track-caps: .26em;
+    --ls-radius: 0;
+
+    --ls-rule: linear-gradient(90deg, rgba(255, 255, 255, 0), rgba(255, 255, 255, .42) 18%, rgba(255, 255, 255, .42) 82%, rgba(255, 255, 255, 0));
+    --ls-rule-soft: linear-gradient(90deg, rgba(255, 255, 255, 0), rgba(255, 255, 255, .16) 18%, rgba(255, 255, 255, .16) 82%, rgba(255, 255, 255, 0));
+    --ls-rule-lead: linear-gradient(90deg, rgba(255, 255, 255, .46), rgba(255, 255, 255, .14) 55%, rgba(255, 255, 255, 0));
+
+    /* The plate's edge: a full hairline, a little brighter along the middle of the top. */
+    --ls-frame:
+        linear-gradient(90deg, rgba(255, 255, 255, .12), rgba(255, 255, 255, .26) 50%, rgba(255, 255, 255, .12)) left top / 100% 1px no-repeat,
+        linear-gradient(rgba(255, 255, 255, .12), rgba(255, 255, 255, .12)) left bottom / 100% 1px no-repeat,
+        linear-gradient(rgba(255, 255, 255, .12), rgba(255, 255, 255, .12)) left top / 1px 100% no-repeat,
+        linear-gradient(rgba(255, 255, 255, .12), rgba(255, 255, 255, .12)) right top / 1px 100% no-repeat;
+    --ls-sides: none;
+    --ls-outline-soft:
+        linear-gradient(rgba(255, 255, 255, .12), rgba(255, 255, 255, .12)) left top / 100% 1px no-repeat,
+        linear-gradient(rgba(255, 255, 255, .12), rgba(255, 255, 255, .12)) left bottom / 100% 1px no-repeat,
+        linear-gradient(rgba(255, 255, 255, .12), rgba(255, 255, 255, .12)) left top / 1px 100% no-repeat,
+        linear-gradient(rgba(255, 255, 255, .12), rgba(255, 255, 255, .12)) right top / 1px 100% no-repeat;
+
+    --ls-gradient: linear-gradient(118deg, #ffffff, #8e8e8e);
+    --ls-gradient-flat: linear-gradient(90deg, #ffffff, #9a9a9a);
+    --ls-toplight: linear-gradient(180deg, rgba(255, 255, 255, .055), rgba(255, 255, 255, 0) 42%);
+    --ls-mist: none;
+    --ls-wash: linear-gradient(90deg, rgba(255, 255, 255, .17), rgba(255, 255, 255, .06) 52%, rgba(255, 255, 255, 0) 94%);
+    --ls-wash-soft: linear-gradient(90deg, rgba(255, 255, 255, .07), rgba(255, 255, 255, .02) 52%, rgba(255, 255, 255, 0));
+    /* No aurora: the corners of a whole-screen menu fall into shadow instead. */
+    --ls-aura:
+        radial-gradient(70% 60% at 50% 46%, rgba(255, 255, 255, .025), rgba(255, 255, 255, 0) 70%),
+        radial-gradient(120% 100% at 50% 50%, rgba(0, 0, 0, 0) 52%, rgba(0, 0, 0, .42));
+
+    --ls-glow-near: rgba(255, 255, 255, .5);
+    --ls-glow-far: rgba(255, 255, 255, .14);
+    --ls-halo:
+        0 0 0 1px rgba(255, 255, 255, .4),
+        0 0 calc(var(--u) * 16) calc(var(--u) * -2) rgba(255, 255, 255, .42);
+    --ls-halo-soft:
+        0 0 calc(var(--u) * 22) calc(var(--u) * -6) rgba(255, 255, 255, .38);
+    --ls-ring:
+        0 0 0 1px rgba(255, 255, 255, .85),
+        0 0 calc(var(--u) * 16) calc(var(--u) * -2) rgba(255, 255, 255, .34);
+    --ls-text-shadow: 0 1px 2px rgba(0, 0, 0, .9), 0 0 calc(var(--u) * 12) rgba(0, 0, 0, .75);
+
+    /* Terminal: matches Obsidian's strict monochrome architectural black glass */
+    --ls-term-plate:
+        var(--ls-frame),
+        var(--ls-toplight),
+        linear-gradient(180deg, rgba(18, 18, 18, .86), rgba(3, 3, 3, .82) 40%, rgba(0, 0, 0, .86));
+    --ls-term-bg: rgba(0, 0, 0, .84);
+    --ls-term-bg-deep: rgba(0, 0, 0, .64);
+    --ls-term-bg-raised: rgba(16, 16, 16, .82);
+    --ls-term-bg-head: linear-gradient(180deg, rgba(255, 255, 255, .045), rgba(255, 255, 255, 0));
+    --ls-term-fg: var(--ls-ink-2);
+    --ls-term-dim: var(--ls-mute);
+    --ls-term-accent: #ffffff;
+    --ls-term-accent-rgb: 255, 255, 255;
+    --ls-term-accent-2: #d4d4d4;
+    --ls-term-accent-2-rgb: 212, 212, 212;
+    --ls-term-prompt: #ffffff;
+    --ls-term-formid: var(--ls-ice);
+    --ls-term-warn: var(--ls-warm);
+    --ls-term-error: var(--ls-loss);
+    --ls-term-border: rgba(255, 255, 255, .28);
+    --ls-term-border-soft: var(--ls-hairline);
+    --ls-term-glow: rgba(255, 255, 255, .22);
+    --ls-term-btn-ink: #000000;
+}
+
+/* ---------------------------------------------------------------- Motion of its own */
+
+/* A pair of L-ticks drawing themselves out: their upright strokes grow from the corners' edge (the crown's from
+   its top, the foot's from its bottom: transform-origin) while the strokes along the edge light. */
+@keyframes lsob-tick {
+    from { opacity: 0; transform: scaleY(0); }
+    40% { opacity: 1; }
+    to { opacity: 1; transform: none; }
+}
+/* A dash drawing out from its origin. */
+@keyframes lsob-dash {
+    from { opacity: 0; transform: scaleX(0); }
+    to { opacity: 1; transform: none; }
+}
+/* The chosen row's bar sliding in from the left. */
+@keyframes lsob-bar {
+    from { opacity: 0; transform: translateX(calc(100vh / 1080 * -10)) scaleY(.4); }
+    to { opacity: 1; transform: none; }
+}
+
+/* ---------------------------------------------------------------- Screen */
+
+html[data-theme="obsidian"] .screen .snow {
+    opacity: .32;
+}
+
+html[data-theme="obsidian"] .screen .fall {
+    background:
+        radial-gradient(circle at 16% 12%, #fff 0, #fff 1px, rgba(255, 255, 255, 0) 2.4px),
+        radial-gradient(circle at 72% 31%, #fff 0, #fff .7px, rgba(255, 255, 255, 0) 1.8px),
+        radial-gradient(circle at 41% 58%, #fff 0, #fff 1.2px, rgba(255, 255, 255, 0) 2.6px),
+        radial-gradient(circle at 86% 83%, #fff 0, #fff .8px, rgba(255, 255, 255, 0) 2px);
+    background-size: 210px 420px;
+}
+
+/* ---------------------------------------------------------------- Panel: black glass, hairline, L-ticks */
+
+html[data-theme="obsidian"] .panel.plate {
+    background: var(--ls-frame), var(--ls-toplight), var(--ls-plate-fall);
+}
+
+html[data-theme="obsidian"] .panel.deep {
+    background: var(--ls-frame), var(--ls-toplight), var(--ls-plate-deep);
+}
+
+html[data-theme="obsidian"] .panel.lift {
+    box-shadow: 0 calc(var(--u) * 18) calc(var(--u) * 44) calc(var(--u) * -18) rgba(0, 0, 0, .7);
+}
+
+/* Lodestar's two knots are not drawn. The four ticks are the Panel's crown (the top two) and foot (the bottom two):
+   each a span across the plate, 5 units in from its edges, whose layers are an L at each end, a 1px stroke along
+   the edge and one down (or up) the side, 16 units long. */
+html[data-theme="obsidian"] .panel > .corner {
+    display: none;
+}
+
+html[data-theme="obsidian"] .panel > .trim-crown,
+html[data-theme="obsidian"] .panel > .trim-foot {
+    display: block;
+    left: calc(var(--uf) * 5);
+    right: calc(var(--uf) * 5);
+    z-index: 3;
+    height: calc(var(--uf) * 16);
+}
+
+html[data-theme="obsidian"] .panel > .trim-crown {
+    top: calc(var(--uf) * 5);
+    background:
+        linear-gradient(#fff, #fff) left top / calc(var(--uf) * 16) 1px no-repeat,
+        linear-gradient(#fff, #fff) left top / 1px 100% no-repeat,
+        linear-gradient(#fff, #fff) right top / calc(var(--uf) * 16) 1px no-repeat,
+        linear-gradient(#fff, #fff) right top / 1px 100% no-repeat;
+    transform-origin: 50% 0;
+    animation: lsob-tick var(--ls-t4) var(--ls-ease-out) .16s both;
+}
+
+html[data-theme="obsidian"] .panel > .trim-foot {
+    bottom: calc(var(--uf) * 5);
+    background:
+        linear-gradient(#fff, #fff) left bottom / calc(var(--uf) * 16) 1px no-repeat,
+        linear-gradient(#fff, #fff) left bottom / 1px 100% no-repeat,
+        linear-gradient(#fff, #fff) right bottom / calc(var(--uf) * 16) 1px no-repeat,
+        linear-gradient(#fff, #fff) right bottom / 1px 100% no-repeat;
+    transform-origin: 50% 100%;
+    animation: lsob-tick var(--ls-t4) var(--ls-ease-out) .26s both;
+}
+
+/* The heading's band: only the light from above, whatever the icon's stone. */
+html[data-theme="obsidian"] .panel > header,
+html[data-theme="obsidian"] .panel > header.lit {
+    background: linear-gradient(180deg, rgba(255, 255, 255, .04), rgba(255, 255, 255, 0));
+}
+
+html[data-theme="obsidian"] .panel.bare > header {
+    background: none;
+}
+
+html[data-theme="obsidian"] .panel > header .kicker,
+html[data-theme="obsidian"] .panel > header.lit .kicker {
+    margin-bottom: calc(var(--u) * 4);
+    font-weight: 400;
+    letter-spacing: .3em;
+    color: var(--ls-mute);
+}
+
+html[data-theme="obsidian"] .panel > header h2 {
+    font-size: calc(var(--u) * 24);
+    font-weight: 300;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+}
+
+html[data-theme="obsidian"] .panel > .under {
+    background: linear-gradient(90deg, rgba(255, 255, 255, .4), rgba(255, 255, 255, .14) 45%, rgba(255, 255, 255, 0));
+}
+
+/* The dash under the heading, in the diamond's place: it draws out from its left end. */
+html[data-theme="obsidian"] .panel > .under > .pip {
+    top: -1px;
+    left: var(--ls-s5);
+    width: calc(var(--u) * 26);
+    height: 2px;
+    background: #fff;
+    box-shadow: 0 0 calc(var(--u) * 8) rgba(255, 255, 255, .55);
+    transform: none;
+    transform-origin: left center;
+    animation: lsob-dash var(--ls-t4) var(--ls-ease-out) .24s both;
+}
+
+/* ---------------------------------------------------------------- Dialog */
+
+html[data-theme="obsidian"] .veil > .dialog {
+    background:
+        var(--ls-frame),
+        var(--ls-toplight),
+        linear-gradient(180deg, rgba(18, 18, 18, .86), rgba(2, 2, 2, .8) 42%, rgba(0, 0, 0, .84));
+    box-shadow: var(--ls-elevation-high);
+}
+
+html[data-theme="obsidian"] .dialog > .top {
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0), rgba(255, 255, 255, .9), rgba(255, 255, 255, 0));
+    box-shadow: 0 0 calc(var(--u) * 12) rgba(255, 255, 255, .35);
+    animation: lsob-dash var(--ls-t4) var(--ls-ease-out) .1s both;
+}
+
+/* The dialog's four knots are not drawn: its four ticks, 6 units in and 20 long, are its crown and foot. */
+html[data-theme="obsidian"] .dialog > .corner {
+    display: none;
+}
+
+html[data-theme="obsidian"] .dialog > .trim-crown,
+html[data-theme="obsidian"] .dialog > .trim-foot {
+    display: block;
+    left: calc(var(--uf) * 6);
+    right: calc(var(--uf) * 6);
+    z-index: 3;
+    height: calc(var(--uf) * 20);
+}
+
+html[data-theme="obsidian"] .dialog > .trim-crown {
+    top: calc(var(--uf) * 6);
+    background:
+        linear-gradient(#fff, #fff) left top / calc(var(--uf) * 20) 1px no-repeat,
+        linear-gradient(#fff, #fff) left top / 1px 100% no-repeat,
+        linear-gradient(#fff, #fff) right top / calc(var(--uf) * 20) 1px no-repeat,
+        linear-gradient(#fff, #fff) right top / 1px 100% no-repeat;
+    transform-origin: 50% 0;
+    animation: lsob-tick var(--ls-t4) var(--ls-ease-out) .14s both;
+}
+
+html[data-theme="obsidian"] .dialog > .trim-foot {
+    bottom: calc(var(--uf) * 6);
+    background:
+        linear-gradient(#fff, #fff) left bottom / calc(var(--uf) * 20) 1px no-repeat,
+        linear-gradient(#fff, #fff) left bottom / 1px 100% no-repeat,
+        linear-gradient(#fff, #fff) right bottom / calc(var(--uf) * 20) 1px no-repeat,
+        linear-gradient(#fff, #fff) right bottom / 1px 100% no-repeat;
+    transform-origin: 50% 100%;
+    animation: lsob-tick var(--ls-t4) var(--ls-ease-out) .22s both;
+}
+
+html[data-theme="obsidian"] .dialog > header .kicker,
+html[data-theme="obsidian"] .dialog.painted > header .kicker {
+    font-weight: 400;
+    letter-spacing: .3em;
+    color: var(--ls-mute);
+}
+
+html[data-theme="obsidian"] .dialog > header h2 {
+    font-weight: 300;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+}
+
+/* ---------------------------------------------------------------- Title */
+
+html[data-theme="obsidian"] .title .words h1 {
+    font-size: calc(var(--u) * 52);
+    font-weight: 300;
+    letter-spacing: .28em;
+    text-transform: uppercase;
+    text-shadow: var(--ls-text-shadow);
+}
+
+html[data-theme="obsidian"] .title .words > .under {
+    margin-top: calc(var(--u) * 10);
+    background: linear-gradient(90deg, rgba(255, 255, 255, .55), rgba(255, 255, 255, .16) 45%, rgba(255, 255, 255, 0));
+}
+
+html[data-theme="obsidian"] .title .words > .under > .pip {
+    top: -1px;
+    width: calc(var(--u) * 34);
+    height: 2px;
+    background: #fff;
+    box-shadow: 0 0 calc(var(--u) * 10) rgba(255, 255, 255, .6);
+    transform: none;
+    transform-origin: left center;
+    animation: lsob-dash var(--ls-t4) var(--ls-ease-out) .2s both;
+}
+
+/* ---------------------------------------------------------------- Rule */
+
+html[data-theme="obsidian"] .rule > .stud {
+    display: none;
+}
+
+html[data-theme="obsidian"] .rule > .diamond {
+    width: calc(var(--u) * 22);
+    height: 2px;
+    margin: 0 calc(var(--u) * 8);
+    background: #fff;
+    box-shadow: 0 0 calc(var(--u) * 8) rgba(255, 255, 255, .5);
+    transform: none;
+    animation: lsob-dash var(--ls-t4) var(--ls-ease-out) .2s both;
+}
+
+/* ---------------------------------------------------------------- Button */
+
+html[data-theme="obsidian"] .button {
+    border: 1px solid rgba(255, 255, 255, .3);
+    border-radius: 0;
+    font-size: calc(var(--u) * 17);
+    font-weight: 400;
+    letter-spacing: .2em;
+    text-transform: uppercase;
+    color: var(--ls-ink-2);
+    background:
+        linear-gradient(180deg, rgba(255, 255, 255, .09), rgba(255, 255, 255, 0) 55%),
+        rgba(0, 0, 0, .52);
+    box-shadow: 0 calc(var(--u) * 4) calc(var(--u) * 10) calc(var(--u) * -4) rgba(0, 0, 0, .8);
+    text-shadow: none;
+    transition: color var(--ls-t2) ease, border-color var(--ls-t2) ease, box-shadow var(--ls-t3) ease, transform var(--ls-t1) ease;
+}
+
+html[data-theme="obsidian"] .button.ghost {
+    border-color: rgba(255, 255, 255, .18);
+    background: rgba(0, 0, 0, .3);
+    box-shadow: none;
+}
+
+html[data-theme="obsidian"] .button.danger {
+    border-color: rgba(var(--ls-loss-rgb), .62);
+    color: #f1c2bc;
+    background:
+        linear-gradient(180deg, rgba(255, 255, 255, .07), rgba(255, 255, 255, 0) 55%),
+        rgba(30, 6, 4, .55);
+}
+
+html[data-theme="obsidian"] .button > .lit {
+    border-radius: 0;
+    background:
+        radial-gradient(ellipse 70% 120% at 50% 0%, rgba(255, 255, 255, .18), rgba(255, 255, 255, 0)),
+        linear-gradient(180deg, rgba(255, 255, 255, .06), rgba(255, 255, 255, 0));
+}
+
+html[data-theme="obsidian"] .button.danger > .lit {
+    background: radial-gradient(ellipse 70% 120% at 50% 0%, rgba(var(--ls-loss-rgb), .3), rgba(var(--ls-loss-rgb), 0));
+}
+
+html[data-theme="obsidian"] .button > .edge {
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0), #fff 50%, rgba(255, 255, 255, 0));
+}
+
+/* Reached: the outline lights. */
+html[data-theme="obsidian"] .button:hover:enabled,
+html[data-theme="obsidian"] .button.hover {
+    border-color: rgba(255, 255, 255, .62);
+    color: var(--ls-ink);
+}
+
+html[data-theme="obsidian"] .button.selected {
+    border-color: rgba(255, 255, 255, .95);
+    color: var(--ls-ink);
+    box-shadow: 0 0 calc(var(--u) * 18) calc(var(--u) * -3) rgba(255, 255, 255, .45), 0 calc(var(--u) * 4) calc(var(--u) * 10) calc(var(--u) * -4) rgba(0, 0, 0, .8);
+}
+
+html[data-theme="obsidian"] .button.danger.selected {
+    border-color: rgba(var(--ls-loss-rgb), 1);
+    box-shadow: 0 0 calc(var(--u) * 18) calc(var(--u) * -3) rgba(var(--ls-loss-rgb), .55);
+}
+
+html[data-theme="obsidian"] .button:active:enabled,
+html[data-theme="obsidian"] .button.press {
+    box-shadow: none;
+}
+
+/* The dash at each side of the chosen button, drawing out toward it. */
+html[data-theme="obsidian"] .button > .pin {
+    top: 50%;
+    left: calc(var(--u) * -22);
+    width: calc(var(--u) * 14);
+    height: 1px;
+    margin-top: 0;
+    background: #fff;
+    box-shadow: 0 0 calc(var(--u) * 6) rgba(255, 255, 255, .7);
+    transform: scaleX(0);
+    transform-origin: left center;
+    transition: transform var(--ls-t3) var(--ls-ease-out), opacity var(--ls-t2) ease;
+}
+
+html[data-theme="obsidian"] .button > .pin.far {
+    left: auto;
+    right: calc(var(--u) * -22);
+    transform-origin: right center;
+}
+
+html[data-theme="obsidian"] .button.selected > .pin {
+    opacity: 1;
+    transform: none;
+}
+
+/* The sheen stays the default's, a touch brighter on black glass. */
+html[data-theme="obsidian"] .button > .sheen > span {
+    background: linear-gradient(104deg, rgba(255, 255, 255, 0) 38%, rgba(255, 255, 255, .24) 50%, rgba(255, 255, 255, 0) 62%);
+}
+
+/* ---------------------------------------------------------------- Lists and rows */
+
+/* The chosen row: a white band fading to the right, and a thin bright bar at its left that slides in. */
+html[data-theme="obsidian"] .list .light,
+html[data-theme="obsidian"] .field .light {
+    background: var(--ls-wash);
+}
+
+html[data-theme="obsidian"] .list .light .bar,
+html[data-theme="obsidian"] .field .light .bar {
+    width: 2px;
+    background: #fff;
+    box-shadow: 0 0 calc(var(--u) * 8) rgba(255, 255, 255, .7), 0 0 calc(var(--u) * 22) rgba(255, 255, 255, .2);
+}
+
+html[data-theme="obsidian"] .list .light .bar {
+    animation: lsob-bar var(--ls-t3) var(--ls-ease-out) both;
+}
+
+/* A setting's bar slides in each time it is chosen. */
+html[data-theme="obsidian"] .field .light .bar {
+    opacity: 0;
+    transform: translateX(calc(var(--u) * -10));
+    transition: transform var(--ls-t3) var(--ls-ease-out), opacity var(--ls-t2) ease;
+}
+
+html[data-theme="obsidian"] .field.selected .light .bar {
+    opacity: 1;
+    transform: none;
+}
+
+html[data-theme="obsidian"] .row.selected .label,
+html[data-theme="obsidian"] .field.selected .label {
+    text-shadow: 0 0 calc(var(--u) * 14) rgba(255, 255, 255, .35);
+}
+
+html[data-theme="obsidian"] .row > .mark {
+    color: var(--ls-ink-2);
+}
+
+/* Worn or in hand: a faint white wash and a short grey bar at the left, under the chosen row's. */
+html[data-theme="obsidian"] .row.equipped {
+    background:
+        linear-gradient(90deg, rgba(255, 255, 255, 0), rgba(255, 255, 255, .07) 12%, rgba(255, 255, 255, .07) 80%, rgba(255, 255, 255, 0)) left bottom / 100% 1px no-repeat,
+        linear-gradient(90deg, rgba(255, 255, 255, .1), rgba(255, 255, 255, .03) 45%, rgba(255, 255, 255, 0));
+}
+
+html[data-theme="obsidian"] .row.equipped::before {
+    top: 24%;
+    bottom: 24%;
+    width: calc(var(--u) * 4);
+    background: rgba(255, 255, 255, .8);
+    box-shadow: none;
+}
+
+/* An icon's second form in place of its first (Icon.svelte): the tracked-quest mark and the remembered mod's seal
+   (icons.js 'marker', 'markerDone') are a round stud there, filled and pressed flat into a dash. */
+html[data-theme="obsidian"] svg.icon .main {
+    display: none;
+}
+
+html[data-theme="obsidian"] svg.icon .alt {
+    display: inline;
+    fill: currentColor;
+    stroke: none;
+    transform-origin: 0 0;
+    transform: translate(-15.6px, 8.4px) scale(2.3, .3);
+}
+
+/* The scroll bar: a hairline, the thumb a 2px bar with a dash across its middle. */
+html[data-theme="obsidian"] .bar .thumb::after {
+    width: 2px;
+    margin-left: -1px;
+    border-radius: 0;
+    background: #fff;
+    box-shadow: 0 0 calc(var(--u) * 6) rgba(255, 255, 255, .4);
+    opacity: .6;
+}
+
+html[data-theme="obsidian"] .bar .thumb::before {
+    width: calc(var(--u) * 10);
+    height: 1px;
+    margin: 0 0 0 calc(var(--u) * -5);
+    background: #fff;
+    box-shadow: 0 0 calc(var(--u) * 6) rgba(255, 255, 255, .8);
+    transform: none;
+}
+
+/* ---------------------------------------------------------------- Tabs */
+
+html[data-theme="obsidian"] .tabs .tab {
+    font-weight: 300;
+    letter-spacing: .26em;
+}
+
+html[data-theme="obsidian"] .tabs.small .tab,
+html[data-theme="obsidian"] .tabs.stacked .tab {
+    font-weight: 400;
+}
+
+html[data-theme="obsidian"] .tabs .tab[aria-selected='true'] {
+    text-shadow: 0 0 calc(var(--u) * 14) rgba(255, 255, 255, .35);
+}
+
+/* The chosen tab's niche: a faint light rising from the line, no side lines. */
+html[data-theme="obsidian"] .tabs .tab::before {
+    background: linear-gradient(0deg, rgba(255, 255, 255, .09), rgba(255, 255, 255, 0) 78%);
+}
+
+/* A short dash between one section and the next. */
+html[data-theme="obsidian"] .tabs.large .tab + .tab::after {
+    width: calc(var(--u) * 10);
+    height: 1px;
+    margin: 0 0 0 calc(var(--u) * -5);
+    background: rgba(255, 255, 255, .3);
+    transform: none;
+}
+
+html[data-theme="obsidian"] .tabs .strip > .mark {
+    height: 2px;
+    background: #fff;
+    box-shadow: 0 0 calc(var(--u) * 10) rgba(255, 255, 255, .55);
+}
+
+html[data-theme="obsidian"] .tabs .strip > .pip {
+    display: none;
+}
+
+html[data-theme="obsidian"] .tabs .count {
+    color: #000;
+    background: #e6e6e6;
+}
+
+/* ---------------------------------------------------------------- Hints, keys */
+
+html[data-theme="obsidian"] footer.bar > .line > .pip {
+    top: -1px;
+    width: calc(var(--u) * 48);
+    height: 2px;
+    margin-left: calc(var(--u) * -24);
+    background: #fff;
+    box-shadow: 0 0 calc(var(--u) * 10) rgba(255, 255, 255, .55);
+    transform: none;
+    animation: lsob-dash var(--ls-t4) var(--ls-ease-out) .2s both;
+}
+
+html[data-theme="obsidian"] footer.bar > .row {
+    background: radial-gradient(ellipse 34% 90% at 50% 0%, rgba(255, 255, 255, .06), rgba(255, 255, 255, 0));
+}
+
+html[data-theme="obsidian"] footer.bar .dot {
+    width: calc(var(--u) * 8);
+    height: 1px;
+    margin: 0 calc(var(--u) * 5);
+    background: rgba(255, 255, 255, .26);
+    transform: none;
+}
+
+html[data-theme="obsidian"] .hint.live::after {
+    background: radial-gradient(ellipse closest-side, rgba(255, 255, 255, .14), rgba(255, 255, 255, 0));
+}
+
+html[data-theme="obsidian"] .cap.key,
+html[data-theme="obsidian"] .cap.bumper {
+    border: 1px solid rgba(255, 255, 255, .42);
+    color: #f2f2f2;
+    font-weight: 500;
+    background:
+        linear-gradient(180deg, rgba(255, 255, 255, .1), rgba(255, 255, 255, 0) 60%),
+        rgba(0, 0, 0, .55);
+    box-shadow: 0 calc(var(--u) * 3) calc(var(--u) * 6) rgba(0, 0, 0, .6);
+    text-shadow: none;
+}
+
+html[data-theme="obsidian"] .cap.key {
+    border-radius: calc(var(--u) * 2);
+}
+
+html[data-theme="obsidian"] .cap.glyph {
+    color: #f2f2f2;
+}
+
+/* A face button keeps its stone; its ring is plain light. */
+html[data-theme="obsidian"] .cap.face {
+    background:
+        radial-gradient(circle at 32% 24%, rgba(255, 255, 255, .8), rgba(255, 255, 255, 0) 30%) padding-box,
+        radial-gradient(circle at 50% 30%, rgb(var(--face)), rgb(var(--deep)) 82%) padding-box,
+        linear-gradient(180deg, rgba(255, 255, 255, .75), rgba(255, 255, 255, .3)) border-box;
+}
+
+/* ---------------------------------------------------------------- Controls */
+
+html[data-theme="obsidian"] .meter .track {
+    height: calc(var(--u) * 8);
+    border: 1px solid rgba(255, 255, 255, .2);
+    border-radius: 0;
+    background: rgba(0, 0, 0, .55);
+    box-shadow: none;
+}
+
+html[data-theme="obsidian"] .meter.slim .track {
+    height: calc(var(--u) * 6);
+}
+
+/* Meters fill in their tone fading in from the left: white to grey when they have none. */
+html[data-theme="obsidian"] .meter .fill,
+html[data-theme="obsidian"] .meter.ice .fill {
+    background:
+        linear-gradient(90deg, rgba(255, 255, 255, 0) calc(100% - 3px), rgba(255, 255, 255, .95)),
+        linear-gradient(90deg, rgba(var(--tone), .3), rgba(var(--tone), .95));
+}
+
+html[data-theme="obsidian"] .meter.centered .fill {
+    background:
+        linear-gradient(90deg, rgba(255, 255, 255, .9), rgba(255, 255, 255, 0) 3px, rgba(255, 255, 255, 0) calc(100% - 3px), rgba(255, 255, 255, .9)),
+        rgba(var(--tone), .8);
+}
+
+html[data-theme="obsidian"] .meter .lost {
+    background: linear-gradient(rgba(255, 255, 255, .5), rgba(255, 255, 255, .5)), rgba(var(--tone), .5);
+}
+
+html[data-theme="obsidian"] .meter .notches {
+    background: linear-gradient(90deg, rgba(0, 0, 0, 0) calc(100% - 1px), rgba(0, 0, 0, .7) calc(100% - 1px)) left top / 25% 100%;
+}
+
+html[data-theme="obsidian"] .meter .bar > .stud {
+    display: none;
+}
+
+html[data-theme="obsidian"] .meter > .body > .bar {
+    margin: 0;
+}
+
+html[data-theme="obsidian"] .meter .label {
+    font-weight: 400;
+    letter-spacing: .24em;
+}
+
+html[data-theme="obsidian"] .slider .track {
+    height: 2px;
+    border-radius: 0;
+    background: rgba(255, 255, 255, .17);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, .6);
+}
+
+html[data-theme="obsidian"] .slider .fill {
+    border-radius: 0;
+    background: linear-gradient(90deg, rgba(255, 255, 255, .22), rgba(255, 255, 255, .95));
+    box-shadow: 0 0 calc(var(--u) * 8) rgba(255, 255, 255, .28);
+}
+
+html[data-theme="obsidian"] .slider .tick {
+    top: calc(var(--u) * 7);
+    background: rgba(255, 255, 255, .26);
+}
+
+/* The thumb: an upright bar of light. */
+html[data-theme="obsidian"] .slider .track .thumb {
+    width: calc(var(--u) * 4);
+    height: calc(var(--u) * 18);
+    margin: calc(var(--u) * -9) 0 0 calc(var(--u) * -2);
+    border: 0;
+    border-radius: 0;
+    background: #fff;
+    box-shadow: 0 0 calc(var(--u) * 8) rgba(255, 255, 255, .45), 0 1px 3px rgba(0, 0, 0, .8);
+    transform: none;
+    transition: transform var(--ls-t2) var(--ls-ease-spring), box-shadow var(--ls-t2) ease;
+}
+
+html[data-theme="obsidian"] .slider:hover .track .thumb {
+    transform: scaleY(1.2);
+}
+
+html[data-theme="obsidian"] .slider.selected .track .thumb {
+    transform: scaleY(1.3);
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, .7), 0 0 calc(var(--u) * 14) rgba(255, 255, 255, .8);
+}
+
+html[data-theme="obsidian"] .slider.dragging .track .thumb {
+    transform: scaleY(1.05);
+}
+
+html[data-theme="obsidian"] .slider.disabled .track .thumb {
+    transform: none;
+}
+
+html[data-theme="obsidian"] .toggle .track {
+    border: 1px solid rgba(255, 255, 255, .3);
+    border-radius: 0;
+    background: rgba(0, 0, 0, .55);
+}
+
+html[data-theme="obsidian"] .toggle .lit {
+    border-radius: 0;
+    background: linear-gradient(90deg, rgba(255, 255, 255, .04), rgba(255, 255, 255, .26));
+    box-shadow: none;
+}
+
+html[data-theme="obsidian"] .toggle.on .track {
+    border-color: rgba(255, 255, 255, .7);
+}
+
+html[data-theme="obsidian"] .toggle .knob {
+    border: 0;
+    border-radius: 0;
+    background: linear-gradient(180deg, #8a8a8a, #4e4e4e);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, .8);
+}
+
+html[data-theme="obsidian"] .toggle .gem {
+    border-radius: 0;
+    background: #fff;
+    box-shadow: 0 0 calc(var(--u) * 10) rgba(255, 255, 255, .6);
+}
+
+html[data-theme="obsidian"] .toggle.selected .track {
+    box-shadow: var(--ls-ring);
+}
+
+html[data-theme="obsidian"] .choice .step {
+    border: 1px solid rgba(255, 255, 255, .3);
+    border-radius: 0;
+    color: var(--ls-ink-2);
+    background: rgba(0, 0, 0, .5);
+}
+
+html[data-theme="obsidian"] .choice .step:hover:enabled,
+html[data-theme="obsidian"] .choice.selected .step:enabled {
+    border-color: rgba(255, 255, 255, .75);
+}
+
+/* One dash for each value; the lit one is white and thicker. */
+html[data-theme="obsidian"] .choice .pips span {
+    width: calc(var(--u) * 10);
+    height: 1px;
+    margin: 0 calc(var(--u) * 3);
+    background: rgba(255, 255, 255, .28);
+    transform: none;
+}
+
+html[data-theme="obsidian"] .choice .pips span.lit {
+    background: #fff;
+    box-shadow: 0 0 calc(var(--u) * 6) rgba(255, 255, 255, .7);
+    transform: scaleY(2);
+}
+
+html[data-theme="obsidian"] .pips .pip {
+    width: calc(var(--u) * 10);
+    height: 2px;
+    margin: 0 calc(var(--u) * 2);
+    background: rgba(255, 255, 255, .22);
+    transform: none;
+}
+
+html[data-theme="obsidian"] .pips .pip.lit {
+    background: linear-gradient(90deg, #fff, rgb(var(--tone, 255, 255, 255)));
+    box-shadow: 0 0 calc(var(--u) * 6) rgba(var(--tone, 255, 255, 255), .8);
+    transform: scaleY(1.5);
+}
+
+html[data-theme="obsidian"] .segmented {
+    border: 1px solid rgba(255, 255, 255, .24);
+    border-radius: 0;
+    background: var(--ls-toplight), rgba(0, 0, 0, .5);
+}
+
+html[data-theme="obsidian"] .segmented .part {
+    border-radius: 0;
+    font-size: calc(var(--u) * 15);
+    letter-spacing: .14em;
+    text-transform: uppercase;
+}
+
+html[data-theme="obsidian"] .segmented .part::before {
+    background:
+        linear-gradient(#fff, #fff) center bottom / 56% 1px no-repeat,
+        linear-gradient(0deg, rgba(255, 255, 255, .14), rgba(255, 255, 255, .02));
+}
+
+html[data-theme="obsidian"] .segmented .part.on {
+    text-shadow: 0 0 calc(var(--u) * 12) rgba(255, 255, 255, .4);
+}
+
+/* Tags: a hairline in their tone round clear glass. Every Tag has a tone class. */
+html[data-theme="obsidian"] .tag.plain,
+html[data-theme="obsidian"] .tag.ice,
+html[data-theme="obsidian"] .tag.warm,
+html[data-theme="obsidian"] .tag.loss,
+html[data-theme="obsidian"] .tag.gain {
+    border: 1px solid rgba(var(--tone), .5);
+    border-radius: 0;
+    font-weight: 500;
+    letter-spacing: .18em;
+    background: rgba(0, 0, 0, .45);
+    box-shadow: none;
+    text-shadow: none;
+}
+
+html[data-theme="obsidian"] .tag.plain {
+    color: var(--ls-ink-2);
+}
+
+/* ---------------------------------------------------------------- Filter */
+
+html[data-theme="obsidian"] .filter.typing {
+    background:
+        linear-gradient(90deg, rgba(255, 255, 255, .85), rgba(255, 255, 255, .25) 55%, rgba(255, 255, 255, 0)) left bottom / 100% 1px no-repeat,
+        linear-gradient(0deg, rgba(255, 255, 255, .08), rgba(255, 255, 255, 0));
+}
+
+html[data-theme="obsidian"] .filter .empty {
+    font-weight: 300;
+    letter-spacing: .3em;
+}
+
+html[data-theme="obsidian"] .filter .caret {
+    width: 1px;
+    background: #fff;
+    box-shadow: 0 0 calc(var(--u) * 6) rgba(255, 255, 255, .7);
+}
+
+/* ---------------------------------------------------------------- Empty, tooltips */
+
+html[data-theme="obsidian"] .empty > .seal {
+    border: 1px solid rgba(255, 255, 255, .3);
+    color: var(--ls-ink-2);
+    background: radial-gradient(circle at 50% 30%, rgba(255, 255, 255, .08), rgba(255, 255, 255, 0) 70%), rgba(0, 0, 0, .5);
+    box-shadow: 0 calc(var(--u) * 6) calc(var(--u) * 14) calc(var(--u) * -6) rgba(0, 0, 0, .8);
+}
+
+html[data-theme="obsidian"] .hold .tip,
+html[data-theme="obsidian"] .ls-tip {
+    border: 1px solid rgba(255, 255, 255, .26);
+    border-radius: 0;
+    background: var(--ls-toplight), rgba(6, 6, 6, .92);
+    box-shadow: var(--ls-elevation);
+}
+
+html[data-theme="obsidian"] .hold .point {
+    display: none;
+}
+
+html[data-theme="obsidian"] .hold .tip .title {
+    color: var(--ls-ink);
+}
+
+/* ---------------------------------------------------------------- Saves */
+
+html[data-theme="obsidian"] .save .shot {
+    border: 1px solid rgba(255, 255, 255, .24);
+    background: rgba(0, 0, 0, .5);
+}
+
+html[data-theme="obsidian"] .save .fact::before {
+    font-weight: 400;
+    letter-spacing: .26em;
+}
+
+/* ---------------------------------------------------------------- The HUD's small stones: dashes */
+
+html[data-theme="obsidian"] .toast .mark,
+html[data-theme="obsidian"] .nameplate .stone,
+html[data-theme="obsidian"] .target .stone,
+html[data-theme="obsidian"] .prompt .pip,
+html[data-theme="obsidian"] .compass .foe {
+    width: calc(var(--u) * 12);
+    height: 2px;
+    transform: none;
+}
+
+html[data-theme="obsidian"] .prompt .dot {
+    width: calc(var(--u) * 8);
+    height: 1px;
+    transform: none;
+}
+
+html[data-theme="obsidian"] .compass .needle {
+    top: calc(var(--u) * -8);
+    width: 2px;
+    height: calc(var(--u) * 14);
+    margin-left: -1px;
+    transform: none;
+}
+
+html[data-theme="obsidian"] .compass .needle.foot {
+    top: auto;
+    bottom: calc(var(--u) * -5);
+    width: 1px;
+    height: calc(var(--u) * 8);
+    margin-left: 0;
+    background: rgba(255, 255, 255, .6);
+}
+
+html[data-theme="obsidian"] .compass .wings .dot {
+    width: calc(var(--u) * 8);
+    height: 1px;
+    transform: none;
+}
+
+html[data-theme="obsidian"] .compass .wings[data-season] .season {
+    color: var(--ls-ink-2);
+}
+
+html[data-theme="obsidian"] .crosshair .mark {
+    border-radius: 50%;
+    transform: none;
+}
+
+/* The ring gauge's point: a short radial tick instead of a diamond. */
+html[data-theme="obsidian"] .ring rect.tip {
+    transform-origin: 0 0;
+    transform: translate(-55.2px, 35px) scale(1.6, .3);
+    stroke: none;
+}
+
+/* ================================================================ The menus' own parts */
+
+/* ---------------------------------------------------------------- Tab menu (hub) */
+
+/* The rose's four diamonds go: its ring and ticks stay, in plain light. */
+html[data-theme="obsidian"] .hub .rose .stone {
+    display: none;
+}
+
+html[data-theme="obsidian"] .hub .rose .rim {
+    stroke: rgba(255, 255, 255, .42);
+}
+
+html[data-theme="obsidian"] .hub .ray .beam {
+    background-image: none;
+    background-color: rgba(255, 255, 255, .55);
+}
+
+html[data-theme="obsidian"] .hub .entry .label {
+    font-weight: 300;
+    letter-spacing: .32em;
+}
+
+html[data-theme="obsidian"] .hub .foot .word,
+html[data-theme="obsidian"] .hub .tag {
+    color: var(--ls-ink-2);
+}
+
+html[data-theme="obsidian"] .hub .groove {
+    background:
+        linear-gradient(rgba(255, 255, 255, .26), rgba(255, 255, 255, .26)) left top / 100% 1px no-repeat,
+        linear-gradient(rgba(255, 255, 255, .26), rgba(255, 255, 255, .26)) left bottom / 100% 1px no-repeat,
+        rgba(0, 0, 0, .55);
+}
+
+html[data-theme="obsidian"] .hub .groove .fill {
+    background: linear-gradient(90deg, rgba(255, 255, 255, .3), #fff);
+}
+
+/* The history's beads, the factions' cut stones and the statistics' legend: dashes and a square frame. */
+html[data-theme="obsidian"] .hub .bead {
+    transform: scale(1.8, .22);
+}
+
+html[data-theme="obsidian"] .hub .cut {
+    transform: none;
+    border-color: rgba(255, 255, 255, .16);
+}
+
+html[data-theme="obsidian"] .hub .legend i {
+    width: calc(var(--u) * 12);
+    height: 2px;
+    transform: none;
+}
+
+/* ---------------------------------------------------------------- Main menu */
+
+html[data-theme="obsidian"] .entries .rows .row .label {
+    font-size: calc(var(--u) * 20);
+    font-weight: 300;
+    letter-spacing: .26em;
+    text-transform: uppercase;
+}
+
+html[data-theme="obsidian"] .entries .rows .row.selected .label {
+    font-weight: 400;
+}
+
+/* ---------------------------------------------------------------- Skills */
+
+html[data-theme="obsidian"] .sky .of {
+    position: relative;
+    background: linear-gradient(90deg, rgba(255, 255, 255, .5), rgba(255, 255, 255, .16) 45%, rgba(255, 255, 255, 0)) left bottom / 100% 1px no-repeat;
+}
+
+html[data-theme="obsidian"] .sky .of::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -1px;
+    width: calc(var(--u) * 34);
+    height: 2px;
+    background: #fff;
+    box-shadow: 0 0 calc(var(--u) * 8) rgba(255, 255, 255, .55);
+    transform-origin: left center;
+    animation: lsob-dash var(--ls-t4) var(--ls-ease-out) .18s both;
+}
+
+html[data-theme="obsidian"] .sky .of .kicker {
+    font-weight: 400;
+    letter-spacing: .3em;
+    color: var(--ls-mute);
+}
+
+html[data-theme="obsidian"] .sky .of h1 {
+    font-weight: 300;
+    letter-spacing: .2em;
+    text-transform: uppercase;
+}
+
+html[data-theme="obsidian"] .sky .of .number {
+    font-weight: 300;
+    text-shadow: 0 0 calc(var(--u) * 20) rgba(255, 255, 255, .3);
+}
+
+/* ---------------------------------------------------------------- Journal */
+
+/* About's dots between its facts, Controls' waiting key, the settings' rule and a stat's bar end. */
+html[data-theme="obsidian"] .meta .dot,
+html[data-theme="obsidian"] .awaited i {
+    width: calc(var(--u) * 8);
+    height: 1px;
+    transform: none;
+}
+
+html[data-theme="obsidian"] .rule > .gem {
+    transform: scale(2.6, .25);
+}
+
+html[data-theme="obsidian"] .stats .track > .fill::after {
+    right: -1px;
+    width: 2px;
+    height: calc(var(--u) * 14);
+    margin-top: calc(var(--u) * -7);
+    background: #fff;
+    transform: none;
+}
+
+/* ---------------------------------------------------------------- Character menu (racemenu) */
+
+/* What changed: a dash of light at the row's left edge in the bead's place. */
+html[data-theme="obsidian"] .control .bead,
+html[data-theme="obsidian"] .layer .bead {
+    transform: scale(0, .25);
+    transition: transform var(--ls-t3) var(--ls-ease-out);
+}
+
+html[data-theme="obsidian"] .control.changed .bead,
+html[data-theme="obsidian"] .layer.changed .bead {
+    transform: scale(1.6, .25);
+}
+
+/* A preset's parts, the sculpt history's dot, the lamp of a switch or a brush. */
+html[data-theme="obsidian"] li > .bead {
+    transform: scale(1.8, .25);
+}
+
+html[data-theme="obsidian"] span.sub > .dot {
+    transform: scale(3, .34);
+}
+
+html[data-theme="obsidian"] .lamp {
+    transform: scale(1.8, .3);
+}
+
+/* The sculpt viewport's frame: its studs are ticks along each edge, its corner knots are L-ticks. */
+html[data-theme="obsidian"] .mirror > .stud.top,
+html[data-theme="obsidian"] .mirror > .stud.bottom {
+    transform: scale(2.4, .25);
+}
+
+html[data-theme="obsidian"] .mirror > .stud.left,
+html[data-theme="obsidian"] .mirror > .stud.right {
+    transform: scale(.25, 2.4);
+}
+
+html[data-theme="obsidian"] .mirror > .glass {
+    box-shadow:
+        0 0 0 1px rgba(255, 255, 255, .5),
+        0 0 0 calc(var(--uf) * 9) rgba(0, 0, 0, .7),
+        0 0 0 calc(var(--uf) * 10) rgba(255, 255, 255, .2),
+        0 calc(var(--uf) * 26) calc(var(--uf) * 60) calc(var(--uf) * -6) rgba(0, 0, 0, .85);
+}
+
+/* Its four knots are not drawn: its ticks, astride the frame like the knots, are the mirror's own ::before (the
+   top two) and ::after (the bottom two), drawn as the Panel's crown and foot are. */
+html[data-theme="obsidian"] .mirror > img.knot {
+    display: none;
+}
+
+html[data-theme="obsidian"] .cell > .mirror::before,
+html[data-theme="obsidian"] .cell > .mirror::after {
+    content: '';
+    position: absolute;
+    left: calc(var(--uf) * -16);
+    right: calc(var(--uf) * -16);
+    z-index: 1;
+    height: calc(var(--uf) * 20);
+    pointer-events: none;
+}
+
+html[data-theme="obsidian"] .cell > .mirror::before {
+    top: calc(var(--uf) * -16);
+    background:
+        linear-gradient(#fff, #fff) left top / calc(var(--uf) * 20) 1px no-repeat,
+        linear-gradient(#fff, #fff) left top / 1px 100% no-repeat,
+        linear-gradient(#fff, #fff) right top / calc(var(--uf) * 20) 1px no-repeat,
+        linear-gradient(#fff, #fff) right top / 1px 100% no-repeat;
+    transform-origin: 50% 0;
+    animation: lsob-tick var(--ls-t4) var(--ls-ease-out) .14s both;
+}
+
+html[data-theme="obsidian"] .cell > .mirror::after {
+    bottom: calc(var(--uf) * -16);
+    background:
+        linear-gradient(#fff, #fff) left bottom / calc(var(--uf) * 20) 1px no-repeat,
+        linear-gradient(#fff, #fff) left bottom / 1px 100% no-repeat,
+        linear-gradient(#fff, #fff) right bottom / calc(var(--uf) * 20) 1px no-repeat,
+        linear-gradient(#fff, #fff) right bottom / 1px 100% no-repeat;
+    transform-origin: 50% 100%;
+    animation: lsob-tick var(--ls-t4) var(--ls-ease-out) .22s both;
+}
+
+/* ---------------------------------------------------------------- Item card (the item menus) */
+
+html[data-theme="obsidian"] .trait .pip {
+    width: calc(var(--u) * 10);
+    height: 2px;
+    margin-left: calc(var(--u) * 3);
+    border: 0;
+    transform: none;
+}
+
+/* ---------------------------------------------------------------- The other menus and HUD views */
+
+/* The cheat menu's search line, the dialogue's unsaid topic, the level-up's chosen attribute. */
+html[data-theme="obsidian"] .search .dot {
+    width: calc(var(--u) * 8);
+    height: 1px;
+    transform: none;
+}
+
+html[data-theme="obsidian"] .glyph > .pip {
+    transform: scale(1.8, .25);
+}
+
+html[data-theme="obsidian"] .slot .choice .pin {
+    transform: scale(0, .28);
+    transition: transform var(--ls-t3) var(--ls-ease-out), opacity var(--ls-t2) ease;
+}
+
+html[data-theme="obsidian"] .slot .choice.selected .pin {
+    transform: scale(3, .28);
+}
+
+/* The level-up's and the training menu's kicker over their great headings: grey, like a plate's. */
+html[data-theme="obsidian"] .reward > .kicker,
+html[data-theme="obsidian"] .lesson > .kicker {
+    font-weight: 400;
+    letter-spacing: .3em;
+    color: var(--ls-mute);
+}
+
+/* The training menu's lessons: short bars that fill with light as each is taken. */
+html[data-theme="obsidian"] .taken .pips .pip {
+    width: calc(var(--u) * 22);
+    height: calc(var(--u) * 6);
+    margin: calc(var(--u) * 6) calc(var(--u) * 6) calc(var(--u) * 6) 0;
+    border: 1px solid rgba(255, 255, 255, .45);
+    background: rgba(255, 255, 255, .05);
+    transform: none;
+}
+
+html[data-theme="obsidian"] .taken .pips .pip .gem {
+    background: #fff;
+    box-shadow: 0 0 calc(var(--u) * 10) rgba(255, 255, 255, .6);
+    transform: scaleX(0);
+    transform-origin: left center;
+}
+
+html[data-theme="obsidian"] .taken .pips .pip.on .gem {
+    transform: none;
+}
+
+/* The sleep menu's phases of the day. */
+html[data-theme="obsidian"] .horizon .gem {
+    transform: scale(1.6, .3);
+}
+
+/* The subtitle's wings and the quest tracker's lozenge. */
+html[data-theme="obsidian"] .speech .stud {
+    transform: scale(2.4, .3);
+    background: rgba(255, 255, 255, .6);
+}
+
+html[data-theme="obsidian"] .speech .star {
+    transform: scale(2.6, .34);
+}
+
+html[data-theme="obsidian"] .tracker .lozenge {
+    border: 0;
+    background: #fff;
+    transform: scale(1.6, .24);
+}
+
+/* The wheel menus: a dash for an empty slot, an upright bar for the pointer. */
+html[data-theme="obsidian"] .wheel .mark {
+    border: 0;
+    background: rgba(255, 255, 255, .8);
+    transform: scale(1.6, .2);
+}
+
+html[data-theme="obsidian"] .hub .pointer span {
+    top: calc(var(--u) * -12);
+    width: 2px;
+    height: calc(var(--u) * 20);
+    margin-left: -1px;
+    border: 0;
+    background: #fff;
+    box-shadow: 0 0 calc(var(--u) * 12) rgba(255, 255, 255, .8);
+    transform: none;
+}
+
+html[data-theme="obsidian"] .zone .pip {
+    width: calc(var(--u) * 10);
+    height: 2px;
+    transform: none;
+}
+
+/* Lodestar's kit for other mods' pages: the focus ring on a slider keeps the upright thumb. */
+html[data-theme="obsidian"] ls-slider [role=slider]:focus-visible .thumb {
+    transform: scaleY(1.3);
+}

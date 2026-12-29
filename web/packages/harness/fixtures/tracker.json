@@ -1,0 +1,847 @@
+{
+  "menu": "tracker",
+  "invented": true,
+  "note": "Invented data, not captured from the game: the quests, their objectives and their form IDs. Each scenario is the game's quests in the Journal's order, with what the player tracks. Replace with a capture in phase 2.",
+  "scenarios": {
+    "typical": {
+      "label": "Three quests tracked: the main quest, the Thieves Guild with two things left to do, a side quest. One more in progress and untracked, one completed",
+      "data": {
+        "quests": [
+          {
+            "id": 115123,
+            "name": "Diplomatic Immunity",
+            "type": 1,
+            "tracked": true,
+            "objectives": [
+              {
+                "text": "Meet Malborn in Solitude",
+                "state": "shown"
+              },
+              {
+                "text": "Give Malborn the gear you want smuggled in",
+                "state": "hidden"
+              },
+              {
+                "text": "Talk to Delphine",
+                "state": "hidden"
+              }
+            ]
+          },
+          {
+            "id": 136529,
+            "name": "Loud and Clear",
+            "type": 3,
+            "tracked": true,
+            "objectives": [
+              {
+                "text": "Speak to Vex about Goldenglow Estate",
+                "state": "done"
+              },
+              {
+                "text": "Burn three bee hives (1/3)",
+                "state": "shown"
+              },
+              {
+                "text": "Find Aringoth's safe",
+                "state": "shown"
+              },
+              {
+                "text": "Return to Brynjolf",
+                "state": "hidden"
+              }
+            ]
+          },
+          {
+            "id": 870512,
+            "name": "Pets of Skyrim",
+            "type": 8,
+            "tracked": true,
+            "objectives": [
+              {
+                "text": "Check the notices at the Bannered Mare",
+                "state": "shown"
+              },
+              {
+                "text": "Find Vigilance in Riverwood",
+                "state": "hidden"
+              }
+            ]
+          },
+          {
+            "id": 94217,
+            "name": "The Black Star",
+            "type": 7,
+            "tracked": false,
+            "objectives": [
+              {
+                "text": "Speak to Nelacar",
+                "state": "shown"
+              }
+            ]
+          },
+          {
+            "id": 230010,
+            "name": "Unbound",
+            "type": 1,
+            "tracked": false,
+            "completed": true,
+            "objectives": [
+              {
+                "text": "Escape Helgen",
+                "state": "done"
+              }
+            ]
+          }
+        ],
+        "arrival": {
+          "id": 401977,
+          "name": "The Golden Claw",
+          "type": 8,
+          "objectives": [
+            {
+              "text": "Retrieve the Golden Claw for Lucan Valerius",
+              "state": "shown"
+            }
+          ]
+        }
+      }
+    },
+    "single": {
+      "label": "One quest, one objective",
+      "data": {
+        "quests": [
+          {
+            "id": 115123,
+            "name": "Diplomatic Immunity",
+            "type": 1,
+            "tracked": true,
+            "objectives": [
+              {
+                "text": "Meet Malborn in Solitude",
+                "state": "shown"
+              }
+            ]
+          }
+        ],
+        "arrival": {
+          "id": 401977,
+          "name": "The Golden Claw",
+          "type": 8,
+          "objectives": [
+            {
+              "text": "Retrieve the Golden Claw for Lucan Valerius",
+              "state": "shown"
+            }
+          ]
+        }
+      }
+    },
+    "five": {
+      "label": "Five tracked, Miscellaneous among them (always last, so left out)",
+      "data": {
+        "quests": [
+          {
+            "id": 0,
+            "name": "Miscellaneous",
+            "misc": true,
+            "tracked": true,
+            "objectives": [
+              {
+                "text": "Bring Ysolda a mammoth tusk",
+                "state": "shown",
+                "of": 331100
+              },
+              {
+                "text": "Find a buyer for the Gold Ring",
+                "state": "shown",
+                "of": 331245
+              }
+            ]
+          },
+          {
+            "id": 115123,
+            "name": "Diplomatic Immunity",
+            "type": 1,
+            "tracked": true,
+            "objectives": [
+              {
+                "text": "Meet Malborn in Solitude",
+                "state": "shown"
+              },
+              {
+                "text": "Give Malborn the gear you want smuggled in",
+                "state": "hidden"
+              },
+              {
+                "text": "Talk to Delphine",
+                "state": "hidden"
+              }
+            ]
+          },
+          {
+            "id": 136529,
+            "name": "Loud and Clear",
+            "type": 3,
+            "tracked": true,
+            "objectives": [
+              {
+                "text": "Speak to Vex about Goldenglow Estate",
+                "state": "done"
+              },
+              {
+                "text": "Burn three bee hives (1/3)",
+                "state": "shown"
+              },
+              {
+                "text": "Find Aringoth's safe",
+                "state": "shown"
+              },
+              {
+                "text": "Return to Brynjolf",
+                "state": "hidden"
+              }
+            ]
+          },
+          {
+            "id": 118432,
+            "name": "Under Saarthal",
+            "type": 2,
+            "tracked": true,
+            "objectives": [
+              {
+                "text": "Meet Tolfdir at Saarthal",
+                "state": "shown"
+              }
+            ]
+          },
+          {
+            "id": 164987,
+            "name": "Proving Honor",
+            "type": 5,
+            "tracked": true,
+            "objectives": [
+              {
+                "text": "Retrieve the fragment of Wuuthrad",
+                "state": "shown"
+              },
+              {
+                "text": "Talk to Farkas",
+                "state": "hidden"
+              }
+            ]
+          },
+          {
+            "id": 94217,
+            "name": "The Black Star",
+            "type": 7,
+            "tracked": false,
+            "objectives": [
+              {
+                "text": "Speak to Nelacar",
+                "state": "shown"
+              }
+            ]
+          }
+        ],
+        "arrival": {
+          "id": 401977,
+          "name": "The Golden Claw",
+          "type": 8,
+          "objectives": [
+            {
+              "text": "Retrieve the Golden Claw for Lucan Valerius",
+              "state": "shown"
+            }
+          ]
+        }
+      }
+    },
+    "many": {
+      "label": "Eleven quests tracked, Miscellaneous among them: the first two drawn and \"+ 9 more tracked\"",
+      "data": {
+        "quests": [
+          {
+            "id": 115123,
+            "name": "Diplomatic Immunity",
+            "type": 1,
+            "tracked": true,
+            "objectives": [
+              {
+                "text": "Meet Malborn in Solitude",
+                "state": "shown"
+              },
+              {
+                "text": "Give Malborn the gear you want smuggled in",
+                "state": "hidden"
+              },
+              {
+                "text": "Talk to Delphine",
+                "state": "hidden"
+              }
+            ]
+          },
+          {
+            "id": 136529,
+            "name": "Loud and Clear",
+            "type": 3,
+            "tracked": true,
+            "objectives": [
+              {
+                "text": "Speak to Vex about Goldenglow Estate",
+                "state": "done"
+              },
+              {
+                "text": "Burn three bee hives (1/3)",
+                "state": "shown"
+              },
+              {
+                "text": "Find Aringoth's safe",
+                "state": "shown"
+              },
+              {
+                "text": "Return to Brynjolf",
+                "state": "hidden"
+              }
+            ]
+          },
+          {
+            "id": 118432,
+            "name": "Under Saarthal",
+            "type": 2,
+            "tracked": true,
+            "objectives": [
+              {
+                "text": "Meet Tolfdir at Saarthal",
+                "state": "shown"
+              }
+            ]
+          },
+          {
+            "id": 164987,
+            "name": "Proving Honor",
+            "type": 5,
+            "tracked": true,
+            "objectives": [
+              {
+                "text": "Retrieve the fragment of Wuuthrad",
+                "state": "shown"
+              },
+              {
+                "text": "Talk to Farkas",
+                "state": "hidden"
+              }
+            ]
+          },
+          {
+            "id": 870512,
+            "name": "Pets of Skyrim",
+            "type": 8,
+            "tracked": true,
+            "objectives": [
+              {
+                "text": "Check the notices at the Bannered Mare",
+                "state": "shown"
+              },
+              {
+                "text": "Find Vigilance in Riverwood",
+                "state": "hidden"
+              }
+            ]
+          },
+          {
+            "id": 129330,
+            "name": "With Friends Like These...",
+            "type": 4,
+            "tracked": true,
+            "objectives": [
+              {
+                "text": "Kill one of the captives",
+                "state": "shown"
+              }
+            ]
+          },
+          {
+            "id": 94217,
+            "name": "The Black Star",
+            "type": 7,
+            "tracked": true,
+            "objectives": [
+              {
+                "text": "Speak to Nelacar",
+                "state": "shown"
+              }
+            ]
+          },
+          {
+            "id": 212201,
+            "name": "Joining the Legion",
+            "type": 9,
+            "tracked": true,
+            "objectives": [
+              {
+                "text": "Join the Imperial Legion",
+                "state": "shown"
+              }
+            ]
+          },
+          {
+            "id": 33554514,
+            "name": "Dawnguard",
+            "type": 10,
+            "tracked": true,
+            "objectives": [
+              {
+                "text": "Speak to Isran",
+                "state": "shown"
+              }
+            ]
+          },
+          {
+            "id": 67108934,
+            "name": "Dragonborn",
+            "type": 11,
+            "tracked": true,
+            "objectives": [
+              {
+                "text": "Travel to Solstheim",
+                "state": "shown"
+              }
+            ]
+          },
+          {
+            "id": 0,
+            "name": "Miscellaneous",
+            "misc": true,
+            "tracked": true,
+            "objectives": [
+              {
+                "text": "Bring Ysolda a mammoth tusk",
+                "state": "shown",
+                "of": 331100
+              },
+              {
+                "text": "Find a buyer for the Gold Ring",
+                "state": "shown",
+                "of": 331245
+              }
+            ]
+          }
+        ],
+        "arrival": {
+          "id": 401977,
+          "name": "The Golden Claw",
+          "type": 8,
+          "objectives": [
+            {
+              "text": "Retrieve the Golden Claw for Lucan Valerius",
+              "state": "shown"
+            }
+          ]
+        }
+      }
+    },
+    "stress": {
+      "label": "Long names and words, a word longer than the line, seven objectives, a quest with no name or kind and empty words, a quest with nothing left, eight tracked",
+      "data": {
+        "quests": [
+          {
+            "id": 990001,
+            "name": "The Extraordinarily Long-Winded and Hopelessly Overwrought Saga of the Forgotten Vale's Last Keeper of Secrets",
+            "type": 8,
+            "tracked": true,
+            "objectives": [
+              {
+                "text": "Search the ruins north-east of the Shrine of Auri-El for the reliquary that the Snow Elf prophet hid before the Betrayed were blinded, and return it before the Chantry of Auri-El falls silent for good",
+                "state": "shown"
+              },
+              {
+                "text": "Pneumonoultramicroscopicsilicovolcanoconiosisandsomemoreletterswithoutanyspace",
+                "state": "shown"
+              },
+              {
+                "text": "Collect Sun-Kissed Petals (2/12)",
+                "state": "shown"
+              },
+              {
+                "text": "Light the first wayshrine",
+                "state": "shown"
+              },
+              {
+                "text": "Light the second wayshrine",
+                "state": "shown"
+              },
+              {
+                "text": "Light the third wayshrine",
+                "state": "shown"
+              },
+              {
+                "text": "Light the fourth wayshrine",
+                "state": "shown"
+              }
+            ]
+          },
+          {
+            "id": 990002,
+            "tracked": true,
+            "objectives": [
+              {
+                "text": "An objective of a quest with no name and no kind",
+                "state": "shown"
+              },
+              {
+                "text": "",
+                "state": "shown"
+              }
+            ]
+          },
+          {
+            "id": 990003,
+            "name": "Blank Words",
+            "type": 8,
+            "tracked": true,
+            "objectives": [
+              {
+                "text": "",
+                "state": "shown"
+              }
+            ]
+          },
+          {
+            "id": 990004,
+            "name": "Nothing Left to Do",
+            "type": 1,
+            "tracked": true,
+            "objectives": [
+              {
+                "text": "Done long ago",
+                "state": "done"
+              }
+            ]
+          },
+          {
+            "id": 115123,
+            "name": "Diplomatic Immunity",
+            "type": 1,
+            "tracked": true,
+            "objectives": [
+              {
+                "text": "Meet Malborn in Solitude",
+                "state": "shown"
+              },
+              {
+                "text": "Give Malborn the gear you want smuggled in",
+                "state": "hidden"
+              },
+              {
+                "text": "Talk to Delphine",
+                "state": "hidden"
+              }
+            ]
+          },
+          {
+            "id": 136529,
+            "name": "Loud and Clear",
+            "type": 3,
+            "tracked": true,
+            "objectives": [
+              {
+                "text": "Speak to Vex about Goldenglow Estate",
+                "state": "done"
+              },
+              {
+                "text": "Burn three bee hives (1/3)",
+                "state": "shown"
+              },
+              {
+                "text": "Find Aringoth's safe",
+                "state": "shown"
+              },
+              {
+                "text": "Return to Brynjolf",
+                "state": "hidden"
+              }
+            ]
+          },
+          {
+            "id": 870512,
+            "name": "Pets of Skyrim",
+            "type": 8,
+            "tracked": true,
+            "objectives": [
+              {
+                "text": "Check the notices at the Bannered Mare",
+                "state": "shown"
+              },
+              {
+                "text": "Find Vigilance in Riverwood",
+                "state": "hidden"
+              }
+            ]
+          },
+          {
+            "id": 118432,
+            "name": "Under Saarthal",
+            "type": 2,
+            "tracked": true,
+            "objectives": [
+              {
+                "text": "Meet Tolfdir at Saarthal",
+                "state": "shown"
+              }
+            ]
+          },
+          {
+            "id": 164987,
+            "name": "Proving Honor",
+            "type": 5,
+            "tracked": true,
+            "objectives": [
+              {
+                "text": "Retrieve the fragment of Wuuthrad",
+                "state": "shown"
+              },
+              {
+                "text": "Talk to Farkas",
+                "state": "hidden"
+              }
+            ]
+          }
+        ],
+        "arrival": {
+          "id": 401977,
+          "name": "The Golden Claw",
+          "type": 8,
+          "objectives": [
+            {
+              "text": "Retrieve the Golden Claw for Lucan Valerius",
+              "state": "shown"
+            }
+          ]
+        }
+      }
+    },
+    "still": {
+      "label": "The player has stood still for four seconds: the tracker has faded away",
+      "data": {
+        "quests": [
+          {
+            "id": 115123,
+            "name": "Diplomatic Immunity",
+            "type": 1,
+            "tracked": true,
+            "objectives": [
+              {
+                "text": "Meet Malborn in Solitude",
+                "state": "shown"
+              },
+              {
+                "text": "Give Malborn the gear you want smuggled in",
+                "state": "hidden"
+              },
+              {
+                "text": "Talk to Delphine",
+                "state": "hidden"
+              }
+            ]
+          },
+          {
+            "id": 136529,
+            "name": "Loud and Clear",
+            "type": 3,
+            "tracked": true,
+            "objectives": [
+              {
+                "text": "Speak to Vex about Goldenglow Estate",
+                "state": "done"
+              },
+              {
+                "text": "Burn three bee hives (1/3)",
+                "state": "shown"
+              },
+              {
+                "text": "Find Aringoth's safe",
+                "state": "shown"
+              },
+              {
+                "text": "Return to Brynjolf",
+                "state": "hidden"
+              }
+            ]
+          },
+          {
+            "id": 870512,
+            "name": "Pets of Skyrim",
+            "type": 8,
+            "tracked": true,
+            "objectives": [
+              {
+                "text": "Check the notices at the Bannered Mare",
+                "state": "shown"
+              },
+              {
+                "text": "Find Vigilance in Riverwood",
+                "state": "hidden"
+              }
+            ]
+          }
+        ],
+        "arrival": {
+          "id": 401977,
+          "name": "The Golden Claw",
+          "type": 8,
+          "objectives": [
+            {
+              "text": "Retrieve the Golden Claw for Lucan Valerius",
+              "state": "shown"
+            }
+          ]
+        },
+        "still": true
+      }
+    },
+    "menu": {
+      "label": "A menu is open (\"TweenMode\"): no tracker until it closes",
+      "data": {
+        "quests": [
+          {
+            "id": 115123,
+            "name": "Diplomatic Immunity",
+            "type": 1,
+            "tracked": true,
+            "objectives": [
+              {
+                "text": "Meet Malborn in Solitude",
+                "state": "shown"
+              },
+              {
+                "text": "Give Malborn the gear you want smuggled in",
+                "state": "hidden"
+              },
+              {
+                "text": "Talk to Delphine",
+                "state": "hidden"
+              }
+            ]
+          },
+          {
+            "id": 136529,
+            "name": "Loud and Clear",
+            "type": 3,
+            "tracked": true,
+            "objectives": [
+              {
+                "text": "Speak to Vex about Goldenglow Estate",
+                "state": "done"
+              },
+              {
+                "text": "Burn three bee hives (1/3)",
+                "state": "shown"
+              },
+              {
+                "text": "Find Aringoth's safe",
+                "state": "shown"
+              },
+              {
+                "text": "Return to Brynjolf",
+                "state": "hidden"
+              }
+            ]
+          },
+          {
+            "id": 870512,
+            "name": "Pets of Skyrim",
+            "type": 8,
+            "tracked": true,
+            "objectives": [
+              {
+                "text": "Check the notices at the Bannered Mare",
+                "state": "shown"
+              },
+              {
+                "text": "Find Vigilance in Riverwood",
+                "state": "hidden"
+              }
+            ]
+          }
+        ],
+        "arrival": {
+          "id": 401977,
+          "name": "The Golden Claw",
+          "type": 8,
+          "objectives": [
+            {
+              "text": "Retrieve the Golden Claw for Lucan Valerius",
+              "state": "shown"
+            }
+          ]
+        },
+        "hud": {
+          "mode": "TweenMode"
+        }
+      }
+    },
+    "empty": {
+      "label": "No quest tracked: the view is hidden",
+      "data": {
+        "quests": [
+          {
+            "id": 115123,
+            "name": "Diplomatic Immunity",
+            "type": 1,
+            "tracked": false,
+            "objectives": [
+              {
+                "text": "Meet Malborn in Solitude",
+                "state": "shown"
+              },
+              {
+                "text": "Give Malborn the gear you want smuggled in",
+                "state": "hidden"
+              },
+              {
+                "text": "Talk to Delphine",
+                "state": "hidden"
+              }
+            ]
+          },
+          {
+            "id": 94217,
+            "name": "The Black Star",
+            "type": 7,
+            "tracked": false,
+            "objectives": [
+              {
+                "text": "Speak to Nelacar",
+                "state": "shown"
+              }
+            ]
+          },
+          {
+            "id": 230010,
+            "name": "Unbound",
+            "type": 1,
+            "tracked": false,
+            "completed": true,
+            "objectives": [
+              {
+                "text": "Escape Helgen",
+                "state": "done"
+              }
+            ]
+          }
+        ],
+        "arrival": {
+          "id": 401977,
+          "name": "The Golden Claw",
+          "type": 8,
+          "objectives": [
+            {
+              "text": "Retrieve the Golden Claw for Lucan Valerius",
+              "state": "shown"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

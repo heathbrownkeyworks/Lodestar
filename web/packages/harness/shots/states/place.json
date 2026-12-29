@@ -1,0 +1,8 @@
+[
+  {"name": "01-typical", "scenario": "typical", "sizes": ["1080", "1440", "wide"], "backdrop": "dungeon"},
+  {"name": "02-snow", "scenario": "typical", "keys": "event:enter", "backdrop": "snow"},
+  {"name": "03-tundra", "scenario": "typical", "keys": "event:discover", "backdrop": "tundra"},
+  {"name": "04-stress", "scenario": "stress", "sizes": ["1080", "wide"], "backdrop": "dungeon"},
+  {"name": "05-stress-markup", "scenario": "stress", "keys": "event:enter", "backdrop": "snow"},
+  {"name": "06-stress-long-word", "scenario": "stress", "keys": "event:enter,event:enter", "backdrop": "dungeon"}
+]

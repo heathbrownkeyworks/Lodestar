@@ -1,0 +1,144 @@
+{
+  "menu": "banners",
+  "invented": true,
+  "note": "Invented data, not captured from the game. Each banner is one call of the HUD movie's ShowNotification; which words, statuses and sounds the game passes for each kind is guessed. Replace with a capture in phase 2.",
+  "scenarios": {
+    "typical": {
+      "label": "A quest started, with its first objectives",
+      "data": {
+        "levelUpText": "LEVEL UP",
+        "banners": [
+          {
+            "text": "Bleak Falls Barrow",
+            "status": "Started",
+            "sound": "UIQuestStart",
+            "objectives": [
+              { "text": "Retrieve the Dragonstone", "status": "" },
+              { "text": "Talk to Farengar", "status": "" }
+            ]
+          }
+        ]
+      }
+    },
+    "empty": {
+      "label": "A banner with nothing in it, then nothing up",
+      "data": {
+        "banners": [{}]
+      }
+    },
+    "stress": {
+      "label": "A very long quest name, 12 objectives, markup, three more queued",
+      "data": {
+        "levelUpText": "LEVEL UP &amp; <b>PERK POINT</b> EARNED",
+        "banners": [
+          {
+            "text": "The Extraordinarily Long and Winding Tale of the Dragonborn Who Walked from Riften to Solitude by Way of Every Barrow, Bandit Camp, Dwemer Ruin and Hagraven Nest in the Nine Holds of Skyrim: Part XXVII",
+            "status": "Started",
+            "sound": "UIQuestStart",
+            "objectives": [
+              { "text": "Speak to Jarl Balgruuf the Greater in Dragonsreach about the dragon that was seen over the western watchtower at dawn, before the guard changes", "status": "" },
+              { "text": "Collect 30 <font color='#ff0000'>Crimson Nirnroot</font> in Blackreach (12/30)", "status": "" },
+              { "text": "Find the Golden Claw", "status": "Completed" },
+              { "text": "Kill the leader of Silent Moons Camp", "status": "Failed" },
+              { "text": "Bring Farengar&nbsp;Secret-Fire&nbsp;a frost salt &amp; one Dwemer cog", "status": "" },
+              { "text": "Dovahzulaanvahlokdovahkiinmulaagfenlosonikaanzulkoraavvahruktdovahhevnoraakmorokeinahkriin", "status": "" },
+              { "text": "", "status": "Completed" },
+              { "text": "Доставить письмо ярлу · 首長に手紙を届ける · Remettre la lettre au jarl", "status": "" },
+              { "text": "(Optional) Steal the Honningbrew Decanter without being seen, heard, smelled or otherwise remarked upon by anyone in the meadery", "status": "" },
+              { "text": "Read \"The Book of the Dragonborn\" <unabridged> 100%", "status": "Completed" },
+              { "text": "Return to Delphine", "status": "" },
+              { "text": "Wait for the next objective", "status": "Displayed" }
+            ]
+          },
+          {
+            "text": "Sneak Increased to 100",
+            "sound": "UISkillIncrease",
+            "type": 1,
+            "level": 81,
+            "from": 0.97,
+            "to": 1.4
+          },
+          {
+            "text": "Word of Power Learned",
+            "status": "Slen - Flesh, Ice Form <font size='12'>(2 of 3)</font>",
+            "sound": "UINewShoutLearned",
+            "type": 3,
+            "dragon": "SLENNUSDOVAHKIINZULAANVAHLOK"
+          },
+          {
+            "text": "Forgotten Vale Overlook and the Glacial Crevice Beyond the Paragon Platform",
+            "status": "Discovered",
+            "sound": "UIDiscoverLocation"
+          }
+        ],
+        "events": {
+          "questStarted": {
+            "text": "A Second Quest with a Name Long Enough to Need Two Lines on Any Screen Narrower Than an Ultrawide One, Started While Another Is Up",
+            "status": "Started",
+            "sound": "UIQuestStart",
+            "objectives": [{ "text": "Read the name to the end", "status": "" }]
+          }
+        }
+      }
+    },
+    "skill": {
+      "label": "A skill increase that fills the level meter",
+      "data": {
+        "levelUpText": "LEVEL UP",
+        "banners": [
+          {
+            "text": "One-Handed Increased to 46",
+            "sound": "UISkillIncrease",
+            "type": 1,
+            "level": 23,
+            "from": 0.86,
+            "to": 1.02
+          }
+        ]
+      }
+    },
+    "word": {
+      "label": "A word of power",
+      "data": {
+        "banners": [
+          {
+            "text": "Word of Power Learned",
+            "status": "Fus - Force, Unrelenting Force",
+            "sound": "UINewShoutLearned",
+            "type": 3,
+            "dragon": "FUS"
+          }
+        ]
+      }
+    },
+    "queue": {
+      "label": "Five banners queued, handed over one at a time",
+      "data": {
+        "levelUpText": "LEVEL UP",
+        "banners": [
+          { "text": "Riverwood", "status": "Discovered", "sound": "UIDiscoverLocation" },
+          {
+            "text": "Before the Storm",
+            "status": "Completed",
+            "sound": "UIQuestComplete"
+          },
+          {
+            "objectives": [
+              { "text": "Talk to the Jarl of Whiterun", "status": "Completed" },
+              { "text": "Talk to Farengar", "status": "" }
+            ]
+          },
+          {
+            "text": "Speech Increased to 21",
+            "sound": "UISkillIncrease",
+            "type": 1,
+            "level": 4,
+            "from": 0.31,
+            "to": 0.38
+          },
+          { "text": "Dragon Soul Absorbed", "sound": "UIDragonSoulAbsorbed" }
+        ]
+      }
+    }
+  }
+}

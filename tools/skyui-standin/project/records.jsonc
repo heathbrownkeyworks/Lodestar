@@ -1,0 +1,95 @@
+{
+  "$schema": "schemas/records-index.schema.json",
+  "items": [
+    {
+      "form_id": "00000000",
+      "kind": "record",
+      "manifest": "records/TES4/TES4.00000000.jsonc",
+      "record_type": "TES4"
+    },
+    {
+      "form_id": "01000802",
+      "kind": "record",
+      "manifest": "records/QUST/SKI_ConfigManagerInstance.01000802.jsonc",
+      "record_type": "QUST"
+    },
+    {
+      "form_id": "0100080A",
+      "kind": "record",
+      "manifest": "records/QUST/SKI_SettingsManagerInstance.0100080A.jsonc",
+      "record_type": "QUST"
+    },
+    {
+      "form_id": "01000814",
+      "kind": "record",
+      "manifest": "records/QUST/SKI_MainInstance.01000814.jsonc",
+      "record_type": "QUST"
+    },
+    {
+      "form_id": "01000820",
+      "kind": "record",
+      "manifest": "records/QUST/SKI_ConfigMenuInstance.01000820.jsonc",
+      "record_type": "QUST"
+    },
+    {
+      "form_id": "01000822",
+      "kind": "record",
+      "manifest": "records/QUST/SKI_ActiveEffectsWidgetInstance.01000822.jsonc",
+      "record_type": "QUST"
+    },
+    {
+      "form_id": "01000824",
+      "kind": "record",
+      "manifest": "records/QUST/SKI_WidgetManagerInstance.01000824.jsonc",
+      "record_type": "QUST"
+    },
+    {
+      "form_id": "0100082A",
+      "kind": "record",
+      "manifest": "records/QUST/SKI_FavoritesManagerInstance.0100082A.jsonc",
+      "record_type": "QUST"
+    }
+  ],
+  "records": [
+    {
+      "form_id": "00000000",
+      "manifest": "records/TES4/TES4.00000000.jsonc",
+      "record_type": "TES4"
+    },
+    {
+      "form_id": "01000802",
+      "manifest": "records/QUST/SKI_ConfigManagerInstance.01000802.jsonc",
+      "record_type": "QUST"
+    },
+    {
+      "form_id": "0100080A",
+      "manifest": "records/QUST/SKI_SettingsManagerInstance.0100080A.jsonc",
+      "record_type": "QUST"
+    },
+    {
+      "form_id": "01000814",
+      "manifest": "records/QUST/SKI_MainInstance.01000814.jsonc",
+      "record_type": "QUST"
+    },
+    {
+      "form_id": "01000820",
+      "manifest": "records/QUST/SKI_ConfigMenuInstance.01000820.jsonc",
+      "record_type": "QUST"
+    },
+    {
+      "form_id": "01000822",
+      "manifest": "records/QUST/SKI_ActiveEffectsWidgetInstance.01000822.jsonc",
+      "record_type": "QUST"
+    },
+    {
+      "form_id": "01000824",
+      "manifest": "records/QUST/SKI_WidgetManagerInstance.01000824.jsonc",
+      "record_type": "QUST"
+    },
+    {
+      "form_id": "0100082A",
+      "manifest": "records/QUST/SKI_FavoritesManagerInstance.0100082A.jsonc",
+      "record_type": "QUST"
+    }
+  ]
+}

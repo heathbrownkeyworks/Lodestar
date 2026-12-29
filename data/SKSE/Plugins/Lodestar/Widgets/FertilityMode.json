@@ -1,0 +1,15 @@
+{
+  "movie": "Fertility Mode/BeeingFemaleWid1.swf",
+  "name": "Fertility",
+  "kind": "meter",
+  "calls": {
+    "setPercent": "fill",
+    "setColor": "color",
+    "setDarkColor": "color2",
+    "setFillDirection": "direction",
+    "startFlash": "flash",
+    "setPhase": "text",
+    "setIcon": "icon"
+  },
+  "icons": { "0-3": "cycle", "4-6": "pregnant", "7": "cycle", "8": "other", "20": "pregnant" }
+}

@@ -1,0 +1,4011 @@
+{
+  "menu": "uiext",
+  "invented": true,
+  "note": "Invented data, built as the surveyed mods' scripts build their menus (build/uiext-survey/psc/), with made-up English for their $ keys. Replace with a capture in phase 2.",
+  "scenarios": {
+    "typical": {
+      "label": "Phenderix Weather Changer: 24 weathers, from its MCM",
+      "data": {
+        "translations": {
+          "$Group": "Group",
+          "$TNG_ASS": "Choose a size for",
+          "$TNG_SRS": "Use a random size",
+          "$TNG_SDC": "Use the default size",
+          "$TNG_XS": "Extra Small",
+          "$TNG_S": "Small",
+          "$TNG_M": "Average",
+          "$TNG_L": "Large",
+          "$TNG_XL": "Extra Large",
+          "$PHK_M_REMOVEFACEMENU": "[ Face packs ]",
+          "$PHK_M_NEXTPAGEMENU": "Next page >>",
+          "$PHK_M_PREVIOUSPAGEMENU": "<< Previous page",
+          "$PHK_M_SEARCHFACEMENU": "Search for a face...",
+          "$PHK_M_CATEGORYMENU": "Back to the categories"
+        },
+        "menus": [
+          {
+            "mod": "Phenderix Weather Changer",
+            "movie": "listmenu",
+            "calls": [
+              [
+                "LM_AddTreeEntries",
+                " Clear;;-1;;0;;-1;;0",
+                " Clear Variant 1;;-1;;1;;-1;;0",
+                " Clear Variant 2;;-1;;2;;-1;;0",
+                " Clear Variant 3;;-1;;3;;-1;;0",
+                " Cloudy;;-1;;4;;-1;;0",
+                " Cloudy Variant 1;;-1;;5;;-1;;0",
+                " Dark Clouds;;-1;;6;;-1;;0",
+                " Dark Blue Cloudy;;-1;;7;;-1;;0",
+                " Fog;;-1;;8;;-1;;0",
+                " Fog Variant 1;;-1;;9;;-1;;0",
+                " Fog Variant 2;;-1;;10;;-1;;0",
+                " Storm Blowing Grass;;-1;;11;;-1;;0",
+                " Storm Rain;;-1;;12;;-1;;0",
+                " Storm Rain Overcast;;-1;;13;;-1;;0",
+                " Storm Snow;;-1;;14;;-1;;0",
+                " Aurora;;-1;;15;;-1;;0",
+                " Volcanic Ash;;-1;;16;;-1;;0",
+                " Apocrypha;;-1;;17;;-1;;0",
+                " Eclipse;;-1;;18;;-1;;0",
+                " Blackreach;;-1;;19;;-1;;0",
+                " Sovngarde Clear;;-1;;20;;-1;;0",
+                " Sovngarde Dark;;-1;;21;;-1;;0",
+                " Sovngarde Fog;;-1;;22;;-1;;0",
+                " Exit;;-1;;23;;-1;;0"
+              ],
+              [
+                "LM_SetSortingEnabled",
+                false
+              ]
+            ],
+            "more": [
+              [
+                "LM_AddTreeEntries",
+                " Snow Storm Variant 1;;-1;;24;;-1;;0",
+                " Rain Variant 1;;-1;;25;;-1;;0"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "tng": {
+      "label": "The New Gentleman: the size list for an actor, from its MCM ($ keys translated)",
+      "data": {
+        "translations": {
+          "$Group": "Group",
+          "$TNG_ASS": "Choose a size for",
+          "$TNG_SRS": "Use a random size",
+          "$TNG_SDC": "Use the default size",
+          "$TNG_XS": "Extra Small",
+          "$TNG_S": "Small",
+          "$TNG_M": "Average",
+          "$TNG_L": "Large",
+          "$TNG_XL": "Extra Large",
+          "$PHK_M_REMOVEFACEMENU": "[ Face packs ]",
+          "$PHK_M_NEXTPAGEMENU": "Next page >>",
+          "$PHK_M_PREVIOUSPAGEMENU": "<< Previous page",
+          "$PHK_M_SEARCHFACEMENU": "Search for a face...",
+          "$PHK_M_CATEGORYMENU": "Back to the categories"
+        },
+        "menus": [
+          {
+            "mod": "The New Gentleman",
+            "movie": "listmenu",
+            "calls": [
+              [
+                "LM_AddTreeEntries",
+                "$TNG_ASS;;-1;;0;;-1;;0",
+                "Ulfric Stormcloak;;-1;;1;;-1;;0",
+                "$TNG_SRS;;-1;;2;;-1;;0",
+                "$TNG_SDC;;-1;;3;;-1;;0",
+                "$TNG_XS;;-1;;4;;-1;;0",
+                "$TNG_S;;-1;;5;;-1;;0",
+                "$TNG_M;;-1;;6;;-1;;0",
+                "$TNG_L;;-1;;7;;-1;;0",
+                "$TNG_XL;;-1;;8;;-1;;0"
+              ],
+              [
+                "LM_SetSortingEnabled",
+                false
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "poser": {
+      "label": "Poser Hotkeys Plus: a paged list of faces with its own Next page, Search and Back entries",
+      "data": {
+        "translations": {
+          "$Group": "Group",
+          "$TNG_ASS": "Choose a size for",
+          "$TNG_SRS": "Use a random size",
+          "$TNG_SDC": "Use the default size",
+          "$TNG_XS": "Extra Small",
+          "$TNG_S": "Small",
+          "$TNG_M": "Average",
+          "$TNG_L": "Large",
+          "$TNG_XL": "Extra Large",
+          "$PHK_M_REMOVEFACEMENU": "[ Face packs ]",
+          "$PHK_M_NEXTPAGEMENU": "Next page >>",
+          "$PHK_M_PREVIOUSPAGEMENU": "<< Previous page",
+          "$PHK_M_SEARCHFACEMENU": "Search for a face...",
+          "$PHK_M_CATEGORYMENU": "Back to the categories"
+        },
+        "menus": [
+          {
+            "mod": "Poser Hotkeys Plus",
+            "movie": "listmenu",
+            "calls": [
+              [
+                "LM_AddTreeEntries",
+                "$PHK_M_REMOVEFACEMENU;;-1;;0;;-1;;0",
+                "Happy (PWR:60);;-1;;1;;-1;;0",
+                "* Smile Wide (PWR:80);;-1;;2;;-1;;0",
+                "Smirk (PWR:45);;-1;;3;;-1;;0",
+                "Grin (PWR:70);;-1;;4;;-1;;0",
+                "Laugh (PWR:100);;-1;;5;;-1;;0",
+                "Shy Smile (PWR:35);;-1;;6;;-1;;0",
+                "Wink Left (PWR:50);;-1;;7;;-1;;0",
+                "Wink Right (PWR:50);;-1;;8;;-1;;0",
+                "Pout (PWR:40);;-1;;9;;-1;;0",
+                "Surprised (PWR:90);;-1;;10;;-1;;0",
+                "Shocked (PWR:100);;-1;;11;;-1;;0",
+                "Sad (PWR:55);;-1;;12;;-1;;0",
+                "$PHK_M_NEXTPAGEMENU;;-1;;13;;-1;;0",
+                "$PHK_M_SEARCHFACEMENU;;-1;;14;;-1;;0",
+                "$PHK_M_CATEGORYMENU;;-1;;15;;-1;;0"
+              ],
+              [
+                "LM_SetSortingEnabled",
+                false
+              ]
+            ],
+            "then": {
+              "13": 1,
+              "14": 2
+            }
+          },
+          {
+            "mod": "Poser Hotkeys Plus",
+            "movie": "listmenu",
+            "calls": [
+              [
+                "LM_AddTreeEntries",
+                "$PHK_M_REMOVEFACEMENU;;-1;;0;;-1;;0",
+                "Crying (PWR:85);;-1;;1;;-1;;0",
+                "Angry (PWR:75);;-1;;2;;-1;;0",
+                "Furious (PWR:100);;-1;;3;;-1;;0",
+                "Disgust (PWR:65);;-1;;4;;-1;;0",
+                "Sleepy (PWR:30);;-1;;5;;-1;;0",
+                "Bored (PWR:20);;-1;;6;;-1;;0",
+                "Kiss (PWR:60);;-1;;7;;-1;;0",
+                "Tongue Out (PWR:70);;-1;;8;;-1;;0",
+                "Thinking (PWR:40);;-1;;9;;-1;;0",
+                "Worried (PWR:50);;-1;;10;;-1;;0",
+                "$PHK_M_PREVIOUSPAGEMENU;;-1;;11;;-1;;0",
+                "$PHK_M_SEARCHFACEMENU;;-1;;12;;-1;;0",
+                "$PHK_M_CATEGORYMENU;;-1;;13;;-1;;0"
+              ],
+              [
+                "LM_SetSortingEnabled",
+                false
+              ]
+            ],
+            "then": {
+              "11": 0,
+              "12": 2
+            }
+          },
+          {
+            "mod": "Poser Hotkeys Plus",
+            "movie": "textentrymenu",
+            "calls": [
+              [
+                "setTextEntryMenuText",
+                ""
+              ]
+            ],
+            "then": {
+              "0": 0,
+              "1": 3
+            }
+          },
+          {
+            "mod": "Poser Hotkeys Plus",
+            "movie": "listmenu",
+            "calls": [
+              [
+                "LM_AddTreeEntries",
+                "$PHK_M_REMOVEFACEMENU;;-1;;0;;-1;;0",
+                "Happy (PWR:60);;-1;;1;;-1;;0",
+                "* Smile Wide (PWR:80);;-1;;2;;-1;;0",
+                "Shy Smile (PWR:35);;-1;;3;;-1;;0",
+                "$PHK_M_SEARCHFACEMENU;;-1;;4;;-1;;0",
+                "$PHK_M_CATEGORYMENU;;-1;;5;;-1;;0"
+              ],
+              [
+                "LM_SetSortingEnabled",
+                false
+              ]
+            ],
+            "then": {
+              "4": 2
+            }
+          }
+        ]
+      }
+    },
+    "tree": {
+      "label": "AddItemMenu: mods, their kinds of thing, and the things, two levels down",
+      "data": {
+        "translations": {
+          "$Group": "Group",
+          "$TNG_ASS": "Choose a size for",
+          "$TNG_SRS": "Use a random size",
+          "$TNG_SDC": "Use the default size",
+          "$TNG_XS": "Extra Small",
+          "$TNG_S": "Small",
+          "$TNG_M": "Average",
+          "$TNG_L": "Large",
+          "$TNG_XL": "Extra Large",
+          "$PHK_M_REMOVEFACEMENU": "[ Face packs ]",
+          "$PHK_M_NEXTPAGEMENU": "Next page >>",
+          "$PHK_M_PREVIOUSPAGEMENU": "<< Previous page",
+          "$PHK_M_SEARCHFACEMENU": "Search for a face...",
+          "$PHK_M_CATEGORYMENU": "Back to the categories"
+        },
+        "menus": [
+          {
+            "mod": "AddItemMenu",
+            "movie": "listmenu",
+            "calls": [
+              [
+                "LM_AddTreeEntries",
+                "Skyrim.esm;;-1;;0;;-1;;1",
+                "Weapons;;0;;1;;-1;;1",
+                "Iron Sword;;1;;2;;-1;;0",
+                "Steel Greatsword;;1;;3;;-1;;0",
+                "Daedric Dagger;;1;;4;;-1;;0",
+                "Ebony Bow;;1;;5;;-1;;0",
+                "Glass Mace;;1;;6;;-1;;0",
+                "Dragonbone War Axe;;1;;7;;-1;;0",
+                "Armor;;0;;8;;-1;;1",
+                "Iron Helmet;;8;;9;;-1;;0",
+                "Steel Plate Armor;;8;;10;;-1;;0",
+                "Ebony Gauntlets;;8;;11;;-1;;0",
+                "Dragonscale Boots;;8;;12;;-1;;0",
+                "Glass Shield;;8;;13;;-1;;0",
+                "Potions;;0;;14;;-1;;1",
+                "Potion of Healing;;14;;15;;-1;;0",
+                "Potion of Ultimate Magicka;;14;;16;;-1;;0",
+                "Draught of Resist Fire;;14;;17;;-1;;0",
+                "Books;;0;;18;;-1;;1",
+                "The Lusty Argonian Maid, v1;;18;;19;;-1;;0",
+                "The Book of the Dragonborn;;18;;20;;-1;;0",
+                "Oghma Infinium;;18;;21;;-1;;0",
+                "Dawnguard.esm;;-1;;22;;-1;;1",
+                "Weapons;;22;;23;;-1;;1",
+                "Auriel's Bow;;23;;24;;-1;;0",
+                "Dawnguard Rune Axe;;23;;25;;-1;;0",
+                "Crossbow;;23;;26;;-1;;0",
+                "Armor;;22;;27;;-1;;1",
+                "Vampire Royal Armor;;27;;28;;-1;;0",
+                "Dawnguard Heavy Armor;;27;;29;;-1;;0",
+                "Dragonborn.esm;;-1;;30;;-1;;1",
+                "Weapons;;30;;31;;-1;;1"
+              ],
+              [
+                "LM_AddTreeEntries",
+                "Bloodskal Blade;;31;;32;;-1;;0",
+                "Nordic Sword;;31;;33;;-1;;0",
+                "Stalhrim Dagger;;31;;34;;-1;;0",
+                "Misc;;30;;35;;-1;;1",
+                "Ash Hopper Jelly;;35;;36;;-1;;0",
+                "CS_Visions.esp;;-1;;37;;-1;;1",
+                "Apparel;;37;;38;;-1;;1",
+                "Visions Circlet;;38;;39;;-1;;0",
+                "Visions Travel Cloak;;38;;40;;-1;;0"
+              ],
+              [
+                "LM_SetSortingEnabled",
+                false
+              ]
+            ],
+            "more": [
+              [
+                "LM_AddTreeEntries",
+                "Update.esm;;-1;;41;;-1;;1",
+                "Misc;;41;;42;;-1;;1",
+                "Dwemer Cog;;42;;43;;-1;;0"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "long": {
+      "label": "AddItemMenu: 150 mods in load order, for the filter",
+      "data": {
+        "translations": {
+          "$Group": "Group",
+          "$TNG_ASS": "Choose a size for",
+          "$TNG_SRS": "Use a random size",
+          "$TNG_SDC": "Use the default size",
+          "$TNG_XS": "Extra Small",
+          "$TNG_S": "Small",
+          "$TNG_M": "Average",
+          "$TNG_L": "Large",
+          "$TNG_XL": "Extra Large",
+          "$PHK_M_REMOVEFACEMENU": "[ Face packs ]",
+          "$PHK_M_NEXTPAGEMENU": "Next page >>",
+          "$PHK_M_PREVIOUSPAGEMENU": "<< Previous page",
+          "$PHK_M_SEARCHFACEMENU": "Search for a face...",
+          "$PHK_M_CATEGORYMENU": "Back to the categories"
+        },
+        "menus": [
+          {
+            "mod": "AddItemMenu",
+            "movie": "listmenu",
+            "calls": [
+              [
+                "LM_AddTreeEntries",
+                "Immersive Armors.esp;;-1;;0;;-1;;0",
+                "Cutting Room Water.esl;;-1;;1;;-1;;0",
+                "Hearthfire Patrols.esm;;-1;;2;;-1;;0",
+                "Lanterns of Kitchens.esp;;-1;;3;;-1;;0",
+                "Realistic Sounds.esl;;-1;;4;;-1;;0",
+                "Wildcat - Horses.esm;;-1;;5;;-1;;0",
+                "Better Jewelry.esp;;-1;;6;;-1;;0",
+                "True Combat.esl;;-1;;7;;-1;;0",
+                "Sounds of Followers.esm;;-1;;8;;-1;;0",
+                "Simple Clothing.esp;;-1;;9;;-1;;0",
+                "Static Weathers.esl;;-1;;10;;-1;;0",
+                "Obsidian Dialogue.esm;;-1;;11;;-1;;0",
+                "Dynamic Mounts.esp;;-1;;12;;-1;;0",
+                "Missives - Lighting.esl;;-1;;13;;-1;;0",
+                "Frostfall Weapons.esm;;-1;;14;;-1;;0",
+                "Ordinator - Dragons.esp;;-1;;15;;-1;;0",
+                "Animated Interiors.esl;;-1;;16;;-1;;0",
+                "Campfire Skyrim.esm;;-1;;17;;-1;;0",
+                "Legacy of Trees.esp;;-1;;18;;-1;;0",
+                "Unofficial Citizens.esl;;-1;;19;;-1;;0",
+                "Immersive Skyrim.esm;;-1;;20;;-1;;0",
+                "Cutting Room Trees.esp;;-1;;21;;-1;;0",
+                "Hearthfire Citizens.esl;;-1;;22;;-1;;0",
+                "Lanterns of Armors.esm;;-1;;23;;-1;;0",
+                "Realistic Water.esp;;-1;;24;;-1;;0",
+                "Wildcat - Patrols.esl;;-1;;25;;-1;;0",
+                "Better Kitchens.esm;;-1;;26;;-1;;0",
+                "True Sounds.esp;;-1;;27;;-1;;0",
+                "Sounds of Horses.esl;;-1;;28;;-1;;0",
+                "Simple Jewelry.esm;;-1;;29;;-1;;0",
+                "Static Combat.esp;;-1;;30;;-1;;0",
+                "Obsidian Followers.esl;;-1;;31;;-1;;0"
+              ],
+              [
+                "LM_AddTreeEntries",
+                "Dynamic Clothing.esm;;-1;;32;;-1;;0",
+                "Missives - Weathers.esp;;-1;;33;;-1;;0",
+                "Frostfall Dialogue.esl;;-1;;34;;-1;;0",
+                "Ordinator - Mounts.esm;;-1;;35;;-1;;0",
+                "Animated Lighting.esp;;-1;;36;;-1;;0",
+                "Campfire Weapons.esl;;-1;;37;;-1;;0",
+                "Legacy of Dragons.esm;;-1;;38;;-1;;0",
+                "Unofficial Interiors.esp;;-1;;39;;-1;;0",
+                "Immersive Weapons.esl;;-1;;40;;-1;;0",
+                "Cutting Room Dragons.esm;;-1;;41;;-1;;0",
+                "Hearthfire Interiors.esp;;-1;;42;;-1;;0",
+                "Lanterns of Skyrim.esl;;-1;;43;;-1;;0",
+                "Realistic Trees.esm;;-1;;44;;-1;;0",
+                "Wildcat - Citizens.esp;;-1;;45;;-1;;0",
+                "Better Armors.esl;;-1;;46;;-1;;0",
+                "True Water.esm;;-1;;47;;-1;;0",
+                "Sounds of Patrols.esp;;-1;;48;;-1;;0",
+                "Simple Kitchens.esl;;-1;;49;;-1;;0",
+                "Static Sounds.esm;;-1;;50;;-1;;0",
+                "Obsidian Horses.esp;;-1;;51;;-1;;0",
+                "Dynamic Jewelry.esl;;-1;;52;;-1;;0",
+                "Missives - Combat.esm;;-1;;53;;-1;;0",
+                "Frostfall Followers.esp;;-1;;54;;-1;;0",
+                "Ordinator - Clothing.esl;;-1;;55;;-1;;0",
+                "Animated Weathers.esm;;-1;;56;;-1;;0",
+                "Campfire Dialogue.esp;;-1;;57;;-1;;0",
+                "Legacy of Mounts.esl;;-1;;58;;-1;;0",
+                "Unofficial Lighting.esm;;-1;;59;;-1;;0",
+                "Immersive Dialogue.esp;;-1;;60;;-1;;0",
+                "Cutting Room Mounts.esl;;-1;;61;;-1;;0",
+                "Hearthfire Lighting.esm;;-1;;62;;-1;;0",
+                "Lanterns of Weapons.esp;;-1;;63;;-1;;0"
+              ],
+              [
+                "LM_AddTreeEntries",
+                "Realistic Dragons.esl;;-1;;64;;-1;;0",
+                "Wildcat - Interiors.esm;;-1;;65;;-1;;0",
+                "Better Skyrim.esp;;-1;;66;;-1;;0",
+                "True Trees.esl;;-1;;67;;-1;;0",
+                "Sounds of Citizens.esm;;-1;;68;;-1;;0",
+                "Simple Armors.esp;;-1;;69;;-1;;0",
+                "Static Water.esl;;-1;;70;;-1;;0",
+                "Obsidian Patrols.esm;;-1;;71;;-1;;0",
+                "Dynamic Kitchens.esp;;-1;;72;;-1;;0",
+                "Missives - Sounds.esl;;-1;;73;;-1;;0",
+                "Frostfall Horses.esm;;-1;;74;;-1;;0",
+                "Ordinator - Jewelry.esp;;-1;;75;;-1;;0",
+                "Animated Combat.esl;;-1;;76;;-1;;0",
+                "Campfire Followers.esm;;-1;;77;;-1;;0",
+                "Legacy of Clothing.esp;;-1;;78;;-1;;0",
+                "Unofficial Weathers.esl;;-1;;79;;-1;;0",
+                "Immersive Followers.esm;;-1;;80;;-1;;0",
+                "Cutting Room Clothing.esp;;-1;;81;;-1;;0",
+                "Hearthfire Weathers.esl;;-1;;82;;-1;;0",
+                "Lanterns of Dialogue.esm;;-1;;83;;-1;;0",
+                "Realistic Mounts.esp;;-1;;84;;-1;;0",
+                "Wildcat - Lighting.esl;;-1;;85;;-1;;0",
+                "Better Weapons.esm;;-1;;86;;-1;;0",
+                "True Dragons.esp;;-1;;87;;-1;;0",
+                "Sounds of Interiors.esl;;-1;;88;;-1;;0",
+                "Simple Skyrim.esm;;-1;;89;;-1;;0",
+                "Static Trees.esp;;-1;;90;;-1;;0",
+                "Obsidian Citizens.esl;;-1;;91;;-1;;0",
+                "Dynamic Armors.esm;;-1;;92;;-1;;0",
+                "Missives - Water.esp;;-1;;93;;-1;;0",
+                "Frostfall Patrols.esl;;-1;;94;;-1;;0",
+                "Ordinator - Kitchens.esm;;-1;;95;;-1;;0"
+              ],
+              [
+                "LM_AddTreeEntries",
+                "Animated Sounds.esp;;-1;;96;;-1;;0",
+                "Campfire Horses.esl;;-1;;97;;-1;;0",
+                "Legacy of Jewelry.esm;;-1;;98;;-1;;0",
+                "Unofficial Combat.esp;;-1;;99;;-1;;0",
+                "Immersive Horses.esl;;-1;;100;;-1;;0",
+                "Cutting Room Jewelry.esm;;-1;;101;;-1;;0",
+                "Hearthfire Combat.esp;;-1;;102;;-1;;0",
+                "Lanterns of Followers.esl;;-1;;103;;-1;;0",
+                "Realistic Clothing.esm;;-1;;104;;-1;;0",
+                "Wildcat - Weathers.esp;;-1;;105;;-1;;0",
+                "Better Dialogue.esl;;-1;;106;;-1;;0",
+                "True Mounts.esm;;-1;;107;;-1;;0",
+                "Sounds of Lighting.esp;;-1;;108;;-1;;0",
+                "Simple Weapons.esl;;-1;;109;;-1;;0",
+                "Static Dragons.esm;;-1;;110;;-1;;0",
+                "Obsidian Interiors.esp;;-1;;111;;-1;;0",
+                "Dynamic Skyrim.esl;;-1;;112;;-1;;0",
+                "Missives - Trees.esm;;-1;;113;;-1;;0",
+                "Frostfall Citizens.esp;;-1;;114;;-1;;0",
+                "Ordinator - Armors.esl;;-1;;115;;-1;;0",
+                "Animated Water.esm;;-1;;116;;-1;;0",
+                "Campfire Patrols.esp;;-1;;117;;-1;;0",
+                "Legacy of Kitchens.esl;;-1;;118;;-1;;0",
+                "Unofficial Sounds.esm;;-1;;119;;-1;;0",
+                "Immersive Patrols.esp;;-1;;120;;-1;;0",
+                "Cutting Room Kitchens.esl;;-1;;121;;-1;;0",
+                "Hearthfire Sounds.esm;;-1;;122;;-1;;0",
+                "Lanterns of Horses.esp;;-1;;123;;-1;;0",
+                "Realistic Jewelry.esl;;-1;;124;;-1;;0",
+                "Wildcat - Combat.esm;;-1;;125;;-1;;0",
+                "Better Followers.esp;;-1;;126;;-1;;0",
+                "True Clothing.esl;;-1;;127;;-1;;0"
+              ],
+              [
+                "LM_AddTreeEntries",
+                "Sounds of Weathers.esm;;-1;;128;;-1;;0",
+                "Simple Dialogue.esp;;-1;;129;;-1;;0",
+                "Static Mounts.esl;;-1;;130;;-1;;0",
+                "Obsidian Lighting.esm;;-1;;131;;-1;;0",
+                "Dynamic Weapons.esp;;-1;;132;;-1;;0",
+                "Missives - Dragons.esl;;-1;;133;;-1;;0",
+                "Frostfall Interiors.esm;;-1;;134;;-1;;0",
+                "Ordinator - Skyrim.esp;;-1;;135;;-1;;0",
+                "Animated Trees.esl;;-1;;136;;-1;;0",
+                "Campfire Citizens.esm;;-1;;137;;-1;;0",
+                "Legacy of Armors.esp;;-1;;138;;-1;;0",
+                "Unofficial Water.esl;;-1;;139;;-1;;0",
+                "Immersive Citizens.esm;;-1;;140;;-1;;0",
+                "Cutting Room Armors.esp;;-1;;141;;-1;;0",
+                "Hearthfire Water.esl;;-1;;142;;-1;;0",
+                "Lanterns of Patrols.esm;;-1;;143;;-1;;0",
+                "Realistic Kitchens.esp;;-1;;144;;-1;;0",
+                "Wildcat - Sounds.esl;;-1;;145;;-1;;0",
+                "Better Horses.esm;;-1;;146;;-1;;0",
+                "True Jewelry.esp;;-1;;147;;-1;;0",
+                "Sounds of Combat.esl;;-1;;148;;-1;;0",
+                "Simple Followers.esm;;-1;;149;;-1;;0"
+              ],
+              [
+                "LM_SetSortingEnabled",
+                false
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "long-sorted": {
+      "label": "The same 150, with the mod asking for them sorted",
+      "data": {
+        "translations": {
+          "$Group": "Group",
+          "$TNG_ASS": "Choose a size for",
+          "$TNG_SRS": "Use a random size",
+          "$TNG_SDC": "Use the default size",
+          "$TNG_XS": "Extra Small",
+          "$TNG_S": "Small",
+          "$TNG_M": "Average",
+          "$TNG_L": "Large",
+          "$TNG_XL": "Extra Large",
+          "$PHK_M_REMOVEFACEMENU": "[ Face packs ]",
+          "$PHK_M_NEXTPAGEMENU": "Next page >>",
+          "$PHK_M_PREVIOUSPAGEMENU": "<< Previous page",
+          "$PHK_M_SEARCHFACEMENU": "Search for a face...",
+          "$PHK_M_CATEGORYMENU": "Back to the categories"
+        },
+        "menus": [
+          {
+            "mod": "AddItemMenu",
+            "movie": "listmenu",
+            "calls": [
+              [
+                "LM_AddTreeEntries",
+                "Immersive Armors.esp;;-1;;0;;-1;;0",
+                "Cutting Room Water.esl;;-1;;1;;-1;;0",
+                "Hearthfire Patrols.esm;;-1;;2;;-1;;0",
+                "Lanterns of Kitchens.esp;;-1;;3;;-1;;0",
+                "Realistic Sounds.esl;;-1;;4;;-1;;0",
+                "Wildcat - Horses.esm;;-1;;5;;-1;;0",
+                "Better Jewelry.esp;;-1;;6;;-1;;0",
+                "True Combat.esl;;-1;;7;;-1;;0",
+                "Sounds of Followers.esm;;-1;;8;;-1;;0",
+                "Simple Clothing.esp;;-1;;9;;-1;;0",
+                "Static Weathers.esl;;-1;;10;;-1;;0",
+                "Obsidian Dialogue.esm;;-1;;11;;-1;;0",
+                "Dynamic Mounts.esp;;-1;;12;;-1;;0",
+                "Missives - Lighting.esl;;-1;;13;;-1;;0",
+                "Frostfall Weapons.esm;;-1;;14;;-1;;0",
+                "Ordinator - Dragons.esp;;-1;;15;;-1;;0",
+                "Animated Interiors.esl;;-1;;16;;-1;;0",
+                "Campfire Skyrim.esm;;-1;;17;;-1;;0",
+                "Legacy of Trees.esp;;-1;;18;;-1;;0",
+                "Unofficial Citizens.esl;;-1;;19;;-1;;0",
+                "Immersive Skyrim.esm;;-1;;20;;-1;;0",
+                "Cutting Room Trees.esp;;-1;;21;;-1;;0",
+                "Hearthfire Citizens.esl;;-1;;22;;-1;;0",
+                "Lanterns of Armors.esm;;-1;;23;;-1;;0",
+                "Realistic Water.esp;;-1;;24;;-1;;0",
+                "Wildcat - Patrols.esl;;-1;;25;;-1;;0",
+                "Better Kitchens.esm;;-1;;26;;-1;;0",
+                "True Sounds.esp;;-1;;27;;-1;;0",
+                "Sounds of Horses.esl;;-1;;28;;-1;;0",
+                "Simple Jewelry.esm;;-1;;29;;-1;;0",
+                "Static Combat.esp;;-1;;30;;-1;;0",
+                "Obsidian Followers.esl;;-1;;31;;-1;;0"
+              ],
+              [
+                "LM_AddTreeEntries",
+                "Dynamic Clothing.esm;;-1;;32;;-1;;0",
+                "Missives - Weathers.esp;;-1;;33;;-1;;0",
+                "Frostfall Dialogue.esl;;-1;;34;;-1;;0",
+                "Ordinator - Mounts.esm;;-1;;35;;-1;;0",
+                "Animated Lighting.esp;;-1;;36;;-1;;0",
+                "Campfire Weapons.esl;;-1;;37;;-1;;0",
+                "Legacy of Dragons.esm;;-1;;38;;-1;;0",
+                "Unofficial Interiors.esp;;-1;;39;;-1;;0",
+                "Immersive Weapons.esl;;-1;;40;;-1;;0",
+                "Cutting Room Dragons.esm;;-1;;41;;-1;;0",
+                "Hearthfire Interiors.esp;;-1;;42;;-1;;0",
+                "Lanterns of Skyrim.esl;;-1;;43;;-1;;0",
+                "Realistic Trees.esm;;-1;;44;;-1;;0",
+                "Wildcat - Citizens.esp;;-1;;45;;-1;;0",
+                "Better Armors.esl;;-1;;46;;-1;;0",
+                "True Water.esm;;-1;;47;;-1;;0",
+                "Sounds of Patrols.esp;;-1;;48;;-1;;0",
+                "Simple Kitchens.esl;;-1;;49;;-1;;0",
+                "Static Sounds.esm;;-1;;50;;-1;;0",
+                "Obsidian Horses.esp;;-1;;51;;-1;;0",
+                "Dynamic Jewelry.esl;;-1;;52;;-1;;0",
+                "Missives - Combat.esm;;-1;;53;;-1;;0",
+                "Frostfall Followers.esp;;-1;;54;;-1;;0",
+                "Ordinator - Clothing.esl;;-1;;55;;-1;;0",
+                "Animated Weathers.esm;;-1;;56;;-1;;0",
+                "Campfire Dialogue.esp;;-1;;57;;-1;;0",
+                "Legacy of Mounts.esl;;-1;;58;;-1;;0",
+                "Unofficial Lighting.esm;;-1;;59;;-1;;0",
+                "Immersive Dialogue.esp;;-1;;60;;-1;;0",
+                "Cutting Room Mounts.esl;;-1;;61;;-1;;0",
+                "Hearthfire Lighting.esm;;-1;;62;;-1;;0",
+                "Lanterns of Weapons.esp;;-1;;63;;-1;;0"
+              ],
+              [
+                "LM_AddTreeEntries",
+                "Realistic Dragons.esl;;-1;;64;;-1;;0",
+                "Wildcat - Interiors.esm;;-1;;65;;-1;;0",
+                "Better Skyrim.esp;;-1;;66;;-1;;0",
+                "True Trees.esl;;-1;;67;;-1;;0",
+                "Sounds of Citizens.esm;;-1;;68;;-1;;0",
+                "Simple Armors.esp;;-1;;69;;-1;;0",
+                "Static Water.esl;;-1;;70;;-1;;0",
+                "Obsidian Patrols.esm;;-1;;71;;-1;;0",
+                "Dynamic Kitchens.esp;;-1;;72;;-1;;0",
+                "Missives - Sounds.esl;;-1;;73;;-1;;0",
+                "Frostfall Horses.esm;;-1;;74;;-1;;0",
+                "Ordinator - Jewelry.esp;;-1;;75;;-1;;0",
+                "Animated Combat.esl;;-1;;76;;-1;;0",
+                "Campfire Followers.esm;;-1;;77;;-1;;0",
+                "Legacy of Clothing.esp;;-1;;78;;-1;;0",
+                "Unofficial Weathers.esl;;-1;;79;;-1;;0",
+                "Immersive Followers.esm;;-1;;80;;-1;;0",
+                "Cutting Room Clothing.esp;;-1;;81;;-1;;0",
+                "Hearthfire Weathers.esl;;-1;;82;;-1;;0",
+                "Lanterns of Dialogue.esm;;-1;;83;;-1;;0",
+                "Realistic Mounts.esp;;-1;;84;;-1;;0",
+                "Wildcat - Lighting.esl;;-1;;85;;-1;;0",
+                "Better Weapons.esm;;-1;;86;;-1;;0",
+                "True Dragons.esp;;-1;;87;;-1;;0",
+                "Sounds of Interiors.esl;;-1;;88;;-1;;0",
+                "Simple Skyrim.esm;;-1;;89;;-1;;0",
+                "Static Trees.esp;;-1;;90;;-1;;0",
+                "Obsidian Citizens.esl;;-1;;91;;-1;;0",
+                "Dynamic Armors.esm;;-1;;92;;-1;;0",
+                "Missives - Water.esp;;-1;;93;;-1;;0",
+                "Frostfall Patrols.esl;;-1;;94;;-1;;0",
+                "Ordinator - Kitchens.esm;;-1;;95;;-1;;0"
+              ],
+              [
+                "LM_AddTreeEntries",
+                "Animated Sounds.esp;;-1;;96;;-1;;0",
+                "Campfire Horses.esl;;-1;;97;;-1;;0",
+                "Legacy of Jewelry.esm;;-1;;98;;-1;;0",
+                "Unofficial Combat.esp;;-1;;99;;-1;;0",
+                "Immersive Horses.esl;;-1;;100;;-1;;0",
+                "Cutting Room Jewelry.esm;;-1;;101;;-1;;0",
+                "Hearthfire Combat.esp;;-1;;102;;-1;;0",
+                "Lanterns of Followers.esl;;-1;;103;;-1;;0",
+                "Realistic Clothing.esm;;-1;;104;;-1;;0",
+                "Wildcat - Weathers.esp;;-1;;105;;-1;;0",
+                "Better Dialogue.esl;;-1;;106;;-1;;0",
+                "True Mounts.esm;;-1;;107;;-1;;0",
+                "Sounds of Lighting.esp;;-1;;108;;-1;;0",
+                "Simple Weapons.esl;;-1;;109;;-1;;0",
+                "Static Dragons.esm;;-1;;110;;-1;;0",
+                "Obsidian Interiors.esp;;-1;;111;;-1;;0",
+                "Dynamic Skyrim.esl;;-1;;112;;-1;;0",
+                "Missives - Trees.esm;;-1;;113;;-1;;0",
+                "Frostfall Citizens.esp;;-1;;114;;-1;;0",
+                "Ordinator - Armors.esl;;-1;;115;;-1;;0",
+                "Animated Water.esm;;-1;;116;;-1;;0",
+                "Campfire Patrols.esp;;-1;;117;;-1;;0",
+                "Legacy of Kitchens.esl;;-1;;118;;-1;;0",
+                "Unofficial Sounds.esm;;-1;;119;;-1;;0",
+                "Immersive Patrols.esp;;-1;;120;;-1;;0",
+                "Cutting Room Kitchens.esl;;-1;;121;;-1;;0",
+                "Hearthfire Sounds.esm;;-1;;122;;-1;;0",
+                "Lanterns of Horses.esp;;-1;;123;;-1;;0",
+                "Realistic Jewelry.esl;;-1;;124;;-1;;0",
+                "Wildcat - Combat.esm;;-1;;125;;-1;;0",
+                "Better Followers.esp;;-1;;126;;-1;;0",
+                "True Clothing.esl;;-1;;127;;-1;;0"
+              ],
+              [
+                "LM_AddTreeEntries",
+                "Sounds of Weathers.esm;;-1;;128;;-1;;0",
+                "Simple Dialogue.esp;;-1;;129;;-1;;0",
+                "Static Mounts.esl;;-1;;130;;-1;;0",
+                "Obsidian Lighting.esm;;-1;;131;;-1;;0",
+                "Dynamic Weapons.esp;;-1;;132;;-1;;0",
+                "Missives - Dragons.esl;;-1;;133;;-1;;0",
+                "Frostfall Interiors.esm;;-1;;134;;-1;;0",
+                "Ordinator - Skyrim.esp;;-1;;135;;-1;;0",
+                "Animated Trees.esl;;-1;;136;;-1;;0",
+                "Campfire Citizens.esm;;-1;;137;;-1;;0",
+                "Legacy of Armors.esp;;-1;;138;;-1;;0",
+                "Unofficial Water.esl;;-1;;139;;-1;;0",
+                "Immersive Citizens.esm;;-1;;140;;-1;;0",
+                "Cutting Room Armors.esp;;-1;;141;;-1;;0",
+                "Hearthfire Water.esl;;-1;;142;;-1;;0",
+                "Lanterns of Patrols.esm;;-1;;143;;-1;;0",
+                "Realistic Kitchens.esp;;-1;;144;;-1;;0",
+                "Wildcat - Sounds.esl;;-1;;145;;-1;;0",
+                "Better Horses.esm;;-1;;146;;-1;;0",
+                "True Jewelry.esp;;-1;;147;;-1;;0",
+                "Sounds of Combat.esl;;-1;;148;;-1;;0",
+                "Simple Followers.esm;;-1;;149;;-1;;0"
+              ],
+              [
+                "LM_SetSortingEnabled",
+                true
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "wheel": {
+      "label": "A Horse's Life: the horse's wheel, with what it cannot do now greyed out",
+      "data": {
+        "translations": {
+          "$Group": "Group",
+          "$TNG_ASS": "Choose a size for",
+          "$TNG_SRS": "Use a random size",
+          "$TNG_SDC": "Use the default size",
+          "$TNG_XS": "Extra Small",
+          "$TNG_S": "Small",
+          "$TNG_M": "Average",
+          "$TNG_L": "Large",
+          "$TNG_XL": "Extra Large",
+          "$PHK_M_REMOVEFACEMENU": "[ Face packs ]",
+          "$PHK_M_NEXTPAGEMENU": "Next page >>",
+          "$PHK_M_PREVIOUSPAGEMENU": "<< Previous page",
+          "$PHK_M_SEARCHFACEMENU": "Search for a face...",
+          "$PHK_M_CATEGORYMENU": "Back to the categories"
+        },
+        "menus": [
+          {
+            "mod": "A Horse's Life",
+            "movie": "wheelmenu",
+            "calls": [
+              [
+                "setWheelOptionsEnabled",
+                0,
+                1,
+                1,
+                1,
+                0,
+                1,
+                1,
+                1
+              ],
+              [
+                "setWheelForm",
+                null
+              ],
+              [
+                "setWheelOptions",
+                "Follow",
+                "Wait",
+                "Trade",
+                "Pet ",
+                "Feed",
+                "Stats",
+                "Send Home",
+                "Ride"
+              ],
+              [
+                "setWheelOptionLabels",
+                "Follow",
+                "Wait",
+                "Trade",
+                "Pet ",
+                "Feed",
+                "Stats",
+                "Send Home",
+                "Ride"
+              ],
+              [
+                "setWheelOptionIcons",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "setWheelOptionIconColors",
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215
+              ],
+              [
+                "setWheelSelection",
+                0,
+                false
+              ],
+              [
+                "setWheelOptionTextColors",
+                5855577,
+                16777215,
+                16777215,
+                16777215,
+                5855577,
+                16777215,
+                16777215,
+                16777215
+              ]
+            ],
+            "more": [
+              [
+                "setWheelOptionsEnabled",
+                1,
+                1,
+                1,
+                1,
+                0,
+                1,
+                1,
+                1
+              ],
+              [
+                "setWheelOptionTextColors",
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                5855577,
+                16777215,
+                16777215,
+                16777215
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "wheel-commands": {
+      "label": "A Horse's Life: the commands for every horse, four places of eight",
+      "data": {
+        "translations": {
+          "$Group": "Group",
+          "$TNG_ASS": "Choose a size for",
+          "$TNG_SRS": "Use a random size",
+          "$TNG_SDC": "Use the default size",
+          "$TNG_XS": "Extra Small",
+          "$TNG_S": "Small",
+          "$TNG_M": "Average",
+          "$TNG_L": "Large",
+          "$TNG_XL": "Extra Large",
+          "$PHK_M_REMOVEFACEMENU": "[ Face packs ]",
+          "$PHK_M_NEXTPAGEMENU": "Next page >>",
+          "$PHK_M_PREVIOUSPAGEMENU": "<< Previous page",
+          "$PHK_M_SEARCHFACEMENU": "Search for a face...",
+          "$PHK_M_CATEGORYMENU": "Back to the categories"
+        },
+        "menus": [
+          {
+            "mod": "A Horse's Life",
+            "movie": "wheelmenu",
+            "calls": [
+              [
+                "setWheelOptionsEnabled",
+                1,
+                1,
+                1,
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                "setWheelForm",
+                null
+              ],
+              [
+                "setWheelOptions",
+                "Follow",
+                "Wait",
+                "Send Home",
+                "Recall",
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "setWheelOptionLabels",
+                "Follow",
+                "Wait",
+                "Send Home",
+                "Recall",
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "setWheelOptionIcons",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "setWheelOptionIconColors",
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215
+              ],
+              [
+                "setWheelSelection",
+                0,
+                false
+              ],
+              [
+                "setWheelOptionTextColors",
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "wheel-actor": {
+      "label": "A follower wheel with an actor: icons, longer labels, and her health, magicka and stamina",
+      "data": {
+        "translations": {
+          "$Group": "Group",
+          "$TNG_ASS": "Choose a size for",
+          "$TNG_SRS": "Use a random size",
+          "$TNG_SDC": "Use the default size",
+          "$TNG_XS": "Extra Small",
+          "$TNG_S": "Small",
+          "$TNG_M": "Average",
+          "$TNG_L": "Large",
+          "$TNG_XL": "Extra Large",
+          "$PHK_M_REMOVEFACEMENU": "[ Face packs ]",
+          "$PHK_M_NEXTPAGEMENU": "Next page >>",
+          "$PHK_M_PREVIOUSPAGEMENU": "<< Previous page",
+          "$PHK_M_SEARCHFACEMENU": "Search for a face...",
+          "$PHK_M_CATEGORYMENU": "Back to the categories"
+        },
+        "menus": [
+          {
+            "mod": "A follower framework",
+            "movie": "wheelmenu",
+            "calls": [
+              [
+                "setWheelOptionsEnabled",
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                0,
+                1
+              ],
+              [
+                "setWheelForm",
+                {
+                  "name": "Lydia",
+                  "actors": [
+                    {
+                      "name": "Lydia",
+                      "health": 0.82,
+                      "magicka": 0.35,
+                      "stamina": 0.64
+                    }
+                  ]
+                }
+              ],
+              [
+                "setWheelOptions",
+                "Talk",
+                "Follow",
+                "Wait",
+                "Trade",
+                "Outfit",
+                "Combat",
+                "Relax",
+                "Dismiss"
+              ],
+              [
+                "setWheelOptionLabels",
+                "Talk to Lydia",
+                "Lydia follows you",
+                "Lydia waits here until you come back",
+                "Trade items with Lydia",
+                "Choose what Lydia wears in town and on the road",
+                "How Lydia fights: sword and shield",
+                "Lydia sits down and rests",
+                "Part ways with Lydia"
+              ],
+              [
+                "setWheelOptionIcons",
+                "talk",
+                "follow",
+                "wait",
+                "trade",
+                "armor",
+                "weapon_sword",
+                "rest",
+                "home"
+              ],
+              [
+                "setWheelOptionIconColors",
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215
+              ],
+              [
+                "setWheelSelection",
+                2,
+                false
+              ],
+              [
+                "setWheelOptionTextColors",
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                15909995,
+                16777215,
+                16747130
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "wheel-group": {
+      "label": "A follower wheel with a group: four actors, and one place left empty",
+      "data": {
+        "translations": {
+          "$Group": "Group",
+          "$TNG_ASS": "Choose a size for",
+          "$TNG_SRS": "Use a random size",
+          "$TNG_SDC": "Use the default size",
+          "$TNG_XS": "Extra Small",
+          "$TNG_S": "Small",
+          "$TNG_M": "Average",
+          "$TNG_L": "Large",
+          "$TNG_XL": "Extra Large",
+          "$PHK_M_REMOVEFACEMENU": "[ Face packs ]",
+          "$PHK_M_NEXTPAGEMENU": "Next page >>",
+          "$PHK_M_PREVIOUSPAGEMENU": "<< Previous page",
+          "$PHK_M_SEARCHFACEMENU": "Search for a face...",
+          "$PHK_M_CATEGORYMENU": "Back to the categories"
+        },
+        "menus": [
+          {
+            "mod": "A follower framework",
+            "movie": "wheelmenu",
+            "calls": [
+              [
+                "setWheelOptionsEnabled",
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                0,
+                1
+              ],
+              [
+                "setWheelForm",
+                {
+                  "list": true,
+                  "actors": [
+                    {
+                      "name": "Lydia",
+                      "health": 0.82,
+                      "magicka": 0.35,
+                      "stamina": 0.64
+                    },
+                    {
+                      "name": "Serana",
+                      "health": 1,
+                      "magicka": 0.91,
+                      "stamina": 0.48
+                    },
+                    {
+                      "name": "Inigo",
+                      "health": 0.27,
+                      "magicka": 0.5,
+                      "stamina": 0.12
+                    },
+                    {
+                      "name": "Meeko",
+                      "health": 0.66,
+                      "magicka": 0,
+                      "stamina": 1
+                    }
+                  ]
+                }
+              ],
+              [
+                "setWheelOptions",
+                "Follow",
+                "Wait",
+                "Relax",
+                "Spread out",
+                "Stay close",
+                "Trade",
+                "",
+                "Dismiss all"
+              ],
+              [
+                "setWheelOptionLabels",
+                "Everyone follows you",
+                "Everyone waits here",
+                "Everyone sits down and rests",
+                "Keep your distance in a fight",
+                "Stay at your side in a fight",
+                "Trade with each in turn",
+                "",
+                "Part ways with everyone"
+              ],
+              [
+                "setWheelOptionIcons",
+                "follow",
+                "wait",
+                "",
+                "",
+                "",
+                "trade",
+                "",
+                "home"
+              ],
+              [
+                "setWheelOptionIconColors",
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215
+              ],
+              [
+                "setWheelSelection",
+                -1,
+                false
+              ],
+              [
+                "setWheelOptionTextColors",
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "text": {
+      "label": "CBBE 3BA: naming a preset, inside RaceMenu (the field starts empty)",
+      "data": {
+        "translations": {
+          "$Group": "Group",
+          "$TNG_ASS": "Choose a size for",
+          "$TNG_SRS": "Use a random size",
+          "$TNG_SDC": "Use the default size",
+          "$TNG_XS": "Extra Small",
+          "$TNG_S": "Small",
+          "$TNG_M": "Average",
+          "$TNG_L": "Large",
+          "$TNG_XL": "Extra Large",
+          "$PHK_M_REMOVEFACEMENU": "[ Face packs ]",
+          "$PHK_M_NEXTPAGEMENU": "Next page >>",
+          "$PHK_M_PREVIOUSPAGEMENU": "<< Previous page",
+          "$PHK_M_SEARCHFACEMENU": "Search for a face...",
+          "$PHK_M_CATEGORYMENU": "Back to the categories"
+        },
+        "menus": [
+          {
+            "mod": "CBBE 3BA",
+            "movie": "textentrymenu",
+            "calls": [
+              [
+                "setTextEntryMenuText",
+                ""
+              ]
+            ],
+            "more": [
+              [
+                "setTextEntryMenuText",
+                "Visions Athletic"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "search": {
+      "label": "AddItemMenu's search, with the last search in the field",
+      "data": {
+        "translations": {
+          "$Group": "Group",
+          "$TNG_ASS": "Choose a size for",
+          "$TNG_SRS": "Use a random size",
+          "$TNG_SDC": "Use the default size",
+          "$TNG_XS": "Extra Small",
+          "$TNG_S": "Small",
+          "$TNG_M": "Average",
+          "$TNG_L": "Large",
+          "$TNG_XL": "Extra Large",
+          "$PHK_M_REMOVEFACEMENU": "[ Face packs ]",
+          "$PHK_M_NEXTPAGEMENU": "Next page >>",
+          "$PHK_M_PREVIOUSPAGEMENU": "<< Previous page",
+          "$PHK_M_SEARCHFACEMENU": "Search for a face...",
+          "$PHK_M_CATEGORYMENU": "Back to the categories"
+        },
+        "menus": [
+          {
+            "mod": "AddItemMenu",
+            "movie": "textentrymenu",
+            "calls": [
+              [
+                "setTextEntryMenuText",
+                "Daedric"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "empty": {
+      "label": "A list whose entries all had no text: the movie left them all out",
+      "data": {
+        "translations": {
+          "$Group": "Group",
+          "$TNG_ASS": "Choose a size for",
+          "$TNG_SRS": "Use a random size",
+          "$TNG_SDC": "Use the default size",
+          "$TNG_XS": "Extra Small",
+          "$TNG_S": "Small",
+          "$TNG_M": "Average",
+          "$TNG_L": "Large",
+          "$TNG_XL": "Extra Large",
+          "$PHK_M_REMOVEFACEMENU": "[ Face packs ]",
+          "$PHK_M_NEXTPAGEMENU": "Next page >>",
+          "$PHK_M_PREVIOUSPAGEMENU": "<< Previous page",
+          "$PHK_M_SEARCHFACEMENU": "Search for a face...",
+          "$PHK_M_CATEGORYMENU": "Back to the categories"
+        },
+        "menus": [
+          {
+            "mod": "A mod",
+            "movie": "listmenu",
+            "calls": [
+              [
+                "LM_AddTreeEntries",
+                ";;-1;;0;;-1;;0",
+                ";;-1;;1;;-1;;0",
+                ";;-1;;2;;-1;;0"
+              ],
+              [
+                "LM_SetSortingEnabled",
+                false
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "none": {
+      "label": "No menu waits: the page draws nothing",
+      "data": {
+        "translations": {
+          "$Group": "Group",
+          "$TNG_ASS": "Choose a size for",
+          "$TNG_SRS": "Use a random size",
+          "$TNG_SDC": "Use the default size",
+          "$TNG_XS": "Extra Small",
+          "$TNG_S": "Small",
+          "$TNG_M": "Average",
+          "$TNG_L": "Large",
+          "$TNG_XL": "Extra Large",
+          "$PHK_M_REMOVEFACEMENU": "[ Face packs ]",
+          "$PHK_M_NEXTPAGEMENU": "Next page >>",
+          "$PHK_M_PREVIOUSPAGEMENU": "<< Previous page",
+          "$PHK_M_SEARCHFACEMENU": "Search for a face...",
+          "$PHK_M_CATEGORYMENU": "Back to the categories"
+        },
+        "menus": []
+      }
+    },
+    "stress": {
+      "label": "Unkind list: very long texts, markup and tokens as written, ids that repeat, a deep tree",
+      "data": {
+        "translations": {
+          "$Group": "Group",
+          "$TNG_ASS": "Choose a size for",
+          "$TNG_SRS": "Use a random size",
+          "$TNG_SDC": "Use the default size",
+          "$TNG_XS": "Extra Small",
+          "$TNG_S": "Small",
+          "$TNG_M": "Average",
+          "$TNG_L": "Large",
+          "$TNG_XL": "Extra Large",
+          "$PHK_M_REMOVEFACEMENU": "[ Face packs ]",
+          "$PHK_M_NEXTPAGEMENU": "Next page >>",
+          "$PHK_M_PREVIOUSPAGEMENU": "<< Previous page",
+          "$PHK_M_SEARCHFACEMENU": "Search for a face...",
+          "$PHK_M_CATEGORYMENU": "Back to the categories"
+        },
+        "menus": [
+          {
+            "mod": "A mod",
+            "movie": "listmenu",
+            "calls": [
+              [
+                "LM_AddTreeEntries",
+                "<font color='#ff0000' size='28'>Red text</font> written as markup;;-1;;0;;-1;;0",
+                "$Untranslated_Key_That_The_Game_Does_Not_Know;;-1;;1;;-1;;0",
+                "A very long entry: Sovngarde Clear with the aurora at full strength and the Hall of Valor in the distance, as the Nords tell it;;-1;;2;;-1;;0",
+                "&nbsp;&amp; entities stay as they are &lt;b&gt; here;;-1;;3;;-1;;0",
+                "    ;;-1;;4;;-1;;0",
+                "Deep: Weathers of Solstheim, Blackreach, Apocrypha and the Soul Cairn;;-1;;5;;-1;;1",
+                "Solstheim, with the ash storms that come off Red Mountain and cover Raven Rock for days at a time;;5;;6;;-1;;1",
+                "Ash storm, heavy;;6;;7;;-1;;0",
+                "Ash storm, light, with the sun coming through the haze over the Bulwark;;6;;8;;-1;;0",
+                "Blackreach;;5;;9;;-1;;0",
+                "Iron Sword;;-1;;10;;-1;;0",
+                "Iron Sword;;-1;;11;;-1;;0",
+                "Entry 01: Breezehome in the Hold of Whiterun;;-1;;12;;-1;;0",
+                "Entry 02: Honeyside in the Hold of the Rift;;-1;;13;;-1;;0",
+                "Entry 03: Vlindrel Hall in the Hold of the Reach;;-1;;14;;-1;;0",
+                "Entry 04: Hjerim in the Hold of Eastmarch;;-1;;15;;-1;;0",
+                "Entry 05: Proudspire Manor in the Hold of Haafingar;;-1;;16;;-1;;0",
+                "Entry 06: Lakeview Manor in the Hold of Falkreath;;-1;;17;;-1;;0",
+                "Entry 07: Windstad Manor in the Hold of Hjaalmarch;;-1;;18;;-1;;0",
+                "Entry 08: Breezehome in the Hold of Whiterun;;-1;;19;;-1;;0",
+                "Entry 09: Honeyside in the Hold of the Rift;;-1;;20;;-1;;0",
+                "Entry 10: Vlindrel Hall in the Hold of the Reach;;-1;;21;;-1;;0",
+                "Entry 11: Hjerim in the Hold of Eastmarch;;-1;;22;;-1;;0",
+                "Entry 12: Proudspire Manor in the Hold of Haafingar;;-1;;23;;-1;;0",
+                "Entry 13: Lakeview Manor in the Hold of Falkreath;;-1;;24;;-1;;0",
+                "Entry 14: Windstad Manor in the Hold of Hjaalmarch;;-1;;25;;-1;;0",
+                "Entry 15: Breezehome in the Hold of Whiterun;;-1;;26;;-1;;0",
+                "Entry 16: Honeyside in the Hold of the Rift;;-1;;27;;-1;;0",
+                "Entry 17: Vlindrel Hall in the Hold of the Reach;;-1;;28;;-1;;0",
+                "Entry 18: Hjerim in the Hold of Eastmarch;;-1;;29;;-1;;0",
+                "Entry 19: Proudspire Manor in the Hold of Haafingar;;-1;;30;;-1;;0",
+                "Entry 20: Lakeview Manor in the Hold of Falkreath;;-1;;31;;-1;;0"
+              ],
+              [
+                "LM_AddTreeEntries",
+                "Entry 21: Windstad Manor in the Hold of Hjaalmarch;;-1;;32;;-1;;0",
+                "Entry 22: Breezehome in the Hold of Whiterun;;-1;;33;;-1;;0",
+                "Entry 23: Honeyside in the Hold of the Rift;;-1;;34;;-1;;0",
+                "Entry 24: Vlindrel Hall in the Hold of the Reach;;-1;;35;;-1;;0",
+                "Entry 25: Hjerim in the Hold of Eastmarch;;-1;;36;;-1;;0",
+                "Entry 26: Proudspire Manor in the Hold of Haafingar;;-1;;37;;-1;;0",
+                "Entry 27: Lakeview Manor in the Hold of Falkreath;;-1;;38;;-1;;0",
+                "Entry 28: Windstad Manor in the Hold of Hjaalmarch;;-1;;39;;-1;;0"
+              ],
+              [
+                "LM_SetSortingEnabled",
+                false
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "stress-wheel": {
+      "label": "Unkind wheel: eight places with very long names and labels, markup as written, a bright colour",
+      "data": {
+        "translations": {
+          "$Group": "Group",
+          "$TNG_ASS": "Choose a size for",
+          "$TNG_SRS": "Use a random size",
+          "$TNG_SDC": "Use the default size",
+          "$TNG_XS": "Extra Small",
+          "$TNG_S": "Small",
+          "$TNG_M": "Average",
+          "$TNG_L": "Large",
+          "$TNG_XL": "Extra Large",
+          "$PHK_M_REMOVEFACEMENU": "[ Face packs ]",
+          "$PHK_M_NEXTPAGEMENU": "Next page >>",
+          "$PHK_M_PREVIOUSPAGEMENU": "<< Previous page",
+          "$PHK_M_SEARCHFACEMENU": "Search for a face...",
+          "$PHK_M_CATEGORYMENU": "Back to the categories"
+        },
+        "menus": [
+          {
+            "mod": "A mod",
+            "movie": "wheelmenu",
+            "calls": [
+              [
+                "setWheelOptionsEnabled",
+                1,
+                1,
+                1,
+                1,
+                0,
+                1,
+                1,
+                1
+              ],
+              [
+                "setWheelForm",
+                {
+                  "name": "Arvak, the Spectral Steed of the Soul Cairn, Bound by the Ideal Masters",
+                  "actors": [
+                    {
+                      "name": "Arvak, the Spectral Steed of the Soul Cairn, Bound by the Ideal Masters",
+                      "health": 0,
+                      "magicka": 1,
+                      "stamina": 0.03
+                    }
+                  ]
+                }
+              ],
+              [
+                "setWheelOptions",
+                "Summon the Spectral Steed of the Soul Cairn",
+                "<font color='#ff0000'>Red</font> written as markup",
+                "Recall every horse you own to the nearest stable in the Hold",
+                "Rename",
+                "Feed with apples, carrots and a little salt from your pack",
+                "Brush",
+                "A name with no spaces at all: Supercalifragilisticexpialidocious_and_more",
+                "Ride"
+              ],
+              [
+                "setWheelOptionLabels",
+                "Arvak answers from the Soul Cairn and stays until the next dawn, or until he falls in battle",
+                "<b>Bold</b> is drawn as written, never run",
+                "Recall every horse you own to the nearest stable in the Hold",
+                "Give your horse a new name, up to forty characters, which shows above it",
+                "Feed with apples, carrots and a little salt from your pack",
+                "Brush your horse down",
+                "A name with no spaces at all: Supercalifragilisticexpialidocious_and_more",
+                "Mount up"
+              ],
+              [
+                "setWheelOptionIcons",
+                "",
+                "",
+                "",
+                "horse",
+                "",
+                "",
+                "",
+                "horse"
+              ],
+              [
+                "setWheelOptionIconColors",
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215,
+                16777215
+              ],
+              [
+                "setWheelSelection",
+                7,
+                false
+              ],
+              [
+                "setWheelOptionTextColors",
+                16777215,
+                16777215,
+                8379584,
+                16777215,
+                16777215,
+                1052688,
+                16777215,
+                16777215
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "stress-text": {
+      "label": "Unkind text entry: a very long start text with markup in it",
+      "data": {
+        "translations": {
+          "$Group": "Group",
+          "$TNG_ASS": "Choose a size for",
+          "$TNG_SRS": "Use a random size",
+          "$TNG_SDC": "Use the default size",
+          "$TNG_XS": "Extra Small",
+          "$TNG_S": "Small",
+          "$TNG_M": "Average",
+          "$TNG_L": "Large",
+          "$TNG_XL": "Extra Large",
+          "$PHK_M_REMOVEFACEMENU": "[ Face packs ]",
+          "$PHK_M_NEXTPAGEMENU": "Next page >>",
+          "$PHK_M_PREVIOUSPAGEMENU": "<< Previous page",
+          "$PHK_M_SEARCHFACEMENU": "Search for a face...",
+          "$PHK_M_CATEGORYMENU": "Back to the categories"
+        },
+        "menus": [
+          {
+            "mod": "A mod",
+            "movie": "textentrymenu",
+            "calls": [
+              [
+                "setTextEntryMenuText",
+                "<font color='#ff0000'>Visions</font> Athletic preset for the third body, with the weights at seventy and the breasts at forty, as the mod's author made it for the tall Nord women of the Pale"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "squad": {
+      "label": "Swiftly Order Squad: Lydia and Inigo on, Serana switched off",
+      "data": {
+        "translations": {
+          "$Group": "Group",
+          "$TNG_ASS": "Choose a size for",
+          "$TNG_SRS": "Use a random size",
+          "$TNG_SDC": "Use the default size",
+          "$TNG_XS": "Extra Small",
+          "$TNG_S": "Small",
+          "$TNG_M": "Average",
+          "$TNG_L": "Large",
+          "$TNG_XL": "Extra Large",
+          "$PHK_M_REMOVEFACEMENU": "[ Face packs ]",
+          "$PHK_M_NEXTPAGEMENU": "Next page >>",
+          "$PHK_M_PREVIOUSPAGEMENU": "<< Previous page",
+          "$PHK_M_SEARCHFACEMENU": "Search for a face...",
+          "$PHK_M_CATEGORYMENU": "Back to the categories"
+        },
+        "menus": [
+          {
+            "mod": "Swiftly Order Squad",
+            "movie": "mfc_menu",
+            "calls": [
+              [
+                "getFollowersFromString",
+                "Lydia,100663300,Serana,2341234,Inigo,3912345,",
+                "Serana,2341234,"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "squad-one": {
+      "label": "Swiftly Order Squad: one follower",
+      "data": {
+        "translations": {
+          "$Group": "Group",
+          "$TNG_ASS": "Choose a size for",
+          "$TNG_SRS": "Use a random size",
+          "$TNG_SDC": "Use the default size",
+          "$TNG_XS": "Extra Small",
+          "$TNG_S": "Small",
+          "$TNG_M": "Average",
+          "$TNG_L": "Large",
+          "$TNG_XL": "Extra Large",
+          "$PHK_M_REMOVEFACEMENU": "[ Face packs ]",
+          "$PHK_M_NEXTPAGEMENU": "Next page >>",
+          "$PHK_M_PREVIOUSPAGEMENU": "<< Previous page",
+          "$PHK_M_SEARCHFACEMENU": "Search for a face...",
+          "$PHK_M_CATEGORYMENU": "Back to the categories"
+        },
+        "menus": [
+          {
+            "mod": "Swiftly Order Squad",
+            "movie": "mfc_menu",
+            "calls": [
+              [
+                "getFollowersFromString",
+                "Lydia,100663300,",
+                ""
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "squad-empty": {
+      "label": "Swiftly Order Squad: no follower (the movie showed an empty cross)",
+      "data": {
+        "translations": {
+          "$Group": "Group",
+          "$TNG_ASS": "Choose a size for",
+          "$TNG_SRS": "Use a random size",
+          "$TNG_SDC": "Use the default size",
+          "$TNG_XS": "Extra Small",
+          "$TNG_S": "Small",
+          "$TNG_M": "Average",
+          "$TNG_L": "Large",
+          "$TNG_XL": "Extra Large",
+          "$PHK_M_REMOVEFACEMENU": "[ Face packs ]",
+          "$PHK_M_NEXTPAGEMENU": "Next page >>",
+          "$PHK_M_PREVIOUSPAGEMENU": "<< Previous page",
+          "$PHK_M_SEARCHFACEMENU": "Search for a face...",
+          "$PHK_M_CATEGORYMENU": "Back to the categories"
+        },
+        "menus": [
+          {
+            "mod": "Swiftly Order Squad",
+            "movie": "mfc_menu",
+            "calls": [
+              [
+                "getFollowersFromString",
+                ",",
+                ""
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "squad-stress": {
+      "label": "Swiftly Order Squad: 16 followers, long names, markup as written, a name the movie cut at its comma",
+      "data": {
+        "translations": {
+          "$Group": "Group",
+          "$TNG_ASS": "Choose a size for",
+          "$TNG_SRS": "Use a random size",
+          "$TNG_SDC": "Use the default size",
+          "$TNG_XS": "Extra Small",
+          "$TNG_S": "Small",
+          "$TNG_M": "Average",
+          "$TNG_L": "Large",
+          "$TNG_XL": "Extra Large",
+          "$PHK_M_REMOVEFACEMENU": "[ Face packs ]",
+          "$PHK_M_NEXTPAGEMENU": "Next page >>",
+          "$PHK_M_PREVIOUSPAGEMENU": "<< Previous page",
+          "$PHK_M_SEARCHFACEMENU": "Search for a face...",
+          "$PHK_M_CATEGORYMENU": "Back to the categories"
+        },
+        "menus": [
+          {
+            "mod": "Swiftly Order Squad",
+            "movie": "mfc_menu",
+            "calls": [
+              [
+                "getFollowersFromString",
+                "Aela the Huntress, Harbinger of the Companions of Whiterun and Last of the Wolf Blood,1001,<font color='#ff0000'>Red</font> &amp; <b>bold</b> Follower,1002,Lydia, the Housecarl of Whiterun,1003,A,1004,Companion number 5 of the Greybeards' Order,1005,Companion number 6 of the Greybeards' Order,1006,Companion number 7 of the Greybeards' Order,1007,Companion number 8 of the Greybeards' Order,1008,Companion number 9 of the Greybeards' Order,1009,Companion number 10 of the Greybeards' Order,1010,Companion number 11 of the Greybeards' Order,1011,Companion number 12 of the Greybeards' Order,1012,Companion number 13 of the Greybeards' Order,1013,Companion number 14 of the Greybeards' Order,1014,Companion number 15 of the Greybeards' Order,1015,Companion number 16 of the Greybeards' Order,1016,",
+                "A,1004,Companion number 7 of the Greybeards' Order,1007,"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "fishing": {
+      "label": "Streamlined Fishing: five rods, the second worn",
+      "data": {
+        "translations": {
+          "$Group": "Group",
+          "$TNG_ASS": "Choose a size for",
+          "$TNG_SRS": "Use a random size",
+          "$TNG_SDC": "Use the default size",
+          "$TNG_XS": "Extra Small",
+          "$TNG_S": "Small",
+          "$TNG_M": "Average",
+          "$TNG_L": "Large",
+          "$TNG_XL": "Extra Large",
+          "$PHK_M_REMOVEFACEMENU": "[ Face packs ]",
+          "$PHK_M_NEXTPAGEMENU": "Next page >>",
+          "$PHK_M_PREVIOUSPAGEMENU": "<< Previous page",
+          "$PHK_M_SEARCHFACEMENU": "Search for a face...",
+          "$PHK_M_CATEGORYMENU": "Back to the categories"
+        },
+        "menus": [
+          {
+            "mod": "Streamlined Fishing",
+            "movie": "quickitemmenu",
+            "calls": [
+              [
+                "PushEntry",
+                "Fishing Rod",
+                10768,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Master Fishing Rod",
+                10769,
+                "ccBGSSSE001-Fish.esm",
+                1
+              ],
+              [
+                "PushEntry",
+                "Apprentice Fishing Rod",
+                10770,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Angler’s Rod of the Rift",
+                10771,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Telescopic Rod",
+                10772,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "SetSenderID",
+                184551442
+              ],
+              [
+                "Ready"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "fishing-hands": {
+      "label": "Streamlined Fishing: every equip state",
+      "data": {
+        "translations": {
+          "$Group": "Group",
+          "$TNG_ASS": "Choose a size for",
+          "$TNG_SRS": "Use a random size",
+          "$TNG_SDC": "Use the default size",
+          "$TNG_XS": "Extra Small",
+          "$TNG_S": "Small",
+          "$TNG_M": "Average",
+          "$TNG_L": "Large",
+          "$TNG_XL": "Extra Large",
+          "$PHK_M_REMOVEFACEMENU": "[ Face packs ]",
+          "$PHK_M_NEXTPAGEMENU": "Next page >>",
+          "$PHK_M_PREVIOUSPAGEMENU": "<< Previous page",
+          "$PHK_M_SEARCHFACEMENU": "Search for a face...",
+          "$PHK_M_CATEGORYMENU": "Back to the categories"
+        },
+        "menus": [
+          {
+            "mod": "Streamlined Fishing",
+            "movie": "quickitemmenu",
+            "calls": [
+              [
+                "PushEntry",
+                "Left hand rod",
+                1,
+                "ccBGSSSE001-Fish.esm",
+                2
+              ],
+              [
+                "PushEntry",
+                "Right hand rod",
+                2,
+                "ccBGSSSE001-Fish.esm",
+                3
+              ],
+              [
+                "PushEntry",
+                "Both hands rod",
+                3,
+                "ccBGSSSE001-Fish.esm",
+                4
+              ],
+              [
+                "PushEntry",
+                "Worn rod",
+                4,
+                "ccBGSSSE001-Fish.esm",
+                1
+              ],
+              [
+                "PushEntry",
+                "A rod in the pack",
+                5,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "SetSenderID",
+                184551442
+              ],
+              [
+                "Ready"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "fishing-empty": {
+      "label": "Streamlined Fishing: nothing (the script does not open the menu for none; shown as it is)",
+      "data": {
+        "translations": {
+          "$Group": "Group",
+          "$TNG_ASS": "Choose a size for",
+          "$TNG_SRS": "Use a random size",
+          "$TNG_SDC": "Use the default size",
+          "$TNG_XS": "Extra Small",
+          "$TNG_S": "Small",
+          "$TNG_M": "Average",
+          "$TNG_L": "Large",
+          "$TNG_XL": "Extra Large",
+          "$PHK_M_REMOVEFACEMENU": "[ Face packs ]",
+          "$PHK_M_NEXTPAGEMENU": "Next page >>",
+          "$PHK_M_PREVIOUSPAGEMENU": "<< Previous page",
+          "$PHK_M_SEARCHFACEMENU": "Search for a face...",
+          "$PHK_M_CATEGORYMENU": "Back to the categories"
+        },
+        "menus": [
+          {
+            "mod": "Streamlined Fishing",
+            "movie": "quickitemmenu",
+            "calls": [
+              [
+                "SetSenderID",
+                184551442
+              ],
+              [
+                "Ready"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "fishing-stress": {
+      "label": "Streamlined Fishing: 60 rods with very long names, markup as written, equal names",
+      "data": {
+        "translations": {
+          "$Group": "Group",
+          "$TNG_ASS": "Choose a size for",
+          "$TNG_SRS": "Use a random size",
+          "$TNG_SDC": "Use the default size",
+          "$TNG_XS": "Extra Small",
+          "$TNG_S": "Small",
+          "$TNG_M": "Average",
+          "$TNG_L": "Large",
+          "$TNG_XL": "Extra Large",
+          "$PHK_M_REMOVEFACEMENU": "[ Face packs ]",
+          "$PHK_M_NEXTPAGEMENU": "Next page >>",
+          "$PHK_M_PREVIOUSPAGEMENU": "<< Previous page",
+          "$PHK_M_SEARCHFACEMENU": "Search for a face...",
+          "$PHK_M_CATEGORYMENU": "Back to the categories"
+        },
+        "menus": [
+          {
+            "mod": "Streamlined Fishing",
+            "movie": "quickitemmenu",
+            "calls": [
+              [
+                "PushEntry",
+                "<font color='#ff0000'>Red</font> rod written as markup",
+                1,
+                "ccBGSSSE001-Fish.esm",
+                1
+              ],
+              [
+                "PushEntry",
+                "The Rod of a Thousand Fish, made by the Nords of the Rift for the one who would fish the Sea of Ghosts at dawn",
+                2,
+                "ccBGSSSE001-Fish.esm",
+                3
+              ],
+              [
+                "PushEntry",
+                "Rod",
+                3,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Rod",
+                4,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Bamboo rod, number 1",
+                10,
+                "ccBGSSSE001-Fish.esm",
+                2
+              ],
+              [
+                "PushEntry",
+                "Willow rod, number 2",
+                11,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Ash rod, number 3",
+                12,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Yew rod, number 4",
+                13,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Iron rod, number 5",
+                14,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Steel rod, number 6",
+                15,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Ebony rod, number 7",
+                16,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Bamboo rod, number 8",
+                17,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Willow rod, number 9",
+                18,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Ash rod, number 10",
+                19,
+                "ccBGSSSE001-Fish.esm",
+                2
+              ],
+              [
+                "PushEntry",
+                "Yew rod, number 11",
+                20,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Iron rod, number 12",
+                21,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Steel rod, number 13",
+                22,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Ebony rod, number 14",
+                23,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Bamboo rod, number 15",
+                24,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Willow rod, number 16",
+                25,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Ash rod, number 17",
+                26,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Yew rod, number 18",
+                27,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Iron rod, number 19",
+                28,
+                "ccBGSSSE001-Fish.esm",
+                2
+              ],
+              [
+                "PushEntry",
+                "Steel rod, number 20",
+                29,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Ebony rod, number 21",
+                30,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Bamboo rod, number 22",
+                31,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Willow rod, number 23",
+                32,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Ash rod, number 24",
+                33,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Yew rod, number 25",
+                34,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Iron rod, number 26",
+                35,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Steel rod, number 27",
+                36,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Ebony rod, number 28",
+                37,
+                "ccBGSSSE001-Fish.esm",
+                2
+              ],
+              [
+                "PushEntry",
+                "Bamboo rod, number 29",
+                38,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Willow rod, number 30",
+                39,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Ash rod, number 31",
+                40,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Yew rod, number 32",
+                41,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Iron rod, number 33",
+                42,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Steel rod, number 34",
+                43,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Ebony rod, number 35",
+                44,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Bamboo rod, number 36",
+                45,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Willow rod, number 37",
+                46,
+                "ccBGSSSE001-Fish.esm",
+                2
+              ],
+              [
+                "PushEntry",
+                "Ash rod, number 38",
+                47,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Yew rod, number 39",
+                48,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Iron rod, number 40",
+                49,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Steel rod, number 41",
+                50,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Ebony rod, number 42",
+                51,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Bamboo rod, number 43",
+                52,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Willow rod, number 44",
+                53,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Ash rod, number 45",
+                54,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Yew rod, number 46",
+                55,
+                "ccBGSSSE001-Fish.esm",
+                2
+              ],
+              [
+                "PushEntry",
+                "Iron rod, number 47",
+                56,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Steel rod, number 48",
+                57,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Ebony rod, number 49",
+                58,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Bamboo rod, number 50",
+                59,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Willow rod, number 51",
+                60,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Ash rod, number 52",
+                61,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Yew rod, number 53",
+                62,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Iron rod, number 54",
+                63,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "PushEntry",
+                "Steel rod, number 55",
+                64,
+                "ccBGSSSE001-Fish.esm",
+                2
+              ],
+              [
+                "PushEntry",
+                "Ebony rod, number 56",
+                65,
+                "ccBGSSSE001-Fish.esm",
+                0
+              ],
+              [
+                "SetSenderID",
+                184551442
+              ],
+              [
+                "Ready"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "traits": {
+      "label": "Biggie Traits: twelve traits, one or two to choose",
+      "data": {
+        "translations": {
+          "$Group": "Group",
+          "$TNG_ASS": "Choose a size for",
+          "$TNG_SRS": "Use a random size",
+          "$TNG_SDC": "Use the default size",
+          "$TNG_XS": "Extra Small",
+          "$TNG_S": "Small",
+          "$TNG_M": "Average",
+          "$TNG_L": "Large",
+          "$TNG_XL": "Extra Large",
+          "$PHK_M_REMOVEFACEMENU": "[ Face packs ]",
+          "$PHK_M_NEXTPAGEMENU": "Next page >>",
+          "$PHK_M_PREVIOUSPAGEMENU": "<< Previous page",
+          "$PHK_M_SEARCHFACEMENU": "Search for a face...",
+          "$PHK_M_CATEGORYMENU": "Back to the categories"
+        },
+        "menus": [
+          {
+            "mod": "Biggie Traits",
+            "movie": "b612_traitsmenut",
+            "calls": [
+              [
+                "addItem",
+                "Addict",
+                "Potions and poisons work <b>twice as long</b>, and you want them. Without one, your <b>Stamina</b> regenerates slowly.",
+                "TraitPics/Traits_AddictAb.dds"
+              ],
+              [
+                "addItem",
+                "Adrenaline Rush",
+                "After you are hit, your <b>Stamina</b> comes back at once for a short while.",
+                "TraitPics/Traits_AdrenalineRushAb.dds"
+              ],
+              [
+                "addItem",
+                "Angler",
+                "You are at home on the water: <b>fish bite sooner</b>, and you swim without tiring.",
+                "TraitPics/Traits_AnglerAb.dds"
+              ],
+              [
+                "addItem",
+                "Au Naturel",
+                "You fight <b>unarmoured</b>: every piece you wear takes away from the bonus.",
+                "TraitPics/Traits_AuNaturelAb.dds"
+              ],
+              [
+                "addItem",
+                "Bad Natured",
+                "People <b>dislike</b> you on sight. <b>Intimidation</b> comes easily.",
+                "TraitPics/Traits_BadNaturedAb.dds"
+              ],
+              [
+                "addItem",
+                "Bane of the Wicked",
+                "Your weapons do <b>more damage to the undead</b> and to Daedra.",
+                "TraitPics/Traits_BaneoftheWickedAb.dds"
+              ],
+              [
+                "addItem",
+                "Bulwark",
+                "Your shield and your resolve hold: <b>blocking</b> costs less.",
+                "TraitPics/Traits_BulwarkAb.dds"
+              ],
+              [
+                "addItem",
+                "Defiler",
+                "You pay with your life for your power.",
+                "TraitPics/Traits_DefilerAb.dds"
+              ],
+              [
+                "addItem",
+                "Disbeliever",
+                "You do not pray. <b>Divine</b> blessings find you less often.",
+                "TraitPics/Traits_DisbelieverAb.dds"
+              ],
+              [
+                "addItem",
+                "Disciplined",
+                "You learn every skill <b>a little faster</b>.",
+                "TraitPics/Traits_DisciplinedAb.dds"
+              ],
+              [
+                "addItem",
+                "Dovah Tinvaak",
+                "The dragon tongue: <b>Shouts</b> recover sooner.",
+                "TraitPics/Traits_DovahTinvaakAb.dds"
+              ],
+              [
+                "addItem",
+                "Druid",
+                "You walk with the wild: animals are <b>not hostile</b>.",
+                "TraitPics/Traits_DruidAb.dds"
+              ],
+              [
+                "setMaxSelection",
+                2
+              ],
+              [
+                "setMinSelection",
+                1
+              ],
+              [
+                "render"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "traits-none": {
+      "label": "Biggie Traits: pick up to three, none required (backing out answers none)",
+      "data": {
+        "translations": {
+          "$Group": "Group",
+          "$TNG_ASS": "Choose a size for",
+          "$TNG_SRS": "Use a random size",
+          "$TNG_SDC": "Use the default size",
+          "$TNG_XS": "Extra Small",
+          "$TNG_S": "Small",
+          "$TNG_M": "Average",
+          "$TNG_L": "Large",
+          "$TNG_XL": "Extra Large",
+          "$PHK_M_REMOVEFACEMENU": "[ Face packs ]",
+          "$PHK_M_NEXTPAGEMENU": "Next page >>",
+          "$PHK_M_PREVIOUSPAGEMENU": "<< Previous page",
+          "$PHK_M_SEARCHFACEMENU": "Search for a face...",
+          "$PHK_M_CATEGORYMENU": "Back to the categories"
+        },
+        "menus": [
+          {
+            "mod": "Biggie Traits",
+            "movie": "b612_traitsmenut",
+            "calls": [
+              [
+                "addItem",
+                "Addict",
+                "Potions and poisons work <b>twice as long</b>, and you want them. Without one, your <b>Stamina</b> regenerates slowly.",
+                "TraitPics/Traits_AddictAb.dds"
+              ],
+              [
+                "addItem",
+                "Adrenaline Rush",
+                "After you are hit, your <b>Stamina</b> comes back at once for a short while.",
+                "TraitPics/Traits_AdrenalineRushAb.dds"
+              ],
+              [
+                "addItem",
+                "Angler",
+                "You are at home on the water: <b>fish bite sooner</b>, and you swim without tiring.",
+                "TraitPics/Traits_AnglerAb.dds"
+              ],
+              [
+                "addItem",
+                "Au Naturel",
+                "You fight <b>unarmoured</b>: every piece you wear takes away from the bonus.",
+                "TraitPics/Traits_AuNaturelAb.dds"
+              ],
+              [
+                "addItem",
+                "Bad Natured",
+                "People <b>dislike</b> you on sight. <b>Intimidation</b> comes easily.",
+                "TraitPics/Traits_BadNaturedAb.dds"
+              ],
+              [
+                "addItem",
+                "Bane of the Wicked",
+                "Your weapons do <b>more damage to the undead</b> and to Daedra.",
+                "TraitPics/Traits_BaneoftheWickedAb.dds"
+              ],
+              [
+                "addItem",
+                "Bulwark",
+                "Your shield and your resolve hold: <b>blocking</b> costs less.",
+                "TraitPics/Traits_BulwarkAb.dds"
+              ],
+              [
+                "addItem",
+                "Defiler",
+                "You pay with your life for your power.",
+                "TraitPics/Traits_DefilerAb.dds"
+              ],
+              [
+                "addItem",
+                "Disbeliever",
+                "You do not pray. <b>Divine</b> blessings find you less often.",
+                "TraitPics/Traits_DisbelieverAb.dds"
+              ],
+              [
+                "addItem",
+                "Disciplined",
+                "You learn every skill <b>a little faster</b>.",
+                "TraitPics/Traits_DisciplinedAb.dds"
+              ],
+              [
+                "addItem",
+                "Dovah Tinvaak",
+                "The dragon tongue: <b>Shouts</b> recover sooner.",
+                "TraitPics/Traits_DovahTinvaakAb.dds"
+              ],
+              [
+                "addItem",
+                "Druid",
+                "You walk with the wild: animals are <b>not hostile</b>.",
+                "TraitPics/Traits_DruidAb.dds"
+              ],
+              [
+                "setMaxSelection",
+                3
+              ],
+              [
+                "setMinSelection",
+                0
+              ],
+              [
+                "render"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "traits-empty": {
+      "label": "Biggie Traits: no traits were sent",
+      "data": {
+        "translations": {
+          "$Group": "Group",
+          "$TNG_ASS": "Choose a size for",
+          "$TNG_SRS": "Use a random size",
+          "$TNG_SDC": "Use the default size",
+          "$TNG_XS": "Extra Small",
+          "$TNG_S": "Small",
+          "$TNG_M": "Average",
+          "$TNG_L": "Large",
+          "$TNG_XL": "Extra Large",
+          "$PHK_M_REMOVEFACEMENU": "[ Face packs ]",
+          "$PHK_M_NEXTPAGEMENU": "Next page >>",
+          "$PHK_M_PREVIOUSPAGEMENU": "<< Previous page",
+          "$PHK_M_SEARCHFACEMENU": "Search for a face...",
+          "$PHK_M_CATEGORYMENU": "Back to the categories"
+        },
+        "menus": [
+          {
+            "mod": "Biggie Traits",
+            "movie": "b612_traitsmenut",
+            "calls": [
+              [
+                "setMaxSelection",
+                1
+              ],
+              [
+                "setMinSelection",
+                0
+              ],
+              [
+                "render"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "traits-stress": {
+      "label": "Biggie Traits: 60 traits, long names and texts, markup as written, a picture that will not load",
+      "data": {
+        "translations": {
+          "$Group": "Group",
+          "$TNG_ASS": "Choose a size for",
+          "$TNG_SRS": "Use a random size",
+          "$TNG_SDC": "Use the default size",
+          "$TNG_XS": "Extra Small",
+          "$TNG_S": "Small",
+          "$TNG_M": "Average",
+          "$TNG_L": "Large",
+          "$TNG_XL": "Extra Large",
+          "$PHK_M_REMOVEFACEMENU": "[ Face packs ]",
+          "$PHK_M_NEXTPAGEMENU": "Next page >>",
+          "$PHK_M_PREVIOUSPAGEMENU": "<< Previous page",
+          "$PHK_M_SEARCHFACEMENU": "Search for a face...",
+          "$PHK_M_CATEGORYMENU": "Back to the categories"
+        },
+        "menus": [
+          {
+            "mod": "Biggie Traits",
+            "movie": "b612_traitsmenut",
+            "calls": [
+              [
+                "addItem",
+                "The Hero Who Walks Out of the Cold and Wakes What Lies Beneath the Stones of Skyrim",
+                "Of the many things the old tales say about the Hero who walks out of the cold with nothing but a name that is not hers, one is that her footsteps wake what lies beneath. footsteps wake what lies beneath. footsteps wake what lies beneath. Of the many things the old tales say about the Hero who walks out of the cold with nothing but a name that is not hers, one is that her footsteps wake what lies beneath. footsteps wake what lies beneath. footsteps wake what lies beneath. ",
+                "TraitPics/Missing.dds"
+              ],
+              [
+                "addItem",
+                "<font color='#ff0000'>Red</font> trait",
+                "Written as <b>markup</b> in an <font color=red>odd</font> tag & an unclosed <b>bold, and a <<<",
+                "TraitPics/Traits_Red.dds"
+              ],
+              [
+                "addItem",
+                "No picture, no text",
+                "",
+                ""
+              ],
+              [
+                "addItem",
+                "Addict 1",
+                "Potions and poisons work <b>twice as long</b>, and you want them. Without one, your <b>Stamina</b> regenerates slowly.",
+                "TraitPics/Traits_0.dds"
+              ],
+              [
+                "addItem",
+                "Adrenaline Rush 1",
+                "After you are hit, your <b>Stamina</b> comes back at once for a short while.",
+                "TraitPics/Traits_1.dds"
+              ],
+              [
+                "addItem",
+                "Angler 1",
+                "You are at home on the water: <b>fish bite sooner</b>, and you swim without tiring.",
+                "TraitPics/Traits_2.dds"
+              ],
+              [
+                "addItem",
+                "Au Naturel 1",
+                "You fight <b>unarmoured</b>: every piece you wear takes away from the bonus.",
+                "TraitPics/Traits_3.dds"
+              ],
+              [
+                "addItem",
+                "Bad Natured 1",
+                "People <b>dislike</b> you on sight. <b>Intimidation</b> comes easily.",
+                "TraitPics/Traits_4.dds"
+              ],
+              [
+                "addItem",
+                "Bane of the Wicked 1",
+                "Your weapons do <b>more damage to the undead</b> and to Daedra.",
+                "TraitPics/Traits_5.dds"
+              ],
+              [
+                "addItem",
+                "Bulwark 1",
+                "Your shield and your resolve hold: <b>blocking</b> costs less.",
+                "TraitPics/Traits_6.dds"
+              ],
+              [
+                "addItem",
+                "Defiler 1",
+                "You pay with your life for your power.",
+                "TraitPics/Traits_7.dds"
+              ],
+              [
+                "addItem",
+                "Disbeliever 1",
+                "You do not pray. <b>Divine</b> blessings find you less often.",
+                "TraitPics/Traits_8.dds"
+              ],
+              [
+                "addItem",
+                "Disciplined 1",
+                "You learn every skill <b>a little faster</b>.",
+                "TraitPics/Traits_9.dds"
+              ],
+              [
+                "addItem",
+                "Dovah Tinvaak 1",
+                "The dragon tongue: <b>Shouts</b> recover sooner.",
+                "TraitPics/Traits_10.dds"
+              ],
+              [
+                "addItem",
+                "Druid 1",
+                "You walk with the wild: animals are <b>not hostile</b>.",
+                "TraitPics/Traits_11.dds"
+              ],
+              [
+                "addItem",
+                "Addict 2",
+                "Potions and poisons work <b>twice as long</b>, and you want them. Without one, your <b>Stamina</b> regenerates slowly.",
+                "TraitPics/Traits_12.dds"
+              ],
+              [
+                "addItem",
+                "Adrenaline Rush 2",
+                "After you are hit, your <b>Stamina</b> comes back at once for a short while.",
+                "TraitPics/Traits_13.dds"
+              ],
+              [
+                "addItem",
+                "Angler 2",
+                "You are at home on the water: <b>fish bite sooner</b>, and you swim without tiring.",
+                "TraitPics/Traits_14.dds"
+              ],
+              [
+                "addItem",
+                "Au Naturel 2",
+                "You fight <b>unarmoured</b>: every piece you wear takes away from the bonus.",
+                "TraitPics/Traits_15.dds"
+              ],
+              [
+                "addItem",
+                "Bad Natured 2",
+                "People <b>dislike</b> you on sight. <b>Intimidation</b> comes easily.",
+                "TraitPics/Traits_16.dds"
+              ],
+              [
+                "addItem",
+                "Bane of the Wicked 2",
+                "Your weapons do <b>more damage to the undead</b> and to Daedra.",
+                "TraitPics/Traits_17.dds"
+              ],
+              [
+                "addItem",
+                "Bulwark 2",
+                "Your shield and your resolve hold: <b>blocking</b> costs less.",
+                "TraitPics/Traits_18.dds"
+              ],
+              [
+                "addItem",
+                "Defiler 2",
+                "You pay with your life for your power.",
+                "TraitPics/Traits_19.dds"
+              ],
+              [
+                "addItem",
+                "Disbeliever 2",
+                "You do not pray. <b>Divine</b> blessings find you less often.",
+                "TraitPics/Traits_20.dds"
+              ],
+              [
+                "addItem",
+                "Disciplined 2",
+                "You learn every skill <b>a little faster</b>.",
+                "TraitPics/Traits_21.dds"
+              ],
+              [
+                "addItem",
+                "Dovah Tinvaak 2",
+                "The dragon tongue: <b>Shouts</b> recover sooner.",
+                "TraitPics/Traits_22.dds"
+              ],
+              [
+                "addItem",
+                "Druid 2",
+                "You walk with the wild: animals are <b>not hostile</b>.",
+                "TraitPics/Traits_23.dds"
+              ],
+              [
+                "addItem",
+                "Addict 3",
+                "Potions and poisons work <b>twice as long</b>, and you want them. Without one, your <b>Stamina</b> regenerates slowly.",
+                "TraitPics/Traits_24.dds"
+              ],
+              [
+                "addItem",
+                "Adrenaline Rush 3",
+                "After you are hit, your <b>Stamina</b> comes back at once for a short while.",
+                "TraitPics/Traits_25.dds"
+              ],
+              [
+                "addItem",
+                "Angler 3",
+                "You are at home on the water: <b>fish bite sooner</b>, and you swim without tiring.",
+                "TraitPics/Traits_26.dds"
+              ],
+              [
+                "addItem",
+                "Au Naturel 3",
+                "You fight <b>unarmoured</b>: every piece you wear takes away from the bonus.",
+                "TraitPics/Traits_27.dds"
+              ],
+              [
+                "addItem",
+                "Bad Natured 3",
+                "People <b>dislike</b> you on sight. <b>Intimidation</b> comes easily.",
+                "TraitPics/Traits_28.dds"
+              ],
+              [
+                "addItem",
+                "Bane of the Wicked 3",
+                "Your weapons do <b>more damage to the undead</b> and to Daedra.",
+                "TraitPics/Traits_29.dds"
+              ],
+              [
+                "addItem",
+                "Bulwark 3",
+                "Your shield and your resolve hold: <b>blocking</b> costs less.",
+                "TraitPics/Traits_30.dds"
+              ],
+              [
+                "addItem",
+                "Defiler 3",
+                "You pay with your life for your power.",
+                "TraitPics/Traits_31.dds"
+              ],
+              [
+                "addItem",
+                "Disbeliever 3",
+                "You do not pray. <b>Divine</b> blessings find you less often.",
+                "TraitPics/Traits_32.dds"
+              ],
+              [
+                "addItem",
+                "Disciplined 3",
+                "You learn every skill <b>a little faster</b>.",
+                "TraitPics/Traits_33.dds"
+              ],
+              [
+                "addItem",
+                "Dovah Tinvaak 3",
+                "The dragon tongue: <b>Shouts</b> recover sooner.",
+                "TraitPics/Traits_34.dds"
+              ],
+              [
+                "addItem",
+                "Druid 3",
+                "You walk with the wild: animals are <b>not hostile</b>.",
+                "TraitPics/Traits_35.dds"
+              ],
+              [
+                "addItem",
+                "Addict 4",
+                "Potions and poisons work <b>twice as long</b>, and you want them. Without one, your <b>Stamina</b> regenerates slowly.",
+                "TraitPics/Traits_36.dds"
+              ],
+              [
+                "addItem",
+                "Adrenaline Rush 4",
+                "After you are hit, your <b>Stamina</b> comes back at once for a short while.",
+                "TraitPics/Traits_37.dds"
+              ],
+              [
+                "addItem",
+                "Angler 4",
+                "You are at home on the water: <b>fish bite sooner</b>, and you swim without tiring.",
+                "TraitPics/Traits_38.dds"
+              ],
+              [
+                "addItem",
+                "Au Naturel 4",
+                "You fight <b>unarmoured</b>: every piece you wear takes away from the bonus.",
+                "TraitPics/Traits_39.dds"
+              ],
+              [
+                "addItem",
+                "Bad Natured 4",
+                "People <b>dislike</b> you on sight. <b>Intimidation</b> comes easily.",
+                "TraitPics/Traits_40.dds"
+              ],
+              [
+                "addItem",
+                "Bane of the Wicked 4",
+                "Your weapons do <b>more damage to the undead</b> and to Daedra.",
+                "TraitPics/Traits_41.dds"
+              ],
+              [
+                "addItem",
+                "Bulwark 4",
+                "Your shield and your resolve hold: <b>blocking</b> costs less.",
+                "TraitPics/Traits_42.dds"
+              ],
+              [
+                "addItem",
+                "Defiler 4",
+                "You pay with your life for your power.",
+                "TraitPics/Traits_43.dds"
+              ],
+              [
+                "addItem",
+                "Disbeliever 4",
+                "You do not pray. <b>Divine</b> blessings find you less often.",
+                "TraitPics/Traits_44.dds"
+              ],
+              [
+                "addItem",
+                "Disciplined 4",
+                "You learn every skill <b>a little faster</b>.",
+                "TraitPics/Traits_45.dds"
+              ],
+              [
+                "addItem",
+                "Dovah Tinvaak 4",
+                "The dragon tongue: <b>Shouts</b> recover sooner.",
+                "TraitPics/Traits_46.dds"
+              ],
+              [
+                "addItem",
+                "Druid 4",
+                "You walk with the wild: animals are <b>not hostile</b>.",
+                "TraitPics/Traits_47.dds"
+              ],
+              [
+                "addItem",
+                "Addict 5",
+                "Potions and poisons work <b>twice as long</b>, and you want them. Without one, your <b>Stamina</b> regenerates slowly.",
+                "TraitPics/Traits_48.dds"
+              ],
+              [
+                "addItem",
+                "Adrenaline Rush 5",
+                "After you are hit, your <b>Stamina</b> comes back at once for a short while.",
+                "TraitPics/Traits_49.dds"
+              ],
+              [
+                "addItem",
+                "Angler 5",
+                "You are at home on the water: <b>fish bite sooner</b>, and you swim without tiring.",
+                "TraitPics/Traits_50.dds"
+              ],
+              [
+                "addItem",
+                "Au Naturel 5",
+                "You fight <b>unarmoured</b>: every piece you wear takes away from the bonus.",
+                "TraitPics/Traits_51.dds"
+              ],
+              [
+                "addItem",
+                "Bad Natured 5",
+                "People <b>dislike</b> you on sight. <b>Intimidation</b> comes easily.",
+                "TraitPics/Traits_52.dds"
+              ],
+              [
+                "addItem",
+                "Bane of the Wicked 5",
+                "Your weapons do <b>more damage to the undead</b> and to Daedra.",
+                "TraitPics/Traits_53.dds"
+              ],
+              [
+                "addItem",
+                "Bulwark 5",
+                "Your shield and your resolve hold: <b>blocking</b> costs less.",
+                "TraitPics/Traits_54.dds"
+              ],
+              [
+                "addItem",
+                "Defiler 5",
+                "You pay with your life for your power.",
+                "TraitPics/Traits_55.dds"
+              ],
+              [
+                "addItem",
+                "Disbeliever 5",
+                "You do not pray. <b>Divine</b> blessings find you less often.",
+                "TraitPics/Traits_56.dds"
+              ],
+              [
+                "setMaxSelection",
+                5
+              ],
+              [
+                "setMinSelection",
+                3
+              ],
+              [
+                "render"
+              ]
+            ],
+            "missing": [
+              "TraitPics/Missing.dds"
+            ]
+          }
+        ]
+      }
+    },
+    "homeowner": {
+      "label": "Biggie Traits: Homeowner, four houses to visit or buy",
+      "data": {
+        "translations": {
+          "$Group": "Group",
+          "$TNG_ASS": "Choose a size for",
+          "$TNG_SRS": "Use a random size",
+          "$TNG_SDC": "Use the default size",
+          "$TNG_XS": "Extra Small",
+          "$TNG_S": "Small",
+          "$TNG_M": "Average",
+          "$TNG_L": "Large",
+          "$TNG_XL": "Extra Large",
+          "$PHK_M_REMOVEFACEMENU": "[ Face packs ]",
+          "$PHK_M_NEXTPAGEMENU": "Next page >>",
+          "$PHK_M_PREVIOUSPAGEMENU": "<< Previous page",
+          "$PHK_M_SEARCHFACEMENU": "Search for a face...",
+          "$PHK_M_CATEGORYMENU": "Back to the categories",
+          "$BIGTRAIT_HOME1": "Breezehome, Whiterun",
+          "$BIGTRAIT_HOME1_DESC": "A small house under Dragonsreach, with a hearth, a bed and a cellar for the cold. The cheapest house in Skyrim, and one that is always warm.",
+          "$BIGTRAIT_HOME2": "Honeyside, Riften",
+          "$BIGTRAIT_HOME2_DESC": "A cramped house in the Ragged Flagon quarter. It has a good alchemy bench, and the Guild next door is quiet if you are not on their list.",
+          "$BIGTRAIT_HOME3": "Vlindrel Hall, Markarth",
+          "$BIGTRAIT_HOME3_DESC": "A stone house cut into the rock of the city of the Reach, with a forge at the back.",
+          "$BIGTRAIT_HOME4": "Proudspire Manor, Solitude",
+          "$BIGTRAIT_HOME4_DESC": "A grand house with three floors and a view of the harbour. It costs what a grand house costs."
+        },
+        "menus": [
+          {
+            "mod": "Biggie Traits",
+            "movie": "homeowner",
+            "calls": [
+              [
+                "setupButtons",
+                19,
+                18
+              ],
+              [
+                "setData",
+                "|5000,250|4200,210|8000,400|25000,1250"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "homeowner-stress": {
+      "label": "Biggie Traits: Homeowner with prices as large as a game can write, a key that is not named, and a house the mod has no text for",
+      "data": {
+        "translations": {
+          "$Group": "Group",
+          "$TNG_ASS": "Choose a size for",
+          "$TNG_SRS": "Use a random size",
+          "$TNG_SDC": "Use the default size",
+          "$TNG_XS": "Extra Small",
+          "$TNG_S": "Small",
+          "$TNG_M": "Average",
+          "$TNG_L": "Large",
+          "$TNG_XL": "Extra Large",
+          "$PHK_M_REMOVEFACEMENU": "[ Face packs ]",
+          "$PHK_M_NEXTPAGEMENU": "Next page >>",
+          "$PHK_M_PREVIOUSPAGEMENU": "<< Previous page",
+          "$PHK_M_SEARCHFACEMENU": "Search for a face...",
+          "$PHK_M_CATEGORYMENU": "Back to the categories",
+          "$BIGTRAIT_HOME1": "Breezehome, Whiterun",
+          "$BIGTRAIT_HOME1_DESC": "A small house under Dragonsreach, with a hearth, a bed and a cellar for the cold. The cheapest house in Skyrim, and one that is always warm.",
+          "$BIGTRAIT_HOME2": "Honeyside, Riften",
+          "$BIGTRAIT_HOME2_DESC": "A cramped house in the Ragged Flagon quarter. It has a good alchemy bench, and the Guild next door is quiet if you are not on their list.",
+          "$BIGTRAIT_HOME3": "Vlindrel Hall, Markarth",
+          "$BIGTRAIT_HOME3_DESC": "A stone house cut into the rock of the city of the Reach, with a forge at the back.",
+          "$BIGTRAIT_HOME4": "Proudspire Manor, Solitude",
+          "$BIGTRAIT_HOME4_DESC": "A grand house with three floors and a view of the harbour. It costs what a grand house costs."
+        },
+        "menus": [
+          {
+            "mod": "Biggie Traits",
+            "movie": "homeowner",
+            "calls": [
+              [
+                "setupButtons",
+                19,
+                18
+              ],
+              [
+                "setData",
+                "|2147483647,107374182|1,0|123456789,6172839|0,0|99999,4999"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "mortgage": {
+      "label": "Biggie Traits: the mortgage papers, time to pay (Pay sends the figures again)",
+      "data": {
+        "translations": {
+          "$Group": "Group",
+          "$TNG_ASS": "Choose a size for",
+          "$TNG_SRS": "Use a random size",
+          "$TNG_SDC": "Use the default size",
+          "$TNG_XS": "Extra Small",
+          "$TNG_S": "Small",
+          "$TNG_M": "Average",
+          "$TNG_L": "Large",
+          "$TNG_XL": "Extra Large",
+          "$PHK_M_REMOVEFACEMENU": "[ Face packs ]",
+          "$PHK_M_NEXTPAGEMENU": "Next page >>",
+          "$PHK_M_PREVIOUSPAGEMENU": "<< Previous page",
+          "$PHK_M_SEARCHFACEMENU": "Search for a face...",
+          "$PHK_M_CATEGORYMENU": "Back to the categories",
+          "$BIGTRAIT_HOME1": "Breezehome, Whiterun",
+          "$BIGTRAIT_HOME1_DESC": "A small house under Dragonsreach, with a hearth, a bed and a cellar for the cold. The cheapest house in Skyrim, and one that is always warm.",
+          "$BIGTRAIT_HOME2": "Honeyside, Riften",
+          "$BIGTRAIT_HOME2_DESC": "A cramped house in the Ragged Flagon quarter. It has a good alchemy bench, and the Guild next door is quiet if you are not on their list.",
+          "$BIGTRAIT_HOME3": "Vlindrel Hall, Markarth",
+          "$BIGTRAIT_HOME3_DESC": "A stone house cut into the rock of the city of the Reach, with a forge at the back.",
+          "$BIGTRAIT_HOME4": "Proudspire Manor, Solitude",
+          "$BIGTRAIT_HOME4_DESC": "A grand house with three floors and a view of the harbour. It costs what a grand house costs."
+        },
+        "menus": [
+          {
+            "mod": "Biggie Traits",
+            "movie": "homeownerpapers",
+            "calls": [
+              [
+                "setData",
+                10,
+                500,
+                5000,
+                1500,
+                3500,
+                36,
+                1
+              ]
+            ],
+            "paid": [
+              [
+                "setData",
+                10,
+                500,
+                5000,
+                2000,
+                3000,
+                36,
+                1
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "mortgage-paid": {
+      "label": "Biggie Traits: the papers when the debt is paid off (no Pay)",
+      "data": {
+        "translations": {
+          "$Group": "Group",
+          "$TNG_ASS": "Choose a size for",
+          "$TNG_SRS": "Use a random size",
+          "$TNG_SDC": "Use the default size",
+          "$TNG_XS": "Extra Small",
+          "$TNG_S": "Small",
+          "$TNG_M": "Average",
+          "$TNG_L": "Large",
+          "$TNG_XL": "Extra Large",
+          "$PHK_M_REMOVEFACEMENU": "[ Face packs ]",
+          "$PHK_M_NEXTPAGEMENU": "Next page >>",
+          "$PHK_M_PREVIOUSPAGEMENU": "<< Previous page",
+          "$PHK_M_SEARCHFACEMENU": "Search for a face...",
+          "$PHK_M_CATEGORYMENU": "Back to the categories",
+          "$BIGTRAIT_HOME1": "Breezehome, Whiterun",
+          "$BIGTRAIT_HOME1_DESC": "A small house under Dragonsreach, with a hearth, a bed and a cellar for the cold. The cheapest house in Skyrim, and one that is always warm.",
+          "$BIGTRAIT_HOME2": "Honeyside, Riften",
+          "$BIGTRAIT_HOME2_DESC": "A cramped house in the Ragged Flagon quarter. It has a good alchemy bench, and the Guild next door is quiet if you are not on their list.",
+          "$BIGTRAIT_HOME3": "Vlindrel Hall, Markarth",
+          "$BIGTRAIT_HOME3_DESC": "A stone house cut into the rock of the city of the Reach, with a forge at the back.",
+          "$BIGTRAIT_HOME4": "Proudspire Manor, Solitude",
+          "$BIGTRAIT_HOME4_DESC": "A grand house with three floors and a view of the harbour. It costs what a grand house costs."
+        },
+        "menus": [
+          {
+            "mod": "Biggie Traits",
+            "movie": "homeownerpapers",
+            "calls": [
+              [
+                "setData",
+                10,
+                500,
+                5000,
+                5000,
+                0,
+                0,
+                1
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "mortgage-stress": {
+      "label": "Biggie Traits: the papers with very large figures",
+      "data": {
+        "translations": {
+          "$Group": "Group",
+          "$TNG_ASS": "Choose a size for",
+          "$TNG_SRS": "Use a random size",
+          "$TNG_SDC": "Use the default size",
+          "$TNG_XS": "Extra Small",
+          "$TNG_S": "Small",
+          "$TNG_M": "Average",
+          "$TNG_L": "Large",
+          "$TNG_XL": "Extra Large",
+          "$PHK_M_REMOVEFACEMENU": "[ Face packs ]",
+          "$PHK_M_NEXTPAGEMENU": "Next page >>",
+          "$PHK_M_PREVIOUSPAGEMENU": "<< Previous page",
+          "$PHK_M_SEARCHFACEMENU": "Search for a face...",
+          "$PHK_M_CATEGORYMENU": "Back to the categories",
+          "$BIGTRAIT_HOME1": "Breezehome, Whiterun",
+          "$BIGTRAIT_HOME1_DESC": "A small house under Dragonsreach, with a hearth, a bed and a cellar for the cold. The cheapest house in Skyrim, and one that is always warm.",
+          "$BIGTRAIT_HOME2": "Honeyside, Riften",
+          "$BIGTRAIT_HOME2_DESC": "A cramped house in the Ragged Flagon quarter. It has a good alchemy bench, and the Guild next door is quiet if you are not on their list.",
+          "$BIGTRAIT_HOME3": "Vlindrel Hall, Markarth",
+          "$BIGTRAIT_HOME3_DESC": "A stone house cut into the rock of the city of the Reach, with a forge at the back.",
+          "$BIGTRAIT_HOME4": "Proudspire Manor, Solitude",
+          "$BIGTRAIT_HOME4_DESC": "A grand house with three floors and a view of the harbour. It costs what a grand house costs."
+        },
+        "menus": [
+          {
+            "mod": "Biggie Traits",
+            "movie": "homeownerpapers",
+            "calls": [
+              [
+                "setData",
+                2147483647,
+                2147483647,
+                2147483647,
+                2147483647,
+                2147483647,
+                36,
+                1
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "uilib-list": {
+      "label": "VioLens: a list of kill-move modes from its config, the second active and the first the default",
+      "data": {
+        "translations": {
+          "$Group": "Group",
+          "$TNG_ASS": "Choose a size for",
+          "$TNG_SRS": "Use a random size",
+          "$TNG_SDC": "Use the default size",
+          "$TNG_XS": "Extra Small",
+          "$TNG_S": "Small",
+          "$TNG_M": "Average",
+          "$TNG_L": "Large",
+          "$TNG_XL": "Extra Large",
+          "$PHK_M_REMOVEFACEMENU": "[ Face packs ]",
+          "$PHK_M_NEXTPAGEMENU": "Next page >>",
+          "$PHK_M_PREVIOUSPAGEMENU": "<< Previous page",
+          "$PHK_M_SEARCHFACEMENU": "Search for a face...",
+          "$PHK_M_CATEGORYMENU": "Back to the categories"
+        },
+        "menus": [
+          {
+            "mod": "VioLens",
+            "movie": "uilib_1_listmenu",
+            "calls": [
+              [
+                "initListData",
+                "Always",
+                "Often (75%)",
+                "Sometimes (50%)",
+                "Rarely (25%)",
+                "Never",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "initListParams",
+                "Kill move chance",
+                1,
+                0
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "uilib-nostart": {
+      "label": "Fertility Mode: a list with no active entry and no default (the mod gave -1 and -1)",
+      "data": {
+        "translations": {
+          "$Group": "Group",
+          "$TNG_ASS": "Choose a size for",
+          "$TNG_SRS": "Use a random size",
+          "$TNG_SDC": "Use the default size",
+          "$TNG_XS": "Extra Small",
+          "$TNG_S": "Small",
+          "$TNG_M": "Average",
+          "$TNG_L": "Large",
+          "$TNG_XL": "Extra Large",
+          "$PHK_M_REMOVEFACEMENU": "[ Face packs ]",
+          "$PHK_M_NEXTPAGEMENU": "Next page >>",
+          "$PHK_M_PREVIOUSPAGEMENU": "<< Previous page",
+          "$PHK_M_SEARCHFACEMENU": "Search for a face...",
+          "$PHK_M_CATEGORYMENU": "Back to the categories"
+        },
+        "menus": [
+          {
+            "mod": "Fertility Mode",
+            "movie": "uilib_1_listmenu",
+            "calls": [
+              [
+                "initListData",
+                "21 days",
+                "28 days",
+                "35 days",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "initListParams",
+                "$Cycle length",
+                -1,
+                -1
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "uilib-empty": {
+      "label": "UILib: a list the mod sent no options for",
+      "data": {
+        "translations": {
+          "$Group": "Group",
+          "$TNG_ASS": "Choose a size for",
+          "$TNG_SRS": "Use a random size",
+          "$TNG_SDC": "Use the default size",
+          "$TNG_XS": "Extra Small",
+          "$TNG_S": "Small",
+          "$TNG_M": "Average",
+          "$TNG_L": "Large",
+          "$TNG_XL": "Extra Large",
+          "$PHK_M_REMOVEFACEMENU": "[ Face packs ]",
+          "$PHK_M_NEXTPAGEMENU": "Next page >>",
+          "$PHK_M_PREVIOUSPAGEMENU": "<< Previous page",
+          "$PHK_M_SEARCHFACEMENU": "Search for a face...",
+          "$PHK_M_CATEGORYMENU": "Back to the categories"
+        },
+        "menus": [
+          {
+            "mod": "A mod",
+            "movie": "uilib_1_listmenu",
+            "calls": [
+              [
+                "initListData",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "initListParams",
+                "Nothing to choose",
+                -1,
+                -1
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "uilib-stress": {
+      "label": "UILib: 120 options, long ones, a title as long as a sentence, the start far down",
+      "data": {
+        "translations": {
+          "$Group": "Group",
+          "$TNG_ASS": "Choose a size for",
+          "$TNG_SRS": "Use a random size",
+          "$TNG_SDC": "Use the default size",
+          "$TNG_XS": "Extra Small",
+          "$TNG_S": "Small",
+          "$TNG_M": "Average",
+          "$TNG_L": "Large",
+          "$TNG_XL": "Extra Large",
+          "$PHK_M_REMOVEFACEMENU": "[ Face packs ]",
+          "$PHK_M_NEXTPAGEMENU": "Next page >>",
+          "$PHK_M_PREVIOUSPAGEMENU": "<< Previous page",
+          "$PHK_M_SEARCHFACEMENU": "Search for a face...",
+          "$PHK_M_CATEGORYMENU": "Back to the categories"
+        },
+        "menus": [
+          {
+            "mod": "A mod",
+            "movie": "uilib_1_listmenu",
+            "calls": [
+              [
+                "initListData",
+                "An option so long that it does not fit its row at any width: choose it if you want the whole of this text to be read out in full beneath the list",
+                "Option 1 with a longer name ",
+                "Option 2",
+                "Option 3",
+                "Option 4",
+                "Option 5",
+                "Option 6",
+                "Option 7",
+                "Option 8 with a longer name xxxxxxx",
+                "Option 9",
+                "Option 10",
+                "Option 11",
+                "Option 12",
+                "Option 13",
+                "Option 14",
+                "Option 15 with a longer name xxxxxxxxxxxxxx",
+                "Option 16",
+                "Option 17",
+                "Option 18",
+                "Option 19",
+                "Option 20",
+                "Option 21",
+                "Option 22 with a longer name xxxxxxxxxxxxxxxxxxxxx",
+                "Option 23",
+                "Option 24",
+                "Option 25",
+                "Option 26",
+                "Option 27",
+                "Option 28",
+                "Option 29 with a longer name xxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+                "Option 30",
+                "Option 31",
+                "Option 32",
+                "Option 33",
+                "Option 34",
+                "Option 35",
+                "Option 36 with a longer name xxxxx",
+                "Option 37",
+                "Option 38",
+                "Option 39",
+                "Option 40",
+                "Option 41",
+                "Option 42",
+                "Option 43 with a longer name xxxxxxxxxxxx",
+                "Option 44",
+                "Option 45",
+                "Option 46",
+                "Option 47",
+                "Option 48",
+                "Option 49",
+                "Option 50 with a longer name xxxxxxxxxxxxxxxxxxx",
+                "Option 51",
+                "Option 52",
+                "Option 53",
+                "Option 54",
+                "Option 55",
+                "Option 56",
+                "Option 57 with a longer name xxxxxxxxxxxxxxxxxxxxxxxxxx",
+                "Option 58",
+                "Option 59",
+                "Option 60",
+                "Option 61",
+                "Option 62",
+                "Option 63",
+                "Option 64 with a longer name xxx",
+                "Option 65",
+                "Option 66",
+                "Option 67",
+                "Option 68",
+                "Option 69",
+                "Option 70",
+                "Option 71 with a longer name xxxxxxxxxx",
+                "Option 72",
+                "Option 73",
+                "Option 74",
+                "Option 75",
+                "Option 76",
+                "Option 77",
+                "Option 78 with a longer name xxxxxxxxxxxxxxxxx",
+                "Option 79",
+                "Option 80",
+                "Option 81",
+                "Option 82",
+                "Option 83",
+                "Option 84",
+                "Option 85 with a longer name xxxxxxxxxxxxxxxxxxxxxxxx",
+                "Option 86",
+                "Option 87",
+                "Option 88",
+                "Option 89",
+                "Option 90",
+                "Option 91",
+                "Option 92 with a longer name x",
+                "Option 93",
+                "Option 94",
+                "Option 95",
+                "Option 96",
+                "Option 97",
+                "Option 98",
+                "Option 99 with a longer name xxxxxxxx",
+                "Option 100",
+                "Option 101",
+                "Option 102",
+                "Option 103",
+                "Option 104",
+                "Option 105",
+                "Option 106 with a longer name xxxxxxxxxxxxxxx",
+                "Option 107",
+                "Option 108",
+                "Option 109",
+                "Option 110",
+                "Option 111",
+                "Option 112",
+                "Option 113 with a longer name xxxxxxxxxxxxxxxxxxxxxx",
+                "Option 114",
+                "Option 115",
+                "Option 116",
+                "Option 117",
+                "Option 118",
+                "Option 119",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "initListParams",
+                "A very long title that a mod author wrote to explain what the player is being asked, in words that would fit a sentence and not a heading",
+                90,
+                3
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "uilib-text": {
+      "label": "UILib: the text prompt of a config page, with a title and a start text",
+      "data": {
+        "translations": {
+          "$Group": "Group",
+          "$TNG_ASS": "Choose a size for",
+          "$TNG_SRS": "Use a random size",
+          "$TNG_SDC": "Use the default size",
+          "$TNG_XS": "Extra Small",
+          "$TNG_S": "Small",
+          "$TNG_M": "Average",
+          "$TNG_L": "Large",
+          "$TNG_XL": "Extra Large",
+          "$PHK_M_REMOVEFACEMENU": "[ Face packs ]",
+          "$PHK_M_NEXTPAGEMENU": "Next page >>",
+          "$PHK_M_PREVIOUSPAGEMENU": "<< Previous page",
+          "$PHK_M_SEARCHFACEMENU": "Search for a face...",
+          "$PHK_M_CATEGORYMENU": "Back to the categories"
+        },
+        "menus": [
+          {
+            "mod": "VioLens",
+            "movie": "uilib_1_textinputmenu",
+            "calls": [
+              [
+                "initData",
+                "Name this preset",
+                "My preset"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "uilib-text-empty": {
+      "label": "UILib: the same, empty (Accept is allowed empty)",
+      "data": {
+        "translations": {
+          "$Group": "Group",
+          "$TNG_ASS": "Choose a size for",
+          "$TNG_SRS": "Use a random size",
+          "$TNG_SDC": "Use the default size",
+          "$TNG_XS": "Extra Small",
+          "$TNG_S": "Small",
+          "$TNG_M": "Average",
+          "$TNG_L": "Large",
+          "$TNG_XL": "Extra Large",
+          "$PHK_M_REMOVEFACEMENU": "[ Face packs ]",
+          "$PHK_M_NEXTPAGEMENU": "Next page >>",
+          "$PHK_M_PREVIOUSPAGEMENU": "<< Previous page",
+          "$PHK_M_SEARCHFACEMENU": "Search for a face...",
+          "$PHK_M_CATEGORYMENU": "Back to the categories"
+        },
+        "menus": [
+          {
+            "mod": "Fertility Mode",
+            "movie": "uilib_1_textinputmenu",
+            "calls": [
+              [
+                "initData",
+                "$Enter_Name",
+                ""
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "uilib-text-stress": {
+      "label": "UILib: a very long title and start text",
+      "data": {
+        "translations": {
+          "$Group": "Group",
+          "$TNG_ASS": "Choose a size for",
+          "$TNG_SRS": "Use a random size",
+          "$TNG_SDC": "Use the default size",
+          "$TNG_XS": "Extra Small",
+          "$TNG_S": "Small",
+          "$TNG_M": "Average",
+          "$TNG_L": "Large",
+          "$TNG_XL": "Extra Large",
+          "$PHK_M_REMOVEFACEMENU": "[ Face packs ]",
+          "$PHK_M_NEXTPAGEMENU": "Next page >>",
+          "$PHK_M_PREVIOUSPAGEMENU": "<< Previous page",
+          "$PHK_M_SEARCHFACEMENU": "Search for a face...",
+          "$PHK_M_CATEGORYMENU": "Back to the categories"
+        },
+        "menus": [
+          {
+            "mod": "A mod",
+            "movie": "uilib_1_textinputmenu",
+            "calls": [
+              [
+                "initData",
+                "A very long title that a mod author wrote to explain what the player is being asked for in this field, and then some more",
+                "<font color='#ff0000'>Visions</font> <font color='#ff0000'>Visions</font> <font color='#ff0000'>Visions</font> <font color='#ff0000'>Visions</font> <font color='#ff0000'>Visions</font> <font color='#ff0000'>Visions</font> <font color='#ff0000'>Visions</font> <font color='#ff0000'>Visions</font> "
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

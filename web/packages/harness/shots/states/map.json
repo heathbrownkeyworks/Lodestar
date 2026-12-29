@@ -1,0 +1,13 @@
+[
+  {"name": "01-world", "scenario": "typical", "backdrop": "tundra", "sizes": ["1080", "1440", "wide"]},
+  {"name": "02-world-snow", "scenario": "typical", "backdrop": "snow"},
+  {"name": "03-date-set", "scenario": "typical", "keys": "event:date,wait:400", "backdrop": "dungeon"},
+  {"name": "10-local", "scenario": "local", "backdrop": "dungeon"},
+  {"name": "11-search", "scenario": "search", "backdrop": "snow"},
+  {"name": "20-pad", "scenario": "pad", "backdrop": "tundra", "sizes": ["1080", "1440", "wide"]},
+  {"name": "21-pad-local", "scenario": "pad", "keys": "event:local,wait:400", "backdrop": "snow"},
+  {"name": "22-pad-search", "scenario": "pad", "keys": "event:search,wait:400", "backdrop": "tundra"},
+  {"name": "30-empty", "scenario": "empty", "backdrop": "snow"},
+  {"name": "40-stress", "scenario": "stress", "backdrop": "snow", "sizes": ["1080", "1440", "wide"]},
+  {"name": "41-stress-date", "scenario": "stress", "keys": "event:date,wait:400", "backdrop": "tundra"}
+]

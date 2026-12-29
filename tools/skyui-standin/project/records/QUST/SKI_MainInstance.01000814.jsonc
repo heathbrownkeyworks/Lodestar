@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/record-manifest.schema.json",
+  "compressed": false,
+  "editor_id": "SKI_MainInstance",
+  "form_id": "01000814",
+  "form_key": "000814:SkyUI_SE.esp",
+  "group_path": [
+    {
+      "group_type": "Top",
+      "label_hex": "51555354",
+      "label_type": "QUST",
+      "stamp": 9009,
+      "unknown": 0,
+      "unknown2": 0,
+      "version": 0
+    }
+  ],
+  "header": {
+    "data_size": 144,
+    "flags": 0,
+    "revision": 0,
+    "unknown": 1,
+    "version": 44
+  },
+  "raw_record": "raw/records/QUST/SKI_MainInstance.01000814.bin",
+  "record_type": "QUST",
+  "semantic_status": "raw_only"
+}

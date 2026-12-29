@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fomod>
+  <Name>Lodestar - Photo Mode Patch</Name>
+  <Author>ColdSun</Author>
+  <Version>0.95.0</Version>
+  <Website>https://www.coldsunscreations.com</Website>
+  <Description>Lodestar UI theme pack for powerofthree's Photo Mode (all 5 Lodestar themes). Requires Photo Mode and ImGui Icons.</Description>
+</fomod>
