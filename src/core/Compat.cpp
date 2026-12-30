@@ -72,6 +72,19 @@ namespace Lodestar::Core::Compat
         env.mcmHelperDllLoaded = REX::W32::GetModuleHandleW(L"MCMHelper.dll") != nullptr;
         env.mcmRecorderPlugin = IsPluginActive(data, "MCMRecorder.esp");
         env.looseCraftingSwf = std::filesystem::exists(dataDir / L"Interface" / L"craftingmenu.swf", ec);
+        static constexpr std::array<const char*, 5> kSkyUiMenuSwfs{
+            "inventorymenu.swf",
+            "magicmenu.swf",
+            "containermenu.swf",
+            "bartermenu.swf",
+            "giftmenu.swf",
+        };
+        for (const char* swf : kSkyUiMenuSwfs) {
+            if (std::filesystem::exists(dataDir / L"Interface" / swf, ec)) {
+                env.looseSkyUiSwfs.emplace_back(swf);
+            }
+        }
+        env.moreHudInventoryDllLoaded = REX::W32::GetModuleHandleW(L"AHZmoreHUDInventory.dll") != nullptr;
         env.trueHudDllPresent = Core::TrueHud::RealDllPresent();
         env.skyMessageRealDllLoaded = Message::SkyMessage::RealDllLoaded();
         env.moreInformativeConsoleDllLoaded = REX::W32::GetModuleHandleW(L"MoreInformativeConsole.dll") != nullptr;

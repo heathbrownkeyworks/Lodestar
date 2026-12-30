@@ -163,3 +163,36 @@ TEST_CASE("compat: MoreInformativeConsole.dll is flagged as a warning")
     CHECK(warnings[0].severity == "warning");
     CHECK(warnings[0].detail.find("MoreInformativeConsole.dll") != std::string::npos);
 }
+
+TEST_CASE("compat: loose SkyUI menu SWFs are flagged as an error (ISS-0092)")
+{
+    Environment single;
+    single.skyuiStandInPlugin = true;
+    single.looseSkyUiSwfs = { "inventorymenu.swf" };
+    const auto w1 = Evaluate(single);
+    REQUIRE(w1.size() == 1);
+    CHECK(w1[0].id == "skyui-swfs");
+    CHECK(w1[0].severity == "error");
+    CHECK(w1[0].detail.find("inventorymenu.swf") != std::string::npos);
+
+    Environment multi;
+    multi.skyuiStandInPlugin = true;
+    multi.looseSkyUiSwfs = { "inventorymenu.swf", "magicmenu.swf" };
+    const auto w2 = Evaluate(multi);
+    REQUIRE(w2.size() == 1);
+    CHECK(w2[0].id == "skyui-swfs");
+    CHECK(w2[0].detail.find("inventorymenu.swf") != std::string::npos);
+    CHECK(w2[0].detail.find("magicmenu.swf") != std::string::npos);
+}
+
+TEST_CASE("compat: AHZmoreHUDInventory.dll is flagged as a warning (ISS-0092)")
+{
+    Environment env;
+    env.skyuiStandInPlugin = true;
+    env.moreHudInventoryDllLoaded = true;
+    const auto warnings = Evaluate(env);
+    REQUIRE(warnings.size() == 1);
+    CHECK(warnings[0].id == "morehud-inventory");
+    CHECK(warnings[0].severity == "warning");
+    CHECK(warnings[0].detail.find("AHZmoreHUDInventory.dll") != std::string::npos);
+}

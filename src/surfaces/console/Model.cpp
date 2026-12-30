@@ -326,7 +326,7 @@ namespace Lodestar::Console::Model
             trimmed = trimmed.substr(0, end);
         }
         const std::string lower = ToLower(trimmed);
-        return lower == "prid" || lower == "pickrefbyid";
+        return lower == "prid" || lower == "pickrefbyid" || lower == "bat";
     }
 
     std::optional<std::uint32_t> ParseSelectCommandFormId(std::string_view a_cmd)

@@ -145,6 +145,7 @@ namespace Lodestar::Saves
             std::int32_t  asked = -1;     // the row the game was asked whether it may load (IsOKtoLoad)
             std::int32_t  mayLoad = -1;   // the row the game said it may (ConfirmOKToLoad)
             std::int32_t  detail = -1;    // the row the game was last asked to read the save of (PrepSaveGameScreenshot)
+            bool          retryAllWithMaxId = false;  // retry All Characters with 0xFFFFFFFF if undefined id returned 0 saves
         };
 
         struct Panel;

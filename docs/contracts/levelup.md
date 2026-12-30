@@ -43,8 +43,8 @@ There is no `update`: the plugin never sends one for this view.
 
 #### The fields of `state`
 
-Sent since 2026-11-22, all but `perks`, and not yet seen in the game. `level` is the player's level and one
-more, on the belief that the game raises the level once the choice is made: check it on the first level taken.
+Sent since 2026-11-22, all but `perks`. Skyrim has already incremented the player's level by the time
+`LevelUpMenu` opens, so `level` is sent as `player->GetLevel()` directly (fixed for ISS-0093).
 
 Fields of `state` the page reads when they are there. Each stands alone: the page shows what it is told and
 leaves out the rest, so the plugin can send any of them without the others. A field that is not a number is

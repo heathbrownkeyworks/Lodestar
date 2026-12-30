@@ -934,14 +934,67 @@ namespace Lodestar::Mcm
             return json;
         }
 
+        // Falls back to the Journal Menu's Scaleform GFxTranslator for mods (e.g. DBReV, ISS-0091) that install
+        // a per-movie JSON translator on Journal Menu instead of overriding the global loader translator.
+        std::optional<std::string> TranslateViaJournalMenu(std::string_view a_key)
+        {
+            if (a_key.empty()) {
+                return std::nullopt;
+            }
+            auto*      ui = RE::UI::GetSingleton();
+            const auto menu = ui ? ui->GetMenu(RE::JournalMenu::MENU_NAME) : nullptr;
+            auto*      movie = menu ? menu->uiMovie.get() : nullptr;
+            if (!movie) {
+                return std::nullopt;
+            }
+            // Do NOT use GetState<GFxTranslator>(): CommonLibSSE-NG unconditionally calls Release() on null.
+            auto* raw = movie->GetStateAddRef<RE::GFxTranslator>(RE::GFxState::StateType::kTranslator);
+            if (!raw) {
+                return std::nullopt;
+            }
+            RE::GPtr<RE::GFxTranslator> translator(raw);
+            raw->Release();
+
+            const int wideLen = ::MultiByteToWideChar(CP_UTF8, 0, a_key.data(), static_cast<int>(a_key.size()), nullptr, 0);
+            if (wideLen <= 0) {
+                return std::nullopt;
+            }
+            std::wstring wideKey(static_cast<std::size_t>(wideLen), L'\0');
+            ::MultiByteToWideChar(CP_UTF8, 0, a_key.data(), static_cast<int>(a_key.size()), wideKey.data(), wideLen);
+
+            RE::GFxWStringBuffer::Reserve<512> reserve;
+            RE::GFxWStringBuffer               buffer(reserve);
+            RE::GFxTranslator::TranslateInfo   info;
+            info.key = wideKey.c_str();
+            info.result = &buffer;
+            info.instanceName = "";
+            info.flags = RE::GFxTranslator::TranslateInfo::Flag::kNone;
+            translator->Translate(&info);
+            if (buffer.empty() || !buffer.c_str()) {
+                return std::nullopt;
+            }
+
+            const std::wstring_view outWide(buffer.c_str(), buffer.size());
+            const int utf8Len = ::WideCharToMultiByte(CP_UTF8, 0, outWide.data(), static_cast<int>(outWide.size()), nullptr, 0, nullptr, nullptr);
+            if (utf8Len <= 0) {
+                return std::nullopt;
+            }
+            std::string outUtf8(static_cast<std::size_t>(utf8Len), '\0');
+            ::WideCharToMultiByte(CP_UTF8, 0, outWide.data(), static_cast<int>(outWide.size()), outUtf8.data(), utf8Len, nullptr, nullptr);
+            if (outUtf8.empty() || outUtf8 == a_key) {
+                return std::nullopt;
+            }
+            return outUtf8;
+        }
+
         std::string Translated(const std::string& a_text)
         {
             return TranslateText(a_text, [](std::string_view a_key) -> std::optional<std::string> {
                 std::string result;
-                if (SKSE::Translation::Translate(std::string{ a_key }, result) && !result.empty()) {
+                if (SKSE::Translation::Translate(std::string{ a_key }, result) && !result.empty() && result != a_key) {
                     return result;
                 }
-                return std::nullopt;
+                return TranslateViaJournalMenu(a_key);
             });
         }
 

@@ -102,4 +102,18 @@ namespace Lodestar::RaceMenu::HeadLookRules
         }
         return out;
     }
+
+    // Converts a base heading angle (Skyrim's clockwise data.angle.z in radians) and a signed RMB turn
+    // offset (counter-clockwise degrees, matching ApplyYawDegrees) into a normalized heading in [0, 2*pi).
+    [[nodiscard]] inline float TurnedHeadingRadians(float a_baseAngleZ, double a_turnedDegrees)
+    {
+        constexpr double kPi = 3.14159265358979323846;
+        constexpr double kTwoPi = 2.0 * kPi;
+        double           angle = static_cast<double>(a_baseAngleZ) - a_turnedDegrees * (kPi / 180.0);
+        angle = std::fmod(angle, kTwoPi);
+        if (angle < 0.0) {
+            angle += kTwoPi;
+        }
+        return static_cast<float>(angle);
+    }
 }

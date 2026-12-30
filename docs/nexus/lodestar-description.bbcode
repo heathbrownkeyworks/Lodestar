@@ -46,7 +46,7 @@ Every individual screen and HUD element has its own on/off switch in [color=#fbb
 
 Lodestar also ships two tiny ESL-flagged stand-in plugins: [font=Courier New]SkyUI_SE.esp[/font] and [font=Courier New]MCMHelper.esp[/font]. They use zero plugin slots and satisfy mods that check for SkyUI or MCM Helper as masters or via quest FormIDs, while running Lodestar's own native C++ MCM instead of SkyUI scripts. On launch, a built-in startup compatibility checker warns you right on the Main Menu if conflicting plugins, DLLs, or leftover legacy SWF files are still active.
 
-[color=#b8a285][b]Beta notice:[/b] This 0.97.5 release is the first public beta. It has been heavily tested across long play sessions, but your load order is unique. Please install it in a separate profile, start a [b]new game[/b], and report bugs with logs at [url=https://www.coldsunscreations.com]coldsunscreations.com[/url].[/color]
+[color=#b8a285][b]Beta notice:[/b] This 0.98.0 release is an early access public beta. It has been heavily tested across long play sessions, but your load order is unique. Please install it in a separate profile, start a [b]new game[/b], and report bugs with logs at [url=https://www.coldsunscreations.com]coldsunscreations.com[/url].[/color]
 
 
 [center][color=#382c1f]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[/color][/center]
@@ -333,7 +333,7 @@ Disable these mods in your Lodestar profile before launching. Leaving replaced U
 [*]Sovngarde - A Nordic Font, FONTS, and other Scaleform [font=Courier New]fontconfig.txt[/font] / [font=Courier New]fonts_*.swf[/font] replacers (Lodestar bundles offline fonts for every theme)[/*]
 [/list]
 
-[color=#b8a285][b]Watch out for leftover loose SWF files:[/b] If a legacy UI overhaul leaves behind [font=Courier New]Data/Interface/craftingmenu.swf[/font] without [font=Courier New]SkyUI_SE.bsa[/font], crafting stations may refuse to open. Lodestar's startup checker flags this automatically.[/color]
+[color=#b8a285][b]Watch out for leftover loose SWF files:[/b] If a legacy UI overhaul leaves behind [font=Courier New]Data/Interface/craftingmenu.swf[/font], [font=Courier New]inventorymenu.swf[/font], or other SkyUI menu SWFs without [font=Courier New]SkyUI_SE.bsa[/font], crafting stations may refuse to open or menus may crash. In MO2, check the right-pane [b]Data[/b] tab under [font=Courier New]Interface[/font] to see which mod owns a loose file. Lodestar's startup checker flags these automatically.[/color]
 
 
 [center][color=#382c1f]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[/color][/center]
@@ -384,8 +384,8 @@ Make sure you started a [b]new game[/b]. Existing saves created with SkyUI insta
 [color=#fbbf24][b]I see compatibility warnings on the Main Menu[/b][/color]
 Disable the flagged conflicting mod in your mod manager (or enable Lodestar's stand-in [font=Courier New]SkyUI_SE.esp[/font] if it warns that it is missing), then relaunch.
 
-[color=#fbbf24][b]Crafting stations do not open[/b][/color]
-Check your Data folder (and MO2/Vortex overrides) for a leftover loose [font=Courier New]Data/Interface/craftingmenu.swf[/font] from an old UI overhaul such as Dear Diary, Untarnished UI, or Nordic UI. Disable that mod or hide that file.
+[color=#fbbf24][b]Crafting stations do not open or Inventory crashes on open[/b][/color]
+Check your Data folder — or in MO2, open the right-pane [b]Data[/b] tab and expand [font=Courier New]Interface[/font] — for leftover loose [font=Courier New]craftingmenu.swf[/font], [font=Courier New]inventorymenu.swf[/font], or other SkyUI menu SWFs from an old UI overhaul such as Dear Diary, Untarnished UI, or Nordic UI. Disable that mod or hide those files, and make sure [font=Courier New]AHZmoreHUDInventory.dll[/font] (moreHUD Inventory Edition) is disabled.
 
 [color=#fbbf24][b]A mod's MCM is missing[/b][/color]
 Confirm Lodestar's stand-in [font=Courier New]SkyUI_SE.esp[/font] is enabled in your plugin list, and check that the original [font=Courier New]MCMHelper.dll[/font] is disabled.
@@ -402,5 +402,7 @@ Please do not use the Nexus comments section or Nexus's own bug tracker - I do n
 [color=#b8a285]Created by[/color] [color=#f59e0b]ColdSun[/color]
 [color=#b8a285]Developed by an engineer with 35 years of experience in the field
 All DLLs included with Lodestar are digitally signed
+Source Code: [url=https://github.com/heathbrownkeyworks/Lodestar]github.com/heathbrownkeyworks/Lodestar[/url]
+License: [url=https://github.com/heathbrownkeyworks/Lodestar/blob/main/LICENSE]GPL-3.0-or-later[/url], with the mod API header under MIT
 Website & Issue Tracker: [url=https://www.coldsunscreations.com]coldsunscreations.com[/url]
 Built with CommonLibSSE-NG | Magelight UI | Svelte 5 | C++23[/color][/center]

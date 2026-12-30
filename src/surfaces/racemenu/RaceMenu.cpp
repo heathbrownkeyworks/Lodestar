@@ -39,12 +39,10 @@ namespace Lodestar::RaceMenu
         std::atomic_bool g_open{ false };
         std::atomic_bool g_holdStillActive{ false };
         std::atomic<int> g_freezeGraceFrames{ 0 };
-        void             EnforceTurnFrame();
 
         // RaceSexMenu::AdvanceMovie hook: keep the shadowed racesex_menu.swf hidden on every frame before
         // Scaleform renders it (while Sculpt is not active), so the old RaceMenu UI never flashes on open,
-        // when closing Console after showracemenu, or while the hibernated Lodestar view wakes up. Also
-        // re-asserts Lodestar's root rotation each frame so actor/anim ticks cannot snap back during RMB turn.
+        // when closing Console after showracemenu, or while the hibernated Lodestar view wakes up.
         constexpr std::size_t kAdvanceMovie = 0x5;
         void                  AdvanceThunk(RE::RaceSexMenu* a_this, float a_interval, std::uint32_t a_currentTime);
         REL::Relocation<decltype(&AdvanceThunk)> g_advance;
@@ -58,9 +56,6 @@ namespace Lodestar::RaceMenu
                 if (a_this->uiMovie->GetVariable(&visible, "_root._visible") && visible.IsBool() && visible.GetBool()) {
                     a_this->uiMovie->SetVariable("_root._visible", RE::GFxValue{ false });
                 }
-            }
-            if (g_open.load(std::memory_order_relaxed)) {
-                EnforceTurnFrame();
             }
         }
 
@@ -183,10 +178,10 @@ namespace Lodestar::RaceMenu
         // The stage as the page has it.
         Core::Json g_stage = Core::Json::object();
 
-        // The player's turn: the rotation when the menu opened, and how far it is turned since, in degrees.
-        std::array<float, 9> g_rotation0{};
-        bool                 g_rotationRead = false;
-        double               g_turned = 0.0;
+        // The player's turn: the heading when the menu opened, and how far it is turned since, in degrees.
+        float  g_angleZ0 = 0.0f;
+        bool   g_rotationRead = false;
+        double g_turned = 0.0;
 
         // Independent head look state (UI thread). Uses native AIProcess headtracking normally, and direct
         // neck/head bone rotation while Hold Still freezes the animation graph.
@@ -1011,32 +1006,20 @@ namespace Lodestar::RaceMenu
         void ApplyTurnRotation()
         {
             auto* player = RE::PlayerCharacter::GetSingleton();
-            auto* root = player ? player->Get3D(false) : nullptr;
-            if (!root) {
+            if (!player) {
                 return;
             }
             if (!g_rotationRead) {
-                for (int r = 0; r < 3; ++r) {
-                    for (int c = 0; c < 3; ++c) {
-                        g_rotation0[static_cast<std::size_t>(r * 3 + c)] = root->local.rotate.entry[r][c];
-                    }
-                }
+                g_angleZ0 = player->GetAngleZ();
                 g_rotationRead = true;
             }
-            const auto rotated = HeadLookRules::ApplyYawDegrees(g_rotation0, g_turned);
-            for (int r = 0; r < 3; ++r) {
-                for (int c = 0; c < 3; ++c) {
-                    root->local.rotate.entry[r][c] = rotated[static_cast<std::size_t>(r * 3 + c)];
+            const float targetZ = HeadLookRules::TurnedHeadingRadians(g_angleZ0, g_turned);
+            player->SetAngle(RE::NiPoint3{ player->data.angle.x, player->data.angle.y, targetZ });
+            if (g_holdStillActive.load(std::memory_order_relaxed)) {
+                if (auto* root = player->Get3D(false)) {
+                    RE::NiUpdateData data{};
+                    root->UpdateWorldData(&data);
                 }
-            }
-            RE::NiUpdateData data{};
-            root->UpdateWorldData(&data);
-        }
-
-        void EnforceTurnFrame()
-        {
-            if (g_rotationRead && g_turned != 0.0) {
-                ApplyTurnRotation();
             }
         }
 
@@ -1408,6 +1391,7 @@ namespace Lodestar::RaceMenu
                 g_turned = 0.0;
                 ApplyTurnRotation();
             }
+            g_rotationRead = false;
         }
 
         // The player's view was first person when the menu was built (Build). The game takes the player back to

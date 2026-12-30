@@ -355,6 +355,7 @@ namespace Lodestar::MainMenu
 
         std::atomic<PickKind>      g_pickKind{ PickKind::kNone };
         std::atomic<std::uint32_t> g_pickId{ 0 };
+        std::atomic_bool           g_hasPickId{ false };
 
         // The movie's answers to the game that are listened to, in the order of Told, and whether all are.
         std::atomic_bool g_tapped[std::size(kHeard)]{};
@@ -365,6 +366,7 @@ namespace Lodestar::MainMenu
         std::string                  g_version;               // as the game gave it to the movie
         Core::Json                   g_last;                  // the save Continue loads (Saves::Last)
         std::uint32_t                g_lastCharacter = 0;     // whose it is
+        bool                         g_lastHasCharacter = false;
         bool                         g_stale = true;          // it has to be looked for again
         Core::Json                   g_lastGameCharacters;    // last raw PopulateCharacterList rows
         std::optional<std::uint32_t> g_activeCharacter;       // std::nullopt = "all"
@@ -406,15 +408,18 @@ namespace Lodestar::MainMenu
         }
 
         // The save Continue loads, and in a_character whose it is.
-        Core::Json Last(std::uint32_t* a_character = nullptr)
+        Core::Json Last(std::uint32_t* a_character = nullptr, bool* a_hasCharacter = nullptr)
         {
             const std::scoped_lock lock{ g_lock };
             if (g_stale) {
-                g_last = Saves::Last(g_lastCharacter);
+                g_last = Saves::Last(g_lastCharacter, 320, &g_lastHasCharacter);
                 g_stale = false;
             }
             if (a_character) {
                 *a_character = g_lastCharacter;
+            }
+            if (a_hasCharacter) {
+                *a_hasCharacter = g_lastHasCharacter;
             }
             return g_last;
         }
@@ -526,6 +531,7 @@ namespace Lodestar::MainMenu
                 g_pending = Pending::kNothing;
                 g_pickKind = PickKind::kNone;
                 g_pickId = 0;
+                g_hasPickId = false;
                 g_given = false;
                 g_leaving = false;
                 Atmosphere::SetDimmed(false);
@@ -541,6 +547,7 @@ namespace Lodestar::MainMenu
             g_pending = Pending::kNothing;
             g_pickKind = PickKind::kNone;
             g_pickId = 0;
+            g_hasPickId = false;
             g_saves.Reset();
             Atmosphere::SetDimmed(false);
             g_shell.GiveBack();
@@ -688,8 +695,9 @@ namespace Lodestar::MainMenu
                 {
                     const auto kind = g_pickKind.exchange(PickKind::kNone);
                     const auto wantedId = g_pickId.exchange(0);
+                    const bool hasWantedId = g_hasPickId.exchange(false);
                     if (kind != PickKind::kNone) {
-                        SKSE::GetTaskInterface()->AddTask([kind, wantedId] {
+                        SKSE::GetTaskInterface()->AddTask([kind, wantedId, hasWantedId] {
                             const auto gameRows = g_saves.SnapshotRows();
                             {
                                 const std::scoped_lock lock{ g_lock };
@@ -707,7 +715,7 @@ namespace Lodestar::MainMenu
                                 return;
                             }
                             std::optional<std::uint32_t> picked;
-                            if (wantedId != 0 && g_saves.Pick(wantedId)) {
+                            if (hasWantedId && g_saves.Pick(wantedId)) {
                                 picked = wantedId;
                             } else if (sidebar.contains("items") && sidebar["items"].is_array() && !sidebar["items"].empty()) {
                                 const auto firstId = sidebar["items"][0]["id"].get<std::uint32_t>();
@@ -862,11 +870,13 @@ namespace Lodestar::MainMenu
                 return;
             }
             std::uint32_t character = 0;
-            Last(&character);
+            bool          hasCharacter = false;
+            Last(&character, &hasCharacter);
             g_pickId = character;
-            g_pickKind = character ? PickKind::kCharacter : PickKind::kAll;
-            SKSE::log::debug("[mainmenu] PopulateCharacterList(the movie's list, {}); the last save is of the character with the id {}", (*list)[1].GetNumber(),
-                character);
+            g_hasPickId = hasCharacter;
+            g_pickKind = hasCharacter ? PickKind::kCharacter : PickKind::kAll;
+            SKSE::log::debug("[mainmenu] PopulateCharacterList(the movie's list, {}); the last save is of the character with the id {} (present={})", (*list)[1].GetNumber(),
+                character, hasCharacter);
             g_shadow.Call("PopulateCharacterList", *list);
         }
 
@@ -1026,14 +1036,17 @@ namespace Lodestar::MainMenu
             } else if (what == "characters") {
                 g_pickKind = PickKind::kNone;
                 g_pickId = 0;
+                g_hasPickId = false;
                 g_saves.Characters();
             } else if (what == "character" && rest == "all") {
                 g_pickId = 0;
+                g_hasPickId = false;
                 g_pickKind = PickKind::kAll;
                 g_saves.Characters();
             } else if (what == "character" && rest.starts_with("id|")) {
                 if (const auto id = Saves::Number(rest.substr(3))) {
                     g_pickId = *id;
+                    g_hasPickId = true;
                     g_pickKind = PickKind::kCharacter;
                     g_saves.Characters();
                 }
@@ -1056,6 +1069,7 @@ namespace Lodestar::MainMenu
             } else if (what == "stop") {
                 g_pickKind = PickKind::kNone;
                 g_pickId = 0;
+                g_hasPickId = false;
                 Atmosphere::SetDimmed(false);
                 g_saves.Stop();
             } else if (what == "yield") {

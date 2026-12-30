@@ -57,6 +57,13 @@ export function keyOf(name) {
     .replace(/^Control/, 'Ctrl')
     .replace(/^Backquote$/, '`')
     .replace(/^WheelUp$/, 'Wheel Up')
-    .replace(/^WheelDown$/, 'Wheel Down');
+    .replace(/^WheelDown$/, 'Wheel Down')
+    .replace(/^IntlBackslash$/, 'OEM 102')
+    .replace(/^IntlRo$/, 'Ro')
+    .replace(/^IntlYen$/, 'Yen')
+    .replace(/^PrintScreen$/, 'PrtSc')
+    .replace(/^ContextMenu$/, 'Menu')
+    .replace(/^MetaLeft$/, 'Win L')
+    .replace(/^MetaRight$/, 'Win R');
   return { label, pad: false };
 }

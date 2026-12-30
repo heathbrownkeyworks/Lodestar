@@ -57,6 +57,42 @@ TEST_CASE("an entry with no name is not sent, whatever it is listed under")
     CHECK_FALSE(Listed(kActiveEffects, ""));
 }
 
+TEST_CASE("ResolveRow falls back to GFx object fields without exposing hidden abilities")
+{
+    // Standard spell uses dataFilter and dataName directly.
+    const auto standard = ResolveRow(kDestruction, kActiveEffects, "Flames", "ObjText", "CardName");
+    CHECK(standard.filter == kDestruction);
+    CHECK(standard.name == "Flames");
+
+    // Empty dataName falls back to objText.
+    const auto textFallback = ResolveRow(kActiveEffects, 0, "", "Blessing of Talos", "Talos");
+    CHECK(textFallback.filter == kActiveEffects);
+    CHECK(textFallback.name == "Blessing of Talos");
+
+    // Empty dataName and objText on an active effect falls back to objCardName.
+    const auto cardFallback = ResolveRow(kActiveEffects, 0, "", "", "The Lover Stone");
+    CHECK(cardFallback.filter == kActiveEffects);
+    CHECK(cardFallback.name == "The Lover Stone");
+    CHECK(Listed(cardFallback.filter, cardFallback.name));
+
+    // Non-active-effect spell does NOT fall back to objCardName.
+    const auto nonEffect = ResolveRow(kDestruction, 0, "", "", "CardNameOnly");
+    CHECK(nonEffect.filter == kDestruction);
+    CHECK(nonEffect.name.empty());
+    CHECK_FALSE(Listed(nonEffect.filter, nonEffect.name));
+
+    // Zero dataFilter falls back to objFilter.
+    const auto filterFallback = ResolveRow(0, kActiveEffects, "Wintersun Blessing", "", "");
+    CHECK(filterFallback.filter == kActiveEffects);
+    CHECK(filterFallback.name == "Wintersun Blessing");
+    CHECK(Listed(filterFallback.filter, filterFallback.name));
+
+    // Hidden ability with both filters 0 stays unlisted.
+    const auto hidden = ResolveRow(0, 0, "Nord Ancestry", "Nord Ancestry", "Nord Ancestry");
+    CHECK(hidden.filter == 0u);
+    CHECK_FALSE(Listed(hidden.filter, hidden.name));
+}
+
 TEST_CASE("dragon soul count floors to whole spendable souls")
 {
     CHECK(DragonSouls(0.0f) == 0);

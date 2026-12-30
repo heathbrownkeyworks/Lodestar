@@ -154,10 +154,21 @@ foreach ($script in $scripts) {
 Copy-Item (Join-Path $data "SkyUI_SE.esp") $stageRoot -Force
 Copy-Item (Join-Path $data "MCMHelper.esp") $stageRoot -Force
 
-# Notices.
-$notices = Join-Path $repoRoot "docs\release\THIRD_PARTY_NOTICES.txt"
-if (Test-Path $notices) {
-    Copy-Item $notices $stageRoot -Force
+# License bundle (GPL-3.0-or-later, modding/linking exceptions, MIT public header exception, and third-party notices).
+foreach ($doc in "LICENSE", "LICENSING.md", "EXCEPTIONS.md", "THIRD_PARTY_NOTICES.txt") {
+    $src = Join-Path $repoRoot $doc
+    if (Test-Path $src) {
+        Copy-Item $src $stageRoot -Force
+    }
+}
+$rootNotices = Join-Path $repoRoot "THIRD_PARTY_NOTICES.txt"
+$fallbackNotices = Join-Path $repoRoot "docs\release\THIRD_PARTY_NOTICES.txt"
+if (-not (Test-Path $rootNotices) -and (Test-Path $fallbackNotices)) {
+    Copy-Item $fallbackNotices $stageRoot -Force
+}
+$licensesDir = Join-Path $repoRoot "licenses"
+if (Test-Path $licensesDir) {
+    Copy-Item $licensesDir (Join-Path $stageRoot "licenses") -Recurse -Force
 }
 
 $archivePath = Join-Path $releaseDir "Lodestar $version.7z"

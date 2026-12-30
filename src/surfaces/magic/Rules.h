@@ -11,6 +11,35 @@
 // headers here, so the unit tests build it on their own.
 namespace Lodestar::MagicRules
 {
+    constexpr std::uint32_t kActiveEffectsFlag = 0x100;
+
+    struct ResolvedRow
+    {
+        std::uint32_t    filter = 0;
+        std::string_view name;
+    };
+
+    // Prefer MagicItemData's filter flag and name; if either is missing, fall back to the GFx entry object's
+    // filterFlag / text (and cardName for active effects) so modded effects populated on the movie object are
+    // not silently dropped while hidden abilities (both filters 0) stay hidden.
+    [[nodiscard]] constexpr ResolvedRow ResolveRow(
+        std::uint32_t    a_dataFilter,
+        std::uint32_t    a_objFilter,
+        std::string_view a_dataName,
+        std::string_view a_objText,
+        std::string_view a_objCardName)
+    {
+        const std::uint32_t filter = a_dataFilter != 0 ? a_dataFilter : a_objFilter;
+        std::string_view    name = a_dataName;
+        if (name.empty()) {
+            name = a_objText;
+        }
+        if (name.empty() && (filter & kActiveEffectsFlag) != 0) {
+            name = a_objCardName;
+        }
+        return { filter, name };
+    }
+
     // Whether an entry of the game's list goes to the page. The game lists every spell the player has, its
     // abilities too (the race's, and the hidden ones of quests and mods), and gives an ability no category's
     // flag. Its own movie shows an entry only under a category whose flag it has, "All" included, so an entry

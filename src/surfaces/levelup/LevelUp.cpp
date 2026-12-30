@@ -31,7 +31,7 @@ namespace Lodestar::LevelUp
         }
 
         // The level being taken and the three attributes as they are, without what is worn or cast, with what a
-        // choice adds. The level is the player's own and one more: the game raises it once the choice is made.
+        // choice adds. Skyrim has already incremented the player's level before LevelUpMenu opens.
         // What the game does not tell is left out, and the page draws without it.
         Core::Json Client::State()
         {
@@ -40,7 +40,7 @@ namespace Lodestar::LevelUp
             if (!player) {
                 return state;
             }
-            state["level"] = player->GetLevel() + 1;
+            state["level"] = player->GetLevel();
             if (const auto* values = player->AsActorValueOwner()) {
                 state["health"] = values->GetBaseActorValue(RE::ActorValue::kHealth);
                 state["magicka"] = values->GetBaseActorValue(RE::ActorValue::kMagicka);

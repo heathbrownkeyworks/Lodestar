@@ -9,7 +9,7 @@ endif()
 
 project(
     Lodestar
-    VERSION 0.97.5
+    VERSION 0.98.0
     LANGUAGES CXX
 )
 

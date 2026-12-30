@@ -177,6 +177,7 @@ namespace Lodestar::Saves
             std::uintmax_t                  size = 0;
             std::uint32_t                   widest = 0;
             std::uint32_t                   character = 0;
+            bool                            hasCharacter = false;
             Core::Json                      row;
         };
         LastSaveCache g_lastCache;
@@ -613,9 +614,12 @@ namespace Lodestar::Saves
         Worker().Cancel(a_channel);
     }
 
-    Core::Json Last(std::uint32_t& a_character, std::uint32_t a_widest)
+    Core::Json Last(std::uint32_t& a_character, std::uint32_t a_widest, bool* a_hasCharacter)
     {
         a_character = 0;
+        if (a_hasCharacter) {
+            *a_hasCharacter = false;
+        }
         // The newest of the saves' files by when it was written. That this is the save the game's Continue
         // loads is taken from what the game shows there and not from its code: the name of the first save of
         // the engine's own list is logged beside it, for when that list has been filled.
@@ -638,6 +642,9 @@ namespace Lodestar::Saves
             if (!newest.empty() && newest == g_lastCache.path && when == g_lastCache.written && newestSize == g_lastCache.size &&
                 a_widest == g_lastCache.widest && !g_lastCache.row.is_null()) {
                 a_character = g_lastCache.character;
+                if (a_hasCharacter) {
+                    *a_hasCharacter = g_lastCache.hasCharacter;
+                }
                 return g_lastCache.row;
             }
         }
@@ -657,7 +664,11 @@ namespace Lodestar::Saves
         }
         const auto named = FromName(file);
         Core::Json row = RowOf(*header, named, named ? Local(named->made) : std::string{});
-        a_character = named ? named->character : 0;
+        const bool hasCharacter = named && named->hasCharacter;
+        a_character = hasCharacter ? named->character : 0;
+        if (a_hasCharacter) {
+            *a_hasCharacter = hasCharacter;
+        }
 
         // The race as the game names it. A save's header has the race's editor id.
         if (const auto* race = RE::TESForm::LookupByEditorID<RE::TESRace>(header->race); race && race->GetName() && *race->GetName()) {
@@ -680,7 +691,7 @@ namespace Lodestar::Saves
             row["shot"].is_null() ? "no picture" : "with its picture", size, listed ? std::format(", the first '{}'", first) : std::string{});
         {
             const std::scoped_lock lock{ g_cacheLock };
-            g_lastCache = { newest, when, newestSize, a_widest, a_character, row };
+            g_lastCache = { newest, when, newestSize, a_widest, a_character, hasCharacter, row };
         }
         return row;
     }
@@ -693,7 +704,7 @@ namespace Lodestar::Saves
         const std::scoped_lock lock{ g_cacheLock };
         for (const auto& entry : IndexedSaves(directory)) {
             ++summary.totalSaves;
-            if (!entry.named || entry.named->character == 0) {
+            if (!entry.named || !entry.named->hasCharacter) {
                 continue;
             }
             const auto tick = static_cast<std::int64_t>(entry.written.time_since_epoch().count());

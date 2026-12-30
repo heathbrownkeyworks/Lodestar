@@ -301,3 +301,30 @@ TEST_CASE("MCM translation resolves keys inside Flash HTML markup, nested placeh
     CHECK(TranslateText("$NestedOuter", lookup) == "<font color='#FFFFFF'>Stealth</font>");
     CHECK(TranslateText("$SelfLoop", lookup) == "$SelfLoop");
 }
+
+TEST_CASE("MCM TranslateText falls through to secondary translator when primary leaves key unchanged (ISS-0091)")
+{
+    const std::unordered_map<std::string, std::string> primary{
+        { "$GLOBAL_KEY", "From Global" },
+        { "$DBREV_PAGE_DEFAULTS", "$DBREV_PAGE_DEFAULTS" },
+    };
+    const std::unordered_map<std::string, std::string> journalTranslator{
+        { "$DBREV_PAGE_DEFAULTS", "Defaults" },
+        { "$DBREV_OPT_DEF_MALE", "New Male Characters" },
+    };
+    const auto chained = [&](std::string_view a_key) -> std::optional<std::string> {
+        if (const auto it = primary.find(std::string{ a_key }); it != primary.end() && !it->second.empty() && it->second != a_key) {
+            return it->second;
+        }
+        if (const auto it = journalTranslator.find(std::string{ a_key }); it != journalTranslator.end() && !it->second.empty() && it->second != a_key) {
+            return it->second;
+        }
+        return std::nullopt;
+    };
+
+    CHECK(TranslateText("$GLOBAL_KEY", chained) == "From Global");
+    CHECK(TranslateText("$DBREV_PAGE_DEFAULTS", chained) == "Defaults");
+    CHECK(TranslateText("<font color='#FFFFFF'>$DBREV_OPT_DEF_MALE</font>", chained) == "<font color='#FFFFFF'>New Male Characters</font>");
+    CHECK(TranslateText("Tab: $DBREV_PAGE_DEFAULTS", chained) == "Tab: Defaults");
+    CHECK(TranslateText("$UNRESOLVED_KEY", chained) == "$UNRESOLVED_KEY");
+}

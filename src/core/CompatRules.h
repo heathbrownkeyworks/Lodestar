@@ -31,6 +31,8 @@ namespace Lodestar::Core::Compat
         bool mcmHelperDllLoaded = false;  // MCMHelper.dll is loaded
         bool mcmRecorderPlugin = false;   // MCMRecorder.esp is active in load order
         bool looseCraftingSwf = false;    // loose Data\Interface\craftingmenu.swf exists (legacy UI overhaul)
+        std::vector<std::string> looseSkyUiSwfs;  // loose SkyUI-dependent menu SWFs under Data/Interface
+        bool moreHudInventoryDllLoaded = false;  // AHZmoreHUDInventory.dll is loaded
         bool trueHudDllPresent = false;   // real SKSE\Plugins\TrueHUD.dll is installed
         bool skyMessageRealDllLoaded = false;  // real SkyrimScripting.MessageBox.dll is loaded
         bool moreInformativeConsoleDllLoaded = false;  // MoreInformativeConsole.dll is loaded
@@ -139,7 +141,32 @@ namespace Lodestar::Core::Compat
             out.push_back({
                 "crafting-swf",
                 "Legacy craftingmenu.swf detected",
-                "A loose Interface\\craftingmenu.swf is present in Data (typically left over from Nordic UI, Dear Diary, Untarnished UI, or SkyUI). Without SkyUI_SE.bsa it can prevent crafting stations from opening — disable the legacy UI mod or hide that file.",
+                "A loose Interface\\craftingmenu.swf is present in Data (typically left over from Nordic UI, Dear Diary, Untarnished UI, or SkyUI). Without SkyUI_SE.bsa it can prevent crafting stations from opening — disable the legacy UI mod or hide that file. In MO2, check the right-pane Data tab under Interface to see which mod provides it.",
+                "warning",
+            });
+        }
+
+        if (!a_env.looseSkyUiSwfs.empty()) {
+            std::string files;
+            for (std::size_t i = 0; i < a_env.looseSkyUiSwfs.size(); ++i) {
+                if (i > 0) {
+                    files += ", ";
+                }
+                files += a_env.looseSkyUiSwfs[i];
+            }
+            out.push_back({
+                "skyui-swfs",
+                "Legacy SkyUI menu SWF(s) detected",
+                "Loose SkyUI-dependent menu SWF(s) found in Data\\Interface (" + files + "). Without SkyUI_SE.bsa these can crash when opening Inventory, Magic, Container, Barter, or Gift menus. In MO2, check the right-pane Data tab under Interface to find which mod provides them and disable that legacy UI mod or hide those files.",
+                "error",
+            });
+        }
+
+        if (a_env.moreHudInventoryDllLoaded) {
+            out.push_back({
+                "morehud-inventory",
+                "moreHUD Inventory Edition is still enabled",
+                "AHZmoreHUDInventory.dll is loaded. It hooks SkyUI's inventorymenu.swf and is replaced by Lodestar's inventory preview cards — disable moreHUD Inventory Edition in your mod manager to prevent inventory crashes.",
                 "warning",
             });
         }

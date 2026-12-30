@@ -132,6 +132,7 @@ TEST_CASE("Console Model recognizes reference selection commands", "[console]")
     CHECK(IsSelectionCommand("  PRID 00013BBF"));
     CHECK(IsSelectionCommand("pickrefbyid\t00014"));
     CHECK(IsSelectionCommand("prid"));
+    CHECK(IsSelectionCommand("bat myscript"));
     CHECK_FALSE(IsSelectionCommand("disable"));
     CHECK_FALSE(IsSelectionCommand("prid2 14"));
     CHECK_FALSE(IsSelectionCommand("player.additem f 1"));

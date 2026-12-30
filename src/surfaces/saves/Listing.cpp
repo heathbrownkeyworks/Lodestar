@@ -47,6 +47,27 @@ namespace Lodestar::Saves
                        std::string{ text.GetString() } :
                        std::string{};
         }
+
+        // Finds the movie's own "All Characters" ($ShowAllSave) row so PickAll forwards the engine's exact id/flags.
+        [[nodiscard]] std::optional<std::uint32_t> FindShowAllRow() const
+        {
+            for (std::uint32_t row = 0; row < Size(); ++row) {
+                RE::GFxValue entry;
+                if (!entries.GetElement(row, &entry) || !entry.IsObject()) {
+                    continue;
+                }
+                RE::GFxValue text;
+                if (entry.GetMember("text", &text) && text.IsString() && std::string_view{ text.GetString() } == "$ShowAllSave") {
+                    return row;
+                }
+                RE::GFxValue id;
+                entry.GetMember("id", &id);
+                if (id.IsUndefined() || (id.IsNumber() && id.GetNumber() == 4294967295.0)) {
+                    return row;
+                }
+            }
+            return std::nullopt;
+        }
     };
 
     bool Listing::Find(Panel& a_panel)
@@ -146,6 +167,15 @@ namespace Lodestar::Saves
                 listing.saving ? "does not start" : "starts", listing.saving ? "save in" : "load from");
             SKSE::GetTaskInterface()->AddTask([this] { _menu.HandBack("the list of saves is not as expected"); });
             return;
+        }
+        if (first && !listing.saving && listing.total == 0.0 && listing.retryAllWithMaxId) {
+            listing.retryAllWithMaxId = false;
+            if (Saves::CharacterStats().totalSaves > 0) {
+                const RE::GFxValue which[]{ RE::GFxValue{ 4294967295.0 }, RE::GFxValue{ 4294967295.0 }, RE::GFxValue{ false }, panel.entries, panel.batch };
+                SKSE::log::info("{}: CharacterSelected(undefined, 0xFFFFFFFF) returned 0 saves with saves on disk; retrying with id 0xFFFFFFFF (ISS-0097)", _tag);
+                _menu.Shadow().Call("CharacterSelected", which);
+                return;
+            }
         }
         if (first && !listing.saving && listing.total == 0.0 && listing.holds == Holds::kCharacters) {
             return;  // no saves for this character: the movie asked for the characters, and they have come
@@ -248,6 +278,7 @@ namespace Lodestar::Saves
         _list.holds = Holds::kNothing;
         _list.asked = -1;
         _list.mayLoad = -1;
+        _list.retryAllWithMaxId = false;
         const RE::GFxValue list[]{ panel.entries, panel.batch };
         SKSE::log::debug("{}: PopulateCharacterList(the movie's list, {})", _tag, panel.batch.GetNumber());
         _menu.Shadow().Call("PopulateCharacterList", list);
@@ -279,6 +310,9 @@ namespace Lodestar::Saves
         }
         CancelShot(this);
         _list.holds = Holds::kNothing;
+        if (a_row) {
+            _list.retryAllWithMaxId = false;
+        }
         const RE::GFxValue which[]{ id, flags, RE::GFxValue{ _list.saving }, panel.entries, panel.batch };
         SKSE::log::debug("{}: CharacterSelected({}, {}, {}, the movie's list, {}) for {}", _tag, id.IsNumber() ? id.GetNumber() : -1.0,
             flags.IsNumber() ? flags.GetNumber() : -1.0, _list.saving, panel.batch.GetNumber(),
@@ -314,6 +348,13 @@ namespace Lodestar::Saves
             return false;
         }
         _list.holds = Holds::kCharacters;
+        if (const auto showAllRow = panel.FindShowAllRow()) {
+            _list.retryAllWithMaxId = false;
+            SKSE::log::debug("{}: PickAll using movie's $ShowAllSave row {}", _tag, *showAllRow);
+            Character(*showAllRow);
+            return true;
+        }
+        _list.retryAllWithMaxId = true;
         Character(std::nullopt);
         return true;
     }

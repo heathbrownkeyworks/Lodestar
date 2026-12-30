@@ -1,5 +1,7 @@
 #include "surfaces/magic/Magic.h"
 
+#include <cmath>
+
 #include "surfaces/items/ItemMenu.h"
 #include "surfaces/magic/Rules.h"
 
@@ -65,19 +67,41 @@ namespace Lodestar::Magic
                     if (!item) {
                         continue;
                     }
-                    auto&       data = item->data;
-                    const char* name = data.GetName();
-                    const auto  filter = data.GetFilterFlag();
-                    if (!MagicRules::Listed(filter, name ? name : "")) {
+                    auto&         data = item->data;
+                    const char*   dataName = data.GetName();
+                    const auto    dataFilter = data.GetFilterFlag();
+                    std::uint32_t objFilter = 0;
+                    std::string   objText;
+                    std::string   objCardName;
+                    if (item->obj.IsObject()) {
+                        RE::GFxValue val;
+                        if (dataFilter == 0 && item->obj.GetMember("filterFlag", &val) && val.IsNumber()) {
+                            const double num = val.GetNumber();
+                            if (std::isfinite(num) && num > 0.0) {
+                                objFilter = static_cast<std::uint32_t>(num);
+                            }
+                        }
+                        if (!dataName || !*dataName) {
+                            if (item->obj.GetMember("text", &val) && val.IsString() && val.GetString() && *val.GetString()) {
+                                objText = val.GetString();
+                            }
+                            if (item->obj.GetMember("cardName", &val) && val.IsString() && val.GetString() && *val.GetString()) {
+                                objCardName = val.GetString();
+                            }
+                        }
+                    }
+                    const auto resolved = MagicRules::ResolveRow(
+                        dataFilter, objFilter, dataName ? dataName : "", objText, objCardName);
+                    if (!MagicRules::Listed(resolved.filter, resolved.name)) {
                         continue;
                     }
                     Core::Json row{
                         { "index", i },
-                        { "text", name },
+                        { "text", std::string{ resolved.name } },
                         { "equipState", data.GetEquipState() },
                         { "favorite", data.GetFavorite() },
                         { "enabled", data.GetEnabled() },
-                        { "filter", filter },
+                        { "filter", resolved.filter },
                         { "type", data.baseForm ? std::to_underlying(data.baseForm->GetFormType()) : 0 },
                     };
                     bool negative = false;

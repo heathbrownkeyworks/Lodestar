@@ -2,7 +2,7 @@
 
 A complete, modern user interface overhaul for Skyrim Special Edition and Anniversary Edition, built on [Magelight UI](https://www.nexusmods.com/skyrimspecialedition/mods/193303).
 
-- **Current version:** `0.97.5` (Beta)
+- **Current version:** `0.98.0` (Beta)
 - **Download & docs:** [Nexus Mods](https://www.nexusmods.com/skyrimspecialedition/mods/206494)
 - **Bug reports, logs & feature ideas:** [coldsunscreations.com](https://www.coldsunscreations.com)
 
@@ -70,7 +70,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File tools\package.ps1
 
 ## Changelog
 
-See [docs/release/changelog-0.97.5.md](docs/release/changelog-0.97.5.md).
+See [docs/release/changelog-0.98.0.md](docs/release/changelog-0.98.0.md).
 
 ## Licensing
 

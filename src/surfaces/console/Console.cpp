@@ -71,18 +71,10 @@ namespace Lodestar::Console
                 if (!a_events || !g_pageUp.load(std::memory_order_relaxed) || !g_shadow.Hidden()) {
                     return RE::BSEventNotifyControl::kContinue;
                 }
-                bool asked = false;
                 for (auto* event = *a_events; event; event = event->next) {
                     auto* button = event->GetDevice() == RE::INPUT_DEVICE::kMouse ? event->AsButtonEvent() : nullptr;
                     if (!button) {
                         continue;
-                    }
-                    if (!asked) {
-                        asked = true;
-                        const auto* api = Core::Host::Api();
-                        if (!api || api->GetUIModeOwner() != Core::Host::Id()) {
-                            break;
-                        }
                     }
                     static const RE::BSFixedString kNoName{ "" };
                     button->SetUserEvent(kNoName);
@@ -93,13 +85,16 @@ namespace Lodestar::Console
 
         MouseGuard g_mouse;
 
-        // ClickHandler::CanProcess (MenuEventHandler vtable[0] slot 1): block raw engine click-to-pick
-        // regardless of input-sink ordering or mods (e.g. More Informative Console) checking raw IDCode
-        // while Lodestar's Console page owns the screen.
+        // ClickHandler::CanProcess (slot 0x1) & ClickHandler::ProcessButton (slot 0x5 on non-VR): block raw
+        // engine click-to-pick regardless of input-sink ordering or mods (e.g. More Informative Console) checking
+        // raw IDCode while Lodestar's Console page owns the screen.
         constexpr std::size_t kClickCanProcess = 0x1;
+        constexpr std::size_t kClickProcessButton = 0x5;
         bool                  ClickCanProcessThunk(RE::MenuEventHandler* a_this, RE::InputEvent* a_event);
-        REL::Relocation<decltype(&ClickCanProcessThunk)> g_clickCanProcess;
-        bool                                             g_clickHooked = false;
+        bool                  ClickProcessButtonThunk(RE::MenuEventHandler* a_this, RE::ButtonEvent* a_event);
+        REL::Relocation<decltype(&ClickCanProcessThunk)>    g_clickCanProcess;
+        REL::Relocation<decltype(&ClickProcessButtonThunk)> g_clickProcessButton;
+        bool                                                g_clickHooked = false;
 
         bool ClickCanProcessThunk(RE::MenuEventHandler* a_this, RE::InputEvent* a_event)
         {
@@ -109,6 +104,14 @@ namespace Lodestar::Console
             return g_clickCanProcess(a_this, a_event);
         }
 
+        bool ClickProcessButtonThunk(RE::MenuEventHandler* a_this, RE::ButtonEvent* a_event)
+        {
+            if (g_pageUp.load(std::memory_order_relaxed) && g_shadow.Hidden()) {
+                return false;
+            }
+            return g_clickProcessButton(a_this, a_event);
+        }
+
         void HookClickHandler()
         {
             if (g_clickHooked || REL::Module::IsVR()) {
@@ -116,8 +119,9 @@ namespace Lodestar::Console
             }
             REL::Relocation<std::uintptr_t> vtable{ RE::VTABLE_ClickHandler[0] };
             g_clickCanProcess = vtable.write_vfunc(kClickCanProcess, ClickCanProcessThunk);
+            g_clickProcessButton = vtable.write_vfunc(kClickProcessButton, ClickProcessButtonThunk);
             g_clickHooked = true;
-            SKSE::log::info("[console] ClickHandler CanProcess hook installed");
+            SKSE::log::info("[console] ClickHandler CanProcess/ProcessButton hooks installed");
         }
 
         // Authoritative reference selected through Lodestar while the Console page is open, so an
@@ -529,9 +533,17 @@ namespace Lodestar::Console
                     g_trackedRef = current;
                     g_hasTrackedRef = true;
                     PushSelectedState(true);
-                } else {
-                    g_trackedRef = current;
-                    PushSelectedState(true);
+                } else if (current != g_trackedRef) {
+                    if (auto* menu = GetConsoleMenu()) {
+                        if (g_trackedRef) {
+                            menu->SetSelectedRef(g_trackedRef);
+                        } else {
+                            menu->SetSelectedRef(static_cast<RE::TESObjectREFR*>(nullptr));
+                        }
+                    }
+                    g_lastPushedRef = g_trackedRef;
+                    SKSE::log::debug("[console] reverted external selection drift ({:08X} -> {:08X})",
+                        current.native_handle(), g_trackedRef.native_handle());
                 }
             }
         };

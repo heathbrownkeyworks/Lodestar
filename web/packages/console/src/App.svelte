@@ -329,6 +329,7 @@
   }
 
   function onStageClick(e) {
+    if (e.target !== e.currentTarget) return;
     if (quickOpen || nearbyOpen) return;
     const nx = e.clientX / Math.max(1, window.innerWidth);
     const ny = e.clientY / Math.max(1, window.innerHeight);
@@ -554,7 +555,7 @@
     </div>
 
     <!-- Bottom Console Terminal -->
-    <section class="terminal" aria-label="Console Terminal">
+    <section class="terminal" aria-label="Console Terminal" role="presentation" onclick={(e) => e.stopPropagation()}>
       <img class="win-corner" src="{artBase()}icons/corner.png" alt="" draggable="false" />
       <img class="win-corner far" src="{artBase()}icons/corner.png" alt="" draggable="false" />
       <div class="term-crown" aria-hidden="true"></div>
@@ -670,7 +671,7 @@
 
     <!-- Docked Right-Hand Inspector Drawer -->
     {#if inspectorOpen}
-      <div class="inspector-dock">
+      <div class="inspector-dock" role="presentation" onclick={(e) => e.stopPropagation()}>
         <InspectorPane
           bind:this={inspectorRef}
           {selected}
@@ -758,12 +759,13 @@
     top: 0;
     left: 0;
     right: 0;
-    bottom: calc(var(--term-h) + var(--hint-h) + calc(var(--uf) * 18));
+    bottom: calc(var(--term-h) + var(--hint-h) + var(--uf) * 18);
+    z-index: 1;
     cursor: crosshair;
   }
 
   .console-root.inspector-open .pick-stage {
-    right: calc(var(--insp-w) + var(--pad) + calc(var(--uf) * 12));
+    right: calc(var(--insp-w) + var(--pad) + var(--uf) * 12);
   }
 
   .target-ribbon {
@@ -941,8 +943,9 @@
     position: fixed;
     left: var(--pad);
     right: var(--pad);
-    bottom: calc(var(--hint-h) + calc(var(--uf) * 16));
+    bottom: calc(var(--hint-h) + var(--uf) * 16);
     height: var(--term-h);
+    z-index: 10;
     display: flex;
     flex-direction: column;
     background: var(--ls-term-plate);
@@ -954,7 +957,7 @@
   }
 
   .console-root.inspector-open .terminal {
-    right: calc(var(--insp-w) + var(--pad) + calc(var(--uf) * 14));
+    right: calc(var(--insp-w) + var(--pad) + var(--uf) * 14);
   }
 
   /* Default Lodestar corner knots (hidden on Regal, Obsidian, and Frost) */
@@ -1469,8 +1472,9 @@
     position: fixed;
     top: var(--pad);
     right: var(--pad);
-    bottom: calc(var(--hint-h) + calc(var(--uf) * 16));
+    bottom: calc(var(--hint-h) + var(--uf) * 16);
     width: var(--insp-w);
+    z-index: 10;
     animation: ls-rise var(--ls-t2) var(--ls-ease-out) both;
   }
 
@@ -1481,6 +1485,7 @@
     right: var(--pad);
     bottom: 0;
     height: var(--hint-h);
+    z-index: 10;
     display: flex;
     align-items: flex-end;
   }

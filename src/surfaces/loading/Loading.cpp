@@ -215,11 +215,36 @@ namespace Lodestar::Loading
             a_told["night"] = hour < 6.0f || hour >= 20.0f;
         }
 
+        // Safe gold sum without calling RE::Actor::GetGoldAmount(), which can null-deref during early
+        // new-game / post-load initialization (ISS-0084).
+        int SafeGoldAmount(RE::PlayerCharacter& a_player)
+        {
+            std::int64_t total = 0;
+            if (const auto* base = a_player.GetBaseObject()) {
+                if (const auto* cont = base->As<RE::TESContainer>(); cont && cont->containerObjects) {
+                    for (std::uint32_t i = 0; i < cont->numContainerObjects; ++i) {
+                        const auto* obj = cont->containerObjects[i];
+                        if (obj && obj->obj && obj->obj->IsGold()) {
+                            total += obj->count;
+                        }
+                    }
+                }
+            }
+            if (const auto* changes = a_player.GetInventoryChanges(true); changes && changes->entryList) {
+                for (const auto* entry : *changes->entryList) {
+                    if (entry && entry->object && entry->object->IsGold()) {
+                        total += entry->countDelta;
+                    }
+                }
+            }
+            return static_cast<int>((std::max)(std::int64_t{ 0 }, total));
+        }
+
         // The player as the overlay shows them, read now. Null when there is no player in the world. Game thread.
         Core::Json Read()
         {
             auto* player = RE::PlayerCharacter::GetSingleton();
-            if (!player || !player->GetParentCell() || !player->Is3DLoaded()) {
+            if (!player || !player->GetParentCell() || !player->Is3DLoaded() || !player->GetActorRuntimeData().currentProcess) {
                 return nullptr;
             }
             Core::Json told{ { "kind", "travel" }, { "name", Text(player->GetName()) }, { "level", player->GetLevel() } };
@@ -236,7 +261,7 @@ namespace Lodestar::Loading
             if (auto skills = Skills(*player); !skills.is_null()) {
                 told["skills"] = std::move(skills);
             }
-            told["gold"] = player->GetGoldAmount();
+            told["gold"] = SafeGoldAmount(*player);
             told["followers"] = Followers();
             Dated(told);
             if (auto place = Place(*player); !place.empty()) {
@@ -593,9 +618,14 @@ namespace Lodestar::Loading
             if (!g_on) {
                 return;
             }
-            // The player as the new game has them, at once: a door taken in the first second must not show
+            // A brand-new game has no travel snapshot yet; EachFrame captures it once unpaused in the world.
+            if (a_type == Message::kNewGame) {
+                g_snapshot = nullptr;
+                return;
+            }
+            // The player as the loaded game has them, at once: a door taken in the first second must not show
             // the game before. Game thread.
-            if (a_type == Message::kPostLoadGame || a_type == Message::kNewGame) {
+            if (a_type == Message::kPostLoadGame) {
                 g_snapshot = Read();
                 return;
             }

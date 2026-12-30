@@ -167,3 +167,23 @@ TEST_CASE("HeadLookRules::ApplyYawDegrees rotates cleanly and preserves orthonor
         CHECK(r360[i] == Approx(identity[i]).margin(1e-5f));
     }
 }
+
+TEST_CASE("HeadLookRules::TurnedHeadingRadians rotates clockwise/counter-clockwise and wraps to [0, 2pi) (ISS-0087)")
+{
+    using namespace Lodestar::RaceMenu::HeadLookRules;
+    constexpr float kPi = 3.14159265358979323846f;
+    constexpr float kHalfPi = kPi * 0.5f;
+    constexpr float kTwoPi = kPi * 2.0f;
+
+    CHECK(TurnedHeadingRadians(0.5f, 0.0) == Approx(0.5f).margin(1e-5f));
+    // Positive turned degrees subtract from Skyrim's clockwise heading Z.
+    CHECK(TurnedHeadingRadians(kPi, 90.0) == Approx(kHalfPi).margin(1e-5f));
+    CHECK(TurnedHeadingRadians(kHalfPi, -90.0) == Approx(kPi).margin(1e-5f));
+    // Wraps negative angles cleanly into [0, 2pi).
+    CHECK(TurnedHeadingRadians(0.0f, 90.0) == Approx(kPi * 1.5f).margin(1e-5f));
+    // Wraps full turns cleanly.
+    CHECK(TurnedHeadingRadians(0.25f, 360.0) == Approx(0.25f).margin(1e-5f));
+    CHECK(TurnedHeadingRadians(0.25f, -360.0) == Approx(0.25f).margin(1e-5f));
+    CHECK(TurnedHeadingRadians(0.0f, -720.0) >= 0.0f);
+    CHECK(TurnedHeadingRadians(0.0f, -720.0) < kTwoPi);
+}

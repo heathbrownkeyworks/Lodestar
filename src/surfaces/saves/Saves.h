@@ -39,7 +39,8 @@ namespace Lodestar::Saves
         std::uint32_t level;
         std::uint32_t minutes;  // played
         std::string   made;     // "YYYYMMDDhhmmss", UTC
-        std::uint32_t character = 0;  // the character's id, which every save of one character has; 0 when it is not a number
+        std::uint32_t character = 0;  // the character's id, which every save of one character has; 0 when invalid or 00000000
+        bool          hasCharacter = false;  // true when the 8-hex-digit id parsed cleanly (even if 00000000)
     };
 
     // The whole of a_text as a number.
@@ -116,8 +117,12 @@ namespace Lodestar::Saves
             named.name.push_back(static_cast<char>(byte));
         }
         // The id is eight hex digits. A name with other text there still tells the rest.
-        if (std::from_chars(left[1].data(), left[1].data() + left[1].size(), named.character, 16).ptr != left[1].data() + left[1].size()) {
+        const auto idRead = std::from_chars(left[1].data(), left[1].data() + left[1].size(), named.character, 16);
+        if (idRead.ec == std::errc{} && idRead.ptr == left[1].data() + left[1].size()) {
+            named.hasCharacter = true;
+        } else {
             named.character = 0;
+            named.hasCharacter = false;
         }
         named.number = *number;
         named.level = *level;
@@ -572,7 +577,7 @@ namespace Lodestar::Saves
     // a_character the id of the character whose save it is (0 when its file's name does not tell). Null when
     // there is no save. It is found in the folder of saves by the time its file was written, and read from
     // the file. Any thread.
-    [[nodiscard]] Core::Json Last(std::uint32_t& a_character, std::uint32_t a_widest = 320);
+    [[nodiscard]] Core::Json Last(std::uint32_t& a_character, std::uint32_t a_widest = 320, bool* a_hasCharacter = nullptr);
 
     // Per-character save counts and recency read from the cached Saves directory index. Any thread.
     [[nodiscard]] CharacterListSummary CharacterStats();

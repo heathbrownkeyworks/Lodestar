@@ -357,7 +357,16 @@ TEST_CASE("a save's file name tells whose save it is, by the character's id")
     const auto odd = FromName("Save22_F1AE59CX_0_4C79646961_Tamriel_000009_20261121201327_31_1.ess");
     REQUIRE(odd);
     CHECK(odd->character == 0u);
+    CHECK_FALSE(odd->hasCharacter);
     CHECK(odd->name == "Lydia");
+
+    // ISS-0097: valid hex id 00000000 is distinguished from an invalid id (hasCharacter == true).
+    const auto zeroId = FromName("Save284_00000000_0_476F6F626572_ThalmorEmbassy01_132153_20261229042041_12_1.ess");
+    REQUIRE(zeroId);
+    CHECK(zeroId->character == 0u);
+    CHECK(zeroId->hasCharacter);
+    CHECK(zeroId->name == "Goober");
+    CHECK(zeroId->level == 12u);
 }
 
 TEST_CASE("a save is a row for a page by its file's name, and by its header when the name tells nothing")
@@ -451,4 +460,21 @@ TEST_CASE("character sidebar preserves game order when recency ties and handles 
     CHECK(ordered["items"][0]["text"] == "Second");
     CHECK(ordered["items"][1]["text"] == "Third");
     CHECK(ordered["items"][2]["text"] == "First");
+}
+
+TEST_CASE("character sidebar keeps id 0 rows and attaches counts from disk stats (ISS-0097)")
+{
+    const Json gameRows = Json::array({
+        { { "text", "$ShowAllSave" }, { "id", 4294967295.0 }, { "flags", 4294967295.0 } },
+        { { "text", "Goober" }, { "id", 0 } },
+    });
+    CharacterListSummary summary;
+    summary.totalSaves = 54;
+    summary.stats = {
+        { 0u, 54, 900, "20261229042041" },
+    };
+    const auto sidebar = BuildCharacterSidebar(gameRows, summary, false);
+    CHECK(sidebar["total"] == 54);
+    REQUIRE(sidebar["items"].size() == 1);
+    CHECK(sidebar["items"][0] == Json{ { "id", 0u }, { "text", "Goober" }, { "count", 54 } });
 }

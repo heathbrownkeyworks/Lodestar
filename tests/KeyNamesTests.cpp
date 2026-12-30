@@ -43,6 +43,26 @@ TEST_CASE("a scan code with no key name gives nothing")
     CHECK(KeyName(0x100).empty());
 }
 
+TEST_CASE("ISO and special keyboard scan codes round-trip cleanly")
+{
+    constexpr std::pair<std::uint32_t, std::string_view> kSpecial[] = {
+        { 0x56, "IntlBackslash" },
+        { 0x73, "IntlRo" },
+        { 0x7D, "IntlYen" },
+        { 0x8D, "NumpadEqual" },
+        { 0xB3, "NumpadComma" },
+        { 0xB7, "PrintScreen" },
+        { 0xC5, "Pause" },
+        { 0xDB, "MetaLeft" },
+        { 0xDC, "MetaRight" },
+        { 0xDD, "ContextMenu" },
+    };
+    for (const auto& [code, name] : kSpecial) {
+        CHECK(KeyName(code) == name);
+        CHECK(KeyCode(name) == code);
+    }
+}
+
 TEST_CASE("gamepad button codes resolve to readable cap labels")
 {
     using Lodestar::Core::GamepadButtonName;
