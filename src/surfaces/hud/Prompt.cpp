@@ -75,12 +75,12 @@ namespace Lodestar::Prompt
             return a_settings.is_object() && a_settings.value("stealRequiresSneaking", false);
         }
 
-        // Hook ActivateHandler::ProcessButton (slot 0x4) to handle Shift+E read-only book opening and the
-        // "Stealing requires sneaking" guard.
+        // Hook ActivateHandler::ProcessButton (slot 0x4) to handle Shift+E direct Take/Steal for world books
+        // and the "Stealing requires sneaking" guard.
         using ProcessButtonFn = void (*)(RE::ActivateHandler*, RE::ButtonEvent*, RE::PlayerControlsData*);
         REL::Relocation<ProcessButtonFn> g_origActivate;
         bool                             g_activateHooked = false;
-        std::atomic_bool                 g_shiftReadConsumed{ false };
+        std::atomic_bool                 g_shiftBookConsumed{ false };
 
         void ActivateProcessButtonThunk(RE::ActivateHandler* a_this, RE::ButtonEvent* a_event, RE::PlayerControlsData* a_data)
         {
@@ -88,31 +88,33 @@ namespace Lodestar::Prompt
                 auto* pick = RE::CrosshairPickData::GetSingleton();
                 auto  ref = pick ? pick->GetActiveTarget().get() : RE::NiPointer<RE::TESObjectREFR>{};
                 auto* player = RE::PlayerCharacter::GetSingleton();
-                if (g_shiftReadConsumed.load(std::memory_order_relaxed)) {
+                if (g_shiftBookConsumed.load(std::memory_order_relaxed)) {
                     if (!a_event->IsPressed()) {
-                        g_shiftReadConsumed.store(false, std::memory_order_relaxed);
+                        g_shiftBookConsumed.store(false, std::memory_order_relaxed);
                     }
                     return;
                 }
-                if (ref && player && a_event->IsDown() && IsShiftDown()) {
-                    auto* base = ref->GetBaseObject();
-                    auto* book = base ? base->As<RE::TESObjectBOOK>() : nullptr;
-                    if (StealGuardRules::CanReadBookWithoutStealing(book != nullptr, book && book->TeachesSpell())) {
-                        g_shiftReadConsumed.store(true, std::memory_order_relaxed);
-                        RE::ObjectRefHandle handle = ref->GetHandle();
-                        SKSE::GetTaskInterface()->AddTask([handle] {
-                            if (const auto live = handle.get()) {
-                                if (auto* b = live->GetBaseObject() ? live->GetBaseObject()->As<RE::TESObjectBOOK>() : nullptr) {
-                                    Book::OpenReadOnly(b, &live->extraList);
-                                }
-                            }
-                        });
+                const auto* base = ref ? ref->GetBaseObject() : nullptr;
+                const auto* book = base ? base->As<RE::TESObjectBOOK>() : nullptr;
+                const bool  isSplitBook = book && StealGuardRules::CanSplitBookPrompt(true, book->TeachesSpell(), book->CanBeTaken());
+                if (ref && player && a_event->IsDown() && IsShiftDown() && isSplitBook) {
+                    g_shiftBookConsumed.store(true, std::memory_order_relaxed);
+                    if (StealGuardRules::ShouldBlockSteal(g_stealRequiresSneaking.load(std::memory_order_relaxed),
+                            ref->IsCrimeToActivate(), player->IsSneaking(), true)) {
                         return;
                     }
+                    RE::ObjectRefHandle handle = ref->GetHandle();
+                    SKSE::GetTaskInterface()->AddTask([handle] {
+                        auto* livePlayer = RE::PlayerCharacter::GetSingleton();
+                        if (const auto liveRef = handle.get(); livePlayer && liveRef) {
+                            livePlayer->PickUpObject(liveRef.get(), 1, false, true);
+                        }
+                    });
+                    return;
                 }
                 if (ref && player &&
-                    StealGuardRules::ShouldBlockSteal(g_stealRequiresSneaking.load(std::memory_order_relaxed),
-                        ref->IsCrimeToActivate(), player->IsSneaking(), IsStealableTarget(*ref))) {
+                    StealGuardRules::ShouldBlockPrimaryActivate(g_stealRequiresSneaking.load(std::memory_order_relaxed),
+                        ref->IsCrimeToActivate(), player->IsSneaking(), IsStealableTarget(*ref), isSplitBook)) {
                     return;
                 }
             }
@@ -230,19 +232,20 @@ namespace Lodestar::Prompt
             a_about = reference ? reference->GetHandle() : RE::ObjectRefHandle{};
             // Beside quick loot's panel, Activate takes the selected item: the panel names that key.
             const auto* player = RE::PlayerCharacter::GetSingleton();
-            const bool  isCrime = (reference && reference->IsCrimeToActivate()) || text.tinted;
+            const auto* book = base ? base->As<RE::TESObjectBOOK>() : nullptr;
+            const bool  isSplitBook = reference && book && StealGuardRules::CanSplitBookPrompt(true, book->TeachesSpell(), book->CanBeTaken());
+            const bool  rawCrime = (reference && reference->IsCrimeToActivate()) || text.tinted;
             const bool  stealBlocked = reference && player &&
-                                      StealGuardRules::ShouldBlockSteal(g_stealRequiresSneaking.load(std::memory_order_relaxed),
-                                          reference->IsCrimeToActivate(), player->IsSneaking(), IsStealableTarget(*reference));
+                                      StealGuardRules::ShouldBlockPrimaryActivate(g_stealRequiresSneaking.load(std::memory_order_relaxed),
+                                          reference->IsCrimeToActivate(), player->IsSneaking(), IsStealableTarget(*reference), isSplitBook);
             const bool key = a_told.button && !QuickLoot::ShowsItemsFor(a_about) && !stealBlocked;
             const Core::Json activateKeys = events ? Core::InputMap::Keys(RE::UserEvents::INPUT_CONTEXT_ID::kGameplay, events->activate) : Core::Json::array();
-            Core::Json prompt{ { "verb", stealBlocked ? std::string{ "Sneak to steal" } : text.verb },
+            Core::Json prompt{ { "verb", isSplitBook ? std::string{ "Read" } : (stealBlocked ? std::string{ "Sneak to steal" } : text.verb) },
                 { "name", text.name },
                 { "note", text.note },
                 { "art", reference ? ArtOf(*reference, seen) : std::string{} },
-                // The game knows whether activating it is a crime, and is believed to colour the deed when
-                // it is one: either says so.
-                { "crime", isCrime },
+                // For split world books, E (Read) is always safe and white; theft lives on Shift+E and the Owned fact line.
+                { "crime", isSplitBook ? false : rawCrime },
                 { "stats", std::move(stats) },
                 // The lock's level, the owner, who someone is: what the game's own text does not say.
                 { "facts", Facts(seen) },
@@ -250,17 +253,22 @@ namespace Lodestar::Prompt
                 { "pad", key ? PadActivate() : Core::Json::array() },
                 { "device", a_pad ? "pad" : "keys" },
                 { "opacity", g_opacity } };
-            if (reference && !a_pad && reference->IsCrimeToActivate() && !QuickLoot::ShowsItemsFor(a_about)) {
-                if (const auto* book = base ? base->As<RE::TESObjectBOOK>() : nullptr;
-                    StealGuardRules::CanReadBookWithoutStealing(book != nullptr, book && book->TeachesSpell())) {
-                    Core::Json readKeys = Core::Json::array({ "ShiftLeft" });
-                    if (activateKeys.is_array() && !activateKeys.empty()) {
-                        readKeys.push_back(activateKeys[0]);
-                    } else {
-                        readKeys.push_back("KeyE");
-                    }
-                    prompt["secondary"] = { { "keys", std::move(readKeys) }, { "label", "Read" } };
+            if (isSplitBook && !a_pad && !QuickLoot::ShowsItemsFor(a_about)) {
+                const bool bookCrime = reference->IsCrimeToActivate();
+                const bool bookStealBlocked = bookCrime && player &&
+                                              StealGuardRules::ShouldBlockSteal(g_stealRequiresSneaking.load(std::memory_order_relaxed),
+                                                  true, player->IsSneaking(), true);
+                Core::Json takeKeys = Core::Json::array({ "ShiftLeft" });
+                if (activateKeys.is_array() && !activateKeys.empty()) {
+                    takeKeys.push_back(activateKeys[0]);
+                } else {
+                    takeKeys.push_back("KeyE");
                 }
+                prompt["secondary"] = {
+                    { "keys", std::move(takeKeys) },
+                    { "label", bookCrime ? (bookStealBlocked ? "Sneak to steal" : "Steal") : "Take" },
+                    { "crime", bookCrime },
+                };
             }
             if (reference && LoreBox::ShowOnWorldPrompt()) {
                 if (std::string lore = LoreBox::ForForm(reference->GetBaseObject(), &reference->extraList); !lore.empty()) {

@@ -250,7 +250,11 @@ export function pointerMoved(event) {
 // What to print on a key hint for a key: 'KeyW' is W, 'Digit1' is 1, 'ArrowUp' is Up. Other names read well
 // as they are (Tab, Enter, Space).
 export function keyLabel(code = '') {
-  return code.replace(/^(Key|Digit|Arrow)/, '');
+  return code
+    .replace(/^(Key|Digit|Arrow)/, '')
+    .replace(/^Shift(Left|Right)$/, 'Shift')
+    .replace(/^Control(Left|Right)$/, 'Ctrl')
+    .replace(/^Alt(Left|Right)$/, 'Alt');
 }
 
 // The label of the pad control the host has on 'accept', 'cancel', 'secondary' or 'tertiary', in the player's

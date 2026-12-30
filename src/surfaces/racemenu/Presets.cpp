@@ -914,6 +914,44 @@ namespace Lodestar::RaceMenu::Presets
             answer(true, {});
             a_hooks.send(List());
         }
+
+        // ---- Deleting ----
+
+        void Delete(std::string_view a_file, const Hooks& a_hooks)
+        {
+            const std::string file{ a_file };
+            const auto        answer = [&](bool a_ok, std::string_view a_why) {
+                if (a_ok) {
+                    SKSE::log::info("[racemenu] delete {}: deleted", file);
+                    a_hooks.send({ { "deleted", { { "file", file }, { "ok", true } } } });
+                } else {
+                    SKSE::log::warn("[racemenu] delete {}: {}", file, a_why);
+                    a_hooks.send({ { "deleted", { { "file", file }, { "ok", false }, { "why", a_why } } } });
+                }
+            };
+            if (Busy()) {
+                answer(false, "a preset is still loading or saving");
+                return;
+            }
+            const auto norm = SafeRelativePreset(file);
+            if (!norm) {
+                answer(false, "it is not a preset file name");
+                return;
+            }
+            const auto      path = PathOf(*norm);
+            std::error_code error;
+            if (!fs::is_regular_file(path, error) || error) {
+                answer(false, "the file is not in the presets folder");
+                return;
+            }
+            const bool removed = fs::remove(path, error);
+            if (error || !removed) {
+                answer(false, error ? error.message() : "could not delete the file");
+                return;
+            }
+            answer(true, {});
+            a_hooks.send(List());
+        }
     }
 
     bool OnPage(const std::vector<std::string_view>& a_parts, const Hooks& a_hooks)
@@ -930,6 +968,8 @@ namespace Lodestar::RaceMenu::Presets
             Load(a_parts[1], a_hooks);
         } else if (verb == "save" && a_parts.size() >= 3) {
             Save(a_parts[1] == "1", a_parts[2], a_hooks);
+        } else if (verb == "delete" && a_parts.size() >= 2) {
+            Delete(a_parts[1], a_hooks);
         } else {
             return false;
         }

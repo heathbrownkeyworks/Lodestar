@@ -5,6 +5,7 @@
 #include "core/SettingsFile.h"
 #include "core/Takeover.h"
 #include "surfaces/book/Model.h"
+#include "surfaces/hud/Prompt.h"
 
 #undef PlaySound  // Windows macro collides with RE::PlaySound
 
@@ -352,7 +353,8 @@ namespace Lodestar::Book
             const bool isNote = (kind == Model::Kind::Note);
 
             const bool canTake = targetRef != nullptr && book && book->CanBeTaken();
-            const bool stolen = targetRef && player && targetRef->IsOffLimits();
+            const bool stolen = targetRef && player && (targetRef->IsCrimeToActivate() || targetRef->IsOffLimits());
+            const bool stealBlocked = stolen && Prompt::StealRequiresSneaking() && player && !player->IsSneaking();
             const bool unread = book ? !book->IsRead() : false;
 
             std::string skill;
@@ -396,6 +398,7 @@ namespace Lodestar::Book
                 { "isNote", isNote },
                 { "canTake", canTake },
                 { "stolen", stolen },
+                { "stealBlocked", stealBlocked },
                 { "unread", unread },
                 { "skill", skill },
                 { "spell", spell },
@@ -439,6 +442,11 @@ namespace Lodestar::Book
                 auto*      book = RE::BookMenu::GetTargetForm();
                 auto*      player = RE::PlayerCharacter::GetSingleton();
                 if (targetRef && player && (!book || book->CanBeTaken())) {
+                    const bool stolen = targetRef->IsCrimeToActivate() || targetRef->IsOffLimits();
+                    if (stolen && Prompt::StealRequiresSneaking() && !player->IsSneaking()) {
+                        g_taken = false;
+                        return;
+                    }
                     player->PickUpObject(targetRef.get(), 1, false, true);
                     Close();
                 } else {

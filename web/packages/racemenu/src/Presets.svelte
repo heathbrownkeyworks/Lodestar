@@ -36,12 +36,13 @@
 
   // ---- Questions over the page ----
 
-  let dialog = $state(null); // 'save' | 'saving' | 'replace' | 'load'
+  let dialog = $state(null); // 'save' | 'saving' | 'replace' | 'load' | 'delete'
   let choice = $state(0); // the chosen button of a question
-  let pending = $state(null); // the row a 'load' question is about
+  let pending = $state(null); // the row a 'load' or 'delete' question is about
   let named = $state('');
   let refused = $state('');
   let saving = $state(null); // { name, overwrite } while the plugin saves
+  let deleting = $state(null); // { file, name } while the plugin deletes
   let field = $state();
 
   // ---- The library ----
@@ -180,10 +181,24 @@
     }
   }
 
+  function takeDeleted(value) {
+    const name = nameOf(value?.file ?? deleting?.file);
+    deleting = null;
+    if (value?.ok) {
+      if (value.file) {
+        const { [value.file]: _, ...rest } = details;
+        details = rest;
+        asked.delete(value.file);
+        if (loadedFile === value.file) loadedFile = '';
+      }
+      say('gain', `Deleted “${name}”.`);
+    } else say('loss', `Could not delete “${name}”${value?.why ? `: ${value.why}` : '.'}`);
+  }
+
   const nameOf = (file) => files?.find((one) => one.file === file)?.name ?? String(file ?? '').replace(/\.jslot$/i, '');
 
   onMount(() => {
-    const offs = [game.on('presets', takeList), game.on('preset', takeDetail), game.on('loaded', takeLoaded), game.on('saved', takeSaved)];
+    const offs = [game.on('presets', takeList), game.on('preset', takeDetail), game.on('loaded', takeLoaded), game.on('saved', takeSaved), game.on('deleted', takeDeleted)];
     game.send('presets');
     return () => {
       offs.forEach((off) => off());
@@ -217,6 +232,22 @@
     pending = null;
     loading = { file: row.file, name: row.name };
     game.send(`load|${row.file}`);
+  }
+
+  // ---- Deleting ----
+
+  function askDelete(row = item) {
+    if (!row || loading || deleting) return;
+    pending = row;
+    choice = 1;
+    dialog = 'delete';
+  }
+
+  function confirmDelete(row) {
+    dialog = null;
+    pending = null;
+    deleting = { file: row.file, name: row.name };
+    game.send(`delete|${row.file}`);
   }
 
   // ---- Saving ----
@@ -280,6 +311,10 @@
       openSave();
       return true;
     }
+    if ((action === 'tertiary' || event?.code === 'Delete') && item) {
+      askDelete(item);
+      return true;
+    }
     return false;
   }
 
@@ -304,6 +339,7 @@
     if (action === 'accept') {
       if (dialog === 'replace') replace(choice === 0);
       else if (dialog === 'load') choice === 0 && pending ? load(pending) : closeDialog();
+      else if (dialog === 'delete') choice === 0 && pending ? confirmDelete(pending) : closeDialog();
       return true;
     }
     return true;
@@ -313,10 +349,10 @@
     let lines;
     if (filter.typing) lines = filter.hints();
     else if (dialog === 'save') lines = [{ keys: ['Enter'], action: 'accept', label: saving ? 'Saving' : 'Save', onpick: submitSave }, { action: 'back', keys: ['Esc'], label: 'Back', onpick: closeDialog }];
-    else if (dialog === 'replace' || dialog === 'load') {
+    else if (dialog === 'replace' || dialog === 'load' || dialog === 'delete') {
       lines = [
         { action: ['left', 'right'], label: 'Choose' },
-        { action: 'accept', label: choice === 0 ? (dialog === 'replace' ? 'Replace it' : 'Load it') : 'Back', onpick: () => actInDialog('accept', {}) },
+        { action: 'accept', label: choice === 0 ? (dialog === 'replace' ? 'Replace it' : dialog === 'delete' ? 'Delete it' : 'Load it') : 'Back', onpick: () => actInDialog('accept', {}) },
         { action: 'back', keys: ['Esc'], label: 'Back', onpick: () => (dialog === 'replace' ? replace(false) : closeDialog()) },
       ];
     } else if (dialog === 'saving') lines = [];
@@ -324,6 +360,7 @@
       lines = [];
       if (rows.length) lines.push({ action: ['up', 'down'], label: 'Preset' }, { action: 'accept', label: 'Load', onpick: () => askLoad() });
       lines.push({ action: 'secondary', keys: ['R'], pad: ['X'], label: 'Save current look', onpick: () => openSave() });
+      if (rows.length) lines.push({ action: 'tertiary', keys: ['Del'], pad: ['Y'], label: 'Delete', onpick: () => askDelete() });
       if (files?.length) lines.push({ action: ['left', 'right'], label: 'Sort', onpick: () => setSort(sort === 'newest' ? 'name' : 'newest') });
       if (filter.active) lines.push(filter.clearHint());
     }
@@ -396,7 +433,7 @@
       <Panel flush>
         {#key item.file}
           <div class="swap">
-            <Detail {item} detail={detailOf(item)} model={character?.model} {changes} busy={!!loading} onload={() => askLoad(item)} />
+            <Detail {item} detail={detailOf(item)} model={character?.model} {changes} busy={!!loading || !!deleting} onload={() => askLoad(item)} ondelete={() => askDelete(item)} />
           </div>
         {/key}
       </Panel>
@@ -419,6 +456,10 @@
 
 <Dialog open={dialog === 'load'} art="load" kicker="Presets" title="Load “{pending?.name ?? ''}”?" buttons={[{ label: 'Load it' }, { label: 'Back', kind: 'ghost' }]} bind:selected={choice} onpick={(to) => (to === 0 && pending ? load(pending) : closeDialog())} width={640}>
   <p class="said">Loading replaces the current look. The {changes === 1 ? 'change' : `${changes} changes`} made on this page will be lost.</p>
+</Dialog>
+
+<Dialog open={dialog === 'delete'} art="warning" kicker="Presets" title="Delete “{pending?.name ?? ''}”?" buttons={[{ label: 'Delete it', kind: 'danger' }, { label: 'Back', kind: 'ghost' }]} bind:selected={choice} onpick={(to) => (to === 0 && pending ? confirmDelete(pending) : closeDialog())} width={640}>
+  <p class="said">This permanently removes <span class="file">{pending?.file ?? ''}</span> from CharGen\Presets and cannot be undone.</p>
 </Dialog>
 
 <style>

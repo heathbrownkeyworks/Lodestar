@@ -153,6 +153,8 @@ TEST_CASE("an item, a book, a plant, a station, a bed: what it is and what it gi
     CHECK(Lines(book) == std::vector<Fact>{ { "skill-up", "Skill book · Smithing", "good" }, { "new", "Unread", "good" } });
     book.read = true;
     CHECK(Lines(book) == std::vector<Fact>{ { "read", "Read", "mute" } });
+    book.crime = true;
+    CHECK(Lines(book) == std::vector<Fact>{ { "read", "Read", "mute" }, { "stolen", "Owned", "crime" } });
 
     Seen tome;
     tome.kind = Kind::kBook;

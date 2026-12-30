@@ -1,12 +1,15 @@
 #include "surfaces/favorites/Favorites.h"
 
+#include <cmath>
 #include <unordered_set>
 
 #include "core/InputMap.h"
 #include "core/KeyNames.h"
+#include "core/LoreBox.h"
 #include "core/MenuShell.h"
 #include "core/OStim.h"
 #include "core/Takeover.h"
+#include "surfaces/favorites/CardRules.h"
 #include "surfaces/favorites/GroupUse.h"
 #include "surfaces/hud/Art.h"
 #include "surfaces/inventory/Inventory.h"
@@ -42,6 +45,7 @@ namespace Lodestar::Favorites
         // The favorite the game is told is selected, while WithSelected has the movie answer for it.
         std::atomic<double>        g_index{ -1.0 };
         std::atomic<std::uint64_t> g_rev{ 0 };  // bumped on Use() so a double-press cannot act on the item that slid in
+        std::atomic_bool           g_showTooltip{ true };
 
         // Favorited MISC items not present in vanilla FavoritesMenu::favorites (synthetic indices >= favorites.size()).
         struct ExtraMisc
@@ -110,7 +114,202 @@ namespace Lodestar::Favorites
                      &events->hotkey5, &events->hotkey6, &events->hotkey7, &events->hotkey8 }) {
                 state["hotkeys"].push_back(Core::InputMap::Keys(gameplay, *hotkey));
             }
+            state["showTooltip"] = g_showTooltip.load(std::memory_order_relaxed);
             return state;
+        }
+
+        std::string FormatMagicEffects(const RE::MagicItem& a_magic)
+        {
+            std::vector<std::string> lines;
+            lines.reserve(a_magic.effects.size());
+            for (const auto* eff : a_magic.effects) {
+                if (!eff || !eff->baseEffect) {
+                    continue;
+                }
+                const auto* base = eff->baseEffect;
+                if (base->data.flags.any(RE::EffectSetting::EffectSettingData::Flag::kHideInUI)) {
+                    continue;
+                }
+                const char* desc = base->magicItemDescription.c_str();
+                if (desc && *desc) {
+                    lines.push_back(FavoritesCardRules::FormatEffectDescription(
+                        desc, eff->GetMagnitude(), eff->GetDuration(), eff->GetArea()));
+                } else if (const char* name = base->GetFullName(); name && *name) {
+                    lines.emplace_back(name);
+                }
+            }
+            return FavoritesCardRules::JoinEffects(lines);
+        }
+
+        Core::Json CardFor(std::uint32_t a_index)
+        {
+            Core::Json card = Core::Json::object();
+            auto*      player = RE::PlayerCharacter::GetSingleton();
+
+            RE::TESForm*             form = nullptr;
+            RE::InventoryEntryData*  entry = nullptr;
+            const RE::ExtraDataList* extra = nullptr;
+
+            if (Inventory::AllowFavoriteMisc() && a_index >= g_extraMiscBase && a_index - g_extraMiscBase < g_extraMisc.size()) {
+                const auto& misc = g_extraMisc[a_index - g_extraMiscBase];
+                form = misc.form;
+                extra = misc.extra;
+            } else if (const auto menu = RE::UI::GetSingleton()->GetMenu<RE::FavoritesMenu>()) {
+                const auto& favorites = menu->GetRuntimeData().favorites;
+                if (a_index < favorites.size()) {
+                    form = favorites[a_index].item;
+                    entry = favorites[a_index].entryData;
+                    if (entry && entry->extraLists && !entry->extraLists->empty()) {
+                        extra = entry->extraLists->front();
+                    }
+                }
+            }
+            if (!form) {
+                return card;
+            }
+
+            if (entry) {
+                card["weight"] = entry->GetWeight();
+                card["value"] = entry->GetValue();
+            } else if (const auto* weightForm = form->As<RE::TESWeightForm>()) {
+                card["weight"] = weightForm->weight;
+            }
+            if (!card.contains("value") && form->Is(RE::FormType::Scroll, RE::FormType::Weapon, RE::FormType::Armor,
+                                               RE::FormType::AlchemyItem, RE::FormType::Ingredient, RE::FormType::Ammo,
+                                               RE::FormType::Light, RE::FormType::Book, RE::FormType::Misc)) {
+                card["value"] = form->GetGoldValue();
+            }
+            if (std::string lore = LoreBox::ForForm(form, extra); !lore.empty()) {
+                card["lore"] = std::move(lore);
+            }
+
+            if (const auto* spell = form->As<RE::SpellItem>()) {
+                const auto spellType = spell->GetSpellType();
+                if (spellType == RE::MagicSystem::SpellType::kSpell) {
+                    card["type"] = 7;
+                    card["spellCost"] = player ? std::lround(spell->CalculateMagickaCost(player)) : 0;
+                } else {
+                    const auto cost = player ? std::lround(spell->CalculateMagickaCost(player)) : 0;
+                    if (cost > 0) {
+                        card["spellCost"] = cost;
+                    }
+                }
+                if (const auto* costliest = spell->GetCostliestEffectItem(); costliest && costliest->baseEffect) {
+                    const auto* base = costliest->baseEffect;
+                    const auto  school = FavoritesCardRules::MagicSchoolName(std::to_underlying(base->GetMagickSkill()));
+                    if (!school.empty()) {
+                        card["magicSchoolName"] = std::string{ school };
+                    }
+                    if (base->GetMinimumSkillLevel() > 0 || spellType == RE::MagicSystem::SpellType::kSpell) {
+                        card["castLevel"] = base->GetMinimumSkillLevel();
+                    }
+                }
+                if (spell->GetCastingType() != RE::MagicSystem::CastingType::kConcentration) {
+                    const float ct = spell->GetChargeTime();
+                    if (std::isfinite(ct) && ct > 0.0f) {
+                        card["castTime"] = ct;
+                    }
+                }
+                if (auto effects = FormatMagicEffects(*spell); !effects.empty()) {
+                    card["effects"] = std::move(effects);
+                }
+            } else if (const auto* scroll = form->As<RE::ScrollItem>()) {
+                if (const auto* costliest = scroll->GetCostliestEffectItem(); costliest && costliest->baseEffect) {
+                    const auto* base = costliest->baseEffect;
+                    const auto  school = FavoritesCardRules::MagicSchoolName(std::to_underlying(base->GetMagickSkill()));
+                    if (!school.empty()) {
+                        card["magicSchoolName"] = std::string{ school };
+                    }
+                    if (base->GetMinimumSkillLevel() > 0) {
+                        card["castLevel"] = base->GetMinimumSkillLevel();
+                    }
+                }
+                if (auto effects = FormatMagicEffects(*scroll); !effects.empty()) {
+                    card["effects"] = std::move(effects);
+                }
+            } else if (const auto* shout = form->As<RE::TESShout>()) {
+                std::array<float, 3> recoveries{};
+                for (std::uint32_t i = 0; i < 3; ++i) {
+                    const auto& var = shout->variations[i];
+                    recoveries[i] = var.recoveryTime;
+                    if (!var.word) {
+                        continue;
+                    }
+                    const char* dragon = var.word->GetFullName();
+                    const char* meaning = var.word->translation.c_str();
+                    card[std::format("dragonWord{}", i)] = dragon ? dragon : "";
+                    card[std::format("word{}", i)] = meaning ? meaning : "";
+                    card[std::format("unlocked{}", i)] = (var.word->formFlags & RE::TESForm::RecordFlags::kKnown) != 0;
+                }
+                if (auto waits = FavoritesCardRules::FormatShoutCooldowns(recoveries); !waits.empty()) {
+                    card["spellCost"] = std::move(waits);
+                }
+                RE::BSString desc;
+                const_cast<RE::TESShout*>(shout)->GetDescription(desc, nullptr);
+                if (!desc.empty()) {
+                    card["description"] = desc.c_str();
+                }
+            } else if (const auto* weapon = form->As<RE::TESObjectWEAP>()) {
+                card["type"] = 2;
+                const float dmg = (player && entry) ? player->GetDamage(entry) : static_cast<float>(weapon->GetAttackDamage());
+                card["damage"] = std::lround(dmg);
+                if (const auto skill = FavoritesCardRules::CombatSkillName(std::to_underlying(weapon->weaponData.skill.get())); !skill.empty()) {
+                    card["skillText"] = std::string{ skill };
+                }
+                const RE::EnchantmentItem* ench = entry ? entry->GetEnchantment() : nullptr;
+                if (!ench) {
+                    ench = weapon->formEnchanting;
+                }
+                if (ench) {
+                    if (auto effects = FormatMagicEffects(*ench); !effects.empty()) {
+                        card["effects"] = std::move(effects);
+                    }
+                }
+                if (entry) {
+                    if (const auto charge = entry->GetEnchantmentCharge(); charge && *charge >= 0.0) {
+                        card["charge"] = *charge;
+                    }
+                }
+            } else if (const auto* armor = form->As<RE::TESObjectARMO>()) {
+                card["type"] = 1;
+                const float rating = (player && entry) ? player->GetArmorValue(entry) : const_cast<RE::TESObjectARMO*>(armor)->GetArmorRating();
+                card["armor"] = std::lround(rating);
+                card["skillText"] = armor->IsHeavyArmor() ? "Heavy Armor" : armor->IsLightArmor() ? "Light Armor" : "Clothing";
+                const RE::EnchantmentItem* ench = entry ? entry->GetEnchantment() : nullptr;
+                if (!ench) {
+                    ench = armor->formEnchanting;
+                }
+                if (ench) {
+                    if (auto effects = FormatMagicEffects(*ench); !effects.empty()) {
+                        card["effects"] = std::move(effects);
+                    }
+                }
+            } else if (const auto* ammo = form->As<RE::TESAmmo>()) {
+                card["damage"] = std::lround(ammo->GetRuntimeData().data.damage);
+            } else if (const auto* alchemy = form->As<RE::AlchemyItem>()) {
+                if (auto effects = FormatMagicEffects(*alchemy); !effects.empty()) {
+                    card["effects"] = std::move(effects);
+                }
+            } else if (const auto* ingr = form->As<RE::IngredientItem>()) {
+                for (std::uint32_t i = 0; i < 4 && i < ingr->effects.size(); ++i) {
+                    const auto* eff = ingr->effects[i];
+                    const bool  known = (ingr->gamedata.knownEffectFlags & (1u << i)) != 0;
+                    const char* name = (known && eff && eff->baseEffect) ? eff->baseEffect->GetFullName() : "";
+                    card[std::format("itemEffect{}", i)] = name ? name : "";
+                }
+            } else if (const auto* book = form->As<RE::TESObjectBOOK>()) {
+                if (book->IsRead()) {
+                    card["read"] = true;
+                }
+                if (book->TeachesSkill()) {
+                    if (const auto* info = RE::ActorValueList::GetActorValueInfo(book->GetSkill())) {
+                        if (const char* full = info->GetFullName(); full && *full) {
+                            card["teachesSkill"] = full;
+                        }
+                    }
+                }
+            }
+            return card;
         }
 
         double Number(const RE::GFxValue& a_entry, const char* a_name, double a_else)
@@ -699,6 +898,18 @@ namespace Lodestar::Favorites
             }
         }
 
+        void ApplySettings(const Core::Json& a_settings)
+        {
+            SetGroupKeys(a_settings);
+            const bool show = a_settings.is_object() ? a_settings.value("showTooltip", true) : true;
+            const bool changed = g_showTooltip.exchange(show, std::memory_order_relaxed) != show;
+            if (changed) {
+                if (auto* ui = RE::UI::GetSingleton(); ui && ui->IsMenuOpen(RE::FavoritesMenu::MENU_NAME)) {
+                    g_shell.Update({ { "showTooltip", show } });
+                }
+            }
+        }
+
         // The player is playing: nothing is paused, no menu or page has the keys, nothing is being typed.
         bool InGameplay()
         {
@@ -800,6 +1011,10 @@ namespace Lodestar::Favorites
 
             if (a_message == "favorites") {
                 g_shell.Update(List());
+            } else if (a_message.starts_with("card|")) {
+                if (number(a_message.substr(5), index)) {
+                    g_shell.Update({ { "card", CardFor(index) }, { "cardOf", index } });
+                }
             } else if (a_message.starts_with("use|")) {
                 if (number(a_message.substr(4), index)) {
                     Use(index);
@@ -842,11 +1057,20 @@ namespace Lodestar::Favorites
             Core::Json Defaults() const override
             {
                 return {
+                    { "showTooltip", true },
                     { "groupKey1", "F1" }, { "groupKey2", "F2" }, { "groupKey3", "F3" }, { "groupKey4", "F4" },
                     { "groupKey5", "" },   { "groupKey6", "" },   { "groupKey7", "" },   { "groupKey8", "" },
                 };
             }
-            Core::Json       Panel() const override { return { { "title", "Favorites menu" } }; }
+            Core::Json Panel() const override
+            {
+                return {
+                    { "title", "Favorites menu" },
+                    { "fields", Core::Json::array({
+                        { { "key", "showTooltip" }, { "label", "Show item & spell tooltip" } },
+                    }) },
+                };
+            }
 
             bool Enable(const Core::Json& a_settings) override
             {
@@ -862,7 +1086,7 @@ namespace Lodestar::Favorites
                     g_shell.Stop();
                     return false;
                 }
-                SetGroupKeys(a_settings);
+                ApplySettings(a_settings);
                 RE::BSInputDeviceManager::GetSingleton()->AddEventSink(&g_groupKeysSink);
                 return true;
             }
@@ -875,7 +1099,7 @@ namespace Lodestar::Favorites
                 g_shadow.Remove();
             }
 
-            void Configure(const Core::Json& a_settings) override { SetGroupKeys(a_settings); }
+            void Configure(const Core::Json& a_settings) override { ApplySettings(a_settings); }
         };
     }
 

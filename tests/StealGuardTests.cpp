@@ -38,3 +38,18 @@ TEST_CASE("StealGuardRules permits Shift+E read-only opening for non-spell books
     CHECK_FALSE(CanReadBookWithoutStealing(true, true));
     CHECK_FALSE(CanReadBookWithoutStealing(false, false));
 }
+
+TEST_CASE("StealGuardRules splits Read vs Shift+E Take/Steal only for takeable non-spell books")
+{
+    CHECK(CanSplitBookPrompt(true, false, true));
+    CHECK_FALSE(CanSplitBookPrompt(true, true, true));
+    CHECK_FALSE(CanSplitBookPrompt(true, false, false));
+    CHECK_FALSE(CanSplitBookPrompt(false, false, true));
+
+    // Primary E (Read) on split world books is never blocked by "Stealing requires sneaking".
+    CHECK_FALSE(ShouldBlockPrimaryActivate(true, true, false, true, true));
+    // Non-split stealable items (and Shift+E Steal via ShouldBlockSteal) stay blocked while standing.
+    CHECK(ShouldBlockPrimaryActivate(true, true, false, true, false));
+    CHECK_FALSE(ShouldBlockPrimaryActivate(true, true, true, true, false));
+    CHECK_FALSE(ShouldBlockPrimaryActivate(false, true, false, true, false));
+}

@@ -175,7 +175,7 @@
   }
 
   function takeBook() {
-    if (!book?.canTake) return;
+    if (!book?.canTake || book?.stealBlocked) return;
     menu.send('take');
   }
 
@@ -313,12 +313,15 @@
       });
     }
     if (book?.canTake) {
+      const noun = isNote ? (isLetter ? 'Letter' : 'Note') : isJournal ? 'Journal' : 'Book';
+      const verb = book.stolen ? (book.stealBlocked ? 'Sneak to Steal' : 'Steal') : 'Take';
       items.push({
         action: 'accept',
         keys: ['E'],
         pad: ['A'],
-        label: isNote ? (isLetter ? 'Take Letter' : 'Take Note') : isJournal ? 'Take Journal' : 'Take Book',
-        onpick: takeBook,
+        label: `${verb} ${noun}`,
+        tone: book.stolen ? 'loss' : '',
+        onpick: book.stealBlocked ? undefined : takeBook,
       });
     }
     items.push({

@@ -346,7 +346,7 @@
               keys={(face.keys ?? []).map(keyLabel)}
               pad={face.pad ?? []}
               device={face.device ?? 'auto'}
-              secondary={face.secondary ? { keys: (face.secondary.keys ?? []).map(keyLabel), label: face.secondary.label ?? '' } : null}
+              secondary={face.secondary ? { keys: (face.secondary.keys ?? []).map(keyLabel), label: face.secondary.label ?? '', crime: !!face.secondary.crime } : null}
             />
           </div>
         {/each}

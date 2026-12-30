@@ -5,14 +5,16 @@
   //   keys     the keyboard's keys, as printed: ['W', 'S']
   //   pad      the pad's controls: ['A'], ['LB', 'RB'], ['dpad']
   //   device   'auto', or 'keys' or 'pad' to show one whatever was used last
+  //   tone     '' or 'loss' (red label for theft actions)
+  //   join     optional separator printed between consecutive keyboard caps (e.g. '+')
   //   onpick   the hint can be clicked
   import KeyCap from './KeyCap.svelte';
 
-  let { label = '', keys = [], pad = [], device = 'auto', onpick } = $props();
+  let { label = '', keys = [], pad = [], device = 'auto', tone = '', join = '', onpick } = $props();
 </script>
 
-<svelte:element this={onpick ? 'button' : 'span'} class="hint {device}" class:live={!!onpick} onclick={onpick} role={onpick ? 'button' : undefined}>
-  {#if keys.length}<span class="caps kb">{#each keys as key}<KeyCap label={key} />{/each}</span>{/if}
+<svelte:element this={onpick ? 'button' : 'span'} class="hint {device}" class:live={!!onpick} class:tone-loss={tone === 'loss'} onclick={onpick} role={onpick ? 'button' : undefined}>
+  {#if keys.length}<span class="caps kb">{#each keys as key, i}{#if join && i > 0}<span class="join">{join}</span>{/if}<KeyCap label={key} />{/each}</span>{/if}
   {#if pad.length}<span class="caps gp">{#each pad as control}<KeyCap label={control} pad />{/each}</span>{/if}
   {#if label}<span class="label">{label}</span>{/if}
 </svelte:element>
@@ -75,9 +77,20 @@
     margin-left: calc(var(--u) * 5);
   }
 
+  .join {
+    margin: 0 calc(var(--u) * 5);
+    font-size: var(--ls-text-caption);
+    font-weight: 600;
+    color: var(--ls-mute);
+  }
+
   .label {
     position: relative;
     margin-left: calc(var(--u) * 10);
+  }
+
+  .tone-loss .label {
+    color: var(--ls-loss);
   }
 
   /* One of the two shows. */

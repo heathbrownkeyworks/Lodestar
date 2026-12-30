@@ -57,4 +57,22 @@ namespace Lodestar::StealGuardRules
     {
         return a_isBook && !a_teachesSpell;
     }
+
+    // World books that open BookMenu on normal E (Read) and support Shift+E for direct Take/Steal.
+    // Spell tomes are excluded because vanilla E consumes/learns them immediately.
+    [[nodiscard]] inline bool CanSplitBookPrompt(bool a_isBook, bool a_teachesSpell, bool a_canBeTaken)
+    {
+        return a_isBook && !a_teachesSpell && a_canBeTaken;
+    }
+
+    // Reading a non-spell world book opens BookMenu without committing a crime, so "Stealing requires sneaking"
+    // must not block primary E (Read) on those books; it still blocks Shift+E (Steal) and in-book Steal Book.
+    [[nodiscard]] inline bool ShouldBlockPrimaryActivate(
+        bool a_enabled, bool a_isCrime, bool a_isSneaking, bool a_isStealableTarget, bool a_isSplitBook)
+    {
+        if (a_isSplitBook) {
+            return false;
+        }
+        return ShouldBlockSteal(a_enabled, a_isCrime, a_isSneaking, a_isStealableTarget);
+    }
 }

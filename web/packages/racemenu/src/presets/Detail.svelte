@@ -19,7 +19,7 @@
 
   const SEXES = ['Male', 'Female'];
 
-  let { item, detail = null, model = null, changes = 0, busy = false, onload } = $props();
+  let { item, detail = null, model = null, changes = 0, busy = false, onload, ondelete } = $props();
 
   const readable = $derived(!!detail && detail.ok !== false && Array.isArray(detail.parts));
   const races = $derived(model?.races ?? []);
@@ -122,6 +122,7 @@
     <Rule soft />
     <div class="load">
       <Button label={busy ? 'Loading' : 'Load preset'} art="load" disabled={busy || !detail} onpick={() => onload?.()} />
+      <Button label="Delete" icon="close" kind="danger" disabled={busy} onpick={() => ondelete?.()} />
     </div>
     <p class="replaces">{changes ? `Replaces the current look, and the ${plural(changes, 'change')} made here.` : 'Replaces the current look.'}</p>
   </footer>
@@ -410,6 +411,7 @@
   .load {
     display: flex;
     justify-content: center;
+    gap: calc(var(--u) * 12);
     margin-top: calc(var(--u) * 14);
   }
 

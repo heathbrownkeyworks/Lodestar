@@ -330,7 +330,7 @@ namespace Lodestar::HudFacts
                 add({ "skill-up", "Skill book · " + a_seen.skill, "good" });
             }
             add(a_seen.read ? Fact{ "read", "Read", "mute" } : Fact{ "new", "Unread", "good" });
-            owner("Owned: taking is stealing");
+            owner("Owned");
             break;
         case Kind::kPlant:
             if (!a_seen.yields.empty()) {

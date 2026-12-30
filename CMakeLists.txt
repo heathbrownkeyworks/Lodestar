@@ -293,6 +293,7 @@ if(LODESTAR_TESTS)
         tests/ConsoleTests.cpp
         tests/ConsumableRulesTests.cpp
         tests/CraftingCategoriesTests.cpp
+        tests/FavoritesCardTests.cpp
         tests/GroupsTests.cpp
         tests/HistoryTests.cpp
         tests/HudFactsTests.cpp

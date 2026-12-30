@@ -69,7 +69,7 @@
       {#each lines as line, at}
         <span class="item {device}" class:nokeys={!line.keys.length} class:nopad={!line.pad.length}>
           {#if at}<span class="dot"></span>{/if}
-          <Hint label={line.label} keys={line.keys} pad={line.pad} {device} onpick={line.onpick} />
+          <Hint label={line.label} keys={line.keys} pad={line.pad} {device} tone={line.tone ?? ''} onpick={line.onpick} />
         </span>
       {/each}
     </div>

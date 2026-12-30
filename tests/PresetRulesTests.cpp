@@ -178,7 +178,10 @@ TEST_CASE("Preset relative path helpers support subfolders and reject traversal"
     CHECK_FALSE(PresetRules::NormalizePresetRelativePath("Folder//Hero.jslot").has_value());
     CHECK_FALSE(PresetRules::NormalizePresetRelativePath("C:/Presets/Hero.jslot").has_value());
     CHECK_FALSE(PresetRules::NormalizePresetRelativePath("Folder/Hero.slot").has_value());
+    CHECK_FALSE(PresetRules::NormalizePresetRelativePath("Folder/Hero.nif").has_value());
+    CHECK_FALSE(PresetRules::NormalizePresetRelativePath("Folder/Hero.dds").has_value());
     CHECK_FALSE(PresetRules::NormalizePresetRelativePath("Folder/Bad*Name.jslot").has_value());
+    CHECK_FALSE(PresetRules::NormalizePresetRelativePath("..\\..\\outside.jslot").has_value());
 }
 
 TEST_CASE("RaceHintFromEditorId extracts playable race hints from headpart EditorIDs", "[racemenu][presets]")

@@ -66,7 +66,7 @@
       <div class="act">
         {#if verb || keys.length || pad.length}<Hint label={verb} {keys} {pad} {device} />{/if}
         {#if secondary?.label}
-          <span class="secondary"><Hint label={secondary.label} keys={secondary.keys ?? []} pad={[]} device="keys" /></span>
+          <span class="secondary" class:is-crime={!!secondary.crime}><Hint label={secondary.label} keys={secondary.keys ?? []} pad={[]} device="keys" join="+" /></span>
         {/if}
       </div>
     {/if}
@@ -241,8 +241,12 @@
     border-top: 1px solid rgba(var(--ls-gold-rgb), .22);
   }
 
-  .secondary :global(.label) {
-    color: var(--ls-ink-2) !important;
+  .secondary.is-crime :global(.label) {
+    color: var(--ls-loss) !important;
+  }
+
+  .secondary:not(.is-crime) :global(.label) {
+    color: var(--ls-ink) !important;
   }
 
   .act :global(.hint) {
@@ -254,7 +258,7 @@
     font-weight: 600;
     letter-spacing: var(--ls-track-caps);
     text-transform: uppercase;
-    color: var(--ls-gold-lit);
+    color: var(--ls-ink);
   }
 
   .crime .act :global(.label) {

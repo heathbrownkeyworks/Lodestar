@@ -27,6 +27,7 @@
   import Scrollbar from '@lodestar/ui/Scrollbar.svelte';
   import Toggle from '@lodestar/ui/Toggle.svelte';
   import FilterField from '@lodestar/ui/Filter.svelte';
+  import ItemCard from '@lodestar/ui/ItemCard.svelte';
 
   // The favorites stand this many abreast, at a fixed row height (--u units) so the grid virtualizes cleanly.
   const COLUMNS = 3;
@@ -106,6 +107,11 @@
   let waiting = false;
   let waitTimer = null;
   let refreshTimers = [];
+  let showTooltip = $state(true);
+  let card = $state(null);
+  let cardOf = $state(-1);
+  let cardTimer = null;
+  let requestedCard = -1;
   let menu;
 
   function clearRefreshes() {
@@ -186,6 +192,11 @@
     notice = '';
     listRev = null;
     waiting = false;
+    showTooltip = state.showTooltip !== false;
+    card = null;
+    cardOf = -1;
+    requestedCard = -1;
+    clearTimeout(cardTimer);
     clearTimeout(waitTimer);
     clearRefreshes();
     up = true;
@@ -193,17 +204,37 @@
   }
 
   function onHide() {
+    clearTimeout(cardTimer);
     clearTimeout(waitTimer);
     clearRefreshes();
     up = false;
     picking = false;
     waiting = false;
+    card = null;
+    cardOf = -1;
+    requestedCard = -1;
   }
 
   function onUpdate(message) {
+    if ('showTooltip' in message) {
+      showTooltip = !!message.showTooltip;
+      if (!showTooltip) {
+        clearTimeout(cardTimer);
+        card = null;
+        cardOf = -1;
+        requestedCard = -1;
+      }
+    }
+    if ('card' in message && typeof message.cardOf === 'number') {
+      if (selected?.index === message.cardOf) {
+        card = message.card;
+        cardOf = message.cardOf;
+      }
+    }
     if (!message.favorites) return;
     if (message.rev !== undefined) listRev = message.rev;
     waiting = false;
+    requestedCard = -1;
     clearTimeout(waitTimer);
     const first = !rows;
     rows = message.favorites;
@@ -479,6 +510,33 @@
     { action: 'cancel', label: 'Close', onpick: () => menu.close() },
   ]);
 
+  // Fetch tooltip card for the currently selected favorite when tooltips are enabled.
+  $effect(() => {
+    const active = up && showTooltip;
+    const item = selected;
+    const idx = item?.index ?? -1;
+    if (!active || idx < 0) {
+      clearTimeout(cardTimer);
+      untrack(() => {
+        if (card !== null) card = null;
+        cardOf = -1;
+        requestedCard = -1;
+      });
+      return;
+    }
+    untrack(() => {
+      if (idx === cardOf && idx === requestedCard) return;
+      if (idx !== cardOf) card = null;
+      clearTimeout(cardTimer);
+      cardTimer = setTimeout(() => {
+        if (up && showTooltip && selected?.index === idx) {
+          requestedCard = idx;
+          menu.send(`card|${idx}`);
+        }
+      }, 40);
+    });
+  });
+
   onMount(() => {
     measure();
     const unwatchUnit = onUnit(measure);
@@ -486,6 +544,7 @@
     window.addEventListener('keydown', onKey);
     return () => {
       unwatchUnit();
+      clearTimeout(cardTimer);
       clearTimeout(waitTimer);
       clearRefreshes();
       window.removeEventListener('keydown', onKey);
@@ -496,8 +555,8 @@
 {#if up}
   <Screen ambient>
     <div class="menu">
-      <div class="sheet">
-        <div class="plate">
+      <div class="sheet" class:with-card={showTooltip}>
+        <div class="plate" class:with-card={showTooltip}>
           <Panel art="favorite" {kicker} title="Favorites" flush>
             {#snippet aside()}
               {#if shown}<span class="count">{figure(shown.length)}</span>{/if}
@@ -618,6 +677,13 @@
             {/if}
           </Panel>
         </div>
+        {#if showTooltip}
+          <div class="inspector">
+            {#if selected}
+              <ItemCard card={cardOf === selected.index ? card : null} row={selected} kind={whatOf(selected)} />
+            {/if}
+          </div>
+        {/if}
       </div>
 
       <div class="foot">
@@ -672,11 +738,30 @@
     margin-bottom: calc(var(--uf) * 22);
   }
 
+  .sheet.with-card {
+    gap: calc(var(--uf) * 20);
+    align-items: stretch;
+  }
+
   .plate {
     display: flex;
     flex: none;
     width: calc(var(--uf) * 1640);
     max-width: 100%;
+    min-height: 0;
+    animation: ls-rise var(--ls-t4) var(--ls-ease-out) both;
+  }
+
+  .plate.with-card {
+    width: calc(var(--uf) * 1240);
+  }
+
+  .inspector {
+    display: flex;
+    flex: none;
+    flex-direction: column;
+    justify-content: flex-start;
+    width: calc(var(--uf) * 420);
     min-height: 0;
     animation: ls-rise var(--ls-t4) var(--ls-ease-out) both;
   }
